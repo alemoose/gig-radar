@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-28 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-28 18:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,11 +70,6 @@ Updated 2026-11-28 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Shopify Web Developer Position Type: Part-Time, Remote Working Hours: U.S. Time-Zone HoursAbout the Role We are looking for an experienced Shopify Web Developer to build, maintain, and optimize custom Shopify and Shopify Plus storefronts across multiple e-commerce brands. This is a hands-on development role focused on Shopify Liquid, front-end development, responsive UI/UX, performance optimization, SEO, and Shopify app integrations. You’ll work closely with the development and strategy teams while using modern AI-assisted tools to improve development efficiency and quality.What You’ll OwnS...
-- [66degrees: Google Workspace Deployment Engineer, Contract](https://himalayas.app/companies/66degrees/jobs/google-workspace-deployment-engineer-contract)  
-  Himalayas | posted Nov 25 17:46 UTC | score 3 | python, saas, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Overview of 66degrees 66degrees is an end-to-end AI transformation partner that guides enterprises from complex business challenges to clear, quantifiable outcomes. Our company is the culmination of several successful firms, each a leader in its own right in cloud, artificial intelligence, and data. This convergence of talent and expertise is how we help businesses reach their own "inflection point," where chaotic data becomes a strategic asset, complexity becomes clarity, and AI becomes an engine for growth. Our ultimate vision is to be the catalyst for a future where every business operat...
 - [Xperteez Technology: Zoho Desk Specialist, Remote- Contract](https://himalayas.app/companies/xperteez-technology/jobs/zoho-desk-specialist-remote-contract)  
   Himalayas | posted Nov 27 15:36 UTC | score 3 | **USD 90 to 170/hourly** | automation, workflow, ai
   Fit: 10 | budget stated, verify scope and currency
