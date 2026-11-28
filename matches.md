@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-28 19:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-28 20:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-11-28 19:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Role: AI Trainer (ML Engineering) Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: ML Engineering, AI Training, Programming skills You will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed substantive AI-training work.What You’ll Work On Create realistic machine learning engineering tasks that challenge advanced AI models. De...
-- [Brillio: Contact Center Platform Engineer](https://himalayas.app/companies/brillio/jobs/contact-center-platform-engineer)  
-  Himalayas | posted Nov 25 19:52 UTC | score 7 | full-stack, typescript, node.js, prompt, react, llm
-  Fit: 14 | 
-  Check: budget unknown; check eligibility: United States
-  > Contact Center Platform Engineer About Brillio Brillio is one of the fastest-growing digital technology service providers, helping Fortune 1000 organizations turn disruption into competitive advantage through innovative digital adoption. Our professionals combine deep technology expertise, design thinking, and a strong commitment to client success to deliver transformative outcomes. Brillio is recognized year after year as a Great Place to Work®, giving talented technology professionals the opportunity to work with cutting-edge technologies and solve complex, high-impact business challenges...
 - [Welo Data: Brazilian Subject Matter Expert in Fandoms (Music, Pop, Disney & Political Memes)](https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-fandoms-music-pop-disney-political-memes-welo-data-1138163)  
   Remote OK | posted Nov 26 04:20 UTC | score 4 | gemini, prompt, llm, ai
   Fit: 13 | explicit hiring intent
