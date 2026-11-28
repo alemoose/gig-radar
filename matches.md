@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-28 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-28 22:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,16 @@ Updated 2026-11-28 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Role: Full-Stack Software Engineer Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired Required Skills: Python, React, Javascript, Java, Node.js, Rust, Golang, Typescript We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks...
+- [Stafford Gray: Remote Power Pages / Dynamics 365 Developer](https://himalayas.app/companies/stafford-gray/jobs/remote-power-pages-dynamics-365-developer)  
+  Himalayas | posted Nov 28 19:32 UTC | score 5 | **USD 75 to 85/hourly** | javascript, automate, problem: API connection
+  Fit: 21 | API connection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Stafford Gray is seeking experienced Power Pages and Dynamics 365 developers to help build a modernized claims processing system for a Florida state agency. The project replaces a legacy system with Microsoft Dynamics 365, Power Platform, Dataverse, and Azure Government, including a secure portal for external claimants and internal staff. We are hiring for two positions. This is a fully remote contract role with an expected implementation of about two years.Responsibilities: Design, build, and maintain Power Pages portals for anonymous and authenticated external users and internal staff Cus...
+- [ProudZone: Founding Engineer (Native Mobile & Full Stack)](https://himalayas.app/companies/proudzone/jobs/founding-engineer-native-mobile-full-stack)  
+  Himalayas | posted Nov 28 14:04 UTC | score 4 | react native, full stack, mvp
+  Fit: 19 | explicit hiring intent
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
 - [Ethena: Senior Accountant](https://remoteOK.com/remote-jobs/remote-senior-accountant-ethena-1138175)  
   Remote OK | posted Nov 26 08:20 UTC | score 10 | **$115,000 to $135,000/yr** | automation, automate, chatgpt, agents, claude, saas
   Fit: 19 | spreadsheet automation; explicit hiring intent; budget stated, verify scope and currency
