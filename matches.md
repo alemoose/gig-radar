@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-28 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-28 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-11-28 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | explicit hiring intent; budget stated, verify scope and currency; small scope signal
   Check: dollar currency unverified; seniority requirement needs review
   > programming We are looking for a Senior Forward Deployed Engineer to join the Customer Solutions team. You will be the technical authority embedded with our most complex customers, guiding them through deployment, architecture, onboarding, and the adoption of agentic development workflows. You bring deep hands-on experience from prior roles and use that depth to advise, design repeatable patterns, and drive customer outcomes end to end. You operate autonomously, own the technical success of your customers, and bring their experience back to shape how Coder builds and delivers. This is not a...
-- [HigherRing: Client Specialist - Business Operations (Non-Profit & For Profit)](https://himalayas.app/companies/higherring/jobs/client-specialist-business-operations-non-profit-for-profit)  
-  Himalayas | posted Nov 27 20:54 UTC | score 3 | **USD 29 to 31/hourly** | chatgpt, claude, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About HigherRing: HigherRing is the ethical outsourcing partner for socially responsible companies. We harness business as a force for good and partner with impact organizations to lighten their load and further their purpose. We create remote, impact employment where our team members and clients are valued and supported in their efforts to advance us all toward a more sustainable world. HigherRing is a B Corp, climate-neutral, and a 1% for the Planet member. About the Role: Client Specialist - Business Operations (Non-Profit and For-Profit) Wage Information - $29.00-$31.00/hr ROLE Descript...
 - [Tangible: Support Engineer - AI-Driven (US Timezone)](https://himalayas.app/companies/tangible-markets/jobs/support-engineer-ai-driven-us-timezone)  
   Himalayas | posted Nov 27 14:52 UTC | score 3 | saas, ai
   Fit: 11 | explicit hiring intent
@@ -85,6 +80,11 @@ Updated 2026-11-28 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; check eligibility: United States; seniority requirement needs review
   > About Scene Health Scene’s 360° model of care enhances the gold standard of medication adherence, Directly Observed Therapy. Combining personalized video coaching, education, and motivational content, we bring healthcare professionals, patients, and their families together to solve the $500B medication non-adherence problem. Our mobile app allows patients to connect with a care team of pharmacists, nurses, and health coaches through daily video check-ins, anytime and anywhere. We make it fun for patients to stay on top of their medications, help them address medication challenges, and empow...
+- [HigherRing: Client Specialist - Business Operations (Non-Profit & For Profit)](https://himalayas.app/companies/higherring/jobs/client-specialist-business-operations-non-profit-for-profit)  
+  Himalayas | posted Nov 27 20:54 UTC | score 3 | **USD 29 to 31/hourly** | chatgpt, claude, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About HigherRing: HigherRing is the ethical outsourcing partner for socially responsible companies. We harness business as a force for good and partner with impact organizations to lighten their load and further their purpose. We create remote, impact employment where our team members and clients are valued and supported in their efforts to advance us all toward a more sustainable world. HigherRing is a B Corp, climate-neutral, and a 1% for the Planet member. About the Role: Client Specialist - Business Operations (Non-Profit and For-Profit) Wage Information - $29.00-$31.00/hr ROLE Descript...
 - [NielsenIQ: Client Manager, Retail Collaboration](https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220)  
   Remote OK | posted Nov 27 05:40 UTC | score 3 | **$83,700 to $95,000/yr** | python, saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
