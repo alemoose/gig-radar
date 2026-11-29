@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 06:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 06:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2026-11-29 06:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Brainrider is a marketing and creative agency with teams in Menlo Park/San Francisco, Los Angeles, Seattle, New York City, London, and Toronto. We work with ambitious marketers, in-house creative teams, and internal agencies to do more, by filling capability and capacity gaps and enabling them to execute their marketing and creative at scale. We believe collaboration is at its best when we feel at home, so we work as a team — plain and simple. Whether we’re brainstorming better marketing ideas for our clients, or pushing the gas to meet a tight deadline, it all happens with adaptability, op...
-- [Wrike: Senior Manager, Competitive Intelligence & Positioning](https://weworkremotely.com/remote-jobs/wrike-senior-manager-competitive-intelligence-positioning)  
-  We Work Remotely | posted Nov 26 06:02 UTC | score 3 | **$14** | claude, saas, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: US - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work. Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, a...
 - [Paxos: Senior Application Security Engineer](https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer)  
   We Work Remotely | posted Nov 27 10:40 UTC | score 6 | automation, typescript, automate, workflow, python, ai
   Fit: 2 | 
