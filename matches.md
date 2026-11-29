@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-11-29 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > EcomSEO is an SEO agency for Shopify DTC brands. Akravo is a link-building and SEO agency. Both are led by Fabian van Til. We run on a small team, AI tools and automation, and we publish what works. The role: You will run social media for both brands, with a focus on founder-led content in Fabian’s voice. You will own LinkedIn, X and YouTube: planning, writing, producing, publishing and reporting. You will use AI to make this fast, and you will build the workflows that make it repeatable. Each week you will ship about 24 posts across LinkedIn and X, 3 to 4 YouTube Shorts and 1 long-form You...
-- [Stafford Gray: Remote Power Pages / Dynamics 365 Developer](https://himalayas.app/companies/stafford-gray/jobs/remote-power-pages-dynamics-365-developer)  
-  Himalayas | posted Nov 28 19:32 UTC | score 5 | **USD 75 to 85/hourly** | javascript, automate, problem: API connection
-  Fit: 15 | API connection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Stafford Gray is seeking experienced Power Pages and Dynamics 365 developers to help build a modernized claims processing system for a Florida state agency. The project replaces a legacy system with Microsoft Dynamics 365, Power Platform, Dataverse, and Azure Government, including a secure portal for external claimants and internal staff. We are hiring for two positions. This is a fully remote contract role with an expected implementation of about two years.Responsibilities: Design, build, and maintain Power Pages portals for anonymous and authenticated external users and internal staff Cus...
 - [Xperteez Technology: AI Trainer (ML Engineering), Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-ml-engineering-remote-contract-5241233149)  
   Himalayas | posted Nov 27 14:14 UTC | score 3 | **USD 60 to 120/hourly** | python, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -50,6 +45,11 @@ Updated 2026-11-29 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Role Title: Zoho Desk Specialist Role Type: Contract Location: Remote Required Skills: Zoho desk, Customer support, Help desk, Ticket management, Workflow automation, Customer service No prior experience in AI is required — your domain knowledge is what matters. This opportunity is ideal for experienced professionals with hands-on Zoho Desk knowledge who can demonstrate and document customer service workflows, ensuring accuracy and practical relevance for AI-driven solutions.Scope of Work Demonstrate and document end-to-end customer support workflows using Zoho Desk, including ticket creati...
+- [Stafford Gray: Remote Power Pages / Dynamics 365 Developer](https://himalayas.app/companies/stafford-gray/jobs/remote-power-pages-dynamics-365-developer)  
+  Himalayas | posted Nov 28 19:32 UTC | score 5 | **USD 75 to 85/hourly** | javascript, automate, problem: API connection
+  Fit: 9 | API connection; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Stafford Gray is seeking experienced Power Pages and Dynamics 365 developers to help build a modernized claims processing system for a Florida state agency. The project replaces a legacy system with Microsoft Dynamics 365, Power Platform, Dataverse, and Azure Government, including a secure portal for external claimants and internal staff. We are hiring for two positions. This is a fully remote contract role with an expected implementation of about two years.Responsibilities: Design, build, and maintain Power Pages portals for anonymous and authenticated external users and internal staff Cus...
 - [Ascend Partners: Pigment Consultant (Contract)](https://himalayas.app/companies/ascend-partners/jobs/pigment-consultant-contract)  
   Himalayas | posted Nov 27 17:41 UTC | score 7 | agents, claude, saas, ai, problem: API connection
   Fit: 9 | API connection; explicit hiring intent
