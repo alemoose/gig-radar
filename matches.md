@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 03:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 03:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -120,3 +120,8 @@ Updated 2026-11-29 03:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | small scope signal
   Check: budget unknown; seniority requirement needs review
   > programming As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations...
+- [ElevenLabs: Commercial Counsel - Germany](https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243)  
+  Remote OK | posted Nov 28 03:20 UTC | score 3 | **$781** | agents, saas, ai
+  Fit: 0 | budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > other About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAge...
