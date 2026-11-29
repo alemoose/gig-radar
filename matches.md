@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 23:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 23:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-11-29 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Tax Accountants to create challenging tasks that assess AI agents’ ability to complete tax research, calculation, and compliance workflows. You will develop original tasks and reference solutions within your jurisdiction of expertise, then evaluate agents using relevant tools and authoritative sources. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving corporate income tax, indirect taxes, withho...
-- [Invisible Technologies: HTML Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer-7190077413)  
-  Himalayas | posted Nov 29 17:21 UTC | score 6 | **USD 6 to 65/hourly** | api integration, javascript, typescript, prompt, ai
-  Fit: 18 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States
-  > Are you a coding expert fluent in HTML eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for HTML coding specialists who live and breathe algorithms, data structures, software architecture, frontend and bac...
 - [Invisible Technologies: Medical Specialist (US) – AI Trainer](https://himalayas.app/companies/inv/jobs/medical-specialist-us-ai-trainer)  
   Himalayas | posted Nov 29 19:41 UTC | score 3 | **USD 40 to 120/hourly** | prompt, ai
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
@@ -65,6 +60,11 @@ Updated 2026-11-29 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
   > We are looking for an experienced Payroll Officer to handle end-to-end payroll processing, employment tax filings, and payroll reporting. The role suits a detail-oriented, analytical professional who works well independently, has a firm understanding of payroll and accounting software, and can communicate clearly with management and team members. The role is fully remote, with a flexible schedule of 6 to 8 hours per day. This includes some availability for meetings and collaboration during AST (Atlantic Standard Time) working hours, 8 AM–4 PM, as needed. What you'll be doing Process payroll...
+- [Invisible Technologies: HTML Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer-7190077413)  
+  Himalayas | posted Nov 29 17:21 UTC | score 6 | **USD 6 to 65/hourly** | api integration, javascript, typescript, prompt, ai
+  Fit: 12 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Are you a coding expert fluent in HTML eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for HTML coding specialists who live and breathe algorithms, data structures, software architecture, frontend and bac...
 - [Coder Technologies Inc.: Senior Forward Deployed Engineer (United States)](https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209)  
   Remote OK | posted Nov 27 02:00 UTC | score 4 | **$160,000 to $246,000/yr** | workflow, agents, llm, ai
   Fit: 12 | explicit hiring intent; budget stated, verify scope and currency; small scope signal
