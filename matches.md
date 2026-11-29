@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 22:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -190,11 +190,6 @@ Updated 2026-11-29 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a master of epidemiology eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate public health insights, and support evidence-based decision-making across the globe. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for epidemiology specialists who live and breathe study design, disease surveillance, outbreak investigation, biostatistics, ri...
-- [Invisible Technologies: Hebrew Language Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/hebrew-language-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 16:39 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a Hebrew language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline communication for Hebrew speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Hebrew language specialists who live and breathe Hebrew grammar, syntax, morphology, spelling, phonology, and pragmatics...
 - [Paxos: Senior Application Security Engineer](https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer)  
   We Work Remotely | posted Nov 27 10:40 UTC | score 6 | automation, typescript, automate, workflow, python, ai
   Fit: 2 | 
@@ -220,6 +215,11 @@ Updated 2026-11-29 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
+- [Invisible Technologies: Hebrew Language Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/hebrew-language-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 16:39 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a Hebrew language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline communication for Hebrew speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Hebrew language specialists who live and breathe Hebrew grammar, syntax, morphology, spelling, phonology, and pragmatics...
 - [Invisible Technologies: Science Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/science-specialist-ai-trainer)  
   Himalayas | posted Nov 29 16:20 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
