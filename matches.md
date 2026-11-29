@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 18:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-11-29 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.
   > Location: Fully Remote (ideally in the Americas) Coordination time: US timezone Employment Type: Contract Tangible is a fast-growing, tech-driven platform providing liquidity solutions to LPs and GPs in the private-markets secondaries space. By combining deep sector expertise with modern infrastructure, we unlock liquidity across private equity, private credit, and real assets, transforming the way secondary transactions are executed. We are looking for a smart, AI-native Support Engineer who operates at the intersection of product knowledge, client communication, and intelligent problem-so...
-- [Pavago: Shopify Web Developer](https://himalayas.app/companies/pavago/jobs/shopify-web-developer-4728279515)  
-  Himalayas | posted Nov 26 17:51 UTC | score 3 | javascript, claude, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Shopify Web Developer Position Type: Part-Time, Remote Working Hours: U.S. Time-Zone HoursAbout the Role We are looking for an experienced Shopify Web Developer to build, maintain, and optimize custom Shopify and Shopify Plus storefronts across multiple e-commerce brands. This is a hands-on development role focused on Shopify Liquid, front-end development, responsive UI/UX, performance optimization, SEO, and Shopify app integrations. You’ll work closely with the development and strategy teams while using modern AI-assisted tools to improve development efficiency and quality.What You’ll OwnS...
 - [Xperteez Technology: Zoho Desk Specialist, Remote- Contract](https://himalayas.app/companies/xperteez-technology/jobs/zoho-desk-specialist-remote-contract)  
   Himalayas | posted Nov 27 15:36 UTC | score 3 | **USD 90 to 170/hourly** | automation, workflow, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -75,11 +70,6 @@ Updated 2026-11-29 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > customer support Company Description R26_0024966 At NielsenIQ, we deliver the most complete and clear understanding of consumer buying behavior that reveals new pathways to growth.â¯We are looking for a Client Manager to join our Retail Collaboration team.Â Join the Retail Collaboration team and help transform how retailers and CPGs work together. Powered by industry-leading data, insights, and technology, we enable our clients to strengthen partnerships, accelerate growth, and make smarter business decisions.Â This is a remote within the U.S. Preference for candidates based in Salt Lake C...
-- [Brainrider: Marketing Automation Specialist](https://himalayas.app/companies/brainrider/jobs/marketing-automation-specialist)  
-  Himalayas | posted Nov 26 17:45 UTC | score 3 | **USD 84000 to 114000/annual** | automation, javascript
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Brainrider is a marketing and creative agency with teams in Menlo Park/San Francisco, Los Angeles, Seattle, New York City, London, and Toronto. We work with ambitious marketers, in-house creative teams, and internal agencies to do more, by filling capability and capacity gaps and enabling them to execute their marketing and creative at scale. We believe collaboration is at its best when we feel at home, so we work as a team — plain and simple. Whether we’re brainstorming better marketing ideas for our clients, or pushing the gas to meet a tight deadline, it all happens with adaptability, op...
 - [Paxos: Senior Application Security Engineer](https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer)  
   We Work Remotely | posted Nov 27 10:40 UTC | score 6 | automation, typescript, automate, workflow, python, ai
   Fit: 2 | 
