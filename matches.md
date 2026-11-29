@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 08:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 08:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-11-29 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
-- [Ethena: Senior Accountant](https://remoteOK.com/remote-jobs/remote-senior-accountant-ethena-1138175)  
-  Remote OK | posted Nov 26 08:20 UTC | score 10 | **$115,000 to $135,000/yr** | automation, automate, chatgpt, agents, claude, saas
-  Fit: 19 | spreadsheet automation; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > programming Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training, Hotline, and Analytics, our agents work together to drive smarter, faster, human-led decision-making. Hotline and training data rolls up into fully customizable, board-ready risk reports. Our AI call taker synthesizes data to recommend improvements to company policies and training. Every signal lands in one place, so Compliance l...
 - [John Snow Labs: Healthcare Data Scientist (Remote, International)](https://himalayas.app/companies/john-snow-labs/jobs/healthcare-data-scientist-remote-international)  
   Himalayas | posted Nov 27 15:09 UTC | score 9 | **USD 40 to 70/hourly** | fine-tune, langchain, claude, python, llm, ai
   Fit: 17 | data collection; explicit hiring intent; budget stated, verify scope and currency
