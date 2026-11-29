@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 22:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 22:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,36 @@ Updated 2026-11-29 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Role: Full-Stack Software Engineer Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired Required Skills: Python, React, Javascript, Java, Node.js, Rust, Golang, Typescript We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks...
+- [Xperteez Technology: SaaS Contracts Counsel, Remote (US) - Contract](https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract)  
+  Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 80 to 110/hourly** | saas, ai
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Role Title: SaaS Contracts Counsel Job Type: Contract Location: Remote (US) In this role, you will review, assess, and contribute to contract redlining workflows used to train and evaluate state-of-the-art AI models. Your work will directly improve how these systems identify risk and interpret contract language to create tools with improved precision and legal judgment.Required Skills Saas Software as a service Nda Msa Dpa Non-disclosure agreement Key Responsibilities: Perform simulated contract negotiations and redlining exercises. Review and assess AI responses to contract scenarios, prov...
+- [Anyone AI: Auditor (ALE)](https://himalayas.app/companies/anyone-ai/jobs/auditor-ale)  
+  Himalayas | posted Nov 29 19:48 UTC | score 3 | **USD 80 to 150/hourly** | agents, ai
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
+  > About the opportunity Anyone AI is seeking Auditors to develop challenging tasks that assess AI agents’ ability to perform audit workflows and exercise evidence-based judgment. You will create original tasks and reference solutions, then evaluate agents using financial records, audit documentation, spreadsheets, and analytical tools. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving risk assessment, materiality, internal controls, substa...
+- [Anyone AI: Chemistry Expert](https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert)  
+  Himalayas | posted Nov 29 19:42 UTC | score 3 | **USD 80 to 150/hourly** | agents, ai
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
+  > About the opportunity Anyone AI is seeking Chemistry Experts to develop challenging tasks that assess AI agents' ability to perform chemical reasoning — mechanisms, synthesis routes, and analytical interpretation. You will create original tasks and reference solutions, then evaluate frontier models using reaction schemes, spectra, and analytical data. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks on reaction mechanisms, synthesis routes, and a...
+- [Anyone AI: Tax Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/tax-accountant-ale)  
+  Himalayas | posted Nov 29 18:51 UTC | score 3 | **USD 80 to 150/hourly** | agents, ai
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
+  > About the opportunity Anyone AI is seeking Tax Accountants to create challenging tasks that assess AI agents’ ability to complete tax research, calculation, and compliance workflows. You will develop original tasks and reference solutions within your jurisdiction of expertise, then evaluate agents using relevant tools and authoritative sources. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving corporate income tax, indirect taxes, withho...
+- [Invisible Technologies: HTML Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer-7190077413)  
+  Himalayas | posted Nov 29 17:21 UTC | score 6 | **USD 6 to 65/hourly** | api integration, javascript, typescript, prompt, ai
+  Fit: 18 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Are you a coding expert fluent in HTML eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for HTML coding specialists who live and breathe algorithms, data structures, software architecture, frontend and bac...
+- [Invisible Technologies: Medical Specialist (US) – AI Trainer](https://himalayas.app/companies/inv/jobs/medical-specialist-us-ai-trainer)  
+  Himalayas | posted Nov 29 19:41 UTC | score 3 | **USD 40 to 120/hourly** | prompt, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Are you a medical doctor eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline clinical work for healthcare professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for medical professionals who live and breathe internal medicine, pharmacology, pathology, clinical diagnostics, medical et...
 - [John Snow Labs: Healthcare Data Scientist (Remote, International)](https://himalayas.app/companies/john-snow-labs/jobs/healthcare-data-scientist-remote-international)  
   Himalayas | posted Nov 27 15:09 UTC | score 9 | **USD 40 to 70/hourly** | fine-tune, langchain, claude, python, llm, ai
   Fit: 17 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -25,6 +55,16 @@ Updated 2026-11-29 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
+- [SkyePoint Decisions: Integration / API / Data Engineer](https://himalayas.app/companies/skyepoint-decisions/jobs/integration-api-data-engineer)  
+  Himalayas | posted Nov 29 22:09 UTC | score 5 | automation, javascript, typescript, workflow, python
+  Fit: 12 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > SkyePoint Decisions is a leading Cybersecurity Architecture and Engineering, Critical Infrastructure and Operations, and Applications Development and Maintenance IT service provider headquartered in Dulles, Virginia with operations across the U.S. We provide innovative enterprise-wide solutions as well as targeted services addressing the complex challenges faced by our federal government clients. Our focus is on enabling our clients to deliver their mission most efficiently and effectively – anytime, anywhere, securely. We combine technical expertise, mission awareness, and an empowered wor...
+- [Avante HR Solutions: Payroll Officer](https://himalayas.app/companies/avante-hr-solutions/jobs/payroll-officer)  
+  Himalayas | posted Nov 29 21:51 UTC | score 3 | **USD 8 to 10/hourly** | problem: data collection
+  Fit: 12 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
+  > We are looking for an experienced Payroll Officer to handle end-to-end payroll processing, employment tax filings, and payroll reporting. The role suits a detail-oriented, analytical professional who works well independently, has a firm understanding of payroll and accounting software, and can communicate clearly with management and team members. The role is fully remote, with a flexible schedule of 6 to 8 hours per day. This includes some availability for meetings and collaboration during AST (Atlantic Standard Time) working hours, 8 AM–4 PM, as needed. What you'll be doing Process payroll...
 - [Coder Technologies Inc.: Senior Forward Deployed Engineer (United States)](https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209)  
   Remote OK | posted Nov 27 02:00 UTC | score 4 | **$160,000 to $246,000/yr** | workflow, agents, llm, ai
   Fit: 12 | explicit hiring intent; budget stated, verify scope and currency; small scope signal
@@ -50,6 +90,21 @@ Updated 2026-11-29 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | API connection; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Ascend Partners is the Diamond Standard in EPM Advisory & Delivery. From our headquarters in New York, NY, we work with finance, planning and data leaders across North America to choose, build and run the systems they depend on. Our experienced teams help clients close faster, plan with confidence and trust their numbers, on whichever platform best fits their needs. Ascend is a Pigment partner. Our Pigment practice applies the same delivery methodology behind our award-winning EPM work to Pigment’s AI-powered planning platform, helping finance teams replace spreadsheet-driven planning with...
+- [Invisible Technologies: JavaScript Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/javascript-coding-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 20:10 UTC | score 6 | **USD 8 to 65/hourly** | api integration, javascript, prompt, ai
+  Fit: 8 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a coding expert fluent in JavaScript eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for JavaScript coding specialists who live and breathe algorithms, data structures, software architecture, fron...
+- [Invisible Technologies: Search Engine Evaluation Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/search-engine-evaluation-specialist-freelance-ai-trainer-project)  
+  Himalayas | posted Nov 29 21:06 UTC | score 3 | **USD 20 to 20/hourly** | prompt, ai
+  Fit: 7 | posted within 6 hours; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Project Overview We are sourcing independent Search Engine Evaluation Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly interpret search intent, analyze indexing protocols, and evaluate search rank responses, their accuracy relies entirely on robust, expert-crafted training data. The objective of this project is to autonomously produce high-quality evaluation tasks, strong prompts, and clear, well-structured rubrics that generate clean, reliable data for model training.Project Deliverables & Scope Operate autonomously to design complex...
+- [Invisible Technologies: Government Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project)  
+  Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 10 to 30/hourly** | prompt, ai
+  Fit: 7 | posted within 6 hours; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Project Overview We are sourcing independent Government Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade public policy memos, regulatory frameworks, and civic administration deliverables, their accuracy relies entirely on robust, expert-crafted training data. The objective of this project is to autonomously produce high-quality evaluation tasks, strong prompts, and clear, well-structured rubrics that generate clean, reliable data for model training.Project Deliverables & Scope Operate autonomously to design...
 - [HighLevel: Account Manager II](https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227)  
   Remote OK | posted Nov 27 09:00 UTC | score 4 | **$7** | automation, automate, saas, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -65,6 +120,96 @@ Updated 2026-11-29 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > customer support Company Description R26_0024966 At NielsenIQ, we deliver the most complete and clear understanding of consumer buying behavior that reveals new pathways to growth.â¯We are looking for a Client Manager to join our Retail Collaboration team.Â Join the Retail Collaboration team and help transform how retailers and CPGs work together. Powered by industry-leading data, insights, and technology, we enable our clients to strengthen partnerships, accelerate growth, and make smarter business decisions.Â This is a remote within the U.S. Preference for candidates based in Salt Lake C...
+- [Invisible Technologies: Plant Viruses Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 20:51 UTC | score 4 | **USD 8 to 65/hourly** | prompt, vector, ai
+  Fit: 4 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a master of plant viruses eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate plant pathology research, and support sustainable agriculture worldwide. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe plant virology, virus-host interactions, virus detection methods, vector biology, plant disease epide...
+- [Invisible Technologies: Wetlab Protocol Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/wetlab-protocol-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 16:29 UTC | score 4 | **USD 8 to 65/hourly** | workflow, prompt, ai
+  Fit: 4 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a master of wetlab protocols eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, optimize laboratory workflows, and enhance reproducibility in life science research. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe wetlab techniques, protocol development, experimental design, sterile technique, reagent preparat...
+- [Invisible Technologies: Viral Transmission Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/viral-transmission-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 16:28 UTC | score 4 | **USD 8 to 65/hourly** | prompt, vector, ai
+  Fit: 4 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a master of viral transmission eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, advance infectious disease control, and support global public health efforts. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe viral transmission dynamics, epidemiology, host-pathogen interactions, environmental factors, vector b...
+- [Invisible Technologies: STEM Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/stem-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 22:04 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a STEM expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery and technical problem-solving. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline work for engineers, scientists, and analysts everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for STEM specialists who live and breathe mathematics, physics, chemistry, engineering, data s...
+- [Invisible Technologies: Haitian Creole Language Expert - AI Trainer](https://himalayas.app/companies/inv/jobs/haitian-creole-language-expert-ai-trainer)  
+  Himalayas | posted Nov 29 20:32 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a Haitian Creole language expert eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful tools for communication, education, and cultural preservation. With high-quality training data, tomorrow’s AI can better understand the phonetics, grammar, vocabulary, and cultural nuances of Haitian Creole—bridging gaps in global accessibility and fostering authentic cross-cultural exchange. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Haitian Creole language specialists...
+- [Invisible Technologies: Anthropology Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/anthropology-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 20:20 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you an anthropology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and scientific understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with emerging research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for anthropology specialists who live and breathe cultural anthropology, biological anthropology, linguistic anthropolog...
+- [Invisible Technologies: Software Developers & Programming Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/software-developers-programming-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 20:00 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a software developer and programming specialist eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of software innovation. With high‑quality training data, tomorrow’s AI can democratize world‑class coding education, keep pace with cutting‑edge development practices, and streamline programming workflows for developers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for software developers and programming specialists who live and breathe softwa...
+- [Invisible Technologies: Biology Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/biology-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 19:59 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a biology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline lab work for scientists everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for biology specialists who live and breathe cell biology, molecular biology, genetics, physiology, ecology, evolutionary biology, immunology,...
+- [Invisible Technologies: Visual & Digital Arts Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/visual-digital-arts-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 19:49 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a visual and digital arts expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of creative understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class art education, accelerate digital production, and assist creators across industries. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for visual and digital arts specialists who live and breathe illustration, graphic design, digital painting, animation, 3D modeling, visual...
+- [Invisible Technologies: Environmental Physics Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/environmental-physics-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 19:43 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you an environmental physics expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and drive environmental innovation for communities worldwide. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for environmental physics specialists who live and breathe atmospheric dynamics, radiation transfer, climate modelin...
+- [Invisible Technologies: Mathematics Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/mathematics-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 19:38 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a mathematics expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline problem-solving for mathematicians everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for mathematics specialists who live and breathe algebra, calculus, number theory, geometry, probability, statistics, linear al...
+- [Invisible Technologies: Psychology Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/psychology-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 18:58 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a psychology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline clinical work for mental health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for psychology specialists who live and breathe cognitive psychology, clinical psychology, behavioral neuroscience, d...
+- [Invisible Technologies: Accounting Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/accounting-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 18:57 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you an accounting expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of financial insight. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with industry regulations, and streamline workflows for professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for accounting specialists who live and breathe financial reporting, auditing, tax compliance, cost accounting, management accounting, and...
+- [Invisible Technologies: Human Pathogens and Clinic Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/human-pathogens-and-clinic-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 18:38 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a master of human pathogens and clinical microbiology eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, enhance diagnostic reasoning, and support frontline healthcare professionals around the globe. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe bacterial, viral, fungal, and parasitic pathogens; clinical di...
+- [Invisible Technologies: Civil Engineering Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/civil-engineering-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 18:12 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a civil engineering expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of technical and structural insight. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with infrastructure innovation, and streamline engineering workflows for professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for civil engineering specialists who live and breathe structural analysis, geotechnical engineering...
+- [Invisible Technologies: Master - Epidemiology Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/master-epidemiology-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 16:57 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a master of epidemiology eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate public health insights, and support evidence-based decision-making across the globe. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for epidemiology specialists who live and breathe study design, disease surveillance, outbreak investigation, biostatistics, ri...
+- [Invisible Technologies: Hebrew Language Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/hebrew-language-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 16:39 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a Hebrew language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline communication for Hebrew speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Hebrew language specialists who live and breathe Hebrew grammar, syntax, morphology, spelling, phonology, and pragmatics...
+- [Invisible Technologies: Science Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/science-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 16:20 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a science specialist eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline problem-solving for scientists and learners everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for science specialists who live and breathe physical science, earth science, environmental science, chemistry, physic...
 - [Paxos: Senior Application Security Engineer](https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer)  
   We Work Remotely | posted Nov 27 10:40 UTC | score 6 | automation, typescript, automate, workflow, python, ai
   Fit: 2 | 
@@ -75,3 +220,33 @@ Updated 2026-11-29 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > other About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAge...
+- [Invisible Technologies: Health Technicians Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/health-technicians-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 15:31 UTC | score 4 | **USD 6 to 65/hourly** | workflow, prompt, ai
+  Fit: -2 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
+- [Invisible Technologies: Backend Engineering Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/backend-engineering-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 16:06 UTC | score 3 | **USD 8 to 65/hourly** | python, ai
+  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you an experienced Backend Engineer eager to shape the future of AI? Large-scale language models are evolving rapidly, moving beyond simple chatbots into powerful engines of research, learning, and applied problem-solving. With high-quality training data, tomorrow’s AI can provide more accurate, practical, and innovative solutions across industries. That training data begins with you—your expertise will help power the next generation of AI. We’re looking for a highly skilled Backend Engineering specialist who can bring technical depth, coding expertise, and architectural insight to trai...
+- [Invisible Technologies: Art History Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/art-history-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 15:53 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you an art history expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and historical understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with curatorial research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for art history specialists who live and breathe visual analysis, iconography, curatorial practice, historiography, mat...
+- [Invisible Technologies: Ukrainian Language Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/ukrainian-language-specialist-ai-trainer-7583869242)  
+  Himalayas | posted Nov 29 15:28 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a Ukrainian language expert eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline communication for Ukrainian speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Ukrainian language specialists who live and breathe Ukrainian grammar, syntax, morphology, spelling, phonology, an...
+- [Invisible Technologies: Isolating Pathogens Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/isolating-pathogens-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 15:11 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a master of isolating pathogens eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate infectious disease research, and support diagnostic laboratories around the world. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe pathogen isolation, microbial culture techniques, enrichment and selective media, ase...
+- [Invisible Technologies: German Language Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/german-language-specialist-ai-trainer-6801048840)  
+  Himalayas | posted Nov 29 14:17 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a German language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline communication for German speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for German language specialists who live and breathe German grammar, syntax, morphology, phonology, semantics, and pragmatic...
