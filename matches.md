@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 03:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 04:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -42,11 +42,6 @@ Updated 2026-11-29 03:45 UTC. Projects first, ranked by fit and freshness.
   > Role: AI Trainer (ML Engineering) Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: ML Engineering, AI Training, Programming skills You will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed substantive AI-training work.What You’ll Work On Create realistic machine learning engineering tasks that challenge advanced AI models. De...
 - [Welo Data: Brazilian Subject Matter Expert in Fandoms (Music, Pop, Disney & Political Memes)](https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-fandoms-music-pop-disney-political-memes-welo-data-1138163)  
   Remote OK | posted Nov 26 04:20 UTC | score 4 | gemini, prompt, llm, ai
-  Fit: 13 | explicit hiring intent
-  Check: budget unknown
-  > marketing About Welo GlobalÂ Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of overÂ 500,000Â linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. WeloÂ GlobalâsÂ fiveÂ brandsâWelocalizeÂ (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services forÂ law firms and...
-- [Welo Data: Brazilian Subject Matter Expert in Games, Puzzles & Play](https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-games-puzzles-play-welo-data-1138162)  
-  Remote OK | posted Nov 26 04:00 UTC | score 4 | gemini, prompt, llm, ai
   Fit: 13 | explicit hiring intent
   Check: budget unknown
   > marketing About Welo GlobalÂ Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of overÂ 500,000Â linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. WeloÂ GlobalâsÂ fiveÂ brandsâWelocalizeÂ (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services forÂ law firms and...
