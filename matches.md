@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 04:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 04:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-11-29 04:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Role: AI Trainer (ML Engineering) Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: ML Engineering, AI Training, Programming skills You will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed substantive AI-training work.What You’ll Work On Create realistic machine learning engineering tasks that challenge advanced AI models. De...
-- [Welo Data: Brazilian Subject Matter Expert in Fandoms (Music, Pop, Disney & Political Memes)](https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-fandoms-music-pop-disney-political-memes-welo-data-1138163)  
-  Remote OK | posted Nov 26 04:20 UTC | score 4 | gemini, prompt, llm, ai
-  Fit: 13 | explicit hiring intent
-  Check: budget unknown
-  > marketing About Welo GlobalÂ Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of overÂ 500,000Â linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. WeloÂ GlobalâsÂ fiveÂ brandsâWelocalizeÂ (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services forÂ law firms and...
 - [Coder Technologies Inc.: Senior Forward Deployed Engineer (United States)](https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209)  
   Remote OK | posted Nov 27 02:00 UTC | score 4 | **$160,000 to $246,000/yr** | workflow, agents, llm, ai
   Fit: 12 | explicit hiring intent; budget stated, verify scope and currency; small scope signal
