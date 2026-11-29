@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-29 14:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-29 14:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-11-29 14:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Role: Full-Stack Software Engineer Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired Required Skills: Python, React, Javascript, Java, Node.js, Rust, Golang, Typescript We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks...
-- [ProudZone: Founding Engineer (Native Mobile & Full Stack)](https://himalayas.app/companies/proudzone/jobs/founding-engineer-native-mobile-full-stack)  
-  Himalayas | posted Nov 28 14:04 UTC | score 4 | react native, full stack, mvp
-  Fit: 19 | explicit hiring intent
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
 - [John Snow Labs: Healthcare Data Scientist (Remote, International)](https://himalayas.app/companies/john-snow-labs/jobs/healthcare-data-scientist-remote-international)  
   Himalayas | posted Nov 27 15:09 UTC | score 9 | **USD 40 to 70/hourly** | fine-tune, langchain, claude, python, llm, ai
   Fit: 17 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -35,6 +30,11 @@ Updated 2026-11-29 14:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Role: AI Trainer (ML Engineering) Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: ML Engineering, AI Training, Programming skills You will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed substantive AI-training work.What You’ll Work On Create realistic machine learning engineering tasks that challenge advanced AI models. De...
+- [ProudZone: Founding Engineer (Native Mobile & Full Stack)](https://himalayas.app/companies/proudzone/jobs/founding-engineer-native-mobile-full-stack)  
+  Himalayas | posted Nov 28 14:04 UTC | score 4 | react native, full stack, mvp
+  Fit: 13 | explicit hiring intent
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
 - [Coder Technologies Inc.: Senior Forward Deployed Engineer (United States)](https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209)  
   Remote OK | posted Nov 27 02:00 UTC | score 4 | **$160,000 to $246,000/yr** | workflow, agents, llm, ai
   Fit: 12 | explicit hiring intent; budget stated, verify scope and currency; small scope signal
