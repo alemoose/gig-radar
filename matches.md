@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 05:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 05:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -100,11 +100,6 @@ Updated 2026-11-30 05:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About HigherRing: HigherRing is the ethical outsourcing partner for socially responsible companies. We harness business as a force for good and partner with impact organizations to lighten their load and further their purpose. We create remote, impact employment where our team members and clients are valued and supported in their efforts to advance us all toward a more sustainable world. HigherRing is a B Corp, climate-neutral, and a 1% for the Planet member. About the Role: Client Specialist - Business Operations (Non-Profit and For-Profit) Wage Information - $29.00-$31.00/hr ROLE Descript...
-- [NielsenIQ: Client Manager, Retail Collaboration](https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220)  
-  Remote OK | posted Nov 27 05:40 UTC | score 3 | **$83,700 to $95,000/yr** | python, saas, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > customer support Company Description R26_0024966 At NielsenIQ, we deliver the most complete and clear understanding of consumer buying behavior that reveals new pathways to growth.â¯We are looking for a Client Manager to join our Retail Collaboration team.Â Join the Retail Collaboration team and help transform how retailers and CPGs work together. Powered by industry-leading data, insights, and technology, we enable our clients to strengthen partnerships, accelerate growth, and make smarter business decisions.Â This is a remote within the U.S. Preference for candidates based in Salt Lake C...
 - [Invisible Technologies: JavaScript Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/javascript-coding-specialist-ai-trainer)  
   Himalayas | posted Nov 29 20:10 UTC | score 6 | **USD 8 to 65/hourly** | api integration, javascript, prompt, ai
   Fit: 2 | explicit hiring intent; budget stated, verify scope and currency
