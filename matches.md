@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-11-30 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | API connection; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Ascend Partners is the Diamond Standard in EPM Advisory & Delivery. From our headquarters in New York, NY, we work with finance, planning and data leaders across North America to choose, build and run the systems they depend on. Our experienced teams help clients close faster, plan with confidence and trust their numbers, on whichever platform best fits their needs. Ascend is a Pigment partner. Our Pigment practice applies the same delivery methodology behind our award-winning EPM work to Pigment’s AI-powered planning platform, helping finance teams replace spreadsheet-driven planning with...
-- [HighLevel: Account Manager II](https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227)  
-  Remote OK | posted Nov 27 09:00 UTC | score 4 | **$7** | automation, automate, saas, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > programming About us HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. By centralizing conversations, automation and intelligence into one system, we help businesses move faster, reduce complexity and execute efficiently. Behin...
 - [SkyePoint Decisions: Integration / API / Data Engineer](https://himalayas.app/companies/skyepoint-decisions/jobs/integration-api-data-engineer)  
   Himalayas | posted Nov 29 22:09 UTC | score 5 | automation, javascript, typescript, workflow, python
   Fit: 6 | 
