@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 17:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 17:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-11-30 17:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | API connection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Stafford Gray is seeking experienced Power Pages and Dynamics 365 developers to help build a modernized claims processing system for a Florida state agency. The project replaces a legacy system with Microsoft Dynamics 365, Power Platform, Dataverse, and Azure Government, including a secure portal for external claimants and internal staff. We are hiring for two positions. This is a fully remote contract role with an expected implementation of about two years.Responsibilities: Design, build, and maintain Power Pages portals for anonymous and authenticated external users and internal staff Cus...
-- [Ascend Partners: Pigment Consultant (Contract)](https://himalayas.app/companies/ascend-partners/jobs/pigment-consultant-contract)  
-  Himalayas | posted Nov 27 17:41 UTC | score 7 | agents, claude, saas, ai, problem: API connection
-  Fit: 9 | API connection; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Ascend Partners is the Diamond Standard in EPM Advisory & Delivery. From our headquarters in New York, NY, we work with finance, planning and data leaders across North America to choose, build and run the systems they depend on. Our experienced teams help clients close faster, plan with confidence and trust their numbers, on whichever platform best fits their needs. Ascend is a Pigment partner. Our Pigment practice applies the same delivery methodology behind our award-winning EPM work to Pigment’s AI-powered planning platform, helping finance teams replace spreadsheet-driven planning with...
 - [SkyePoint Decisions: Integration / API / Data Engineer](https://himalayas.app/companies/skyepoint-decisions/jobs/integration-api-data-engineer)  
   Himalayas | posted Nov 29 22:09 UTC | score 5 | automation, javascript, typescript, workflow, python
   Fit: 6 | 
