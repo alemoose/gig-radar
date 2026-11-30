@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 02:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 02:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,6 +40,11 @@ Updated 2026-11-30 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Role: AI Trainer (ML Engineering) Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: ML Engineering, AI Training, Programming skills You will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed substantive AI-training work.What You’ll Work On Create realistic machine learning engineering tasks that challenge advanced AI models. De...
+- [Veremark: Data Analyst - Platform Migration](https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339)  
+  Remote OK | posted Nov 29 02:20 UTC | score 4 | automate, python, llm, ai
+  Fit: 13 | explicit hiring intent
+  Check: budget unknown
+  > programming Company Description Veremark is a remote-first HR tech scale-up on a mission to help the world trust faster. We started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and share their securely-held and verified career credentials. We have recently launched our second product - a Whistleblowing platform with end-to-end encryption enabling employees to report issues safely and anonymously. But this is just the beginning. Join us and bec...
 - [ProudZone: Founding Engineer (Native Mobile & Full Stack)](https://himalayas.app/companies/proudzone/jobs/founding-engineer-native-mobile-full-stack)  
   Himalayas | posted Nov 28 14:04 UTC | score 4 | react native, full stack, mvp
   Fit: 13 | explicit hiring intent
@@ -125,11 +130,6 @@ Updated 2026-11-30 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a Haitian Creole language expert eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful tools for communication, education, and cultural preservation. With high-quality training data, tomorrow’s AI can better understand the phonetics, grammar, vocabulary, and cultural nuances of Haitian Creole—bridging gaps in global accessibility and fostering authentic cross-cultural exchange. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Haitian Creole language specialists...
-- [Invisible Technologies: Anthropology Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/anthropology-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 20:20 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
-  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you an anthropology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and scientific understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with emerging research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for anthropology specialists who live and breathe cultural anthropology, biological anthropology, linguistic anthropolog...
 - [Invisible Technologies: JavaScript Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/javascript-coding-specialist-ai-trainer)  
   Himalayas | posted Nov 29 20:10 UTC | score 6 | **USD 8 to 65/hourly** | api integration, javascript, prompt, ai
   Fit: 2 | explicit hiring intent; budget stated, verify scope and currency
@@ -160,6 +160,11 @@ Updated 2026-11-30 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
+- [Invisible Technologies: Anthropology Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/anthropology-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 20:20 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you an anthropology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and scientific understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with emerging research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for anthropology specialists who live and breathe cultural anthropology, biological anthropology, linguistic anthropolog...
 - [Invisible Technologies: Software Developers & Programming Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/software-developers-programming-specialist-ai-trainer)  
   Himalayas | posted Nov 29 20:00 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
