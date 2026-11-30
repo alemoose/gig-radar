@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-11-30 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
-- [Xperteez Technology: SaaS Contracts Counsel, Remote (US) - Contract](https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract)  
-  Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 80 to 110/hourly** | saas, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Role Title: SaaS Contracts Counsel Job Type: Contract Location: Remote (US) In this role, you will review, assess, and contribute to contract redlining workflows used to train and evaluate state-of-the-art AI models. Your work will directly improve how these systems identify risk and interpret contract language to create tools with improved precision and legal judgment.Required Skills Saas Software as a service Nda Msa Dpa Non-disclosure agreement Key Responsibilities: Perform simulated contract negotiations and redlining exercises. Review and assess AI responses to contract scenarios, prov...
 - [Veremark: Data Analyst - Platform Migration](https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339)  
   Remote OK | posted Nov 29 02:20 UTC | score 4 | automate, python, llm, ai
   Fit: 13 | explicit hiring intent
@@ -25,6 +20,11 @@ Updated 2026-11-30 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
+- [Xperteez Technology: SaaS Contracts Counsel, Remote (US) - Contract](https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract)  
+  Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 80 to 110/hourly** | saas, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Role Title: SaaS Contracts Counsel Job Type: Contract Location: Remote (US) In this role, you will review, assess, and contribute to contract redlining workflows used to train and evaluate state-of-the-art AI models. Your work will directly improve how these systems identify risk and interpret contract language to create tools with improved precision and legal judgment.Required Skills Saas Software as a service Nda Msa Dpa Non-disclosure agreement Key Responsibilities: Perform simulated contract negotiations and redlining exercises. Review and assess AI responses to contract scenarios, prov...
 - [Anyone AI: Auditor (ALE)](https://himalayas.app/companies/anyone-ai/jobs/auditor-ale)  
   Himalayas | posted Nov 29 19:48 UTC | score 3 | **USD 80 to 150/hourly** | agents, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -65,31 +65,16 @@ Updated 2026-11-30 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Are you a medical doctor eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline clinical work for healthcare professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for medical professionals who live and breathe internal medicine, pharmacology, pathology, clinical diagnostics, medical et...
-- [HigherRing: Client Specialist - Business Operations (Non-Profit & For Profit)](https://himalayas.app/companies/higherring/jobs/client-specialist-business-operations-non-profit-for-profit)  
-  Himalayas | posted Nov 27 20:54 UTC | score 3 | **USD 29 to 31/hourly** | chatgpt, claude, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About HigherRing: HigherRing is the ethical outsourcing partner for socially responsible companies. We harness business as a force for good and partner with impact organizations to lighten their load and further their purpose. We create remote, impact employment where our team members and clients are valued and supported in their efforts to advance us all toward a more sustainable world. HigherRing is a B Corp, climate-neutral, and a 1% for the Planet member. About the Role: Client Specialist - Business Operations (Non-Profit and For-Profit) Wage Information - $29.00-$31.00/hr ROLE Descript...
 - [Invisible Technologies: Search Engine Evaluation Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/search-engine-evaluation-specialist-freelance-ai-trainer-project)  
   Himalayas | posted Nov 29 21:06 UTC | score 3 | **USD 20 to 20/hourly** | prompt, ai
   Fit: 1 | budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States
   > Project Overview We are sourcing independent Search Engine Evaluation Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly interpret search intent, analyze indexing protocols, and evaluate search rank responses, their accuracy relies entirely on robust, expert-crafted training data. The objective of this project is to autonomously produce high-quality evaluation tasks, strong prompts, and clear, well-structured rubrics that generate clean, reliable data for model training.Project Deliverables & Scope Operate autonomously to design complex...
-- [Invisible Technologies: Government Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project)  
-  Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 10 to 30/hourly** | prompt, ai
-  Fit: 1 | budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States
-  > Project Overview We are sourcing independent Government Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade public policy memos, regulatory frameworks, and civic administration deliverables, their accuracy relies entirely on robust, expert-crafted training data. The objective of this project is to autonomously produce high-quality evaluation tasks, strong prompts, and clear, well-structured rubrics that generate clean, reliable data for model training.Project Deliverables & Scope Operate autonomously to design...
 - [ElevenLabs: Commercial Counsel - Germany](https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243)  
   Remote OK | posted Nov 28 03:20 UTC | score 3 | **$781** | agents, saas, ai
   Fit: 0 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > other About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAge...
-- [Invisible Technologies: Plant Viruses Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 20:51 UTC | score 4 | **USD 8 to 65/hourly** | prompt, vector, ai
-  Fit: -2 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a master of plant viruses eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate plant pathology research, and support sustainable agriculture worldwide. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe plant virology, virus-host interactions, virus detection methods, vector biology, plant disease epide...
 - [Invisible Technologies: STEM Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/stem-specialist-ai-trainer)  
   Himalayas | posted Nov 29 22:04 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
@@ -100,6 +85,16 @@ Updated 2026-11-30 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a coding expert fluent in JavaScript eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for JavaScript coding specialists who live and breathe algorithms, data structures, software architecture, fron...
+- [Invisible Technologies: Government Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project)  
+  Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 10 to 30/hourly** | prompt, ai
+  Fit: -5 | budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Project Overview We are sourcing independent Government Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade public policy memos, regulatory frameworks, and civic administration deliverables, their accuracy relies entirely on robust, expert-crafted training data. The objective of this project is to autonomously produce high-quality evaluation tasks, strong prompts, and clear, well-structured rubrics that generate clean, reliable data for model training.Project Deliverables & Scope Operate autonomously to design...
+- [Invisible Technologies: Plant Viruses Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 20:51 UTC | score 4 | **USD 8 to 65/hourly** | prompt, vector, ai
+  Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a master of plant viruses eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate plant pathology research, and support sustainable agriculture worldwide. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe plant virology, virus-host interactions, virus detection methods, vector biology, plant disease epide...
 - [Invisible Technologies: Wetlab Protocol Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/wetlab-protocol-specialist-ai-trainer)  
   Himalayas | posted Nov 29 16:29 UTC | score 4 | **USD 8 to 65/hourly** | workflow, prompt, ai
   Fit: -8 | explicit hiring intent; budget stated, verify scope and currency

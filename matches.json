@@ -43,42 +43,12 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract",
-      "source": "Himalayas",
-      "title": "Xperteez Technology: SaaS Contracts Counsel, Remote (US) - Contract",
-      "url": "https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract",
-      "posted": "2026-11-29T20:45:35+00:00",
-      "body": "Role Title: SaaS Contracts Counsel\nJob Type: Contract\nLocation: Remote (US)\nIn this role, you will review, assess, and contribute to contract redlining workflows used to train and evaluate state-of-the-art AI models. Your work will directly improve how these systems identify risk and interpret contract language to create tools with improved precision and legal judgment.Required Skills\nSaas\nSoftware as a service\nNda\nMsa\nDpa\nNon-disclosure agreement\nKey Responsibilities:\nPerform simulated contract negotiations and redlining exercises.\nReview and assess AI responses to contract scenarios, providing expert feedback to improve model performance and output precision.\nCreate objective evaluation frameworks and grading criteria to assess AI performance on contract tasks with rigor and consistency.\nCollaborate with product and research teams to refine data, guidelines, and best practices for AI-driven contract review solutions.\nRequired Skills and Qualifications:\nJ.D. from an ABA-accredited law school.\nActive bar admission in at least one U.S. jurisdiction.\nMinimum of 3 years of in-house experience focused on technology transactions, particularly negotiating MSAs, NDAs, and DPAs.\nExceptional written and verbal communication skills with meticulous attention to detail.\nStrong analytical capabilities and ability to translate legal expertise into actionable feedback for AI systems.\nDemonstrated commitment to innovation at the intersection of law and technology.\nExperience working with cross-disciplinary teams in fast-paced environments.\nPreferred Qualifications:\nPrior exposure to AI, legal tech, or training initiatives.\nExperience at a corporate law firm in either M&A or fund formation for private equity firms.\nOriginally posted on Himalayas",
-      "budget": "USD 80 to 110/hourly",
-      "score": 3,
-      "matched": [
-        "saas",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 16,
-      "reasons": [
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract?utm_source=api",
-      "expires": "2027-01-28T20:45:34+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "remoteok:1138339",
       "source": "Remote OK",
       "title": "Veremark: Data Analyst - Platform Migration",
       "url": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339",
       "posted": "2026-11-29T02:20:43+00:00",
-      "body": "programming\nCompany Description\nVeremark is a remote-first HR tech scale-up on a mission to help the world trust faster.\nWe started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and share their securely-held and verified career credentials.\nWe have recently launched our second product - a Whistleblowing platform with end-to-end encryption enabling employees to report issues safely and anonymously.\nBut this is just the beginning. Join us and become part of the journey using technology to help the world trust faster.Job Description\nWe're hiring a Business & Data Analyst to support the consolidation of acquired screening and adjacent HR tech businesses into Veremark. You'll work under the direction of our M&A PMO, delivering analysis and data tasks against our established integration playbook.\nVeremark is a background screening and workforce trust technology company. Employers use us to run pre-employment checks, to verify criminal records, right to work, references, identity, credit and more, through our platform and integrate us with their ATS and HR systems.\nYou'll sit in the PMO's lean core team, taking direction from the Program Director and supporting the operations, HR and finance leads, product and engineering. Your job is the data: understanding what each acquired platform holds, getting it into Veremark correctly, and showing it's right. You'll also make each integration quicker than the last, by building reusable mappings, queries and checks.\nWhat you'll do\nÂ \nProfile and map\nProfile each acquired platform's data with SQL: volumes, client usage, active vs dormant accounts, data quality and the edge cases the documentation misses.\nBuild and maintain field-level mappings between the two data models, covering check types, client configurations, candidate records and history.\nRaise gaps between what the source holds and what Veremark needs, with evidence, so the product team can decide.\nMigrate and prove\nValidate and reconcile each client cohort before and after migration: counts, key values, statuses and outcomes.\nLog every difference and trace it to a cause: the source data, the mapping or the expectation.\nPrepare the evidence pack that lets a cohort be signed off, and support UAT with the people who check it.\nIntegrations and commercial data\nKeep an inventory of each client's ATS/HRIS integrations, API consumers and webhooks, and their migration status.\nMap products, price books and contract terms, and help Finance reconcile billing between each acquired platform and Veremark.\nReport\nOwn the migration dashboards for every integration in progress and contribute to the Programme Director's weekly update.\nGive Customer Success and Sales the client data they need to plan each move.\nUse AI to work faster: query data with prompts, draft and review SQL, generate first-pass mappings and documentation, and automate routine checks, always verifying results against the source.\nMake each integration faster\nBuild a reusable library of profiling and reconciliation SQL, mapping templates and sign-off checklists.\nFeed what you learn back into the integration playbook after each deal.\nWhere needed, review a target company's data before a deal closes, so we know what we're taking on.Qualifications\nMust have\n3+ years as a data analyst, with hands-on work on at least one data migration, platform consolidation or system implementation. Tell us what you moved, how much, and what went wrong.\nStrong SQL: joins, CTEs, window functions and aggregation, used to profile unfamiliar data and reconcile a source against a target.\nConfident with AI and new tools: you already use AI in your daily work, for example querying data with prompts, drafting and reviewing SQL with an LLM, or using AI features in your BI tool. You know where it saves time, and you check what it produces against the data.\nData mapping and validation: you've written field-level mappings, tested migrated data against them and investigated the differences.\nReporting: dashboards in Looker, Metabase or similar that non-technical people use.\nEnough BA craft to work with the product team: documenting current and future state, writing clear requirements, and supporting UAT.\nClear communication: you can explain a data problem to a client success manager and a finance lead.\nComfortable working to a playbook: you follow an agreed process and flag what doesn't fit, rather than reinventing it, and help improve it after each deal.\nÂ \nNice to have\nPython for data cleansing and profiling\nExperience with billing, pricing or contract data, or with systems like NetSuite or a CRM\nBackground in HR tech, background screening, fintech or another regulated industry\nFamiliarity with ATS/HRIS platforms such as Workday, Greenhouse or Bullhorn, and with APIs and webhooks\nWorking knowledge of GDPR, data residency and audit evidence\nPrevious post-acquisition or post-merger integration workAdditional Information\nWe are an all-remote organisation with ~200+ people spread across the world. We value Trust, Integrity, Data and Experience in everything we do - from the way we collaborate to the products we create.\nWeâre focused on transforming the industry while partnering with many of the leading technology platforms in the People & Talent ecosystem.\nAnd weâre growing fast. Having recently been ranked in Deloitteâs Tech Fast 50 for the second year running, weâre looking for brilliant people, fast thinkers and passionate change-drivers to join our expanding team.\nÂ \nWhat We Offer:Â \nA supportive, team-driven culture focused on collaboration and excellence.Â \nStructured onboarding, tools, and resources to help you succeed.Â \nOpportunities for career growth within the Candidate Support function.Â \nRemote workÂ \nA chance to directly impact the candidate journey in a meaningful way\nPlease mention the word **AWSOME** and tag RMjAuNjQuMTUxLjIxMA== when applying to show you read the job post completely (#RMjAuNjQuMTUxLjIxMA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "body": "programming\nCompany Description\nVeremark is a remote-first HR tech scale-up on a mission to help the world trust faster.\nWe started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and share their securely-held and verified career credentials.\nWe have recently launched our second product - a Whistleblowing platform with end-to-end encryption enabling employees to report issues safely and anonymously.\nBut this is just the beginning. Join us and become part of the journey using technology to help the world trust faster.Job Description\nWe're hiring a Business & Data Analyst to support the consolidation of acquired screening and adjacent HR tech businesses into Veremark. You'll work under the direction of our M&A PMO, delivering analysis and data tasks against our established integration playbook.\nVeremark is a background screening and workforce trust technology company. Employers use us to run pre-employment checks, to verify criminal records, right to work, references, identity, credit and more, through our platform and integrate us with their ATS and HR systems.\nYou'll sit in the PMO's lean core team, taking direction from the Program Director and supporting the operations, HR and finance leads, product and engineering. Your job is the data: understanding what each acquired platform holds, getting it into Veremark correctly, and showing it's right. You'll also make each integration quicker than the last, by building reusable mappings, queries and checks.\nWhat you'll do\nÂ \nProfile and map\nProfile each acquired platform's data with SQL: volumes, client usage, active vs dormant accounts, data quality and the edge cases the documentation misses.\nBuild and maintain field-level mappings between the two data models, covering check types, client configurations, candidate records and history.\nRaise gaps between what the source holds and what Veremark needs, with evidence, so the product team can decide.\nMigrate and prove\nValidate and reconcile each client cohort before and after migration: counts, key values, statuses and outcomes.\nLog every difference and trace it to a cause: the source data, the mapping or the expectation.\nPrepare the evidence pack that lets a cohort be signed off, and support UAT with the people who check it.\nIntegrations and commercial data\nKeep an inventory of each client's ATS/HRIS integrations, API consumers and webhooks, and their migration status.\nMap products, price books and contract terms, and help Finance reconcile billing between each acquired platform and Veremark.\nReport\nOwn the migration dashboards for every integration in progress and contribute to the Programme Director's weekly update.\nGive Customer Success and Sales the client data they need to plan each move.\nUse AI to work faster: query data with prompts, draft and review SQL, generate first-pass mappings and documentation, and automate routine checks, always verifying results against the source.\nMake each integration faster\nBuild a reusable library of profiling and reconciliation SQL, mapping templates and sign-off checklists.\nFeed what you learn back into the integration playbook after each deal.\nWhere needed, review a target company's data before a deal closes, so we know what we're taking on.Qualifications\nMust have\n3+ years as a data analyst, with hands-on work on at least one data migration, platform consolidation or system implementation. Tell us what you moved, how much, and what went wrong.\nStrong SQL: joins, CTEs, window functions and aggregation, used to profile unfamiliar data and reconcile a source against a target.\nConfident with AI and new tools: you already use AI in your daily work, for example querying data with prompts, drafting and reviewing SQL with an LLM, or using AI features in your BI tool. You know where it saves time, and you check what it produces against the data.\nData mapping and validation: you've written field-level mappings, tested migrated data against them and investigated the differences.\nReporting: dashboards in Looker, Metabase or similar that non-technical people use.\nEnough BA craft to work with the product team: documenting current and future state, writing clear requirements, and supporting UAT.\nClear communication: you can explain a data problem to a client success manager and a finance lead.\nComfortable working to a playbook: you follow an agreed process and flag what doesn't fit, rather than reinventing it, and help improve it after each deal.\nÂ \nNice to have\nPython for data cleansing and profiling\nExperience with billing, pricing or contract data, or with systems like NetSuite or a CRM\nBackground in HR tech, background screening, fintech or another regulated industry\nFamiliarity with ATS/HRIS platforms such as Workday, Greenhouse or Bullhorn, and with APIs and webhooks\nWorking knowledge of GDPR, data residency and audit evidence\nPrevious post-acquisition or post-merger integration workAdditional Information\nWe are an all-remote organisation with ~200+ people spread across the world. We value Trust, Integrity, Data and Experience in everything we do - from the way we collaborate to the products we create.\nWeâre focused on transforming the industry while partnering with many of the leading technology platforms in the People & Talent ecosystem.\nAnd weâre growing fast. Having recently been ranked in Deloitteâs Tech Fast 50 for the second year running, weâre looking for brilliant people, fast thinkers and passionate change-drivers to join our expanding team.\nÂ \nWhat We Offer:Â \nA supportive, team-driven culture focused on collaboration and excellence.Â \nStructured onboarding, tools, and resources to help you succeed.Â \nOpportunities for career growth within the Candidate Support function.Â \nRemote workÂ \nA chance to directly impact the candidate journey in a meaningful way\nPlease mention the word **AWSOME** and tag RMjAuNjQuMTc0Ljc5 when applying to show you read the job post completely (#RMjAuNjQuMTc0Ljc5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "budget": null,
       "score": 4,
       "matched": [
@@ -133,6 +103,36 @@
       "currency": "EUR",
       "apply_url": "https://himalayas.app/companies/proudzone/jobs/founding-engineer-native-mobile-full-stack?utm_source=api",
       "expires": "2027-01-27T14:04:44+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract",
+      "source": "Himalayas",
+      "title": "Xperteez Technology: SaaS Contracts Counsel, Remote (US) - Contract",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract",
+      "posted": "2026-11-29T20:45:35+00:00",
+      "body": "Role Title: SaaS Contracts Counsel\nJob Type: Contract\nLocation: Remote (US)\nIn this role, you will review, assess, and contribute to contract redlining workflows used to train and evaluate state-of-the-art AI models. Your work will directly improve how these systems identify risk and interpret contract language to create tools with improved precision and legal judgment.Required Skills\nSaas\nSoftware as a service\nNda\nMsa\nDpa\nNon-disclosure agreement\nKey Responsibilities:\nPerform simulated contract negotiations and redlining exercises.\nReview and assess AI responses to contract scenarios, providing expert feedback to improve model performance and output precision.\nCreate objective evaluation frameworks and grading criteria to assess AI performance on contract tasks with rigor and consistency.\nCollaborate with product and research teams to refine data, guidelines, and best practices for AI-driven contract review solutions.\nRequired Skills and Qualifications:\nJ.D. from an ABA-accredited law school.\nActive bar admission in at least one U.S. jurisdiction.\nMinimum of 3 years of in-house experience focused on technology transactions, particularly negotiating MSAs, NDAs, and DPAs.\nExceptional written and verbal communication skills with meticulous attention to detail.\nStrong analytical capabilities and ability to translate legal expertise into actionable feedback for AI systems.\nDemonstrated commitment to innovation at the intersection of law and technology.\nExperience working with cross-disciplinary teams in fast-paced environments.\nPreferred Qualifications:\nPrior exposure to AI, legal tech, or training initiatives.\nExperience at a corporate law firm in either M&A or fund formation for private equity firms.\nOriginally posted on Himalayas",
+      "budget": "USD 80 to 110/hourly",
+      "score": 3,
+      "matched": [
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 10,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract?utm_source=api",
+      "expires": "2027-01-28T20:45:34+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -393,39 +393,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/higherring/jobs/client-specialist-business-operations-non-profit-for-profit",
-      "source": "Himalayas",
-      "title": "HigherRing: Client Specialist - Business Operations (Non-Profit & For Profit)",
-      "url": "https://himalayas.app/companies/higherring/jobs/client-specialist-business-operations-non-profit-for-profit",
-      "posted": "2026-11-27T20:54:44+00:00",
-      "body": "About HigherRing:\nHigherRing is the ethical outsourcing partner for socially responsible companies. We harness business as a force for good and partner with impact organizations to lighten their load and further their purpose. We create remote, impact employment where our team members and clients are valued and supported in their efforts to advance us all toward a more sustainable world. HigherRing is a B Corp, climate-neutral, and a 1% for the Planet member.\nAbout the Role:\nClient Specialist - Business Operations (Non-Profit and For-Profit) Wage Information - $29.00-$31.00/hr \nROLE Description:\nThe Client Specialist - Business Operations (Non-Profit and For-Profit) partners with founders and executives at non-profit and for-profit organizations. This is a senior role. The Client Specialist sits at the center of a small leadership team, handling executive assistance while also running projects and operations. The Client Specialist manages the details that take up a leader's time, looks at how the organization works, and tells the leader what to change. Some clients have never worked with an assistant before, so this role calls for someone who can take charge and say, \"Here's what I do, and here's how I'd organize this.\"\nFURTHER Details:\nOperations and Project Leadership\nLead projects from start to finish, including setting timelines, assigning follow-ups, and checking in with everyone involved\nCoordinate the work between the leader, co-founders, contractors, vendors, and partners\nReview current tools, systems, and workflows, then recommend what to keep, fix, or drop, with reasons\nSet up and maintain systems such as project management tools, CRMs, shared files, and records\nFind practical ways to use AI to save time, and put them into place\nPrepare reports, presentations, and funding or grant materials as needed\nExecutive Assistance\nManage calendars, scheduling, and meeting logistics\nHandle email and inbox management, including drafting replies\nPrepare agendas, meeting notes, and follow-up items\nCoordinate travel and events\nStrategic Support\nAct as a trusted partner to the founder or executive\nProtect the leader's time and help set priorities, including a regular weekly check-in\nAnticipate needs and handle tasks before they become problems\nSpeak up with recommendations, even when no one has asked\nServe as a point of contact for the board, team, partners, or investors\nKeep sensitive information confidential\nBusiness Operations Support\nSupport basic HR tasks such as onboarding and recordkeeping\nAssist with compliance, reporting, and renewal deadlines\nQUALIFICATIONS:\n5+ years supporting founders or executives as an executive assistant, chief of staff, operations manager, or in a similar role\nA record of leading projects that involved several people and finishing them on time\nExperience reviewing a team's tools and processes and making recommendations that were adopted\nConfidence to take the lead with a leader who has never worked with an assistant\nExperience in non-profit, for-profit, or both settings\nStrong judgment and discretion with confidential information\nHands-on experience using AI tools (such as ChatGPT or Claude) for drafting, research, and admin tasks\nAble to review AI-generated work for accuracy and protect sensitive information when using AI\nInterest in finding new ways AI can make workflows more efficient\nStrong organization and attention to detail\nClear writer and communicator\nAble to manage many tasks and deadlines independently\nA quiet, distraction-free home workspace that includes a door that closes\nDirect connection from computer to router/modem via Ethernet cable (no satellite or wireless Internet (WiFi))\nStrong and consistent Internet bandwidth: 50 Mbps download speed and 5 Mbps upload speed or faster from a reliable provider\nPLEASE be sure to (1) fully answer all the application questions, (2) add your resume, and (3) include a cover letter! (We can't consider you without all three submissions.)\nHigherRing is an equal opportunity employer and does not discriminate on the basis of race, color, religion, gender, gender expression, sexual orientation, age, national origin, disability, marital status, or military status, in any of its activities or operations.\nFurther, we are looking for people who want to use their power for good and we advocate as a business for pro-social/inclusive policies with elected officials and to bring awareness to our team. We believe in a woman's right to choose, that everyone deserves to be able to easily vote, that guns should be regulated with at least the same laws applicable to car ownership (licensing and insurance), that we should be vaccinated and wear masks during a pandemic, that white supremacy is a past and growing problem, that humans are responsible for climate change and that it presents a clear and present danger to life on this earth. If those concepts don't align with your worldview, we may not be the employer for you.\nNOTE: \nCurrently, we are able to hire in the following states only. Please only apply if you live in and would be working from one of these states: Alabama, Arizona, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Mississippi, Nevada, North Carolina, North Dakota, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia and Wisconsin.\nReady To Take The Next Steps?\nVisit our Careers page at HigherRing Careers to take the first steps!\nPlease be sure to (1) fully answer all the application questions, (2) add your resume, and (3) include a cover letter! We can’t consider you without all three submissions.\nOriginally posted on Himalayas",
-      "budget": "USD 29 to 31/hourly",
-      "score": 3,
-      "matched": [
-        "chatgpt",
-        "claude",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 5,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Part Time",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/higherring/jobs/client-specialist-business-operations-non-profit-for-profit?utm_source=api",
-      "expires": "2027-01-26T20:54:44+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/inv/jobs/search-engine-evaluation-specialist-freelance-ai-trainer-project",
       "source": "Himalayas",
       "title": "Invisible Technologies: Search Engine Evaluation Specialist - Freelance AI Trainer Project",
@@ -457,43 +424,12 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project",
-      "source": "Himalayas",
-      "title": "Invisible Technologies: Government Specialist - Freelance AI Trainer Project",
-      "url": "https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project",
-      "posted": "2026-11-29T20:45:43+00:00",
-      "body": "Project Overview\nWe are sourcing independent Government Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade public policy memos, regulatory frameworks, and civic administration deliverables, their accuracy relies entirely on robust, expert-crafted training data. The objective of this project is to autonomously produce high-quality evaluation tasks, strong prompts, and clear, well-structured rubrics that generate clean, reliable data for model training.Project Deliverables & Scope\nOperate autonomously to design complex evaluation frameworks and provide structured training data. Expected deliverables include:\nTask & Prompt Creation: Generating realistic, high-quality prompts that compel the AI model to produce complex, professional-grade deliverables specific to public administration, government policy, and civic operations.\nRubric Development: Writing clear, well-structured evaluation rubrics with criteria that are highly specific, non-ambiguous, and easy to score.\nBenchmark Evaluation Data Generation: Producing clean, reliable training data that directly aids in the evaluation and refinement of AI models handling complex governmental and regulatory tasks.\nQuality Assurance & Fact-Checking: Ensuring all generated tasks and scoring criteria reflect strict, real-world legislative standards, bureaucratic protocols, and public policy frameworks.\nRequired Expertise\nTo successfully fulfill the deliverables of this project, Contractors must possess deep industry knowledge to craft realistic professional scenarios.Core skillset includes:\nDemonstrable professional expertise within the public administration, legislative affairs, civic planning, or regulatory compliance sectors, with a deep understanding of government standards, bureaucratic terminology, and public sector deliverables.\nStrong writing and prompt generation skills, with the ability to design highly realistic, complex civic task scenarios for AI evaluation.\nProficiency in rubric generation, specifically the ability to create objective, non-ambiguous scoring criteria that leave no room for subjective interpretation.\nA meticulous, detail-oriented approach to fact-checking policy documents, legislative frameworks, and civic guidelines to generate reliable data for system benchmarking.\nWe offer a pay range of $10-to-$30 per hour, with the exact rate determined after evaluating your experience, expertise, and geographic location. Final offer amounts may vary from the pay range listed above. As a contractor you’ll supply a secure computer and high‑speed internet; company‑sponsored benefits such as health insurance and PTO do not apply.\nEngagement Type: Freelance / Independent Contractor\nWorkplace Type: Remote\nOriginally posted on Himalayas",
-      "budget": "USD 10 to 30/hourly",
-      "score": 3,
-      "matched": [
-        "prompt",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 1,
-      "reasons": [
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "hourly budget below preferred floor",
-        "check eligibility: United States"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project?utm_source=api",
-      "expires": "2027-01-28T20:45:42+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "remoteok:1138243",
       "source": "Remote OK",
       "title": "ElevenLabs: Commercial Counsel - Germany",
       "url": "https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243",
       "posted": "2026-11-28T03:20:39+00:00",
-      "body": "other\nAbout ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\nImpact not job titles: We donât have job titles. Instead, itâs about the impact you have. No task is above or beneath you.\nAI first: We use AI to move faster with higher-quality results. We do this across the whole companyâfrom engineering to growth to operations.\nExcellence everywhere: Everything we do should match the quality of our AI models.\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\nInnovative culture: Youâll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of whatâs possible.\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\nLearning & development: ElevenLabs proactively supports professional development through an annual discretionary stipend.\nSocial travel: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and CancÃºn\nCo-working: If youâre not located near one of our main hubs, we offer a monthly co-working stipend.About the Role\nWe are seeking an experienced Commercial Counsel to join our Legal Team in Germany. In this role, you will support complex commercial transactions with a primary focus on Germany and support for the DACH region, including SaaS, licensing, and strategic partnerships, while helping the company navigate diverse legal and regulatory frameworks in the rapidly evolving field of artificial intelligence. You will work closely with global colleagues to provide practical, business-oriented advice that enables growth while managing risk across multiple jurisdictions.Responsibilities\nDraft, review, and negotiate enterprise commercial agreements, with a primary focus on GTM/Sales transactions in Germany, with support for EMEA as a whole, as a member of a growing commercial legal team in the regions.\nPartner with sales, business development, and operations teams to design and implement strategies that support high-growth go-to-market initiatives.\nMonitor and interpret evolving country specific legal and regulatory developments, including data protection, technology, and AI-related frameworks, and apply this knowledge to contract drafting and risk assessment.\nDevelop, maintain, and localize contract templates, playbooks, and policies to reflect local requirements and industry best practices.\nProvide clear, pragmatic, and commercially focused legal advice to cross-functional teams, tailoring advice to enable responsible growth and innovation.\nContribute to scaling the Legal Teamâs commercial function, fostering a collaborative, solutions-oriented team culture.Who you are\nCurious about the future of AI and emerging technologies, have a strong sense of ownership with enthusiasm for applying your legal expertise to cutting-edge products.\nExperienced in navigating fast-paced, high-growth environments, with the ability to manage ambiguity and make informed, timely decisions.\nComfortable working independently while collaborating effectively with cross-functional and global colleagues.\nProactive, business-minded, and committed to delivering practical solutions that support both compliance and commercial success.\nHunger to be exceptional at your job.What you bring\nLaw degree and qualification to practice law in Germany.\nNative-level German and fluent English.\n7+ years of relevant post-qualification legal experience (in-house experience in technology or SaaS strongly preferred).\nProven track record drafting and negotiating complex commercial and technology agreements.\nStrong knowledge of enterprise software licensing, SaaS, data protection, and intellectual property.\nExperience advising on privacy, cybersecurity, and cross-border data transfer issues.\nExcellent communication, stakeholder management, and problem-solving skills.\nComfort in fast-paced environments with shifting priorities and tight deadlinesLocation\nThis role is remote, so it can be executed from anywhere in Germany.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nPlease mention the word **CHIVALRY** and tag RMjAuNjQuMTUxLjIxMA== when applying to show you read the job post completely (#RMjAuNjQuMTUxLjIxMA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "body": "other\nAbout ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\nImpact not job titles: We donât have job titles. Instead, itâs about the impact you have. No task is above or beneath you.\nAI first: We use AI to move faster with higher-quality results. We do this across the whole companyâfrom engineering to growth to operations.\nExcellence everywhere: Everything we do should match the quality of our AI models.\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\nInnovative culture: Youâll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of whatâs possible.\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\nLearning & development: ElevenLabs proactively supports professional development through an annual discretionary stipend.\nSocial travel: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and CancÃºn\nCo-working: If youâre not located near one of our main hubs, we offer a monthly co-working stipend.About the Role\nWe are seeking an experienced Commercial Counsel to join our Legal Team in Germany. In this role, you will support complex commercial transactions with a primary focus on Germany and support for the DACH region, including SaaS, licensing, and strategic partnerships, while helping the company navigate diverse legal and regulatory frameworks in the rapidly evolving field of artificial intelligence. You will work closely with global colleagues to provide practical, business-oriented advice that enables growth while managing risk across multiple jurisdictions.Responsibilities\nDraft, review, and negotiate enterprise commercial agreements, with a primary focus on GTM/Sales transactions in Germany, with support for EMEA as a whole, as a member of a growing commercial legal team in the regions.\nPartner with sales, business development, and operations teams to design and implement strategies that support high-growth go-to-market initiatives.\nMonitor and interpret evolving country specific legal and regulatory developments, including data protection, technology, and AI-related frameworks, and apply this knowledge to contract drafting and risk assessment.\nDevelop, maintain, and localize contract templates, playbooks, and policies to reflect local requirements and industry best practices.\nProvide clear, pragmatic, and commercially focused legal advice to cross-functional teams, tailoring advice to enable responsible growth and innovation.\nContribute to scaling the Legal Teamâs commercial function, fostering a collaborative, solutions-oriented team culture.Who you are\nCurious about the future of AI and emerging technologies, have a strong sense of ownership with enthusiasm for applying your legal expertise to cutting-edge products.\nExperienced in navigating fast-paced, high-growth environments, with the ability to manage ambiguity and make informed, timely decisions.\nComfortable working independently while collaborating effectively with cross-functional and global colleagues.\nProactive, business-minded, and committed to delivering practical solutions that support both compliance and commercial success.\nHunger to be exceptional at your job.What you bring\nLaw degree and qualification to practice law in Germany.\nNative-level German and fluent English.\n7+ years of relevant post-qualification legal experience (in-house experience in technology or SaaS strongly preferred).\nProven track record drafting and negotiating complex commercial and technology agreements.\nStrong knowledge of enterprise software licensing, SaaS, data protection, and intellectual property.\nExperience advising on privacy, cybersecurity, and cross-border data transfer issues.\nExcellent communication, stakeholder management, and problem-solving skills.\nComfort in fast-paced environments with shifting priorities and tight deadlinesLocation\nThis role is remote, so it can be executed from anywhere in Germany.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nPlease mention the word **CHIVALRY** and tag RMjAuNjQuMTc0Ljc5 when applying to show you read the job post completely (#RMjAuNjQuMTc0Ljc5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "budget": "$781",
       "score": 3,
       "matched": [
@@ -517,40 +453,6 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer",
-      "source": "Himalayas",
-      "title": "Invisible Technologies: Plant Viruses Specialist - AI Trainer",
-      "url": "https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer",
-      "posted": "2026-11-29T20:51:02+00:00",
-      "body": "Are you a master of plant viruses eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate plant pathology research, and support sustainable agriculture worldwide. That training data begins with you—we need your expertise to help power the next generation of AI.\nWe’re looking for specialists who live and breathe plant virology, virus-host interactions, virus detection methods, vector biology, plant disease epidemiology, molecular diagnostics, and virus management strategies. You’ll challenge advanced language models on topics like viral genome organization, transmission pathways, symptomatology, ELISA and PCR assays, virus isolation, resistance breeding, and integrated pest management—documenting every failure mode so we can harden model reasoning.\nOn a typical day, you will converse with the model on real-world plant virology scenarios and theoretical questions, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics.\nA PhD in plant pathology, microbiology, molecular biology, or a closely related life‑science field is ideal; peer‑reviewed publications, hands‑on research experience, or work in agricultural diagnostics signal fit. Clear, metacognitive communication—“showing your work”—is essential.\nReady to turn your plant virus expertise into the knowledge base for tomorrow’s AI? Apply today and start teaching the model that will teach the world.\nWe offer a pay range of $8-to- $65 per hour, with the exact rate determined after evaluating your experience, expertise, and geographic location. Final offer amounts may vary from the pay range listed above. As a contractor you’ll supply a secure computer and high‑speed internet; company‑sponsored benefits such as health insurance and PTO do not apply.\nJob title: Plant Viruses Specialist – AI TrainerEmployment type: Contract\nWorkplace type: RemoteSeniority level: Mid‑Senior Level\nOriginally posted on Himalayas",
-      "budget": "USD 8 to 65/hourly",
-      "score": 4,
-      "matched": [
-        "prompt",
-        "vector",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": -2,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "hourly budget below preferred floor",
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer?utm_source=api",
-      "expires": "2027-01-28T20:51:01+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -619,6 +521,71 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/inv/jobs/javascript-coding-specialist-ai-trainer?utm_source=api",
       "expires": "2027-01-28T20:10:33+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project",
+      "source": "Himalayas",
+      "title": "Invisible Technologies: Government Specialist - Freelance AI Trainer Project",
+      "url": "https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project",
+      "posted": "2026-11-29T20:45:43+00:00",
+      "body": "Project Overview\nWe are sourcing independent Government Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade public policy memos, regulatory frameworks, and civic administration deliverables, their accuracy relies entirely on robust, expert-crafted training data. The objective of this project is to autonomously produce high-quality evaluation tasks, strong prompts, and clear, well-structured rubrics that generate clean, reliable data for model training.Project Deliverables & Scope\nOperate autonomously to design complex evaluation frameworks and provide structured training data. Expected deliverables include:\nTask & Prompt Creation: Generating realistic, high-quality prompts that compel the AI model to produce complex, professional-grade deliverables specific to public administration, government policy, and civic operations.\nRubric Development: Writing clear, well-structured evaluation rubrics with criteria that are highly specific, non-ambiguous, and easy to score.\nBenchmark Evaluation Data Generation: Producing clean, reliable training data that directly aids in the evaluation and refinement of AI models handling complex governmental and regulatory tasks.\nQuality Assurance & Fact-Checking: Ensuring all generated tasks and scoring criteria reflect strict, real-world legislative standards, bureaucratic protocols, and public policy frameworks.\nRequired Expertise\nTo successfully fulfill the deliverables of this project, Contractors must possess deep industry knowledge to craft realistic professional scenarios.Core skillset includes:\nDemonstrable professional expertise within the public administration, legislative affairs, civic planning, or regulatory compliance sectors, with a deep understanding of government standards, bureaucratic terminology, and public sector deliverables.\nStrong writing and prompt generation skills, with the ability to design highly realistic, complex civic task scenarios for AI evaluation.\nProficiency in rubric generation, specifically the ability to create objective, non-ambiguous scoring criteria that leave no room for subjective interpretation.\nA meticulous, detail-oriented approach to fact-checking policy documents, legislative frameworks, and civic guidelines to generate reliable data for system benchmarking.\nWe offer a pay range of $10-to-$30 per hour, with the exact rate determined after evaluating your experience, expertise, and geographic location. Final offer amounts may vary from the pay range listed above. As a contractor you’ll supply a secure computer and high‑speed internet; company‑sponsored benefits such as health insurance and PTO do not apply.\nEngagement Type: Freelance / Independent Contractor\nWorkplace Type: Remote\nOriginally posted on Himalayas",
+      "budget": "USD 10 to 30/hourly",
+      "score": 3,
+      "matched": [
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": -5,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "hourly budget below preferred floor",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project?utm_source=api",
+      "expires": "2027-01-28T20:45:42+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer",
+      "source": "Himalayas",
+      "title": "Invisible Technologies: Plant Viruses Specialist - AI Trainer",
+      "url": "https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer",
+      "posted": "2026-11-29T20:51:02+00:00",
+      "body": "Are you a master of plant viruses eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate plant pathology research, and support sustainable agriculture worldwide. That training data begins with you—we need your expertise to help power the next generation of AI.\nWe’re looking for specialists who live and breathe plant virology, virus-host interactions, virus detection methods, vector biology, plant disease epidemiology, molecular diagnostics, and virus management strategies. You’ll challenge advanced language models on topics like viral genome organization, transmission pathways, symptomatology, ELISA and PCR assays, virus isolation, resistance breeding, and integrated pest management—documenting every failure mode so we can harden model reasoning.\nOn a typical day, you will converse with the model on real-world plant virology scenarios and theoretical questions, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics.\nA PhD in plant pathology, microbiology, molecular biology, or a closely related life‑science field is ideal; peer‑reviewed publications, hands‑on research experience, or work in agricultural diagnostics signal fit. Clear, metacognitive communication—“showing your work”—is essential.\nReady to turn your plant virus expertise into the knowledge base for tomorrow’s AI? Apply today and start teaching the model that will teach the world.\nWe offer a pay range of $8-to- $65 per hour, with the exact rate determined after evaluating your experience, expertise, and geographic location. Final offer amounts may vary from the pay range listed above. As a contractor you’ll supply a secure computer and high‑speed internet; company‑sponsored benefits such as health insurance and PTO do not apply.\nJob title: Plant Viruses Specialist – AI TrainerEmployment type: Contract\nWorkplace type: RemoteSeniority level: Mid‑Senior Level\nOriginally posted on Himalayas",
+      "budget": "USD 8 to 65/hourly",
+      "score": 4,
+      "matched": [
+        "prompt",
+        "vector",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": -8,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "hourly budget below preferred floor",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer?utm_source=api",
+      "expires": "2027-01-28T20:51:01+00:00",
       "imported": false,
       "date_basis": "posted"
     },
