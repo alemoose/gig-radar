@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 20:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-11-30 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
-- [Xperteez Technology: Sr. Full-Stack Software Engineer | Global, Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-global-remote-contract)  
-  Himalayas | posted Nov 27 20:26 UTC | score 9 | **USD 50 to 100/hourly** | full-stack, javascript, typescript, workflow, node.js, python
-  Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > Role: Full-Stack Software Engineer Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired Required Skills: Python, React, Javascript, Java, Node.js, Rust, Golang, Typescript We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks...
 - [Xperteez Technology: SaaS Contracts Counsel, Remote (US) - Contract](https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract)  
   Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 80 to 110/hourly** | saas, ai
   Fit: 16 | budget stated, verify scope and currency
@@ -105,11 +100,6 @@ Updated 2026-11-30 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a Haitian Creole language expert eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful tools for communication, education, and cultural preservation. With high-quality training data, tomorrow’s AI can better understand the phonetics, grammar, vocabulary, and cultural nuances of Haitian Creole—bridging gaps in global accessibility and fostering authentic cross-cultural exchange. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Haitian Creole language specialists...
-- [Invisible Technologies: Anthropology Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/anthropology-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 20:20 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
-  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you an anthropology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and scientific understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with emerging research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for anthropology specialists who live and breathe cultural anthropology, biological anthropology, linguistic anthropolog...
 - [Invisible Technologies: JavaScript Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/javascript-coding-specialist-ai-trainer)  
   Himalayas | posted Nov 29 20:10 UTC | score 6 | **USD 8 to 65/hourly** | api integration, javascript, prompt, ai
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
@@ -130,6 +120,11 @@ Updated 2026-11-30 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
+- [Invisible Technologies: Anthropology Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/anthropology-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 20:20 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you an anthropology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and scientific understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with emerging research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for anthropology specialists who live and breathe cultural anthropology, biological anthropology, linguistic anthropolog...
 - [Invisible Technologies: Software Developers & Programming Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/software-developers-programming-specialist-ai-trainer)  
   Himalayas | posted Nov 29 20:00 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
