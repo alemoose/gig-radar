@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 00:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 00:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -180,11 +180,6 @@ Updated 2026-11-30 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a master of human pathogens and clinical microbiology eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, enhance diagnostic reasoning, and support frontline healthcare professionals around the globe. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe bacterial, viral, fungal, and parasitic pathogens; clinical di...
-- [Invisible Technologies: Civil Engineering Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/civil-engineering-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 18:12 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
-  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a civil engineering expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of technical and structural insight. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with infrastructure innovation, and streamline engineering workflows for professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for civil engineering specialists who live and breathe structural analysis, geotechnical engineering...
 - [Paxos: Senior Application Security Engineer](https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer)  
   We Work Remotely | posted Nov 27 10:40 UTC | score 6 | automation, typescript, automate, workflow, python, ai
   Fit: 2 | 
@@ -210,6 +205,11 @@ Updated 2026-11-30 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
+- [Invisible Technologies: Civil Engineering Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/civil-engineering-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 18:12 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a civil engineering expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of technical and structural insight. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with infrastructure innovation, and streamline engineering workflows for professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for civil engineering specialists who live and breathe structural analysis, geotechnical engineering...
 - [Invisible Technologies: Master - Epidemiology Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/master-epidemiology-specialist-ai-trainer)  
   Himalayas | posted Nov 29 16:57 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
