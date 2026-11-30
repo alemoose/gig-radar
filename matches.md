@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 10:35 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 10:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -100,11 +100,6 @@ Updated 2026-11-30 10:35 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a coding expert fluent in JavaScript eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for JavaScript coding specialists who live and breathe algorithms, data structures, software architecture, fron...
-- [Paxos: Senior Application Security Engineer](https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer)  
-  We Work Remotely | posted Nov 27 10:40 UTC | score 6 | automation, typescript, automate, workflow, python, ai
-  Fit: 2 | 
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Remote - United States Applying to Paxos? Our only careers site is paxos.com/careers, and we only recruit via @paxos.com email. Details below. ___ About Paxos Today’s financial infrastructure is archaic, expensive, inefficient and risky — supporting a system that leaves out more people than it lets in. So we’re rebuilding it. We’re on a mission to open the world’s financial system to everyone by enabling the instant movement of any asset, any time, in a trustworthy way. For over a decade, we’ve built blockchain infrastructure that tokenizes, custodies, trades and settles asset...
 - [Invisible Technologies: Search Engine Evaluation Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/search-engine-evaluation-specialist-freelance-ai-trainer-project)  
   Himalayas | posted Nov 29 21:06 UTC | score 3 | **USD 20 to 20/hourly** | prompt, ai
   Fit: 1 | budget stated, verify scope and currency
