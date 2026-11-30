@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-11-30 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Maven Clinic: Staff Software Engineer, AI/ML](https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml)  
+  We Work Remotely | posted Nov 30 18:33 UTC | score 10 | **$425** | langchain, agents, gemini, openai, python, vector
+  Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
 - [Xperteez Technology: Sr. Full-Stack Software Engineer | Global, Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-global-remote-contract)  
   Himalayas | posted Nov 27 20:26 UTC | score 9 | **USD 50 to 100/hourly** | full-stack, javascript, typescript, workflow, node.js, python
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
@@ -145,11 +150,6 @@ Updated 2026-11-30 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you an accounting expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of financial insight. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with industry regulations, and streamline workflows for professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for accounting specialists who live and breathe financial reporting, auditing, tax compliance, cost accounting, management accounting, and...
-- [Invisible Technologies: Human Pathogens and Clinic Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/human-pathogens-and-clinic-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 18:38 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a master of human pathogens and clinical microbiology eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, enhance diagnostic reasoning, and support frontline healthcare professionals around the globe. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe bacterial, viral, fungal, and parasitic pathogens; clinical di...
 - [Invisible Technologies: Wetlab Protocol Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/wetlab-protocol-specialist-ai-trainer)  
   Himalayas | posted Nov 29 16:29 UTC | score 4 | **USD 8 to 65/hourly** | workflow, prompt, ai
   Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
@@ -165,6 +165,11 @@ Updated 2026-11-30 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
+- [Invisible Technologies: Human Pathogens and Clinic Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/human-pathogens-and-clinic-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 18:38 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a master of human pathogens and clinical microbiology eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, enhance diagnostic reasoning, and support frontline healthcare professionals around the globe. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe bacterial, viral, fungal, and parasitic pathogens; clinical di...
 - [Invisible Technologies: Civil Engineering Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/civil-engineering-specialist-ai-trainer)  
   Himalayas | posted Nov 29 18:12 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
