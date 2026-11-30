@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 21:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 21:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-11-30 21:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Are you a medical doctor eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline clinical work for healthcare professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for medical professionals who live and breathe internal medicine, pharmacology, pathology, clinical diagnostics, medical et...
-- [Invisible Technologies: Search Engine Evaluation Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/search-engine-evaluation-specialist-freelance-ai-trainer-project)  
-  Himalayas | posted Nov 29 21:06 UTC | score 3 | **USD 20 to 20/hourly** | prompt, ai
-  Fit: 1 | budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States
-  > Project Overview We are sourcing independent Search Engine Evaluation Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly interpret search intent, analyze indexing protocols, and evaluate search rank responses, their accuracy relies entirely on robust, expert-crafted training data. The objective of this project is to autonomously produce high-quality evaluation tasks, strong prompts, and clear, well-structured rubrics that generate clean, reliable data for model training.Project Deliverables & Scope Operate autonomously to design complex...
 - [ElevenLabs: Commercial Counsel - Germany](https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243)  
   Remote OK | posted Nov 28 03:20 UTC | score 3 | **$781** | agents, saas, ai
   Fit: 0 | budget stated, verify scope and currency
@@ -85,6 +80,11 @@ Updated 2026-11-30 21:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a coding expert fluent in JavaScript eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for JavaScript coding specialists who live and breathe algorithms, data structures, software architecture, fron...
+- [Invisible Technologies: Search Engine Evaluation Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/search-engine-evaluation-specialist-freelance-ai-trainer-project)  
+  Himalayas | posted Nov 29 21:06 UTC | score 3 | **USD 20 to 20/hourly** | prompt, ai
+  Fit: -5 | budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Project Overview We are sourcing independent Search Engine Evaluation Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly interpret search intent, analyze indexing protocols, and evaluate search rank responses, their accuracy relies entirely on robust, expert-crafted training data. The objective of this project is to autonomously produce high-quality evaluation tasks, strong prompts, and clear, well-structured rubrics that generate clean, reliable data for model training.Project Deliverables & Scope Operate autonomously to design complex...
 - [Invisible Technologies: Government Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project)  
   Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 10 to 30/hourly** | prompt, ai
   Fit: -5 | budget stated, verify scope and currency
