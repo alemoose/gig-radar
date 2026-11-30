@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 22:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 22:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,31 @@ Updated 2026-11-30 22:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
+- [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
+  Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
+  Fit: 28 | posted within 6 hours
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > About CENSUS CENSUS LABS is a cybersecurity engineering powerhouse specializing in building secure and resilient systems. Our work is research-driven and engineering-focused, enabling us to deliver bespoke development and custom solutions at the intersection of cybersecurity and emerging technologies. By addressing complex product challenges, we help our partners evolve their platforms across domains such as secure communications, IoT, AI-powered systems, and enterprise applications. Learn more at census-labs.com. **VALID PASSPORT REQUIRED FOR SECURITY CLEARANCE PURPOSES** We are seeking a...
+- [circuscompany: AI Orchestrator (AI Product Builder)](https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder)  
+  Himalayas | posted Nov 30 22:13 UTC | score 3 | **USD 37450 to 112350/annual** | agents, ai
+  Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills and experience (One combined PDF + proof links) An AI project for your application (Send together with the other two documents) Email subject: [AI Orchestrator] Your name · Open year-round Apply by email: circuscompany · Making technology fun and delicious AI Orchestrator (AI Product Builder) We're looking for someo...
+- [Anyone AI: Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/accountant-ale)  
+  Himalayas | posted Nov 30 17:19 UTC | score 4 | **USD 80 to 150/hourly** | google sheets, agents, ai
+  Fit: 24 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
+  > About the opportunity Anyone AI is seeking Accountants to create realistic tasks that assess AI agents’ ability to complete everyday accounting workflows. You will develop original tasks and reference solutions, then evaluate agents working with financial records, spreadsheets, and accounting software. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Create tasks involving bookkeeping, journal entries, accounts payable and receivable, bank reconciliations, an...
+- [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
+  Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
+  Fit: 18 | posted within 6 hours
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
+- [Rise Data Labs: AI Data Annotation and SQL Specialist](https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist)  
+  Himalayas | posted Nov 30 19:43 UTC | score 3 | python, ai
+  Fit: 18 | posted within 6 hours
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [Veremark: Data Analyst - Platform Migration](https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339)  
   Remote OK | posted Nov 29 02:20 UTC | score 4 | automate, python, llm, ai
   Fit: 13 | explicit hiring intent
@@ -40,6 +65,11 @@ Updated 2026-11-30 22:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Tax Accountants to create challenging tasks that assess AI agents’ ability to complete tax research, calculation, and compliance workflows. You will develop original tasks and reference solutions within your jurisdiction of expertise, then evaluate agents using relevant tools and authoritative sources. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving corporate income tax, indirect taxes, withho...
+- [Rise Data Labs: AI Training Specialist - Python Developer](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-developer)  
+  Himalayas | posted Nov 30 21:47 UTC | score 4 | **USD 15 to 45/hourly** | python, ai
+  Fit: 9 | posted within 6 hours; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
+  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [Stafford Gray: Remote Power Pages / Dynamics 365 Developer](https://himalayas.app/companies/stafford-gray/jobs/remote-power-pages-dynamics-365-developer)  
   Himalayas | posted Nov 28 19:32 UTC | score 5 | **USD 75 to 85/hourly** | javascript, automate, problem: API connection
   Fit: 9 | API connection; explicit hiring intent; budget stated, verify scope and currency
