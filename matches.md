@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 15:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 15:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-11-30 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Are you a medical doctor eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline clinical work for healthcare professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for medical professionals who live and breathe internal medicine, pharmacology, pathology, clinical diagnostics, medical et...
-- [Xperteez Technology: Zoho Desk Specialist, Remote- Contract](https://himalayas.app/companies/xperteez-technology/jobs/zoho-desk-specialist-remote-contract)  
-  Himalayas | posted Nov 27 15:36 UTC | score 3 | **USD 90 to 170/hourly** | automation, workflow, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Role Title: Zoho Desk Specialist Role Type: Contract Location: Remote Required Skills: Zoho desk, Customer support, Help desk, Ticket management, Workflow automation, Customer service No prior experience in AI is required — your domain knowledge is what matters. This opportunity is ideal for experienced professionals with hands-on Zoho Desk knowledge who can demonstrate and document customer service workflows, ensuring accuracy and practical relevance for AI-driven solutions.Scope of Work Demonstrate and document end-to-end customer support workflows using Zoho Desk, including ticket creati...
 - [Stafford Gray: Remote Power Pages / Dynamics 365 Developer](https://himalayas.app/companies/stafford-gray/jobs/remote-power-pages-dynamics-365-developer)  
   Himalayas | posted Nov 28 19:32 UTC | score 5 | **USD 75 to 85/hourly** | javascript, automate, problem: API connection
   Fit: 9 | API connection; explicit hiring intent; budget stated, verify scope and currency
@@ -115,11 +110,6 @@ Updated 2026-11-30 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a master of viral transmission eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, advance infectious disease control, and support global public health efforts. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe viral transmission dynamics, epidemiology, host-pathogen interactions, environmental factors, vector b...
-- [Invisible Technologies: Health Technicians Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/health-technicians-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 15:31 UTC | score 4 | **USD 6 to 65/hourly** | workflow, prompt, ai
-  Fit: -2 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
 - [Invisible Technologies: STEM Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/stem-specialist-ai-trainer)  
   Himalayas | posted Nov 29 22:04 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
@@ -205,6 +195,11 @@ Updated 2026-11-30 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you an art history expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and historical understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with curatorial research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for art history specialists who live and breathe visual analysis, iconography, curatorial practice, historiography, mat...
+- [Invisible Technologies: Health Technicians Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/health-technicians-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 15:31 UTC | score 4 | **USD 6 to 65/hourly** | workflow, prompt, ai
+  Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
 - [Invisible Technologies: Ukrainian Language Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/ukrainian-language-specialist-ai-trainer-7583869242)  
   Himalayas | posted Nov 29 15:28 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
