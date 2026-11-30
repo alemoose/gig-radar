@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 22:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 22:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-11-30 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | API connection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Stafford Gray is seeking experienced Power Pages and Dynamics 365 developers to help build a modernized claims processing system for a Florida state agency. The project replaces a legacy system with Microsoft Dynamics 365, Power Platform, Dataverse, and Azure Government, including a secure portal for external claimants and internal staff. We are hiring for two positions. This is a fully remote contract role with an expected implementation of about two years.Responsibilities: Design, build, and maintain Power Pages portals for anonymous and authenticated external users and internal staff Cus...
-- [SkyePoint Decisions: Integration / API / Data Engineer](https://himalayas.app/companies/skyepoint-decisions/jobs/integration-api-data-engineer)  
-  Himalayas | posted Nov 29 22:09 UTC | score 5 | automation, javascript, typescript, workflow, python
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > SkyePoint Decisions is a leading Cybersecurity Architecture and Engineering, Critical Infrastructure and Operations, and Applications Development and Maintenance IT service provider headquartered in Dulles, Virginia with operations across the U.S. We provide innovative enterprise-wide solutions as well as targeted services addressing the complex challenges faced by our federal government clients. Our focus is on enabling our clients to deliver their mission most efficiently and effectively – anytime, anywhere, securely. We combine technical expertise, mission awareness, and an empowered wor...
 - [Invisible Technologies: HTML Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer-7190077413)  
   Himalayas | posted Nov 29 17:21 UTC | score 6 | **USD 6 to 65/hourly** | api integration, javascript, typescript, prompt, ai
   Fit: 6 | explicit hiring intent; budget stated, verify scope and currency
@@ -60,6 +55,11 @@ Updated 2026-11-30 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Are you a medical doctor eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline clinical work for healthcare professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for medical professionals who live and breathe internal medicine, pharmacology, pathology, clinical diagnostics, medical et...
+- [SkyePoint Decisions: Integration / API / Data Engineer](https://himalayas.app/companies/skyepoint-decisions/jobs/integration-api-data-engineer)  
+  Himalayas | posted Nov 29 22:09 UTC | score 5 | automation, javascript, typescript, workflow, python
+  Fit: 0 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > SkyePoint Decisions is a leading Cybersecurity Architecture and Engineering, Critical Infrastructure and Operations, and Applications Development and Maintenance IT service provider headquartered in Dulles, Virginia with operations across the U.S. We provide innovative enterprise-wide solutions as well as targeted services addressing the complex challenges faced by our federal government clients. Our focus is on enabling our clients to deliver their mission most efficiently and effectively – anytime, anywhere, securely. We combine technical expertise, mission awareness, and an empowered wor...
 - [Avante HR Solutions: Payroll Officer](https://himalayas.app/companies/avante-hr-solutions/jobs/payroll-officer)  
   Himalayas | posted Nov 29 21:51 UTC | score 3 | **USD 8 to 10/hourly** | problem: data collection
   Fit: 0 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -70,11 +70,6 @@ Updated 2026-11-30 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > other About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAge...
-- [Invisible Technologies: STEM Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/stem-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 22:04 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a STEM expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery and technical problem-solving. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline work for engineers, scientists, and analysts everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for STEM specialists who live and breathe mathematics, physics, chemistry, engineering, data s...
 - [Invisible Technologies: JavaScript Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/javascript-coding-specialist-ai-trainer)  
   Himalayas | posted Nov 29 20:10 UTC | score 6 | **USD 8 to 65/hourly** | api integration, javascript, prompt, ai
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
@@ -110,6 +105,11 @@ Updated 2026-11-30 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
+- [Invisible Technologies: STEM Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/stem-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 22:04 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a STEM expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery and technical problem-solving. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline work for engineers, scientists, and analysts everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for STEM specialists who live and breathe mathematics, physics, chemistry, engineering, data s...
 - [Invisible Technologies: Haitian Creole Language Expert - AI Trainer](https://himalayas.app/companies/inv/jobs/haitian-creole-language-expert-ai-trainer)  
   Himalayas | posted Nov 29 20:32 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
