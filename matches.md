@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 19:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-11-30 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Chemistry Experts to develop challenging tasks that assess AI agents' ability to perform chemical reasoning — mechanisms, synthesis routes, and analytical interpretation. You will create original tasks and reference solutions, then evaluate frontier models using reaction schemes, spectra, and analytical data. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks on reaction mechanisms, synthesis routes, and a...
-- [Anyone AI: Tax Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/tax-accountant-ale)  
-  Himalayas | posted Nov 29 18:51 UTC | score 3 | **USD 80 to 150/hourly** | agents, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
-  > About the opportunity Anyone AI is seeking Tax Accountants to create challenging tasks that assess AI agents’ ability to complete tax research, calculation, and compliance workflows. You will develop original tasks and reference solutions within your jurisdiction of expertise, then evaluate agents using relevant tools and authoritative sources. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving corporate income tax, indirect taxes, withho...
 - [Veremark: Data Analyst - Platform Migration](https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339)  
   Remote OK | posted Nov 29 02:20 UTC | score 4 | automate, python, llm, ai
   Fit: 13 | explicit hiring intent
@@ -50,6 +45,11 @@ Updated 2026-11-30 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Are you a medical doctor eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline clinical work for healthcare professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for medical professionals who live and breathe internal medicine, pharmacology, pathology, clinical diagnostics, medical et...
+- [Anyone AI: Tax Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/tax-accountant-ale)  
+  Himalayas | posted Nov 29 18:51 UTC | score 3 | **USD 80 to 150/hourly** | agents, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
+  > About the opportunity Anyone AI is seeking Tax Accountants to create challenging tasks that assess AI agents’ ability to complete tax research, calculation, and compliance workflows. You will develop original tasks and reference solutions within your jurisdiction of expertise, then evaluate agents using relevant tools and authoritative sources. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving corporate income tax, indirect taxes, withho...
 - [Stafford Gray: Remote Power Pages / Dynamics 365 Developer](https://himalayas.app/companies/stafford-gray/jobs/remote-power-pages-dynamics-365-developer)  
   Himalayas | posted Nov 28 19:32 UTC | score 5 | **USD 75 to 85/hourly** | javascript, automate, problem: API connection
   Fit: 9 | API connection; explicit hiring intent; budget stated, verify scope and currency
@@ -140,16 +140,6 @@ Updated 2026-11-30 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a mathematics expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline problem-solving for mathematicians everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for mathematics specialists who live and breathe algebra, calculus, number theory, geometry, probability, statistics, linear al...
-- [Invisible Technologies: Psychology Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/psychology-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 18:58 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a psychology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline clinical work for mental health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for psychology specialists who live and breathe cognitive psychology, clinical psychology, behavioral neuroscience, d...
-- [Invisible Technologies: Accounting Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/accounting-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 18:57 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
-  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you an accounting expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of financial insight. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with industry regulations, and streamline workflows for professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for accounting specialists who live and breathe financial reporting, auditing, tax compliance, cost accounting, management accounting, and...
 - [Invisible Technologies: Wetlab Protocol Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/wetlab-protocol-specialist-ai-trainer)  
   Himalayas | posted Nov 29 16:29 UTC | score 4 | **USD 8 to 65/hourly** | workflow, prompt, ai
   Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
@@ -165,6 +155,16 @@ Updated 2026-11-30 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
+- [Invisible Technologies: Psychology Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/psychology-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 18:58 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
+  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you a psychology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline clinical work for mental health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for psychology specialists who live and breathe cognitive psychology, clinical psychology, behavioral neuroscience, d...
+- [Invisible Technologies: Accounting Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/accounting-specialist-ai-trainer)  
+  Himalayas | posted Nov 29 18:57 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
+  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Are you an accounting expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of financial insight. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with industry regulations, and streamline workflows for professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for accounting specialists who live and breathe financial reporting, auditing, tax compliance, cost accounting, management accounting, and...
 - [Invisible Technologies: Human Pathogens and Clinic Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/human-pathogens-and-clinic-specialist-ai-trainer)  
   Himalayas | posted Nov 29 18:38 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
