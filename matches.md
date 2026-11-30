@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-11-30 17:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-11-30 17:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-11-30 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
-- [Invisible Technologies: HTML Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer-7190077413)  
-  Himalayas | posted Nov 29 17:21 UTC | score 6 | **USD 6 to 65/hourly** | api integration, javascript, typescript, prompt, ai
-  Fit: 12 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States
-  > Are you a coding expert fluent in HTML eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for HTML coding specialists who live and breathe algorithms, data structures, software architecture, frontend and bac...
 - [Invisible Technologies: Medical Specialist (US) – AI Trainer](https://himalayas.app/companies/inv/jobs/medical-specialist-us-ai-trainer)  
   Himalayas | posted Nov 29 19:41 UTC | score 3 | **USD 40 to 120/hourly** | prompt, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -70,6 +65,11 @@ Updated 2026-11-30 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
   > We are looking for an experienced Payroll Officer to handle end-to-end payroll processing, employment tax filings, and payroll reporting. The role suits a detail-oriented, analytical professional who works well independently, has a firm understanding of payroll and accounting software, and can communicate clearly with management and team members. The role is fully remote, with a flexible schedule of 6 to 8 hours per day. This includes some availability for meetings and collaboration during AST (Atlantic Standard Time) working hours, 8 AM–4 PM, as needed. What you'll be doing Process payroll...
+- [Invisible Technologies: HTML Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer-7190077413)  
+  Himalayas | posted Nov 29 17:21 UTC | score 6 | **USD 6 to 65/hourly** | api integration, javascript, typescript, prompt, ai
+  Fit: 6 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Are you a coding expert fluent in HTML eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for HTML coding specialists who live and breathe algorithms, data structures, software architecture, frontend and bac...
 - [HigherRing: Client Specialist - Business Operations (Non-Profit & For Profit)](https://himalayas.app/companies/higherring/jobs/client-specialist-business-operations-non-profit-for-profit)  
   Himalayas | posted Nov 27 20:54 UTC | score 3 | **USD 29 to 31/hourly** | chatgpt, claude, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
