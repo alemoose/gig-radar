@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-01 00:01 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 00:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,16 +10,16 @@ Updated 2026-12-01 00:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
-- [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
-  Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
-  Fit: 28 | posted within 6 hours
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > About CENSUS CENSUS LABS is a cybersecurity engineering powerhouse specializing in building secure and resilient systems. Our work is research-driven and engineering-focused, enabling us to deliver bespoke development and custom solutions at the intersection of cybersecurity and emerging technologies. By addressing complex product challenges, we help our partners evolve their platforms across domains such as secure communications, IoT, AI-powered systems, and enterprise applications. Learn more at census-labs.com. **VALID PASSPORT REQUIRED FOR SECURITY CLEARANCE PURPOSES** We are seeking a...
 - [circuscompany: AI Orchestrator (AI Product Builder)](https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder)  
   Himalayas | posted Nov 30 22:13 UTC | score 3 | **USD 37450 to 112350/annual** | agents, ai
   Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills and experience (One combined PDF + proof links) An AI project for your application (Send together with the other two documents) Email subject: [AI Orchestrator] Your name · Open year-round Apply by email: circuscompany · Making technology fun and delicious AI Orchestrator (AI Product Builder) We're looking for someo...
+- [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
+  Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
+  Fit: 22 | 
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > About CENSUS CENSUS LABS is a cybersecurity engineering powerhouse specializing in building secure and resilient systems. Our work is research-driven and engineering-focused, enabling us to deliver bespoke development and custom solutions at the intersection of cybersecurity and emerging technologies. By addressing complex product challenges, we help our partners evolve their platforms across domains such as secure communications, IoT, AI-powered systems, and enterprise applications. Learn more at census-labs.com. **VALID PASSPORT REQUIRED FOR SECURITY CLEARANCE PURPOSES** We are seeking a...
 - [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
   Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
   Fit: 18 | posted within 6 hours
