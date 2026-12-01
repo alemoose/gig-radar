@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-01 16:01 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 16:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in per...](https://news.ycombinator.com/item?id=50716810)  
+  HN Who is hiring | posted Dec 01 16:12 UTC | score 7 | postgresql, typescript, next.js, node.js, agents, stripe
+  Fit: 26 | posted within 6 hours
+  Check: budget unknown
+  > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
 - [Maven Clinic: Staff Software Engineer, AI/ML](https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml)  
   We Work Remotely | posted Nov 30 18:33 UTC | score 10 | **$425** | langchain, agents, gemini, openai, python, vector
   Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
@@ -20,6 +25,11 @@ Updated 2026-12-01 16:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills and experience (One combined PDF + proof links) An AI project for your application (Send together with the other two documents) Email subject: [AI Orchestrator] Your name · Open year-round Apply by email: circuscompany · Making technology fun and delicious AI Orchestrator (AI Product Builder) We're looking for someo...
+- [Location: Jaipur, India](https://news.ycombinator.com/item?id=50716744)  
+  HN Who is hiring | posted Dec 01 16:08 UTC | score 7 | **$500K** | postgresql, langchain, agents, python, react, rag
+  Fit: 20 | posted within 6 hours; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Location: Jaipur, India Remote: Yes (Global Remote / Independent Contractor / W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8/11/17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform, RAG Architecture, AI Agents (MCP), llamaindex, langchain, langgraph Resume: https://www.linkedin.com/in/kimesh-gupta-6b47086a/ (full resume can be shared on request) Email: kimeshgupta@gmail.com GitHub: https://github.com/Kimesh/ LinkedIn: https://www.linkedin.com/in/kimesh-gupta-6b47086a Senior Software Engineer & Distributed Systems...
 - [Anyone AI: Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/accountant-ale)  
   Himalayas | posted Nov 30 17:19 UTC | score 4 | **USD 80 to 150/hourly** | google sheets, agents, ai
   Fit: 18 | budget stated, verify scope and currency
