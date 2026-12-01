@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-01 16:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 16:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*](https://news.ycombinator.com/item?id=50717205)  
+  HN Who is hiring | posted Dec 01 16:39 UTC | score 11 | automation, full-stack, javascript, typescript, node.js, agents
+  Fit: 29 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions. We're seeking mid-level and senior-level professionals for three positions: *1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation. *2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web applic...
 - [Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in per...](https://news.ycombinator.com/item?id=50716810)  
   HN Who is hiring | posted Dec 01 16:12 UTC | score 7 | postgresql, typescript, next.js, node.js, agents, stripe
   Fit: 26 | posted within 6 hours
