@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-01 03:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 04:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-01 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About CENSUS CENSUS LABS is a cybersecurity engineering powerhouse specializing in building secure and resilient systems. Our work is research-driven and engineering-focused, enabling us to deliver bespoke development and custom solutions at the intersection of cybersecurity and emerging technologies. By addressing complex product challenges, we help our partners evolve their platforms across domains such as secure communications, IoT, AI-powered systems, and enterprise applications. Learn more at census-labs.com. **VALID PASSPORT REQUIRED FOR SECURITY CLEARANCE PURPOSES** We are seeking a...
-- [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
-  Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
-  Fit: 18 | posted within 6 hours
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [Anyone AI: Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/accountant-ale)  
   Himalayas | posted Nov 30 17:19 UTC | score 4 | **USD 80 to 150/hourly** | google sheets, agents, ai
   Fit: 18 | budget stated, verify scope and currency
@@ -40,6 +35,11 @@ Updated 2026-12-01 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
+- [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
+  Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [Rise Data Labs: AI Data Annotation and SQL Specialist](https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist)  
   Himalayas | posted Nov 30 19:43 UTC | score 3 | python, ai
   Fit: 12 | 
@@ -65,11 +65,6 @@ Updated 2026-12-01 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Tax Accountants to create challenging tasks that assess AI agents’ ability to complete tax research, calculation, and compliance workflows. You will develop original tasks and reference solutions within your jurisdiction of expertise, then evaluate agents using relevant tools and authoritative sources. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving corporate income tax, indirect taxes, withho...
-- [Rise Data Labs: AI Training Specialist - Python Developer](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-developer)  
-  Himalayas | posted Nov 30 21:47 UTC | score 4 | **USD 15 to 45/hourly** | python, ai
-  Fit: 9 | posted within 6 hours; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
-  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [Stafford Gray: Remote Power Pages / Dynamics 365 Developer](https://himalayas.app/companies/stafford-gray/jobs/remote-power-pages-dynamics-365-developer)  
   Himalayas | posted Nov 28 19:32 UTC | score 5 | **USD 75 to 85/hourly** | javascript, automate, problem: API connection
   Fit: 9 | API connection; explicit hiring intent; budget stated, verify scope and currency
@@ -85,6 +80,11 @@ Updated 2026-12-01 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Are you a medical doctor eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline clinical work for healthcare professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for medical professionals who live and breathe internal medicine, pharmacology, pathology, clinical diagnostics, medical et...
+- [Rise Data Labs: AI Training Specialist - Python Developer](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-developer)  
+  Himalayas | posted Nov 30 21:47 UTC | score 4 | **USD 15 to 45/hourly** | python, ai
+  Fit: 3 | budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
+  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [SkyePoint Decisions: Integration / API / Data Engineer](https://himalayas.app/companies/skyepoint-decisions/jobs/integration-api-data-engineer)  
   Himalayas | posted Nov 29 22:09 UTC | score 5 | automation, javascript, typescript, workflow, python
   Fit: 0 | 
