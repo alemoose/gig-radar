@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-01 14:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 14:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-01 14:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown
   > programming Company Description Veremark is a remote-first HR tech scale-up on a mission to help the world trust faster. We started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and share their securely-held and verified career credentials. We have recently launched our second product - a Whistleblowing platform with end-to-end encryption enabling employees to report issues safely and anonymously. But this is just the beginning. Join us and bec...
-- [ProudZone: Founding Engineer (Native Mobile & Full Stack)](https://himalayas.app/companies/proudzone/jobs/founding-engineer-native-mobile-full-stack)  
-  Himalayas | posted Nov 28 14:04 UTC | score 4 | react native, full stack, mvp
-  Fit: 13 | explicit hiring intent
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
 - [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
   Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
   Fit: 12 | 
