@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-01 16:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 17:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Location: (+3) But Worldwide — open to working with companies and clients in any country.](https://news.ycombinator.com/item?id=50717278)  
+  HN Who is hiring | posted Dec 01 16:44 UTC | score 10 | ai integration, automation, javascript, workflow, node.js, claude
+  Fit: 32 | posted within 6 hours
+  Check: budget unknown
+  > Location: (+3) But Worldwide — open to working with companies and clients in any country. Remote: Yes Availability: Full-time, part-time, freelance, contract, long-term collaboration. Technologies: React, JavaScript, Vite, Node.js, REST APIs, Claude API, OpenAI, Redis, Vercel, GitHub, MapLibre, AI integration, multilingual applications. Portfolio: https://www.plainwork.website/ I'm an independent AI Product Developer and founder of Plainwork Studio, where I design, build, launch and maintain production-ready AI-powered applications. My experience covers the entire product lifecycle, from co...
 - [*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*](https://news.ycombinator.com/item?id=50717205)  
   HN Who is hiring | posted Dec 01 16:39 UTC | score 11 | automation, full-stack, javascript, typescript, node.js, agents
   Fit: 29 | posted within 6 hours; explicit hiring intent
@@ -35,6 +40,11 @@ Updated 2026-12-01 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | posted within 6 hours; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Location: Jaipur, India Remote: Yes (Global Remote / Independent Contractor / W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8/11/17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform, RAG Architecture, AI Agents (MCP), llamaindex, langchain, langgraph Resume: https://www.linkedin.com/in/kimesh-gupta-6b47086a/ (full resume can be shared on request) Email: kimeshgupta@gmail.com GitHub: https://github.com/Kimesh/ LinkedIn: https://www.linkedin.com/in/kimesh-gupta-6b47086a Senior Software Engineer & Distributed Systems...
+- [Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total...](https://news.ycombinator.com/item?id=50717457)  
+  HN Who is hiring | posted Dec 01 16:56 UTC | score 6 | typescript, postgres, python, react, ai
+  Fit: 19 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total Compensation + Generous Bonus Package We're a NYC hedge fund with an in-house AI research platform that our PMs and analysts use every day. Our agent workflows have directly contributed to our fund’s success and we are looking for talented engineers to join our team and scale our pipelines. You’ll be our firm’s dedicated engineer working on the cutting edge of applied AI in finance. If you’re excited about quick iteration, seeing your work make a direct impact, and working tightly wi...
 - [Anyone AI: Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/accountant-ale)  
   Himalayas | posted Nov 30 17:19 UTC | score 4 | **USD 80 to 150/hourly** | google sheets, agents, ai
   Fit: 18 | budget stated, verify scope and currency
