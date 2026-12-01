@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-01 18:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 18:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-01 18:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 24 | posted within 6 hours
   Check: budget unknown
   > Location: Moline, IL Remote: Yes Willing to relocate: No Technologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, React Résumé/CV: https://bradjasper.com/ Email: brad@bradjasper.com -- I've spent two decades building successful products, using many different stacks. (LAMP, Ruby on Rails, Django, Objective-C, Swift, Mac, iOS). For the last 4 years I've been building AI applications, agents, LLM infrastructure and more. From open-source LLM projects, to custom agents, novel harnesses, AI memory systems, knowledge systems and more. I'm open to full-time, part-time or contracting work.
-- [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
-  Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
-  Fit: 22 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > About CENSUS CENSUS LABS is a cybersecurity engineering powerhouse specializing in building secure and resilient systems. Our work is research-driven and engineering-focused, enabling us to deliver bespoke development and custom solutions at the intersection of cybersecurity and emerging technologies. By addressing complex product challenges, we help our partners evolve their platforms across domains such as secure communications, IoT, AI-powered systems, and enterprise applications. Learn more at census-labs.com. **VALID PASSPORT REQUIRED FOR SECURITY CLEARANCE PURPOSES** We are seeking a...
 - [circuscompany: AI Orchestrator (AI Product Builder)](https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder)  
   Himalayas | posted Nov 30 22:13 UTC | score 3 | **USD 37450 to 112350/annual** | agents, ai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
@@ -50,6 +45,11 @@ Updated 2026-12-01 18:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total Compensation + Generous Bonus Package We're a NYC hedge fund with an in-house AI research platform that our PMs and analysts use every day. Our agent workflows have directly contributed to our fund’s success and we are looking for talented engineers to join our team and scale our pipelines. You’ll be our firm’s dedicated engineer working on the cutting edge of applied AI in finance. If you’re excited about quick iteration, seeing your work make a direct impact, and working tightly wi...
+- [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
+  Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > About CENSUS CENSUS LABS is a cybersecurity engineering powerhouse specializing in building secure and resilient systems. Our work is research-driven and engineering-focused, enabling us to deliver bespoke development and custom solutions at the intersection of cybersecurity and emerging technologies. By addressing complex product challenges, we help our partners evolve their platforms across domains such as secure communications, IoT, AI-powered systems, and enterprise applications. Learn more at census-labs.com. **VALID PASSPORT REQUIRED FOR SECURITY CLEARANCE PURPOSES** We are seeking a...
 - [Veremark: Data Analyst - Platform Migration](https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339)  
   Remote OK | posted Nov 29 02:20 UTC | score 4 | automate, python, llm, ai
   Fit: 13 | explicit hiring intent
