@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-01 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-01 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | posted within 6 hours
   Check: budget unknown
   > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
-- [Maven Clinic: Staff Software Engineer, AI/ML](https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml)  
-  We Work Remotely | posted Nov 30 18:33 UTC | score 10 | **$425** | langchain, agents, gemini, openai, python, vector
-  Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
 - [Location: Moline, IL](https://news.ycombinator.com/item?id=50717524)  
   HN Who is hiring | posted Dec 01 17:01 UTC | score 6 | typescript, agents, react, llm, rag, ai
   Fit: 24 | posted within 6 hours
@@ -45,6 +40,11 @@ Updated 2026-12-01 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total Compensation + Generous Bonus Package We're a NYC hedge fund with an in-house AI research platform that our PMs and analysts use every day. Our agent workflows have directly contributed to our fund’s success and we are looking for talented engineers to join our team and scale our pipelines. You’ll be our firm’s dedicated engineer working on the cutting edge of applied AI in finance. If you’re excited about quick iteration, seeing your work make a direct impact, and working tightly wi...
+- [Maven Clinic: Staff Software Engineer, AI/ML](https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml)  
+  We Work Remotely | posted Nov 30 18:33 UTC | score 10 | **$425** | langchain, agents, gemini, openai, python, vector
+  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
 - [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
   Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
   Fit: 16 | 
@@ -70,6 +70,11 @@ Updated 2026-12-01 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Accountants to create realistic tasks that assess AI agents’ ability to complete everyday accounting workflows. You will develop original tasks and reference solutions, then evaluate agents working with financial records, spreadsheets, and accounting software. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Create tasks involving bookkeeping, journal entries, accounts payable and receivable, bank reconciliations, an...
+- [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
+  We Work Remotely | posted Dec 01 18:40 UTC | score 4 | langchain, openai, ai
+  Fit: 10 | posted within 6 hours
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This rol...
 - [Xperteez Technology: SaaS Contracts Counsel, Remote (US) - Contract](https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract)  
   Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 80 to 110/hourly** | saas, ai
   Fit: 10 | budget stated, verify scope and currency
