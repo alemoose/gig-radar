@@ -2,6 +2,72 @@
   "schema_version": 1,
   "gigs": [
     {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer",
+      "source": "Himalayas",
+      "title": "Mercor: Fraud Engineer - AI Specialist - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer",
+      "posted": "2026-12-01T19:42:01+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Fraud Engineer (Coding Agent Experience)\nType:Contract\nCompensation:$80/hour\nLocation:RemoteRole Responsibilities\nUse frontier AI coding agents to complete and evaluate complex fraud and risk engineering tasks.\nReview model-generated implementations involving fraud detection systems, risk scoring models, abuse prevention tooling, and transaction monitoring systems.\nIdentify bugs, edge cases, and failure modes to enhance model robustness.\nCompare outputs from multiple frontier models and assess their strengths and weaknesses.\nApply professional engineering judgment to realistic fraud and risk engineering scenarios.\nQualifications\nMust-Have\n2+ years of professional experience in fraud engineering, risk engineering, trust & safety, or related domains.\nExperience building fraud detection systems, risk scoring models, abuse prevention tooling, or transaction monitoring systems.\nRegular use of AI coding agents such as Cursor, Claude Code, Codex, Windsurf, Gemini CLI, or similar tools.\nAbility to evaluate model-generated solutions in fraud, risk, and trust & safety contexts.\nPreferred\nExperience in fintech, payments, marketplaces, or large-scale consumer platforms.Compensation & Legal\n$400 per accepted task\nCompensation is tied to accepted work.\nApplication Process (Takes 20–30 mins to complete)\nUpload resume\nAI interview based on your resume\nSubmit form\nResources & Support\nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\n#hiringmercor\nOriginally posted on Himalayas",
+      "budget": "USD 80 to 80/hourly",
+      "score": 5,
+      "matched": [
+        "agents",
+        "claude",
+        "gemini",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 26,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam"
+      ],
+      "aliases": [],
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer?utm_source=api",
+      "expires": "2027-01-30T19:42:01+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/ai-developer-trace-task-auditor",
+      "source": "Himalayas",
+      "title": "Mercor: AI Developer Trace Task Auditor",
+      "url": "https://himalayas.app/companies/mercor/jobs/ai-developer-trace-task-auditor",
+      "posted": "2026-12-01T18:38:42+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: AI Developer Trace Task Auditor\nType:Contract\nCompensation:$70–$90/hour\nLocation:RemoteRole Responsibilities\nEvaluate the quality and correctness of AI-assisted software-development traces to enhance model training and evaluation.\nAssess end-to-end coding sessions produced with AI-assisted developer tools for correctness, workflow soundness, and reasoning.\nProvide clear, rubric-based written feedback to improve AI model outputs.\nReview complex coding trajectories for alignment with best practices and correctness.\nCollaborate with AI research teams to ensure consistency and relevance in training data.\nWork independently and asynchronously to meet deadlines while enhancing AI model performance.\nQualifications\nMust-Have\n3+ years professional software development.\nHands-on experience with AI-assisted coding tools and agentic/spec-driven workflows (Cursor, GitHub Copilot, Claude Code, or similar).\nStrong code-reading and debugging skills across full-stack or backend systems.\nAbility to evaluate multi-step coding trajectories for correctness and best practice.\nPreferred\nExperience with Kiro or Amazon CodeCatalyst.\nPrior work evaluating or grading AI-generated code.\nContributions to developer tooling.\nApplication Process (Takes 20–30 mins to complete)\nUpload resume\nAI interview based on your resume\nSubmit form\nResources & Support\nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
+      "budget": "USD 70 to 90/hourly",
+      "score": 5,
+      "matched": [
+        "full-stack",
+        "workflow",
+        "claude",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 26,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/ai-developer-trace-task-auditor?utm_source=api",
+      "expires": "2027-01-30T18:38:42+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "hn:50717278",
       "source": "HN Who is hiring",
       "title": "Location: (+3) But Worldwide — open to working with companies and clients in any country.",
@@ -23,7 +89,71 @@
         "ai"
       ],
       "queue": "contract",
-      "priority": 32,
+      "priority": 26,
+      "reasons": [],
+      "flags": [
+        "budget unknown"
+      ],
+      "aliases": [],
+      "location": "",
+      "employment_type": "",
+      "currency": "",
+      "apply_url": "",
+      "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/cad-design-engineer-ai-evaluation",
+      "source": "Himalayas",
+      "title": "Mercor: CAD Design Engineer - AI Evaluation",
+      "url": "https://himalayas.app/companies/mercor/jobs/cad-design-engineer-ai-evaluation",
+      "posted": "2026-12-01T18:04:02+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: CAD / PCB / 3D Design Engineer — AI Evaluation\nType:Contract\nCompensation:$60–$100/hour\nLocation:Remote\nCommitment:20+ hours/weekRole Responsibilities\nDesign realistic engineering problems with prompts, input files, and graders to evaluate AI models.\nDevelop tasks using SolidWorks, AutoCAD, FreeCAD, and code-based CAD tools like build123d and CadQuery.\nRun tasks against frontier models, refine them for fairness and difficulty, and document synthetic data rationale.\nCollaborate with AI coding agents and manage version control with Git.\nAttend onboarding and calibration sessions to align with project goals.\nQualifications\nMust-Have\n3+ years of hands-on design experience in Mechanical CAD, Electronics/PCB, or 3D/Spatial-Temporal.\nProfessional experience with SolidWorks, AutoCAD, FreeCAD, or comparable CAD tools.\nProficiency in Python, command line, and Git.\nPortfolio of design work (link required).\nAbility to assess design correctness beyond appearance.\nPreferred\nExperience with Siemens NX, CATIA, build123d, CadQuery, FreeCAD Python, NX Open, KiCad scripting, or Blender's Python API.\nFEA, CFD, circuit, or EM simulation experience.\nDegree in Mechanical, Electrical, Aerospace, Robotics, Computer Graphics, or related fields.\nExperience with AI training, benchmarking, or evaluation.\nStart Date\nImmediate start; applications reviewed on a rolling basis.Application Process (Takes 20–30 mins to complete)\nUpload resume\nAI interview based on your resume\nSubmit form\nResources & Support\nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
+      "budget": "USD 60 to 100/hourly",
+      "score": 4,
+      "matched": [
+        "agents",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 24,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam"
+      ],
+      "aliases": [],
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/cad-design-engineer-ai-evaluation?utm_source=api",
+      "expires": "2027-01-30T18:04:01+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "hn:50717524",
+      "source": "HN Who is hiring",
+      "title": "Location: Moline, IL",
+      "url": "https://news.ycombinator.com/item?id=50717524",
+      "posted": "2026-12-01T17:01:14+00:00",
+      "body": "Location: Moline, IL\nRemote: Yes\nWilling to relocate: No\nTechnologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, React\nRésumé/CV: https://bradjasper.com/\nEmail: brad@bradjasper.com\n--\nI've spent two decades building successful products, using many different stacks. (LAMP, Ruby on Rails, Django, Objective-C, Swift, Mac, iOS).\nFor the last 4 years I've been building AI applications, agents, LLM infrastructure and more. From open-source LLM projects, to custom agents, novel harnesses, AI memory systems, knowledge systems and more.\nI'm open to full-time, part-time or contracting work.",
+      "budget": null,
+      "score": 6,
+      "matched": [
+        "typescript",
+        "agents",
+        "react",
+        "llm",
+        "rag",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 24,
       "reasons": [
         "posted within 6 hours"
       ],
@@ -60,9 +190,8 @@
         "ai"
       ],
       "queue": "contract",
-      "priority": 29,
+      "priority": 23,
       "reasons": [
-        "posted within 6 hours",
         "explicit hiring intent"
       ],
       "flags": [
@@ -79,36 +208,188 @@
       "date_basis": "posted"
     },
     {
-      "id": "hn:50717524",
-      "source": "HN Who is hiring",
-      "title": "Location: Moline, IL",
-      "url": "https://news.ycombinator.com/item?id=50717524",
-      "posted": "2026-12-01T17:01:14+00:00",
-      "body": "Location: Moline, IL\nRemote: Yes\nWilling to relocate: No\nTechnologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, React\nRésumé/CV: https://bradjasper.com/\nEmail: brad@bradjasper.com\n--\nI've spent two decades building successful products, using many different stacks. (LAMP, Ruby on Rails, Django, Objective-C, Swift, Mac, iOS).\nFor the last 4 years I've been building AI applications, agents, LLM infrastructure and more. From open-source LLM projects, to custom agents, novel harnesses, AI memory systems, knowledge systems and more.\nI'm open to full-time, part-time or contracting work.",
-      "budget": null,
-      "score": 6,
+      "id": "himalayas:https://himalayas.app/companies/kaplan/jobs/part-time-engineering-or-architecture-subject-matter-expert-ai-content-develope",
+      "source": "Himalayas",
+      "title": "Kaplan: Part-time Engineering or Architecture Subject Matter Expert, AI Content Develope",
+      "url": "https://himalayas.app/companies/kaplan/jobs/part-time-engineering-or-architecture-subject-matter-expert-ai-content-develope",
+      "posted": "2026-12-01T20:26:36+00:00",
+      "body": "Job Title Part-time Engineering or Architecture Subject Matter Expert, AI Content DeveloperJob Description\nMandatory Qualifications – Read Before Applying\nApplicants must hold an active professional license (PE or RA) to be considered for this role. Candidates who possess a degree but have not yet obtained licensure do not meet the requirements for this position.About Us\nKaplan is a global leader in education, with over 80 years of experience expanding educational access and innovating instructional methods. We are committed to helping professionals achieve their licensure goals through high-quality, technically accurate, and innovative exam preparation materials.The Role\nWe are seeking remote, part-time Subject Matter Experts (SMEs) to join our content team. This is a versatile role for licensed professionals to serve as technical consultants across a variety of projects, including content creation, technical editorial review, and AI-driven content development.\nA critical component of this role is the ability to develop exam-like content—materials that precisely mirror the tone, difficulty, and format of the actual professional licensing exams.Employment Details:\nStatus: Part-time Employee (Remote, USA)\nHours: Flexible, up to 20 hours per week based on project demand\nCompensation: Starting at $35.00 per hour. We value long-term partnerships; there is opportunity for pay increases for proven, high-performing SMEs who demonstrate exceptional technical mastery and reliability over time.\nTarget Exam Markets\nWe develop content for exams administered by the primary governing bodies. We are seeking experts in the following areas:NCEES Exams (Engineering & Surveying)\nPE (Professional Engineering): Civil, Structural, Mechanical, Electrical & Computer, Chemical, and Environmental.\nSurveying:Fundamentals of Surveying (FS) and Principles and Practice of Surveying (PS). California Seismic Principles and Engineering Surveying.\nNCARB Exams (Architecture)\nARE (Architect Registration Examination):All divisions.Responsibilities\nExam-Like Content Development:Authoring original Q&A sets and study materials that align with the complexity of actual NCEES or NCARB exams.\nTechnical Review:Performing technical edits and correcting errata to ensure 100% accuracy in formulas, drawings, and technical concepts.\nAI Innovation:Using proprietary AI tools to generate and refine content while maintaining strict pedagogical standards. Collaborating with the Kaplan team to test and feed back on AI tools.\nGap Analysis & Code Updates:Reviewing exam specs and updating materials to reflect the most current industry codes (e.g., IBC, ACI, AISC).\nCourse Evolution:Making strategic updates to existing courses or assisting in the development of new curricula and review manuals.\nCommunication & Responsiveness\nReliable communication is a cornerstone of this role. We expect all SMEs to:\nProvide Prompt Correspondence: Respond to all email communications within 24 hours.\nResolve Queries: Address all technical queries clearly and thoroughly.\nExecute Necessary Actions:If a query necessitates a change to the content (e.g., correcting a formula or updating a reference), the SME is expected to take the required action promptly and confirm completion.\nCollaborate:Attend occasional video meetings during business hours to discuss project scope or technical hurdles.\nSkill Requirements\nProfessional Licensure:Active PE or RA license isrequired.\nExam Fluency:Deep familiarity with the requirements and nuances of NCEES or NCARB examinations.\nPrecision:Exceptional attention to detail in technical writing and calculations.\nAccountability:Highly motivated to meet project deadlines and follow the schedules set forth by project managers.\nTechnical Proficiency:Comfortable in Microsoft Word and Adobe Acrobat; willing to utilize AI-driven content tools.\nHow to Apply (Required Information)\nTo ensure your application is reviewed, please include a brief note at the top of your resume with the following details:\nYour Current License:(e.g., Licensed Professional Engineer, Registered Architect).\nSpecific Exam Taken:(e.g., PE Civil: Structural, PE Mechanical: HVAC, ARE 5.0).\nDate of Licensure: (Month/Year).\nLicense State(s): List any states where you are currently registered.\nLocationRemote/Nationwide, USAAdditional Locations Employee TypeEmployeeJob Functional Area Content/Material CreationBusiness Unit00079 Kaplan ProfessionalDiversity & Inclusion Statement:\nKaplan is committed to cultivating an inclusive workplace that values diversity, promotes equity, and integrates inclusivity into all aspects of our operations. We are an equal opportunity employer and all qualified applicants will receive consideration for employment regardless of age, race, creed, color, national origin, ancestry, marital status, sexual orientation, gender identity or expression, disability, veteran status, nationality, or sex. We believe that diversity strengthens our organization, fuels innovation, and improves our ability to serve our students, customers, and communities. Learn more about our culturehere.\nKaplan considers qualified applicants for employment even if applicants have an arrest or conviction in their background check records. Kaplan complies with related background check regulations, including but not limited to, the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. There are various positions where certain convictions may disqualify applicants, such as those positions requiring interaction with minors, financial records, or other sensitive and/or confidential information.\nKaplan is a drug-free workplace and complies with applicable laws.\nOriginally posted on Himalayas",
+      "budget": "USD 35 to 35/hourly",
+      "score": 3,
       "matched": [
-        "typescript",
-        "agents",
-        "react",
-        "llm",
-        "rag",
+        "prompt",
         "ai"
       ],
       "queue": "contract",
-      "priority": 24,
+      "priority": 22,
       "reasons": [
-        "posted within 6 hours"
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
       ],
       "flags": [
-        "budget unknown"
+        "check eligibility: United States"
       ],
       "aliases": [],
-      "location": "",
-      "employment_type": "",
-      "currency": "",
-      "apply_url": "",
-      "expires": null,
+      "location": "United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/kaplan/jobs/part-time-engineering-or-architecture-subject-matter-expert-ai-content-develope?utm_source=api",
+      "expires": "2027-01-30T20:26:36+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/adolescent-mental-health-specialist-ai-trainer",
+      "source": "Himalayas",
+      "title": "Mercor: Adolescent Mental Health Specialist - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/adolescent-mental-health-specialist-ai-trainer",
+      "posted": "2026-12-01T19:24:25+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Child & Adolescent Mental Health Clinical Advisor (AI Safety Benchmark Project)\nType:Contract\nCompensation:$80–$150/hour\nLocation:Remote\nCommitment:10–15 hours/weekRole Responsibilities\nAuthor fictionalized adolescent mental health case scenarios based on real-world clinical expertise.\nReview scenarios for clinical realism, developmental appropriateness, and ethical considerations.\nHelp develop and refine clinician-informed evaluation rubrics for AI chatbot responses.\nReview a subset of AI-generated conversations and provide expert judgment to calibrate automated evaluation systems.\nAdvise on best practices for assessing AI behavior across key mental health domains, including suicide & self-harm, medical & therapeutic impersonation, and parasocial attachment & anthropomorphism.\nQualifications\nMust-Have\nMD, DO, PhD, PsyD, or equivalent qualification in Psychiatry, Psychology, or a related mental health field.\nClinical or research experience focused on children and adolescents.\nExpertise in suicide prevention, self-harm assessment, child & adolescent psychiatry, clinical child psychology, digital mental health, or evidence-based therapies such as DBT or CBT.\nStrong written communication skills and ability to provide structured clinical feedback.\nComfortable reviewing fictional clinical scenarios and evaluating AI-generated conversations.\nPreferred\nExperience conducting suicide risk assessments or crisis intervention.\nAcademic or published research in adolescent mental health, suicide prevention, or digital therapeutics.\nExperience developing clinical guidelines, assessment frameworks, or educational materials.\nPrior work involving AI, digital health technologies, or mental health product evaluation.\nExperience supervising trainees or participating in multidisciplinary clinical teams.\nApplication Process (Takes 20–30 mins to complete)\nUpload resume\nAI interview based on your resume\nSubmit form\nResources & Support\nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\n#hiringmercor\nOriginally posted on Himalayas",
+      "budget": "USD 80 to 150/hourly",
+      "score": 3,
+      "matched": [
+        "chatbot",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/adolescent-mental-health-specialist-ai-trainer?utm_source=api",
+      "expires": "2027-01-30T19:24:25+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/enterprise-ai-interface-specialist",
+      "source": "Himalayas",
+      "title": "Mercor: Enterprise AI Interface Specialist",
+      "url": "https://himalayas.app/companies/mercor/jobs/enterprise-ai-interface-specialist",
+      "posted": "2026-12-01T19:11:02+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Enterprise AI Agent Users\nType:Contract\nCompensation:$30/hour\nLocation:RemoteRole Responsibilities\nEvaluate the effectiveness of AI interfaces to enhance user interaction and satisfaction.\nDevelop strategies to optimize the use of AI tools for improved business outcomes.\nCollaborate with teams to provide insights on AI model performance and user experience.\nWork independently and asynchronously to meet project goals and deadlines.\nShape the future of AI technology by providing feedback on interface usability and functionality.\nQualifications\nMust-Have\nDirect experience using various company-specific AI interfaces.Application Process (Takes 20–30 mins to complete)\nUpload resume\nAI interview based on your resume\nSubmit form\nResources & Support\nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
+      "budget": "USD 30 to 30/hourly",
+      "score": 3,
+      "matched": [
+        "ai agent",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam"
+      ],
+      "aliases": [],
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/enterprise-ai-interface-specialist?utm_source=api",
+      "expires": "2027-01-30T19:11:01+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/bioinformatics-expert-genomics-specialist-ai-trainer",
+      "source": "Himalayas",
+      "title": "Mercor: Bioinformatics Expert - Genomics Specialist - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/bioinformatics-expert-genomics-specialist-ai-trainer",
+      "posted": "2026-12-01T19:04:45+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: BioInformatics Experts\nType:Contract\nCompensation:$90–$110/hour\nLocation:RemoteRole Responsibilities\nComplete realistic, multi-step scientific data-analysis tasks in bioinformatics.\nWrite original bioinformatics questions with exact and objective answers.\nChoose and anonymize data from public archives like GEO, SRA/ENA, ArrayExpress, PRIDE, PDB, MGnify, or your unpublished lab data for model analysis.\nUse scientific software, code, and command-line tools to generate reproducible analyses and structured outputs.\nDevelop a Jupyter validation notebook using Python or R to reproduce correct answers.\nInterpret results in the context of biological or translational questions, communicating assumptions, uncertainty, and conclusions clearly.\nQualifications\nMust-Have\nMaster's or PhD in bioinformatics, computational biology, genomics, statistical genetics, quantitative biology, or a related field.\nHands-on experience analyzing sequencing and omics data, including RNA-seq, WGS/WES, variant calling, metagenomics, or proteomics.\nExperience with tools like samtools, bcftools, bedtools, BWA, Bowtie2, BLAST, Python (pandas, Biopython, pysam) or R/Bioconductor (DESeq2, edgeR, limma, GenomicRanges).\nAbility to write and run Jupyter notebooks that reproduce work exactly.\nClear, precise scientific writing.\nPreferred\nAccess to unpublished or private datasets you can share.\nDeep knowledge of a niche area, such as a non-model organism, unusual assay, or specialized genomic interpretation.\nApplication Process (Takes 20–30 mins to complete)\nUpload resume\nAI interview based on your resume\nSubmit form\nResources & Support\nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\n#hiringmercor\nOriginally posted on Himalayas",
+      "budget": "USD 90 to 110/hourly",
+      "score": 3,
+      "matched": [
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam"
+      ],
+      "aliases": [],
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/bioinformatics-expert-genomics-specialist-ai-trainer?utm_source=api",
+      "expires": "2027-01-30T19:04:45+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/executive-communication-specialist-fortune-500-ai-trainer",
+      "source": "Himalayas",
+      "title": "Mercor: Executive Communication Specialist - Fortune 500 - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/executive-communication-specialist-fortune-500-ai-trainer",
+      "posted": "2026-12-01T18:54:54+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Executive Communicator\nType:Contract\nCompensation:$70–$75/hour\nLocation:Remote\nCommitment:25 hours/weekRole Responsibilities\nReview paired AI-generated executive communications such as CEO memos and all-hands updates.\nJudge the tone for a workplace audience and assess if it addresses what a busy reader needs.\nSelect a preferred sample, write a concise reason, and apply relevant tags.\nEnsure all work clears the calibration gate before being used in live data.\nWork independently and asynchronously to meet deadlines while enhancing communication quality.\nQualifications\nMust-Have\nExperience writing CEO memos, all-hands updates, or speeches at a Fortune 500 company.\nAbility to judge tone well for an executive audience.\nUnderstanding of what a busy reader needs in the first two lines.\nCompensation & Legal\nHourly contractor\nPaid weekly via Stripe Connect\nApplication Process (Takes 20–30 mins to complete)\nUpload resume\nAI interview based on your resume\nSubmit form\nResources & Support\nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\n#hiringmercor\nOriginally posted on Himalayas",
+      "budget": "USD 70 to 75/hourly",
+      "score": 3,
+      "matched": [
+        "stripe",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam"
+      ],
+      "aliases": [],
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/executive-communication-specialist-fortune-500-ai-trainer?utm_source=api",
+      "expires": "2027-01-30T18:54:53+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/ai-interaction-specialist-evaluator",
+      "source": "Himalayas",
+      "title": "Mercor: AI Interaction Specialist - Evaluator",
+      "url": "https://himalayas.app/companies/mercor/jobs/ai-interaction-specialist-evaluator",
+      "posted": "2026-12-01T17:56:40+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: AI Chat Generalist\nType:Contract\nCompensation:$30/hour\nLocation:Remote\nCommitment:10 hours/weekRole Responsibilities\nWrite short, realistic requests similar to those a real user would type.\nCollaborate with the AI assistant on tasks, guiding it, answering questions, and correcting errors.\nEvaluate the experience and deliverables, providing concise feedback on performance.\nQualifications\nMust-Have\nFrequent use of AI chat assistants for personal and work-related questions.\nClear writing skills in English.\nCompensation & Legal\nHourly contractor\nPaid weekly via Stripe Connect\nApplication Process (Takes 20–30 mins to complete)\nUpload resume\nAI interview based on your resume\nSubmit form\nResources & Support\nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
+      "budget": "USD 30 to 30/hourly",
+      "score": 3,
+      "matched": [
+        "stripe",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam"
+      ],
+      "aliases": [],
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/ai-interaction-specialist-evaluator?utm_source=api",
+      "expires": "2027-01-30T17:56:40+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -328,7 +609,7 @@
       "title": "Veremark: Data Analyst - Platform Migration",
       "url": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339",
       "posted": "2026-11-29T02:20:43+00:00",
-      "body": "programming\nCompany Description\nVeremark is a remote-first HR tech scale-up on a mission to help the world trust faster.\nWe started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and share their securely-held and verified career credentials.\nWe have recently launched our second product - a Whistleblowing platform with end-to-end encryption enabling employees to report issues safely and anonymously.\nBut this is just the beginning. Join us and become part of the journey using technology to help the world trust faster.Job Description\nWe're hiring a Business & Data Analyst to support the consolidation of acquired screening and adjacent HR tech businesses into Veremark. You'll work under the direction of our M&A PMO, delivering analysis and data tasks against our established integration playbook.\nVeremark is a background screening and workforce trust technology company. Employers use us to run pre-employment checks, to verify criminal records, right to work, references, identity, credit and more, through our platform and integrate us with their ATS and HR systems.\nYou'll sit in the PMO's lean core team, taking direction from the Program Director and supporting the operations, HR and finance leads, product and engineering. Your job is the data: understanding what each acquired platform holds, getting it into Veremark correctly, and showing it's right. You'll also make each integration quicker than the last, by building reusable mappings, queries and checks.\nWhat you'll do\nÂ \nProfile and map\nProfile each acquired platform's data with SQL: volumes, client usage, active vs dormant accounts, data quality and the edge cases the documentation misses.\nBuild and maintain field-level mappings between the two data models, covering check types, client configurations, candidate records and history.\nRaise gaps between what the source holds and what Veremark needs, with evidence, so the product team can decide.\nMigrate and prove\nValidate and reconcile each client cohort before and after migration: counts, key values, statuses and outcomes.\nLog every difference and trace it to a cause: the source data, the mapping or the expectation.\nPrepare the evidence pack that lets a cohort be signed off, and support UAT with the people who check it.\nIntegrations and commercial data\nKeep an inventory of each client's ATS/HRIS integrations, API consumers and webhooks, and their migration status.\nMap products, price books and contract terms, and help Finance reconcile billing between each acquired platform and Veremark.\nReport\nOwn the migration dashboards for every integration in progress and contribute to the Programme Director's weekly update.\nGive Customer Success and Sales the client data they need to plan each move.\nUse AI to work faster: query data with prompts, draft and review SQL, generate first-pass mappings and documentation, and automate routine checks, always verifying results against the source.\nMake each integration faster\nBuild a reusable library of profiling and reconciliation SQL, mapping templates and sign-off checklists.\nFeed what you learn back into the integration playbook after each deal.\nWhere needed, review a target company's data before a deal closes, so we know what we're taking on.Qualifications\nMust have\n3+ years as a data analyst, with hands-on work on at least one data migration, platform consolidation or system implementation. Tell us what you moved, how much, and what went wrong.\nStrong SQL: joins, CTEs, window functions and aggregation, used to profile unfamiliar data and reconcile a source against a target.\nConfident with AI and new tools: you already use AI in your daily work, for example querying data with prompts, drafting and reviewing SQL with an LLM, or using AI features in your BI tool. You know where it saves time, and you check what it produces against the data.\nData mapping and validation: you've written field-level mappings, tested migrated data against them and investigated the differences.\nReporting: dashboards in Looker, Metabase or similar that non-technical people use.\nEnough BA craft to work with the product team: documenting current and future state, writing clear requirements, and supporting UAT.\nClear communication: you can explain a data problem to a client success manager and a finance lead.\nComfortable working to a playbook: you follow an agreed process and flag what doesn't fit, rather than reinventing it, and help improve it after each deal.\nÂ \nNice to have\nPython for data cleansing and profiling\nExperience with billing, pricing or contract data, or with systems like NetSuite or a CRM\nBackground in HR tech, background screening, fintech or another regulated industry\nFamiliarity with ATS/HRIS platforms such as Workday, Greenhouse or Bullhorn, and with APIs and webhooks\nWorking knowledge of GDPR, data residency and audit evidence\nPrevious post-acquisition or post-merger integration workAdditional Information\nWe are an all-remote organisation with ~200+ people spread across the world. We value Trust, Integrity, Data and Experience in everything we do - from the way we collaborate to the products we create.\nWeâre focused on transforming the industry while partnering with many of the leading technology platforms in the People & Talent ecosystem.\nAnd weâre growing fast. Having recently been ranked in Deloitteâs Tech Fast 50 for the second year running, weâre looking for brilliant people, fast thinkers and passionate change-drivers to join our expanding team.\nÂ \nWhat We Offer:Â \nA supportive, team-driven culture focused on collaboration and excellence.Â \nStructured onboarding, tools, and resources to help you succeed.Â \nOpportunities for career growth within the Candidate Support function.Â \nRemote workÂ \nA chance to directly impact the candidate journey in a meaningful way\nPlease mention the word **AWSOME** and tag RMTcyLjE3Mi4xNTguNA== when applying to show you read the job post completely (#RMTcyLjE3Mi4xNTguNA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "body": "programming\nCompany Description\nVeremark is a remote-first HR tech scale-up on a mission to help the world trust faster.\nWe started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and share their securely-held and verified career credentials.\nWe have recently launched our second product - a Whistleblowing platform with end-to-end encryption enabling employees to report issues safely and anonymously.\nBut this is just the beginning. Join us and become part of the journey using technology to help the world trust faster.Job Description\nWe're hiring a Business & Data Analyst to support the consolidation of acquired screening and adjacent HR tech businesses into Veremark. You'll work under the direction of our M&A PMO, delivering analysis and data tasks against our established integration playbook.\nVeremark is a background screening and workforce trust technology company. Employers use us to run pre-employment checks, to verify criminal records, right to work, references, identity, credit and more, through our platform and integrate us with their ATS and HR systems.\nYou'll sit in the PMO's lean core team, taking direction from the Program Director and supporting the operations, HR and finance leads, product and engineering. Your job is the data: understanding what each acquired platform holds, getting it into Veremark correctly, and showing it's right. You'll also make each integration quicker than the last, by building reusable mappings, queries and checks.\nWhat you'll do\nÂ \nProfile and map\nProfile each acquired platform's data with SQL: volumes, client usage, active vs dormant accounts, data quality and the edge cases the documentation misses.\nBuild and maintain field-level mappings between the two data models, covering check types, client configurations, candidate records and history.\nRaise gaps between what the source holds and what Veremark needs, with evidence, so the product team can decide.\nMigrate and prove\nValidate and reconcile each client cohort before and after migration: counts, key values, statuses and outcomes.\nLog every difference and trace it to a cause: the source data, the mapping or the expectation.\nPrepare the evidence pack that lets a cohort be signed off, and support UAT with the people who check it.\nIntegrations and commercial data\nKeep an inventory of each client's ATS/HRIS integrations, API consumers and webhooks, and their migration status.\nMap products, price books and contract terms, and help Finance reconcile billing between each acquired platform and Veremark.\nReport\nOwn the migration dashboards for every integration in progress and contribute to the Programme Director's weekly update.\nGive Customer Success and Sales the client data they need to plan each move.\nUse AI to work faster: query data with prompts, draft and review SQL, generate first-pass mappings and documentation, and automate routine checks, always verifying results against the source.\nMake each integration faster\nBuild a reusable library of profiling and reconciliation SQL, mapping templates and sign-off checklists.\nFeed what you learn back into the integration playbook after each deal.\nWhere needed, review a target company's data before a deal closes, so we know what we're taking on.Qualifications\nMust have\n3+ years as a data analyst, with hands-on work on at least one data migration, platform consolidation or system implementation. Tell us what you moved, how much, and what went wrong.\nStrong SQL: joins, CTEs, window functions and aggregation, used to profile unfamiliar data and reconcile a source against a target.\nConfident with AI and new tools: you already use AI in your daily work, for example querying data with prompts, drafting and reviewing SQL with an LLM, or using AI features in your BI tool. You know where it saves time, and you check what it produces against the data.\nData mapping and validation: you've written field-level mappings, tested migrated data against them and investigated the differences.\nReporting: dashboards in Looker, Metabase or similar that non-technical people use.\nEnough BA craft to work with the product team: documenting current and future state, writing clear requirements, and supporting UAT.\nClear communication: you can explain a data problem to a client success manager and a finance lead.\nComfortable working to a playbook: you follow an agreed process and flag what doesn't fit, rather than reinventing it, and help improve it after each deal.\nÂ \nNice to have\nPython for data cleansing and profiling\nExperience with billing, pricing or contract data, or with systems like NetSuite or a CRM\nBackground in HR tech, background screening, fintech or another regulated industry\nFamiliarity with ATS/HRIS platforms such as Workday, Greenhouse or Bullhorn, and with APIs and webhooks\nWorking knowledge of GDPR, data residency and audit evidence\nPrevious post-acquisition or post-merger integration workAdditional Information\nWe are an all-remote organisation with ~200+ people spread across the world. We value Trust, Integrity, Data and Experience in everything we do - from the way we collaborate to the products we create.\nWeâre focused on transforming the industry while partnering with many of the leading technology platforms in the People & Talent ecosystem.\nAnd weâre growing fast. Having recently been ranked in Deloitteâs Tech Fast 50 for the second year running, weâre looking for brilliant people, fast thinkers and passionate change-drivers to join our expanding team.\nÂ \nWhat We Offer:Â \nA supportive, team-driven culture focused on collaboration and excellence.Â \nStructured onboarding, tools, and resources to help you succeed.Â \nOpportunities for career growth within the Candidate Support function.Â \nRemote workÂ \nA chance to directly impact the candidate journey in a meaningful way\nPlease mention the word **AWSOME** and tag RMjAuNzIuMjEzLjIxMw== when applying to show you read the job post completely (#RMjAuNzIuMjEzLjIxMw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "budget": null,
       "score": 4,
       "matched": [
