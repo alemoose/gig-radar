@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-01 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-01 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
-- [Rise Data Labs: AI Data Annotation and SQL Specialist](https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist)  
-  Himalayas | posted Nov 30 19:43 UTC | score 3 | python, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [Anyone AI: Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/accountant-ale)  
   Himalayas | posted Nov 30 17:19 UTC | score 4 | **USD 80 to 150/hourly** | google sheets, agents, ai
   Fit: 12 | budget stated, verify scope and currency
@@ -95,11 +90,11 @@ Updated 2026-12-01 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Tax Accountants to create challenging tasks that assess AI agents’ ability to complete tax research, calculation, and compliance workflows. You will develop original tasks and reference solutions within your jurisdiction of expertise, then evaluate agents using relevant tools and authoritative sources. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving corporate income tax, indirect taxes, withho...
-- [Stafford Gray: Remote Power Pages / Dynamics 365 Developer](https://himalayas.app/companies/stafford-gray/jobs/remote-power-pages-dynamics-365-developer)  
-  Himalayas | posted Nov 28 19:32 UTC | score 5 | **USD 75 to 85/hourly** | javascript, automate, problem: API connection
-  Fit: 9 | API connection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Stafford Gray is seeking experienced Power Pages and Dynamics 365 developers to help build a modernized claims processing system for a Florida state agency. The project replaces a legacy system with Microsoft Dynamics 365, Power Platform, Dataverse, and Azure Government, including a secure portal for external claimants and internal staff. We are hiring for two positions. This is a fully remote contract role with an expected implementation of about two years.Responsibilities: Design, build, and maintain Power Pages portals for anonymous and authenticated external users and internal staff Cus...
+- [Rise Data Labs: AI Data Annotation and SQL Specialist](https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist)  
+  Himalayas | posted Nov 30 19:43 UTC | score 3 | python, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [Invisible Technologies: HTML Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer-7190077413)  
   Himalayas | posted Nov 29 17:21 UTC | score 6 | **USD 6 to 65/hourly** | api integration, javascript, typescript, prompt, ai
   Fit: 6 | explicit hiring intent; budget stated, verify scope and currency
