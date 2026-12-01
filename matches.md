@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-01 01:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 01:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-01 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | posted within 6 hours
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
-- [Rise Data Labs: AI Data Annotation and SQL Specialist](https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist)  
-  Himalayas | posted Nov 30 19:43 UTC | score 3 | python, ai
-  Fit: 18 | posted within 6 hours
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [Anyone AI: Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/accountant-ale)  
   Himalayas | posted Nov 30 17:19 UTC | score 4 | **USD 80 to 150/hourly** | google sheets, agents, ai
   Fit: 18 | budget stated, verify scope and currency
@@ -45,6 +40,11 @@ Updated 2026-12-01 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > This is a remote position.You want your early work to mean something. Not another ad-tech platform. Not another growth-at-all-costs product. Something that genuinely makes life safer and better for people who need it. Equity-Based (no salary during pre-funding) · Pre-Funding · Remote (Global) · Part-Time (up to 15 hrs/week)This might be you You are somewhere early in your engineering path. Maybe you just finished a bootcamp or a degree. Maybe you have been working for a year or two and already feel like something is missing. You are technically capable, you learn fast, and you have been won...
+- [Rise Data Labs: AI Data Annotation and SQL Specialist](https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist)  
+  Himalayas | posted Nov 30 19:43 UTC | score 3 | python, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [Xperteez Technology: SaaS Contracts Counsel, Remote (US) - Contract](https://himalayas.app/companies/xperteez-technology/jobs/saas-contracts-counsel-remote-us-contract)  
   Himalayas | posted Nov 29 20:45 UTC | score 3 | **USD 80 to 110/hourly** | saas, ai
   Fit: 10 | budget stated, verify scope and currency
