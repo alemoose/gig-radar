@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-01 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-01 23:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-01 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 24 | posted within 6 hours; budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: CAD / PCB / 3D Design Engineer — AI Evaluation Type:Contract Compensation:$60–$100/hour Location:Remote Commitment:20+ hours/weekRole Responsibilities Design realistic engineering problems with prompts, input files, and graders to evaluate AI models. Develop tasks using SolidWorks, AutoCAD, FreeCAD, and code-based CAD tools like build123d and Ca...
-- [Location: Moline, IL](https://news.ycombinator.com/item?id=50717524)  
-  HN Who is hiring | posted Dec 01 17:01 UTC | score 6 | typescript, agents, react, llm, rag, ai
-  Fit: 24 | posted within 6 hours
-  Check: budget unknown
-  > Location: Moline, IL Remote: Yes Willing to relocate: No Technologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, React Résumé/CV: https://bradjasper.com/ Email: brad@bradjasper.com -- I've spent two decades building successful products, using many different stacks. (LAMP, Ruby on Rails, Django, Objective-C, Swift, Mac, iOS). For the last 4 years I've been building AI applications, agents, LLM infrastructure and more. From open-source LLM projects, to custom agents, novel harnesses, AI memory systems, knowledge systems and more. I'm open to full-time, part-time or contracting work.
 - [*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*](https://news.ycombinator.com/item?id=50717205)  
   HN Who is hiring | posted Dec 01 16:39 UTC | score 11 | automation, full-stack, javascript, typescript, node.js, agents
   Fit: 23 | explicit hiring intent
@@ -75,6 +70,11 @@ Updated 2026-12-01 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
+- [Location: Moline, IL](https://news.ycombinator.com/item?id=50717524)  
+  HN Who is hiring | posted Dec 01 17:01 UTC | score 6 | typescript, agents, react, llm, rag, ai
+  Fit: 18 | 
+  Check: budget unknown
+  > Location: Moline, IL Remote: Yes Willing to relocate: No Technologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, React Résumé/CV: https://bradjasper.com/ Email: brad@bradjasper.com -- I've spent two decades building successful products, using many different stacks. (LAMP, Ruby on Rails, Django, Objective-C, Swift, Mac, iOS). For the last 4 years I've been building AI applications, agents, LLM infrastructure and more. From open-source LLM projects, to custom agents, novel harnesses, AI memory systems, knowledge systems and more. I'm open to full-time, part-time or contracting work.
 - [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
   Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
   Fit: 16 | 
