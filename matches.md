@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 20:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 20:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -180,8 +180,3 @@ Updated 2026-12-02 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a STEM expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery and technical problem-solving. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline work for engineers, scientists, and analysts everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for STEM specialists who live and breathe mathematics, physics, chemistry, engineering, data s...
-- [Invisible Technologies: Haitian Creole Language Expert - AI Trainer](https://himalayas.app/companies/inv/jobs/haitian-creole-language-expert-ai-trainer)  
-  Himalayas | posted Nov 29 20:32 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a Haitian Creole language expert eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful tools for communication, education, and cultural preservation. With high-quality training data, tomorrow’s AI can better understand the phonetics, grammar, vocabulary, and cultural nuances of Haitian Creole—bridging gaps in global accessibility and fostering authentic cross-cultural exchange. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Haitian Creole language specialists...
