@@ -160,39 +160,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "hn:50722404",
-      "source": "HN Who is hiring",
-      "title": "Location: Huntington Beach, CA, USA",
-      "url": "https://news.ycombinator.com/item?id=50722404",
-      "posted": "2026-12-01T23:12:41+00:00",
-      "body": "Location: Huntington Beach, CA, USA\nRemote: Yes\nWilling to relocate: No\nTechnologies: C#/.NET, TypeScript, React, PostgreSQL, Linux, AI-assisted development (Claude Code and similar)\nRésumé/CV: https://aiwebcenter.com/about/resume/\nEmail: hello@aiwebcenter.com\nFractional CTO and contract work: web apps that do real work (booking, ordering, portals, quoting), modernizing older systems, and shipping faster with AI coding tools without losing quality. Twelve working examples you can click through: https://aiwebcenter.com/work/examples/",
-      "budget": null,
-      "score": 5,
-      "matched": [
-        "postgresql",
-        "typescript",
-        "claude",
-        "react",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 22,
-      "reasons": [
-        "posted within 6 hours"
-      ],
-      "flags": [
-        "budget unknown"
-      ],
-      "aliases": [],
-      "location": "",
-      "employment_type": "",
-      "currency": "",
-      "apply_url": "",
-      "expires": null,
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer",
       "source": "Himalayas",
       "title": "Mercor: Fraud Engineer - AI Specialist - AI Trainer",
@@ -379,6 +346,37 @@
       ],
       "queue": "contract",
       "priority": 18,
+      "reasons": [],
+      "flags": [
+        "budget unknown"
+      ],
+      "aliases": [],
+      "location": "",
+      "employment_type": "",
+      "currency": "",
+      "apply_url": "",
+      "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "hn:50722404",
+      "source": "HN Who is hiring",
+      "title": "Location: Huntington Beach, CA, USA",
+      "url": "https://news.ycombinator.com/item?id=50722404",
+      "posted": "2026-12-01T23:12:41+00:00",
+      "body": "Location: Huntington Beach, CA, USA\nRemote: Yes\nWilling to relocate: No\nTechnologies: C#/.NET, TypeScript, React, PostgreSQL, Linux, AI-assisted development (Claude Code and similar)\nRésumé/CV: https://aiwebcenter.com/about/resume/\nEmail: hello@aiwebcenter.com\nFractional CTO and contract work: web apps that do real work (booking, ordering, portals, quoting), modernizing older systems, and shipping faster with AI coding tools without losing quality. Twelve working examples you can click through: https://aiwebcenter.com/work/examples/",
+      "budget": null,
+      "score": 5,
+      "matched": [
+        "postgresql",
+        "typescript",
+        "claude",
+        "react",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 16,
       "reasons": [],
       "flags": [
         "budget unknown"
