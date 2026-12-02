@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 16:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 16:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-02 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Developer Trace Task Auditor Type:Contract Compensation:$70–$90/hour Location:RemoteRole Responsibilities Evaluate the quality and correctness of AI-assisted software-development traces to enhance model training and evaluation. Assess end-to-end coding sessions produced with AI-assisted developer tools for correctness, workflow soundness, and...
-- [Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in per...](https://news.ycombinator.com/item?id=50716810)  
-  HN Who is hiring | posted Dec 01 16:12 UTC | score 7 | postgresql, typescript, next.js, node.js, agents, stripe
-  Fit: 20 | 
-  Check: budget unknown
-  > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
 - [Maven Clinic: Staff Software Engineer, AI/ML](https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml)  
   We Work Remotely | posted Nov 30 18:33 UTC | score 10 | **$425** | langchain, agents, gemini, openai, python, vector
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -105,11 +100,11 @@ Updated 2026-12-02 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills and experience (One combined PDF + proof links) An AI project for your application (Send together with the other two documents) Email subject: [AI Orchestrator] Your name · Open year-round Apply by email: circuscompany · Making technology fun and delicious AI Orchestrator (AI Product Builder) We're looking for someo...
-- [Location: Jaipur, India](https://news.ycombinator.com/item?id=50716744)  
-  HN Who is hiring | posted Dec 01 16:08 UTC | score 7 | **$500K** | postgresql, langchain, agents, python, react, rag
-  Fit: 14 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Location: Jaipur, India Remote: Yes (Global Remote / Independent Contractor / W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8/11/17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform, RAG Architecture, AI Agents (MCP), llamaindex, langchain, langgraph Resume: https://www.linkedin.com/in/kimesh-gupta-6b47086a/ (full resume can be shared on request) Email: kimeshgupta@gmail.com GitHub: https://github.com/Kimesh/ LinkedIn: https://www.linkedin.com/in/kimesh-gupta-6b47086a Senior Software Engineer & Distributed Systems...
+- [Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in per...](https://news.ycombinator.com/item?id=50716810)  
+  HN Who is hiring | posted Dec 01 16:12 UTC | score 7 | postgresql, typescript, next.js, node.js, agents, stripe
+  Fit: 14 | 
+  Check: budget unknown
+  > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
 - [Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total...](https://news.ycombinator.com/item?id=50717457)  
   HN Who is hiring | posted Dec 01 16:56 UTC | score 6 | typescript, postgres, python, react, ai
   Fit: 13 | explicit hiring intent
@@ -140,6 +135,11 @@ Updated 2026-12-02 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Tax Accountants to create challenging tasks that assess AI agents’ ability to complete tax research, calculation, and compliance workflows. You will develop original tasks and reference solutions within your jurisdiction of expertise, then evaluate agents using relevant tools and authoritative sources. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving corporate income tax, indirect taxes, withho...
+- [Location: Jaipur, India](https://news.ycombinator.com/item?id=50716744)  
+  HN Who is hiring | posted Dec 01 16:08 UTC | score 7 | **$500K** | postgresql, langchain, agents, python, react, rag
+  Fit: 8 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Location: Jaipur, India Remote: Yes (Global Remote / Independent Contractor / W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8/11/17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform, RAG Architecture, AI Agents (MCP), llamaindex, langchain, langgraph Resume: https://www.linkedin.com/in/kimesh-gupta-6b47086a/ (full resume can be shared on request) Email: kimeshgupta@gmail.com GitHub: https://github.com/Kimesh/ LinkedIn: https://www.linkedin.com/in/kimesh-gupta-6b47086a Senior Software Engineer & Distributed Systems...
 - [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
   Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
   Fit: 6 | 
@@ -285,8 +285,3 @@ Updated 2026-12-02 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a science specialist eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline problem-solving for scientists and learners everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for science specialists who live and breathe physical science, earth science, environmental science, chemistry, physic...
-- [Invisible Technologies: Backend Engineering Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/backend-engineering-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 16:06 UTC | score 3 | **USD 8 to 65/hourly** | python, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you an experienced Backend Engineer eager to shape the future of AI? Large-scale language models are evolving rapidly, moving beyond simple chatbots into powerful engines of research, learning, and applied problem-solving. With high-quality training data, tomorrow’s AI can provide more accurate, practical, and innovative solutions across industries. That training data begins with you—your expertise will help power the next generation of AI. We’re looking for a highly skilled Backend Engineering specialist who can bring technical depth, coding expertise, and architectural insight to trai...
