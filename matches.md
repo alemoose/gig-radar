@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 16:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 17:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -110,11 +110,6 @@ Updated 2026-12-02 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
-- [Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total...](https://news.ycombinator.com/item?id=50717457)  
-  HN Who is hiring | posted Dec 01 16:56 UTC | score 6 | typescript, postgres, python, react, ai
-  Fit: 13 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total Compensation + Generous Bonus Package We're a NYC hedge fund with an in-house AI research platform that our PMs and analysts use every day. Our agent workflows have directly contributed to our fund’s success and we are looking for talented engineers to join our team and scale our pipelines. You’ll be our firm’s dedicated engineer working on the cutting edge of applied AI in finance. If you’re excited about quick iteration, seeing your work make a direct impact, and working tightly wi...
 - [Anyone AI: Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/accountant-ale)  
   Himalayas | posted Nov 30 17:19 UTC | score 4 | **USD 80 to 150/hourly** | google sheets, agents, ai
   Fit: 12 | budget stated, verify scope and currency
@@ -145,6 +140,11 @@ Updated 2026-12-02 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Location: Jaipur, India Remote: Yes (Global Remote / Independent Contractor / W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8/11/17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform, RAG Architecture, AI Agents (MCP), llamaindex, langchain, langgraph Resume: https://www.linkedin.com/in/kimesh-gupta-6b47086a/ (full resume can be shared on request) Email: kimeshgupta@gmail.com GitHub: https://github.com/Kimesh/ LinkedIn: https://www.linkedin.com/in/kimesh-gupta-6b47086a Senior Software Engineer & Distributed Systems...
+- [Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total...](https://news.ycombinator.com/item?id=50717457)  
+  HN Who is hiring | posted Dec 01 16:56 UTC | score 6 | typescript, postgres, python, react, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total Compensation + Generous Bonus Package We're a NYC hedge fund with an in-house AI research platform that our PMs and analysts use every day. Our agent workflows have directly contributed to our fund’s success and we are looking for talented engineers to join our team and scale our pipelines. You’ll be our firm’s dedicated engineer working on the cutting edge of applied AI in finance. If you’re excited about quick iteration, seeing your work make a direct impact, and working tightly wi...
 - [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
   Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
   Fit: 6 | 
@@ -265,8 +265,3 @@ Updated 2026-12-02 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a civil engineering expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of technical and structural insight. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with infrastructure innovation, and streamline engineering workflows for professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for civil engineering specialists who live and breathe structural analysis, geotechnical engineering...
-- [Invisible Technologies: Master - Epidemiology Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/master-epidemiology-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 16:57 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a master of epidemiology eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate public health insights, and support evidence-based decision-making across the globe. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for epidemiology specialists who live and breathe study design, disease surveillance, outbreak investigation, biostatistics, ri...
