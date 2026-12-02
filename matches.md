@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 20:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-02 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown
   > Location: Huntington Beach, CA, USA Remote: Yes Willing to relocate: No Technologies: C#/.NET, TypeScript, React, PostgreSQL, Linux, AI-assisted development (Claude Code and similar) Résumé/CV: https://aiwebcenter.com/about/resume/ Email: hello@aiwebcenter.com Fractional CTO and contract work: web apps that do real work (booking, ordering, portals, quoting), modernizing older systems, and shipping faster with AI coding tools without losing quality. Twelve working examples you can click through: https://aiwebcenter.com/work/examples/
-- [Kaplan: Part-time Engineering or Architecture Subject Matter Expert, AI Content Develope](https://himalayas.app/companies/kaplan/jobs/part-time-engineering-or-architecture-subject-matter-expert-ai-content-develope)  
-  Himalayas | posted Dec 01 20:26 UTC | score 3 | **USD 35 to 35/hourly** | prompt, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Job Title Part-time Engineering or Architecture Subject Matter Expert, AI Content DeveloperJob Description Mandatory Qualifications – Read Before Applying Applicants must hold an active professional license (PE or RA) to be considered for this role. Candidates who possess a degree but have not yet obtained licensure do not meet the requirements for this position.About Us Kaplan is a global leader in education, with over 80 years of experience expanding educational access and innovating instructional methods. We are committed to helping professionals achieve their licensure goals through hig...
 - [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
   Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
   Fit: 16 | 
@@ -90,6 +85,11 @@ Updated 2026-12-02 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Accountants to create realistic tasks that assess AI agents’ ability to complete everyday accounting workflows. You will develop original tasks and reference solutions, then evaluate agents working with financial records, spreadsheets, and accounting software. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Create tasks involving bookkeeping, journal entries, accounts payable and receivable, bank reconciliations, an...
+- [Kaplan: Part-time Engineering or Architecture Subject Matter Expert, AI Content Develope](https://himalayas.app/companies/kaplan/jobs/part-time-engineering-or-architecture-subject-matter-expert-ai-content-develope)  
+  Himalayas | posted Dec 01 20:26 UTC | score 3 | **USD 35 to 35/hourly** | prompt, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Job Title Part-time Engineering or Architecture Subject Matter Expert, AI Content DeveloperJob Description Mandatory Qualifications – Read Before Applying Applicants must hold an active professional license (PE or RA) to be considered for this role. Candidates who possess a degree but have not yet obtained licensure do not meet the requirements for this position.About Us Kaplan is a global leader in education, with over 80 years of experience expanding educational access and innovating instructional methods. We are committed to helping professionals achieve their licensure goals through hig...
 - [Mercor: Adolescent Mental Health Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/adolescent-mental-health-specialist-ai-trainer)  
   Himalayas | posted Dec 01 19:24 UTC | score 3 | **USD 80 to 150/hourly** | chatbot, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -185,8 +185,3 @@ Updated 2026-12-02 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a Haitian Creole language expert eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful tools for communication, education, and cultural preservation. With high-quality training data, tomorrow’s AI can better understand the phonetics, grammar, vocabulary, and cultural nuances of Haitian Creole—bridging gaps in global accessibility and fostering authentic cross-cultural exchange. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Haitian Creole language specialists...
-- [Invisible Technologies: Anthropology Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/anthropology-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 20:20 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you an anthropology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and scientific understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with emerging research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for anthropology specialists who live and breathe cultural anthropology, biological anthropology, linguistic anthropolog...
