@@ -2,6 +2,51 @@
   "schema_version": 1,
   "gigs": [
     {
+      "id": "hn:50725050",
+      "source": "HN Who is hiring",
+      "title": "Location: India (IST, UTC+5:30)",
+      "url": "https://news.ycombinator.com/item?id=50725050",
+      "posted": "2026-12-02T04:32:21+00:00",
+      "body": "Location: India (IST, UTC+5:30)\nRemote: Yes, remote only\nWilling to relocate: No\nTechnologies: Go, Python (FastAPI), TypeScript, Node.js, React, Next.js, PostgreSQL, Redis, AWS (Lambda, EC2, S3, RDS, EKS, CDK, IAM, Organizations), Terraform, Docker, Kubernetes, Supabase, OpenAI API, n8n, Make.com, Zapier\nResume/CV: linkedin.com/in/aayush-m-542a78114 | github.com/CartoonSavage32 (PDF resume on request)\nEmail: aayushmishra4@gmail.com\nBackend and cloud engineer with 3+ years of experience, working remotely with UK and German product teams. Open to contract or full-time, and I can start immediately.\nWhat I have done:\n- Shipped features on a production loan recommendation platform serving 50,000+ users, and cut database load by about 65% with Redis caching and distributed rate limiting.\n- Cut release time from hours to minutes with Jenkins CI/CD on AWS.\n- Designed a multi-tenant outreach and lead automation platform with PostgreSQL Row-Level Security, and built idempotent workers integrating OpenAI, Apollo, Gmail and Instantly.\n- Built production infrastructure as code with AWS CDK, set up AWS accounts, Organizations and IAM policies, and monitored systems with CloudWatch.\n- Built and launched a SaaS product alone (NudgePe, invoice reminders and payment recovery), from API to deployment.\nLooking for: backend, cloud or AI automation work with a product team or agency that needs a developer who ships reliably.",
+      "budget": null,
+      "score": 17,
+      "matched": [
+        "automation",
+        "postgresql",
+        "typescript",
+        "make.com",
+        "supabase",
+        "next.js",
+        "node.js",
+        "openai",
+        "python",
+        "zapier",
+        "react",
+        "saas",
+        "n8n",
+        "ai",
+        "problem: lead intake"
+      ],
+      "queue": "contract",
+      "priority": 41,
+      "reasons": [
+        "lead intake",
+        "posted within 6 hours",
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown"
+      ],
+      "aliases": [],
+      "location": "",
+      "employment_type": "",
+      "currency": "",
+      "apply_url": "",
+      "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "hn:50723353",
       "source": "HN Who is hiring",
       "title": "Location: Gwalior, India",
