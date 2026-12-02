@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 19:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 20:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -120,11 +120,6 @@ Updated 2026-12-02 19:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Role Title: SaaS Contracts Counsel Job Type: Contract Location: Remote (US) In this role, you will review, assess, and contribute to contract redlining workflows used to train and evaluate state-of-the-art AI models. Your work will directly improve how these systems identify risk and interpret contract language to create tools with improved precision and legal judgment.Required Skills Saas Software as a service Nda Msa Dpa Non-disclosure agreement Key Responsibilities: Perform simulated contract negotiations and redlining exercises. Review and assess AI responses to contract scenarios, prov...
-- [Anyone AI: Auditor (ALE)](https://himalayas.app/companies/anyone-ai/jobs/auditor-ale)  
-  Himalayas | posted Nov 29 19:48 UTC | score 3 | **USD 80 to 150/hourly** | agents, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
-  > About the opportunity Anyone AI is seeking Auditors to develop challenging tasks that assess AI agents’ ability to perform audit workflows and exercise evidence-based judgment. You will create original tasks and reference solutions, then evaluate agents using financial records, audit documentation, spreadsheets, and analytical tools. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving risk assessment, materiality, internal controls, substa...
 - [Location: Jaipur, India](https://news.ycombinator.com/item?id=50716744)  
   HN Who is hiring | posted Dec 01 16:08 UTC | score 7 | **$500K** | postgresql, langchain, agents, python, react, rag
   Fit: 8 | budget stated, verify scope and currency
@@ -200,18 +195,3 @@ Updated 2026-12-02 19:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you an anthropology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and scientific understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with emerging research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for anthropology specialists who live and breathe cultural anthropology, biological anthropology, linguistic anthropolog...
-- [Invisible Technologies: Software Developers & Programming Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/software-developers-programming-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 20:00 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a software developer and programming specialist eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of software innovation. With high‑quality training data, tomorrow’s AI can democratize world‑class coding education, keep pace with cutting‑edge development practices, and streamline programming workflows for developers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for software developers and programming specialists who live and breathe softwa...
-- [Invisible Technologies: Biology Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/biology-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 19:59 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a biology expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline lab work for scientists everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for biology specialists who live and breathe cell biology, molecular biology, genetics, physiology, ecology, evolutionary biology, immunology,...
-- [Invisible Technologies: Visual & Digital Arts Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/visual-digital-arts-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 19:49 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a visual and digital arts expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of creative understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class art education, accelerate digital production, and assist creators across industries. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for visual and digital arts specialists who live and breathe illustration, graphic design, digital painting, animation, 3D modeling, visual...
