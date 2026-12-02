@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-02 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | posted within 6 hours
   Check: budget unknown
   > Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | REMOTE (UK) considered | https://www.immersivegamebox.com Immersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount). We need a contract full stack developer in Growth to ship work on our website, checkout, pricing and tracking. Stack: Astro front end, TypeScript back end, CI/CD, GitHub, Cloudflare and AWS. You own what you ship. We expect an AI-assisted workflow. You will own quality and safe releases: no breaki...
-- [Mercor: Fraud Engineer - AI Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer)  
-  Himalayas | posted Dec 01 19:42 UTC | score 5 | **USD 80 to 80/hourly** | agents, claude, gemini, ai
-  Fit: 20 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Fraud Engineer (Coding Agent Experience) Type:Contract Compensation:$80/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex fraud and risk engineering tasks. Review model-generated implementations involving fraud detection systems, risk scoring models, abuse prevention tooling, and transaction...
 - [Location: (+3) But Worldwide — open to working with companies and clients in any country.](https://news.ycombinator.com/item?id=50717278)  
   HN Who is hiring | posted Dec 01 16:44 UTC | score 10 | ai integration, automation, javascript, workflow, node.js, claude
   Fit: 20 | 
@@ -65,6 +60,11 @@ Updated 2026-12-02 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills and experience (One combined PDF + proof links) An AI project for your application (Send together with the other two documents) Email subject: [AI Orchestrator] Your name · Open year-round Apply by email: circuscompany · Making technology fun and delicious AI Orchestrator (AI Product Builder) We're looking for someo...
+- [Mercor: Fraud Engineer - AI Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer)  
+  Himalayas | posted Dec 01 19:42 UTC | score 5 | **USD 80 to 80/hourly** | agents, claude, gemini, ai
+  Fit: 14 | budget stated, verify scope and currency
+  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Fraud Engineer (Coding Agent Experience) Type:Contract Compensation:$80/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex fraud and risk engineering tasks. Review model-generated implementations involving fraud detection systems, risk scoring models, abuse prevention tooling, and transaction...
 - [Mercor: AI Developer Trace Task Auditor](https://himalayas.app/companies/mercor/jobs/ai-developer-trace-task-auditor)  
   Himalayas | posted Dec 01 18:38 UTC | score 5 | **USD 70 to 90/hourly** | full-stack, workflow, claude, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -125,11 +125,6 @@ Updated 2026-12-02 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Auditors to develop challenging tasks that assess AI agents’ ability to perform audit workflows and exercise evidence-based judgment. You will create original tasks and reference solutions, then evaluate agents using financial records, audit documentation, spreadsheets, and analytical tools. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks involving risk assessment, materiality, internal controls, substa...
-- [Anyone AI: Chemistry Expert](https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert)  
-  Himalayas | posted Nov 29 19:42 UTC | score 3 | **USD 80 to 150/hourly** | agents, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
-  > About the opportunity Anyone AI is seeking Chemistry Experts to develop challenging tasks that assess AI agents' ability to perform chemical reasoning — mechanisms, synthesis routes, and analytical interpretation. You will create original tasks and reference solutions, then evaluate frontier models using reaction schemes, spectra, and analytical data. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Design tasks on reaction mechanisms, synthesis routes, and a...
 - [Location: Jaipur, India](https://news.ycombinator.com/item?id=50716744)  
   HN Who is hiring | posted Dec 01 16:08 UTC | score 7 | **$500K** | postgresql, langchain, agents, python, react, rag
   Fit: 8 | budget stated, verify scope and currency
@@ -150,11 +145,6 @@ Updated 2026-12-02 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
-- [Invisible Technologies: Medical Specialist (US) – AI Trainer](https://himalayas.app/companies/inv/jobs/medical-specialist-us-ai-trainer)  
-  Himalayas | posted Nov 29 19:41 UTC | score 3 | **USD 40 to 120/hourly** | prompt, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Are you a medical doctor eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline clinical work for healthcare professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for medical professionals who live and breathe internal medicine, pharmacology, pathology, clinical diagnostics, medical et...
 - [SkyePoint Decisions: Integration / API / Data Engineer](https://himalayas.app/companies/skyepoint-decisions/jobs/integration-api-data-engineer)  
   Himalayas | posted Nov 29 22:09 UTC | score 5 | automation, javascript, typescript, workflow, python
   Fit: 0 | 
@@ -225,13 +215,3 @@ Updated 2026-12-02 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a visual and digital arts expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of creative understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class art education, accelerate digital production, and assist creators across industries. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for visual and digital arts specialists who live and breathe illustration, graphic design, digital painting, animation, 3D modeling, visual...
-- [Invisible Technologies: Environmental Physics Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/environmental-physics-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 19:43 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you an environmental physics expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and drive environmental innovation for communities worldwide. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for environmental physics specialists who live and breathe atmospheric dynamics, radiation transfer, climate modelin...
-- [Invisible Technologies: Mathematics Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/mathematics-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 19:38 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a mathematics expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline problem-solving for mathematicians everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for mathematics specialists who live and breathe algebra, calculus, number theory, geometry, probability, statistics, linear al...
