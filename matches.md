@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 15:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 15:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -300,8 +300,3 @@ Updated 2026-12-02 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you an art history expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and historical understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with curatorial research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for art history specialists who live and breathe visual analysis, iconography, curatorial practice, historiography, mat...
-- [Invisible Technologies: Ukrainian Language Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/ukrainian-language-specialist-ai-trainer-7583869242)  
-  Himalayas | posted Nov 29 15:28 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a Ukrainian language expert eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline communication for Ukrainian speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Ukrainian language specialists who live and breathe Ukrainian grammar, syntax, morphology, spelling, phonology, an...
