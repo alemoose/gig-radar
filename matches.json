@@ -83,69 +83,29 @@
       "date_basis": "posted"
     },
     {
-      "id": "hn:50717278",
+      "id": "hn:50731465",
       "source": "HN Who is hiring",
-      "title": "Location: (+3) But Worldwide — open to working with companies and clients in any country.",
-      "url": "https://news.ycombinator.com/item?id=50717278",
-      "posted": "2026-12-01T16:44:40+00:00",
-      "body": "Location: (+3) But Worldwide — open to working with companies and clients in any country.\nRemote: Yes\nAvailability: Full-time, part-time, freelance, contract, long-term collaboration.\nTechnologies: React, JavaScript, Vite, Node.js, REST APIs, Claude API, OpenAI, Redis, Vercel, GitHub, MapLibre, AI integration, multilingual applications.\nPortfolio: https://www.plainwork.website/\nI'm an independent AI Product Developer and founder of Plainwork Studio, where I design, build, launch and maintain production-ready AI-powered applications.\nMy experience covers the entire product lifecycle, from concept and UI/UX design to frontend development, serverless backend, AI integration, payment systems, licensing, multilingual interfaces and deployment.\nWhat I can help you build:\nAI-powered web applications and SaaS products\nFunctional MVPs and interactive prototypes\nCustom AI integrations and workflow automation\nResponsive websites and interactive dashboards\nMultilingual digital products\nWhite-label solutions\nI combine product thinking, design and development, taking ownership of projects from initial concept to production.\nI'm open to working with startups, established companies, digital agencies and independent founders worldwide, across different time zones and industries.\nAvailable for immediate remote collaboration.",
+      "title": "Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person pr...",
+      "url": "https://news.ycombinator.com/item?id=50731465",
+      "posted": "2026-12-02T16:33:13+00:00",
+      "body": "Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | REMOTE (UK) considered | https://www.immersivegamebox.com\nImmersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount). We need a contract full stack developer in Growth to ship work on our website, checkout, pricing and tracking.\nStack: Astro front end, TypeScript back end, CI/CD, GitHub, Cloudflare and AWS. You own what you ship. We expect an AI-assisted workflow.\nYou will own quality and safe releases: no breaking tracking, performance or SEO, with checks before and monitoring after every release.\nUK-based only, minimum 3 days a week, starting immediately, with potential to extend into an ongoing arrangement.\nEmail kit.angelscott@immersivegamebox.com with your CV and answers to: Are you currently based in the UK? Are you available to start within two weeks? How many years of commercial full-stack experience do you have with TypeScript or JavaScript? What is your expected day rate in GBP? Can you work from our Southwark, London office at least one day a week?\nPlease also include: a link to something live you built, plus the code if you can share it (GitHub repo or commits), and two sentences on what you personally did; a specific release on that project that went wrong or nearly did, what happened and what you changed; and which AI tools you use day to day, plus one thing you won't let them do without checking.",
       "budget": null,
-      "score": 10,
+      "score": 7,
       "matched": [
-        "ai integration",
-        "automation",
+        "full stack",
+        "full-stack",
         "javascript",
+        "typescript",
         "workflow",
-        "node.js",
-        "claude",
-        "openai",
-        "react",
-        "saas",
         "ai"
       ],
       "queue": "contract",
       "priority": 26,
-      "reasons": [],
+      "reasons": [
+        "posted within 6 hours"
+      ],
       "flags": [
         "budget unknown"
-      ],
-      "aliases": [],
-      "location": "",
-      "employment_type": "",
-      "currency": "",
-      "apply_url": "",
-      "expires": null,
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
-      "id": "hn:50717205",
-      "source": "HN Who is hiring",
-      "title": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*",
-      "url": "https://news.ycombinator.com/item?id=50717205",
-      "posted": "2026-12-01T16:39:41+00:00",
-      "body": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*\nThinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions.\nWe're seeking mid-level and senior-level professionals for three positions:\n*1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation.\n*2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web application development.\n*3. Business Development Specialist:* Client acquisition, market research, sales, partnerships, and business growth in AI and IT services.\n*Location:* Remote – United States only \n*Employment:* Full-time or part-time \n*Experience:* Mid-level or senior-level \n*Schedule:* Flexible, based on project requirements and availability.\n*Compensation:* Negotiable, based on skills, experience, responsibilities, and project scope.\n*Apply:* https://tally.so/r/EqQ524\nPlease include your resume, relevant experience, preferred position, and employment preference.\nQuestions: terawhale@thinkwell-ai.online\nI'm part of the Thinkwell hiring team and will review applications and respond to candidates.\nWebsite: https://thinkwell-ai.online",
-      "budget": null,
-      "score": 11,
-      "matched": [
-        "automation",
-        "full-stack",
-        "javascript",
-        "typescript",
-        "node.js",
-        "agents",
-        "python",
-        "react",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 23,
-      "reasons": [
-        "explicit hiring intent"
-      ],
-      "flags": [
-        "budget unknown",
-        "seniority requirement needs review"
       ],
       "aliases": [],
       "location": "",
@@ -217,6 +177,42 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/mercor/jobs/ai-developer-trace-task-auditor?utm_source=api",
       "expires": "2027-01-30T18:38:42+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "hn:50717278",
+      "source": "HN Who is hiring",
+      "title": "Location: (+3) But Worldwide — open to working with companies and clients in any country.",
+      "url": "https://news.ycombinator.com/item?id=50717278",
+      "posted": "2026-12-01T16:44:40+00:00",
+      "body": "Location: (+3) But Worldwide — open to working with companies and clients in any country.\nRemote: Yes\nAvailability: Full-time, part-time, freelance, contract, long-term collaboration.\nTechnologies: React, JavaScript, Vite, Node.js, REST APIs, Claude API, OpenAI, Redis, Vercel, GitHub, MapLibre, AI integration, multilingual applications.\nPortfolio: https://www.plainwork.website/\nI'm an independent AI Product Developer and founder of Plainwork Studio, where I design, build, launch and maintain production-ready AI-powered applications.\nMy experience covers the entire product lifecycle, from concept and UI/UX design to frontend development, serverless backend, AI integration, payment systems, licensing, multilingual interfaces and deployment.\nWhat I can help you build:\nAI-powered web applications and SaaS products\nFunctional MVPs and interactive prototypes\nCustom AI integrations and workflow automation\nResponsive websites and interactive dashboards\nMultilingual digital products\nWhite-label solutions\nI combine product thinking, design and development, taking ownership of projects from initial concept to production.\nI'm open to working with startups, established companies, digital agencies and independent founders worldwide, across different time zones and industries.\nAvailable for immediate remote collaboration.",
+      "budget": null,
+      "score": 10,
+      "matched": [
+        "ai integration",
+        "automation",
+        "javascript",
+        "workflow",
+        "node.js",
+        "claude",
+        "openai",
+        "react",
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 20,
+      "reasons": [],
+      "flags": [
+        "budget unknown"
+      ],
+      "aliases": [],
+      "location": "",
+      "employment_type": "",
+      "currency": "",
+      "apply_url": "",
+      "expires": null,
       "imported": false,
       "date_basis": "posted"
     },
@@ -313,6 +309,44 @@
       "reasons": [],
       "flags": [
         "budget unknown"
+      ],
+      "aliases": [],
+      "location": "",
+      "employment_type": "",
+      "currency": "",
+      "apply_url": "",
+      "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "hn:50717205",
+      "source": "HN Who is hiring",
+      "title": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*",
+      "url": "https://news.ycombinator.com/item?id=50717205",
+      "posted": "2026-12-01T16:39:41+00:00",
+      "body": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*\nThinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions.\nWe're seeking mid-level and senior-level professionals for three positions:\n*1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation.\n*2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web application development.\n*3. Business Development Specialist:* Client acquisition, market research, sales, partnerships, and business growth in AI and IT services.\n*Location:* Remote – United States only \n*Employment:* Full-time or part-time \n*Experience:* Mid-level or senior-level \n*Schedule:* Flexible, based on project requirements and availability.\n*Compensation:* Negotiable, based on skills, experience, responsibilities, and project scope.\n*Apply:* https://tally.so/r/EqQ524\nPlease include your resume, relevant experience, preferred position, and employment preference.\nQuestions: terawhale@thinkwell-ai.online\nI'm part of the Thinkwell hiring team and will review applications and respond to candidates.\nWebsite: https://thinkwell-ai.online",
+      "budget": null,
+      "score": 11,
+      "matched": [
+        "automation",
+        "full-stack",
+        "javascript",
+        "typescript",
+        "node.js",
+        "agents",
+        "python",
+        "react",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 17,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "seniority requirement needs review"
       ],
       "aliases": [],
       "location": "",
@@ -575,7 +609,7 @@
       "title": "Quinto: Market Specialist",
       "url": "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
       "posted": "2026-12-01T10:49:40+00:00",
-      "body": "other analyst crypto finance remote remote work part time education\nTo apply for this position, please complete our online application form:\nhttps://quintoltd.com/work/11\nQuinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment.\nWe are looking for a Market Specialist to support our market research and day-to-day analytical operations. This position is suitable for candidates at the beginning of their professional journey who are eager to learn, work with real market data, and develop their understanding of digital asset markets.\nAbout the Role\nThis is an entry-level position combining market monitoring, basic research, and operational support.\nYou will work alongside experienced market specialists, gradually developing the skills needed to understand market movements, interpret relevant data, and support informed decision-making.\nYour work will involve observing digital asset markets, following price movements and liquidity, reviewing market developments, and helping the team maintain an up-to-date understanding of market activity.\nNo previous professional experience is required. We value curiosity, analytical thinking, responsibility, and a willingness to learn.\nMarket Monitoring\nMonitor digital asset markets and follow daily price movements and market activity.\nObserve liquidity, trading volumes, and emerging market trends.\nFollow relevant financial news and developments that may influence market conditions.\nIdentify notable market movements and share observations with the team.\nMaintain awareness of changes in market behavior and trading activity.\nMarket Research and Analysis\nCollect, organize, and review data related to digital asset market activity.\nAssist with basic market research and the preparation of analytical materials.\nReview price charts, market indicators, and other relevant information.\nHelp identify patterns and changes in market conditions.\nDevelop an understanding of how different market factors influence asset prices.\nTrading and Operational Support\nAssist with day-to-day market operations under the guidance of experienced specialists.\nObserve and support internal trading-related processes.\nWork with analytical platforms, market data sources, and internal tools.\nFollow established procedures and help maintain accurate internal records.\nGradually take on additional responsibilities as your knowledge and skills develop.\nTeam Collaboration and Development\nParticipate in team discussions and share market observations.\nWork closely with mentors and experienced market specialists.\nApply feedback and develop practical market knowledge.\nContribute to improving internal research and monitoring processes.\nAbout You\nStrong interest in financial markets, digital assets, and cryptocurrency.\nMotivation to learn about market behavior, trading activity, and financial analysis.\nComfortable working with numbers, information, and basic analytical tools.\nAnalytical mindset and attention to detail.\nAbility to follow structured processes and guidance.\nResponsible, organized, and able to work independently in a remote environment.\nGood communication skills and willingness to collaborate with an international team.\nPrevious experience in trading, finance, or analytics is an advantage, but not required.\nWhat We Offer\nFully remote work with no geographical restrictions.\nFlexible working arrangements.\nStructured onboarding and training from the beginning.\nPractical exposure to digital asset markets and real market data.\nGuidance and ongoing support from experienced market specialists.\nOpportunity to develop professional skills in market research and analysis.\nGradually increasing responsibilities based on your progress.\nOpportunity to grow within an international team.\nPlease mention the word **CAPABILITY** and tag RNDAuNzkuMjQ2LjU5 when applying to show you read the job post completely (#RNDAuNzkuMjQ2LjU5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "body": "other analyst crypto finance remote remote work part time education\nTo apply for this position, please complete our online application form:\nhttps://quintoltd.com/work/11\nQuinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment.\nWe are looking for a Market Specialist to support our market research and day-to-day analytical operations. This position is suitable for candidates at the beginning of their professional journey who are eager to learn, work with real market data, and develop their understanding of digital asset markets.\nAbout the Role\nThis is an entry-level position combining market monitoring, basic research, and operational support.\nYou will work alongside experienced market specialists, gradually developing the skills needed to understand market movements, interpret relevant data, and support informed decision-making.\nYour work will involve observing digital asset markets, following price movements and liquidity, reviewing market developments, and helping the team maintain an up-to-date understanding of market activity.\nNo previous professional experience is required. We value curiosity, analytical thinking, responsibility, and a willingness to learn.\nMarket Monitoring\nMonitor digital asset markets and follow daily price movements and market activity.\nObserve liquidity, trading volumes, and emerging market trends.\nFollow relevant financial news and developments that may influence market conditions.\nIdentify notable market movements and share observations with the team.\nMaintain awareness of changes in market behavior and trading activity.\nMarket Research and Analysis\nCollect, organize, and review data related to digital asset market activity.\nAssist with basic market research and the preparation of analytical materials.\nReview price charts, market indicators, and other relevant information.\nHelp identify patterns and changes in market conditions.\nDevelop an understanding of how different market factors influence asset prices.\nTrading and Operational Support\nAssist with day-to-day market operations under the guidance of experienced specialists.\nObserve and support internal trading-related processes.\nWork with analytical platforms, market data sources, and internal tools.\nFollow established procedures and help maintain accurate internal records.\nGradually take on additional responsibilities as your knowledge and skills develop.\nTeam Collaboration and Development\nParticipate in team discussions and share market observations.\nWork closely with mentors and experienced market specialists.\nApply feedback and develop practical market knowledge.\nContribute to improving internal research and monitoring processes.\nAbout You\nStrong interest in financial markets, digital assets, and cryptocurrency.\nMotivation to learn about market behavior, trading activity, and financial analysis.\nComfortable working with numbers, information, and basic analytical tools.\nAnalytical mindset and attention to detail.\nAbility to follow structured processes and guidance.\nResponsible, organized, and able to work independently in a remote environment.\nGood communication skills and willingness to collaborate with an international team.\nPrevious experience in trading, finance, or analytics is an advantage, but not required.\nWhat We Offer\nFully remote work with no geographical restrictions.\nFlexible working arrangements.\nStructured onboarding and training from the beginning.\nPractical exposure to digital asset markets and real market data.\nGuidance and ongoing support from experienced market specialists.\nOpportunity to develop professional skills in market research and analysis.\nGradually increasing responsibilities based on your progress.\nOpportunity to grow within an international team.\nPlease mention the word **CAPABILITY** and tag RNTcuMTUyLjQyLjEwOA== when applying to show you read the job post completely (#RNTcuMTUyLjQyLjEwOA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "budget": "$40,000 to $50,000/yr",
       "score": 3,
       "matched": [
@@ -1693,39 +1727,6 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/inv/jobs/master-epidemiology-specialist-ai-trainer?utm_source=api",
       "expires": "2027-01-28T16:57:14+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/inv/jobs/hebrew-language-specialist-ai-trainer",
-      "source": "Himalayas",
-      "title": "Invisible Technologies: Hebrew Language Specialist - AI Trainer",
-      "url": "https://himalayas.app/companies/inv/jobs/hebrew-language-specialist-ai-trainer",
-      "posted": "2026-11-29T16:39:09+00:00",
-      "body": "Are you a Hebrew language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline communication for Hebrew speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI.\nWe’re looking for Hebrew language specialists who live and breathe Hebrew grammar, syntax, morphology, spelling, phonology, and pragmatics. You’ll challenge advanced language models on topics like verb conjugation, sentence structure, gender agreement, formal and informal speech, regional dialects, script and vocalization, and the nuances of Hebrew writing systems—documenting every failure mode so we can harden model reasoning.\nOn a typical day, you will converse with the model on language scenarios, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics.\nA master’s or PhD in Hebrew language, linguistics, or a closely related field is ideal; peer‑reviewed publications, teaching experience, or hands‑on linguistic analysis projects signal fit. Clear, metacognitive communication—“showing your work”—is essential.\nReady to turn your Hebrew language expertise into the knowledge base for tomorrow’s AI? Apply today and start teaching the model that will teach the world.\nWe offer a pay range of $8-to- $65 per hour, with the exact rate determined after evaluating your experience, expertise, and geographic location. Final offer amounts may vary from the pay range listed above. As a contractor you’ll supply a secure computer and high‑speed internet; company‑sponsored benefits such as health insurance and PTO do not apply.\nJob title: Hebrew Language Specialist – AI TrainerEmployment type: Contract\nWorkplace type: RemoteSeniority level: Mid‑Senior Level\nOriginally posted on Himalayas",
-      "budget": "USD 8 to 65/hourly",
-      "score": 3,
-      "matched": [
-        "prompt",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": -10,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "hourly budget below preferred floor",
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/inv/jobs/hebrew-language-specialist-ai-trainer?utm_source=api",
-      "expires": "2027-01-28T16:39:05+00:00",
       "imported": false,
       "date_basis": "posted"
     }
