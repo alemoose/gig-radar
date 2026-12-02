@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 17:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 17:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -155,11 +155,6 @@ Updated 2026-12-02 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
-- [Invisible Technologies: HTML Coding Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer-7190077413)  
-  Himalayas | posted Nov 29 17:21 UTC | score 6 | **USD 6 to 65/hourly** | api integration, javascript, typescript, prompt, ai
-  Fit: 6 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States
-  > Are you a coding expert fluent in HTML eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline software development for engineers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for HTML coding specialists who live and breathe algorithms, data structures, software architecture, frontend and bac...
 - [Invisible Technologies: Medical Specialist (US) – AI Trainer](https://himalayas.app/companies/inv/jobs/medical-specialist-us-ai-trainer)  
   Himalayas | posted Nov 29 19:41 UTC | score 3 | **USD 40 to 120/hourly** | prompt, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
