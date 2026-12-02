@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 22:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -145,11 +145,6 @@ Updated 2026-12-02 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > SkyePoint Decisions is a leading Cybersecurity Architecture and Engineering, Critical Infrastructure and Operations, and Applications Development and Maintenance IT service provider headquartered in Dulles, Virginia with operations across the U.S. We provide innovative enterprise-wide solutions as well as targeted services addressing the complex challenges faced by our federal government clients. Our focus is on enabling our clients to deliver their mission most efficiently and effectively – anytime, anywhere, securely. We combine technical expertise, mission awareness, and an empowered wor...
-- [Avante HR Solutions: Payroll Officer](https://himalayas.app/companies/avante-hr-solutions/jobs/payroll-officer)  
-  Himalayas | posted Nov 29 21:51 UTC | score 3 | **USD 8 to 10/hourly** | problem: data collection
-  Fit: 0 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
-  > We are looking for an experienced Payroll Officer to handle end-to-end payroll processing, employment tax filings, and payroll reporting. The role suits a detail-oriented, analytical professional who works well independently, has a firm understanding of payroll and accounting software, and can communicate clearly with management and team members. The role is fully remote, with a flexible schedule of 6 to 8 hours per day. This includes some availability for meetings and collaboration during AST (Atlantic Standard Time) working hours, 8 AM–4 PM, as needed. What you'll be doing Process payroll...
 - [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
   We Work Remotely | posted Dec 01 18:40 UTC | score 4 | langchain, openai, ai
   Fit: -2 | 
