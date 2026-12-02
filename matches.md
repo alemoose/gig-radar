@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 10:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 11:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,6 +95,11 @@ Updated 2026-12-02 10:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About CENSUS CENSUS LABS is a cybersecurity engineering powerhouse specializing in building secure and resilient systems. Our work is research-driven and engineering-focused, enabling us to deliver bespoke development and custom solutions at the intersection of cybersecurity and emerging technologies. By addressing complex product challenges, we help our partners evolve their platforms across domains such as secure communications, IoT, AI-powered systems, and enterprise applications. Learn more at census-labs.com. **VALID PASSPORT REQUIRED FOR SECURITY CLEARANCE PURPOSES** We are seeking a...
+- [Quinto: Market Specialist](https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383)  
+  Remote OK | posted Dec 01 10:49 UTC | score 3 | **$40,000 to $50,000/yr** | problem: data collection
+  Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > other analyst crypto finance remote remote work part time education To apply for this position, please complete our online application form: https://quintoltd.com/work/11 Quinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment. We are looking for a Market Specialist to support our market research and day-to-day analyti...
 - [circuscompany: AI Orchestrator (AI Product Builder)](https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder)  
   Himalayas | posted Nov 30 22:13 UTC | score 3 | **USD 37450 to 112350/annual** | agents, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
