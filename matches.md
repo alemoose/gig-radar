@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 15:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 15:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -210,11 +210,6 @@ Updated 2026-12-02 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a master of viral transmission eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, advance infectious disease control, and support global public health efforts. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe viral transmission dynamics, epidemiology, host-pathogen interactions, environmental factors, vector b...
-- [Invisible Technologies: Health Technicians Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/health-technicians-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 15:31 UTC | score 4 | **USD 6 to 65/hourly** | workflow, prompt, ai
-  Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a health technician expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for health technician specialists who live and breathe clinical procedures, diagnostic testing, patient monitoring, medica...
 - [Invisible Technologies: STEM Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/stem-specialist-ai-trainer)  
   Himalayas | posted Nov 29 22:04 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
