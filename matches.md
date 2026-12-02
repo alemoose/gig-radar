@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 16:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 16:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -200,16 +200,6 @@ Updated 2026-12-02 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a master of plant viruses eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate plant pathology research, and support sustainable agriculture worldwide. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe plant virology, virus-host interactions, virus detection methods, vector biology, plant disease epide...
-- [Invisible Technologies: Wetlab Protocol Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/wetlab-protocol-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 16:29 UTC | score 4 | **USD 8 to 65/hourly** | workflow, prompt, ai
-  Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a master of wetlab protocols eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, optimize laboratory workflows, and enhance reproducibility in life science research. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe wetlab techniques, protocol development, experimental design, sterile technique, reagent preparat...
-- [Invisible Technologies: Viral Transmission Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/viral-transmission-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 16:28 UTC | score 4 | **USD 8 to 65/hourly** | prompt, vector, ai
-  Fit: -8 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a master of viral transmission eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, advance infectious disease control, and support global public health efforts. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe viral transmission dynamics, epidemiology, host-pathogen interactions, environmental factors, vector b...
 - [Invisible Technologies: STEM Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/stem-specialist-ai-trainer)  
   Himalayas | posted Nov 29 22:04 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
@@ -280,8 +270,3 @@ Updated 2026-12-02 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a Hebrew language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline communication for Hebrew speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for Hebrew language specialists who live and breathe Hebrew grammar, syntax, morphology, spelling, phonology, and pragmatics...
-- [Invisible Technologies: Science Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/science-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 16:20 UTC | score 3 | **USD 8 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a science specialist eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high-quality training data, tomorrow’s AI can democratize world-class education, keep pace with cutting-edge research, and streamline problem-solving for scientists and learners everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for science specialists who live and breathe physical science, earth science, environmental science, chemistry, physic...
