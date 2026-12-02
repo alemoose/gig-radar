@@ -28,10 +28,9 @@
         "problem: lead intake"
       ],
       "queue": "contract",
-      "priority": 41,
+      "priority": 35,
       "reasons": [
         "lead intake",
-        "posted within 6 hours",
         "explicit hiring intent"
       ],
       "flags": [

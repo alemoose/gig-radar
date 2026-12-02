@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-02 06:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 10:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Location: India (IST, UTC+5:30)](https://news.ycombinator.com/item?id=50725050)  
   HN Who is hiring | posted Dec 02 04:32 UTC | score 17 | automation, postgresql, typescript, make.com, supabase, next.js
-  Fit: 41 | lead intake; posted within 6 hours; explicit hiring intent
+  Fit: 35 | lead intake; explicit hiring intent
   Check: budget unknown
   > Location: India (IST, UTC+5:30) Remote: Yes, remote only Willing to relocate: No Technologies: Go, Python (FastAPI), TypeScript, Node.js, React, Next.js, PostgreSQL, Redis, AWS (Lambda, EC2, S3, RDS, EKS, CDK, IAM, Organizations), Terraform, Docker, Kubernetes, Supabase, OpenAI API, n8n, Make.com, Zapier Resume/CV: linkedin.com/in/aayush-m-542a78114 | github.com/CartoonSavage32 (PDF resume on request) Email: aayushmishra4@gmail.com Backend and cloud engineer with 3+ years of experience, working remotely with UK and German product teams. Open to contract or full-time, and I can start immedia...
 - [Location: Gwalior, India](https://news.ycombinator.com/item?id=50723353)  
