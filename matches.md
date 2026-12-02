@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 01:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 01:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-02 01:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Job Title Part-time Engineering or Architecture Subject Matter Expert, AI Content DeveloperJob Description Mandatory Qualifications – Read Before Applying Applicants must hold an active professional license (PE or RA) to be considered for this role. Candidates who possess a degree but have not yet obtained licensure do not meet the requirements for this position.About Us Kaplan is a global leader in education, with over 80 years of experience expanding educational access and innovating instructional methods. We are committed to helping professionals achieve their licensure goals through hig...
-- [Mercor: Adolescent Mental Health Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/adolescent-mental-health-specialist-ai-trainer)  
-  Himalayas | posted Dec 01 19:24 UTC | score 3 | **USD 80 to 150/hourly** | chatbot, ai
-  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Child & Adolescent Mental Health Clinical Advisor (AI Safety Benchmark Project) Type:Contract Compensation:$80–$150/hour Location:Remote Commitment:10–15 hours/weekRole Responsibilities Author fictionalized adolescent mental health case scenarios based on real-world clinical expertise. Review scenarios for clinical realism, developmental appropr...
 - [Mercor: AI Developer Trace Task Auditor](https://himalayas.app/companies/mercor/jobs/ai-developer-trace-task-auditor)  
   Himalayas | posted Dec 01 18:38 UTC | score 5 | **USD 70 to 90/hourly** | full-stack, workflow, claude, ai
   Fit: 20 | budget stated, verify scope and currency
@@ -65,6 +60,11 @@ Updated 2026-12-02 01:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | 
   Check: budget unknown
   > Location: Moline, IL Remote: Yes Willing to relocate: No Technologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, React Résumé/CV: https://bradjasper.com/ Email: brad@bradjasper.com -- I've spent two decades building successful products, using many different stacks. (LAMP, Ruby on Rails, Django, Objective-C, Swift, Mac, iOS). For the last 4 years I've been building AI applications, agents, LLM infrastructure and more. From open-source LLM projects, to custom agents, novel harnesses, AI memory systems, knowledge systems and more. I'm open to full-time, part-time or contracting work.
+- [Mercor: Adolescent Mental Health Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/adolescent-mental-health-specialist-ai-trainer)  
+  Himalayas | posted Dec 01 19:24 UTC | score 3 | **USD 80 to 150/hourly** | chatbot, ai
+  Fit: 16 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Child & Adolescent Mental Health Clinical Advisor (AI Safety Benchmark Project) Type:Contract Compensation:$80–$150/hour Location:Remote Commitment:10–15 hours/weekRole Responsibilities Author fictionalized adolescent mental health case scenarios based on real-world clinical expertise. Review scenarios for clinical realism, developmental appropr...
 - [Mercor: Enterprise AI Interface Specialist](https://himalayas.app/companies/mercor/jobs/enterprise-ai-interface-specialist)  
   Himalayas | posted Dec 01 19:11 UTC | score 3 | **USD 30 to 30/hourly** | ai agent, ai
   Fit: 16 | budget stated, verify scope and currency
