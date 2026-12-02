@@ -117,6 +117,75 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/chemical-engineer-quality-assurance-lead-qal",
+      "source": "Himalayas",
+      "title": "SME Careers: Chemical Engineer Quality Assurance Lead (QAL)",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/chemical-engineer-quality-assurance-lead-qal",
+      "posted": "2026-12-02T17:09:20+00:00",
+      "body": "In this hourly, remote contractor role, you will work as a Chemical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across chemical engineering AI training projects. You will review AI-generated chemical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, calculation correctness, unit consistency, process safety awareness, standards awareness, clarity, formatting, instruction-following, and adherence to project-specific rubrics. You will spot recurring quality issues, communicate updates to trainers and QAs, support onboarding, maintain documentation, and help activate contributors who are not working consistently. This role requires strong chemical engineering expertise, strong English communication skills, excellent attention to detail, structured communication, and the ability to manage quality workflows across remote technical teams.This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your chemical engineering quality leadership will directly help improve the world’s premier AI models by ensuring that engineering training data is accurate, logically sound, clearly explained, well-documented, and aligned with client expectations.Selection process involves an AI interview, a domain-specific task, and an interview with a recruiter.Requirements:Bachelor’s or Master’s degree in Chemical Engineering, Process Engineering, Biochemical Engineering, Materials Engineering, Petroleum Engineering, or a closely related engineering field.Strong grasp of the English language to follow project guidelines, communicate with teams, and provide clear technical feedback in English.3+ years of professional experience in chemical engineering, process engineering, plant operations, process design, R&D, manufacturing, process safety, technical review, engineering education, or related workflows.Strong understanding of core chemical engineering topics such as mass and energy balances, thermodynamics, fluid mechanics, heat transfer, mass transfer, reaction engineering, separation processes, process control, transport phenomena, and process design.Ability to evaluate engineering content against detailed rubrics and identify issues such as incorrect assumptions, flawed calculations, missing units, unsafe recommendations, incomplete mass/energy balances, hallucinated standards, or incomplete explanations.Familiarity with common chemical engineering tools or workflows such as Aspen Plus, Aspen HYSYS, MATLAB, Python, CHEMCAD, COMSOL, process simulators, PFDs, P&IDs, Excel modeling, or process safety documentation is preferred.Experience leading or supporting remote teams of trainers, annotators, reviewers, engineers, technical writers, or QAs is strongly preferred.Comfortable working in fast-moving remote environments using tools such as Discord, Google Sheets, Google Docs, trackers, dashboards, and project management systems.Highly detail-oriented and organized, with the ability to maintain style guides, FAQs, trackers, onboarding materials, honeypots, calibration tasks, and other quality documentation.Experience with AI training, data annotation, large language models, prompt/response evaluation, technical content QA, or rubric-based LLM evaluation is a strong plus.Responsibilities:Quality monitoring: Spot-check chemical engineering items, identify quality issues, provide ongoing feedback through DMs, and escalate recurring or critical issues.Technical review: Evaluate AI-generated engineering explanations, process calculations, mass/energy balances, reaction engineering solutions, separation process reasoning, process-control explanations, diagrams/descriptions, and problem-solving workflows for correctness and clarity.Trainer and QA communication: Update trainers and QAs on Discord about new item guidelines, project changes, workflow updates, quality expectations, and chemical-engineering-specific review standards.Question handling: Respond to trainer/QA questions clearly and promptly, especially around engineering assumptions, units, formulas, balances, reaction conditions, process constraints, safety concerns, standards references, and rubric interpretation.Trainer/QA activation management: DM contributors who are inactive or not working, encourage activation, track follow-ups, and flag availability issues when needed.Documentation: Create and maintain chemical engineering project documentation, including style guides, trackers, FAQs, quality notes, examples, honeypots, calibration tasks, and onboarding materials.Onboarding and training: Schedule and run onboarding/training calls with trainers and QAs to explain project expectations, workflows, rubrics, quality standards, and chemical-engineering-specific review requirements.Quality alignment: Ensure all trainers and QAs apply engineering guidelines consistently and understand updates as projects evolve.Risk and safety review: Flag unsafe, misleading, or overconfident engineering recommendations, especially where chemicals, process conditions, reactions, plant operations, pressure systems, thermal hazards, environmental impact, or worker safety may be affected.Process improvement: Identify recurring quality gaps, propose workflow improvements, and help build scalable QA processes for chemical engineering AI training projects.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 6,
+      "matched": [
+        "google sheets",
+        "workflow",
+        "prompt",
+        "python",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 24,
+      "reasons": [
+        "posted within 6 hours"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/chemical-engineer-quality-assurance-lead-qal?utm_source=api",
+      "expires": "2027-01-31T17:09:19+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/english-language-expert",
+      "source": "Himalayas",
+      "title": "SME Careers: English Language Expert",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/english-language-expert",
+      "posted": "2026-12-02T17:28:08+00:00",
+      "body": "In this hourly, remote contractor role, you will review AI-generated English-language responses and/or generate expert language content, evaluating reasoning quality and step-by-step edits while providing precise, actionable feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in logic, meaning, methodology, or conceptual understanding; fact-check information when needed; write high-quality explanations and model revisions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quality. This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate that provides AI training data for many of the world’s largest AI companies and foundation-model labs. Your language expertise directly helps improve the world’s premier AI models by making their outputs more accurate, natural, and clearly explained.Requirements:Bachelor’s degree (or higher) in Linguistics, English, Translation/Localization, Communications, Journalism, or a related field.Expert command of English (C2/Native-level preferred) with Minimum C1 English proficiency required; multilingual ability (professional proficiency in at least one additional language) is strongly preferred.Strong skills in grammar, syntax, semantics, pragmatics, discourse structure, and stylistic editing across registers.Exceptional attention to detail in identifying meaning drift, ambiguity, inconsistencies, and subtle errors; able to explain corrections clearly in writing.Comfortable applying style guides and enforcing consistency (tone, terminology, punctuation, capitalization) across varied content types.Reliable, self-directed, and able to deliver consistent quality in an hourly, remote contractor workflow across time zones.Previous experience with AI data training/annotation, editorial QA, localization QA, or professional copyediting is strongly preferred.Strong hands-on experience using tools like Perplexity, Gemini, ChatGPT and othersResponsibilities:Develop AI Training Content: Create detailed prompts in various topics and responses to guide AI learning, ensuring the models reflect a comprehensive understanding of diverse subjects.Optimize AI Performance: Evaluate and rank AI responses to enhance the model's accuracy, fluency, and contextual relevance.Ensure Model Integrity: Test AI models for potential inaccuracies or biases, validating their reliability across use cases.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 5,
+      "matched": [
+        "workflow",
+        "chatgpt",
+        "gemini",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Gibraltar, Greece, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, Malta, Monaco, Netherlands, New Zealand, Norway, Portugal, San Marino, Spain, Sweden, Switzerland, United Kingdom, United States"
+      ],
+      "aliases": [],
+      "location": "Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Gibraltar, Greece, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, Malta, Monaco, Netherlands, New Zealand, Norway, Portugal, San Marino, Spain, Sweden, Switzerland, United Kingdom, United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/english-language-expert?utm_source=api",
+      "expires": "2027-01-31T17:28:07+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "hn:50731465",
       "source": "HN Who is hiring",
       "title": "Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person pr...",
@@ -134,10 +203,8 @@
         "ai"
       ],
       "queue": "contract",
-      "priority": 26,
-      "reasons": [
-        "posted within 6 hours"
-      ],
+      "priority": 20,
+      "reasons": [],
       "flags": [
         "budget unknown"
       ],
@@ -227,6 +294,38 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/kotlin-team-lead",
+      "source": "Himalayas",
+      "title": "SME Careers: Kotlin Team Lead",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/kotlin-team-lead",
+      "posted": "2026-12-02T17:13:14+00:00",
+      "body": "In this hourly, remote contractor role, you will work as a Kotlin Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Kotlin AI training projects. You will review AI-generated Kotlin code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected standards.You will assess work for code correctness, type safety, coroutine behavior, Android/JVM awareness, debugging accuracy, readability, maintainability, performance, security, test coverage, formatting, instruction-following, and rubric adherence.This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your Kotlin quality leadership will help ensure Kotlin training data is accurate, executable, idiomatic, clearly explained, and aligned with client expectations.Selection process involves an AI interview, a domain-specific task, and an interview with a recruiter.Important:There is no immediate project for this role; however, if qualified, you will be among the first experts we reach out to when relevant opportunities arise. This will also provide you with access to future projects available through our expert network.Requirements:Bachelor’s or Master’s degree in Computer Science, Software Engineering, IT, or equivalent professional experience.Strong grasp of English to follow guidelines and provide clear technical feedback.3+ years of professional experience in Kotlin, Android development, JVM backend development, code review, QA, or technical mentoring.Strong understanding of Kotlin syntax, null safety, data classes, sealed classes, generics, extension functions, collections, lambdas, coroutines, flows, exception handling, and interoperability with Java.Ability to identify issues such as incorrect coroutine usage, non-idiomatic Kotlin, unsafe null handling, flawed logic, non-executable code, hallucinated APIs, or incomplete explanations.Familiarity with Android, Jetpack Compose, Gradle, Ktor, Spring Boot, JUnit, MockK, Espresso, Kotlin Flow, GitHub, CI/CD, and app architecture patterns is preferred.Experience leading or supporting remote teams of trainers, engineers, reviewers, or QAs is strongly preferred.Comfortable with Discord, Google Sheets, Google Docs, trackers, dashboards, GitHub, and PM systems.Highly organized and able to maintain style guides, trackers, FAQs, honeypots, calibration tasks, and onboarding materials.Experience with AI training, LLM evaluation, code QA, or rubric-based code review is a strong plus.Responsibilities:Spot-check Kotlin items and provide ongoing feedback through DMs.Review AI-generated Kotlin code, Android/JVM snippets, coroutine workflows, tests, and explanations.Communicate guideline changes and Kotlin-specific standards on Discord.Answer questions around Kotlin syntax, null safety, coroutines, Android/JVM context, tests, packages, and rubric interpretation.DM inactive contributors and manage activation tracking.Create Kotlin documentation, style guides, examples, trackers, FAQs, honeypots, and onboarding materials.Run onboarding/training calls for Kotlin contributors.Flag insecure, misleading, non-executable, or non-production-ready Kotlin recommendations.Improve QA processes based on recurring quality gaps.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "google sheets",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 18,
+      "reasons": [
+        "posted within 6 hours"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/kotlin-team-lead?utm_source=api",
+      "expires": "2027-01-31T17:13:13+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "hn:50717205",
       "source": "HN Who is hiring",
       "title": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*",
@@ -261,6 +360,102 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/persian-team-lead",
+      "source": "Himalayas",
+      "title": "SME Careers: Persian Team Lead",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/persian-team-lead",
+      "posted": "2026-12-02T15:44:21+00:00",
+      "body": "In this hourly, remote contractor role, you will work as a Persian (Farsi) Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Persian/Farsi AI training projects. You will review AI-generated Persian/Farsi content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-specific rubrics. You will spot recurring quality issues, communicate updates to trainers and QAs, support onboarding, maintain documentation, and help activate contributors who are not working consistently. This role requires strong Persian/Farsi and English skills, excellent attention to detail, structured communication, and the ability to manage quality workflows across remote teams.This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your Persian/Farsi quality leadership will directly help improve the world’s premier AI models by ensuring that Persian-language training data is natural, accurate, culturally appropriate, well-documented, and aligned with client expectations.Selection process involves an AI interview, a domain-specific task, and an interview with a recruiter.Requirements:Bachelor’s or Master’s degree in Persian, Farsi, Linguistics, Translation, Communications, Journalism, English, Education, Quality Assurance, or a relevant domain/related field.Native or near-native Persian/Farsi proficiency with strong reading and writing skills.Strong grasp of the English language to follow project guidelines, communicate with teams, and provide clear feedback in English.3+ years of professional experience in Persian/Farsi writing, editing, translation, localization, content QA, AI training, education, annotation, or related language-review workflows.Strong understanding of Persian/Farsi grammar, spelling conventions, punctuation, tone, register, cultural context, Persian script conventions, and right-to-left formatting.Comfortable handling Iranian Persian/Farsi, formal vs conversational usage, literary vs modern register, and regional variation where relevant.Ability to evaluate Persian/Farsi content against detailed rubrics and identify issues such as mistranslation, literal phrasing, unnatural tone, incorrect register, script/formatting problems, hallucinated claims, ambiguity, or inconsistent terminology.Experience leading or supporting remote teams of trainers, annotators, reviewers, editors, or QAs is strongly preferred.Comfortable working in fast-moving remote environments using tools such as Discord, Google Sheets, Google Docs, trackers, dashboards, and project management systems.Highly detail-oriented and organized, with the ability to maintain style guides, FAQs, trackers, onboarding materials, honeypots, and other quality documentation.Experience with AI training, data annotation, large language models, prompt/response evaluation, or rubric-based LLM QA is a strong plus.Responsibilities:Quality monitoring: Spot-check Persian/Farsi items, identify quality issues, provide ongoing feedback through DMs, and escalate recurring or critical issues.Trainer and QA communication: Update trainers and QAs on Discord about new item guidelines, project changes, workflow updates, and quality expectations.Question handling: Respond to trainer/QA questions clearly and promptly, especially around Persian/Farsi wording, register, translation fidelity, cultural context, RTL formatting, script conventions, terminology, and edge cases.Trainer/QA activation management: DM contributors who are inactive or not working, encourage activation, track follow-ups, and flag availability issues when needed.Documentation: Create and maintain Persian/Farsi project documentation, including style guides, trackers, FAQs, quality notes, examples, honeypots, and onboarding materials.Onboarding and training: Schedule and run onboarding/training calls with trainers and QAs to explain project expectations, workflows, rubrics, quality standards, and Persian/Farsi-specific style/script requirements.Quality alignment: Ensure all trainers and QAs apply Persian/Farsi language guidelines consistently and understand updates as projects evolve.Process improvement: Identify recurring quality gaps, propose workflow improvements, and help build scalable QA processes for Persian/Farsi-language projects.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 5,
+      "matched": [
+        "google sheets",
+        "workflow",
+        "prompt",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 16,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Armenia, Canada, Pakistan, Tajikistan, United Arab Emirates, United Kingdom, United States, Uzbekistan"
+      ],
+      "aliases": [],
+      "location": "Armenia, Canada, Pakistan, Tajikistan, United Arab Emirates, United Kingdom, United States, Uzbekistan",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/persian-team-lead?utm_source=api",
+      "expires": "2027-01-31T15:44:20+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/evt/jobs/engenheiro-de-ia-senior-68450",
+      "source": "Himalayas",
+      "title": "EVT: Engenheiro de IA Sênior (68450)",
+      "url": "https://himalayas.app/companies/evt/jobs/engenheiro-de-ia-senior-68450",
+      "posted": "2026-12-02T15:38:29+00:00",
+      "body": "Há mais de 20 anos, a EVT é referência em soluções corporativas de TI, promovendo a transformação digital de seus parceiros e clientes. Com uma equipe altamente qualificada, atuamos tanto no desenvolvimento de soluções quanto na alocação de profissionais especializados dentro dos nossos clientes. \nAtendemos grandes empresas dos mais diversos segmentos, sempre com foco em oferecer tecnologia de ponta, contato próximo e resultados que geram valor real para os negócios. 🤝💙\nNa EVT, vivemos nossos valores no dia a dia: Respeito, Parceria, Eficiência, Inovação e Resultados. É isso que garante entregas de qualidade e relações duradouras com nossos clientes e colaboradores. ✨\nSe você busca um ambiente colaborativo, cheio de desafios que impulsionam sua carreira, venha fazer parte de uma equipe que valoriza o talento e a dedicação de cada profissional!Informações da oportunidade:\nAtuação: Remota\nPeríodo:Indeterminado \nModelo de trabalho:Prestador de serviço (PJ)Responsabilidades:\nAtuar no desenvolvimento, avaliação e implementação de soluções de Inteligência Artificial, utilizando Python, Machine Learning, IA Generativa e LLMs. Desenvolver agentes de IA, soluções com RAG, embeddings, tool/function calling e fluxos de orquestração, integrando as aplicações a ambientes corporativos e serviços Microsoft Azure. Apoiar a evolução das soluções para ambientes produtivos, realizando avaliação de desempenho, confiabilidade, segurança, latência e custos, além de atuar na identificação de oportunidades de aplicação de IA para problemas de negócio.Requisitos\nInglês fluente/profissional, para comunicação, documentação e participação em discussões técnicas com stakeholders.\nExperiência com Python aplicado a Inteligência Artificial, Machine Learning, Data Science e desenvolvimento de aplicações.\nExperiência em Ciência de Dados, incluindo preparação e análise de dados, feature engineering, análise estatística, experimentação e avaliação de modelos.\nExperiência em PyTorch, TensorFlow, Scikit-learn, Pandas e NumPy.\nExperiência no desenvolvimento de soluções de IA Generativa e LLMs em aplicações corporativas.\nExperiência com Agentic AI, incluindo agentes, tool/function calling, workflows multi-etapas, orquestração, memória e guardrails.\nExperiência com RAG, embeddings, busca semântica, bancos de dados vetoriais, prompt engineering e context engineering.\nExperiência com Microsoft Azure, APIs e integrações com sistemas corporativos;\nConhecimento em SAP será considerado diferencial.\nSoftskill:\nPerfil analítico e orientado à resolução de problemas.\nBoa capacidade de comunicação com públicos técnicos e de negócio.\nFacilidade para trabalhar de forma colaborativa com diferentes áreas.\nPerfil proativo e hands-on, com autonomia para conduzir iniciativas.\nCapacidade de traduzir necessidades de negócio em soluções de IA.\nFlexibilidade para experimentar, testar e adaptar soluções.\nOrganização para atuar em ambientes complexos e multidisciplinares.\nFoco em resultados e geração de valor para o negócio.\n⚠️Enviar CV em Inglês!Benefícios\nProgramas de incentivo a aprendizados (udemy)​;\nAulas de inglês corporativo com valores acessivos​.\nEtapas do processo:\nCadastro\nEntrevista RH\nValidação Inglês\nEntrevista Cliente\nContrato\nVamos juntos ? 🚀💙\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 5,
+      "matched": [
+        "embeddings",
+        "prompt",
+        "python",
+        "rag",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 16,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/evt/jobs/engenheiro-de-ia-senior-68450?utm_source=api",
+      "expires": "2027-01-31T15:38:29+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/data-scientist-team-lead",
+      "source": "Himalayas",
+      "title": "SME Careers: Data Scientist Team Lead",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/data-scientist-team-lead",
+      "posted": "2026-12-02T15:33:42+00:00",
+      "body": "In this hourly, remote contractor role, you will work as a Data Scientist Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across data science AI training projects. You will review AI-generated data science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for statistical accuracy, data reasoning, model-selection quality, code correctness, reproducibility, metric interpretation, business-context awareness, clarity, formatting, instruction-following, and adherence to project-specific rubrics. You will spot recurring quality issues, communicate updates to trainers and QAs, support onboarding, maintain documentation, and help activate contributors who are not working consistently.This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your data science quality leadership will help ensure training data is analytically sound, reproducible, clearly explained, and aligned with client expectations.Selection process involves an AI interview, a domain-specific task, and an interview with a recruiter.Important:There is no immediate project for this role; however, if qualified, you will be among the first experts we reach out to when relevant opportunities arise. This will also provide you with access to future projects available through our expert network.Requirements:Bachelor’s, Master’s, or PhD degree in Data Science, Statistics, Computer Science, Machine Learning, Mathematics, Economics, Engineering, or a closely related quantitative field.Strong grasp of English to follow guidelines, communicate with teams, and provide clear technical feedback.3+ years of professional experience in data science, analytics, machine learning, statistical modeling, experimentation, data engineering, technical review, or data science education.Strong understanding of statistics, probability, data cleaning, exploratory data analysis, feature engineering, supervised/unsupervised learning, model evaluation, experimentation, regression, classification, clustering, and validation methods.Ability to evaluate data science content against detailed rubrics and identify issues such as data leakage, flawed assumptions, incorrect metrics, weak methodology, non-reproducible code, hallucinated libraries/APIs, or misleading conclusions.Familiarity with tools such as Python, pandas, NumPy, scikit-learn, SQL, Jupyter, matplotlib, R, Spark, Git, MLflow, notebooks, dashboards, and cloud/data platforms is preferred.Experience leading or supporting remote teams of trainers, annotators, analysts, data scientists, engineers, educators, or QAs is strongly preferred.Comfortable using Discord, Google Sheets, Google Docs, trackers, dashboards, GitHub, and project management systems.Highly organized and able to maintain style guides, trackers, FAQs, onboarding materials, honeypots, calibration tasks, and quality documentation.Experience with AI training, data annotation, LLM evaluation, data science QA, or rubric-based technical review is a strong plus.Responsibilities:Quality monitoring: Spot-check data science items, identify quality issues, provide feedback through DMs, and escalate recurring or critical issues.Technical review: Evaluate AI-generated data science explanations, Python/R/SQL snippets, modeling workflows, statistical interpretations, dashboards, experiment designs, and step-by-step reasoning.Trainer and QA communication: Update trainers/QAs on Discord about guideline changes, workflow updates, and data-science-specific quality expectations.Question handling: Respond to questions around statistical assumptions, metrics, model selection, data leakage, validation, coding choices, reproducibility, and rubric interpretation.Trainer/QA activation management: DM inactive contributors, encourage activation, track follow-ups, and flag availability issues.Documentation: Create and maintain data science style guides, trackers, FAQs, examples, honeypots, calibration tasks, and onboarding materials.Onboarding and training: Schedule and run onboarding/training calls with contributors to explain project expectations, workflows, rubrics, and data science review standards.Risk review: Flag misleading, overconfident, statistically invalid, or non-reproducible data science outputs.Process improvement: Identify recurring quality gaps and help build scalable QA processes.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 5,
+      "matched": [
+        "google sheets",
+        "workflow",
+        "python",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 16,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/data-scientist-team-lead?utm_source=api",
+      "expires": "2027-01-31T15:33:41+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -336,7 +531,7 @@
       "title": "Quinto: Market Specialist",
       "url": "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
       "posted": "2026-12-01T10:49:40+00:00",
-      "body": "other analyst crypto finance remote remote work part time education\nTo apply for this position, please complete our online application form:\nhttps://quintoltd.com/work/11\nQuinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment.\nWe are looking for a Market Specialist to support our market research and day-to-day analytical operations. This position is suitable for candidates at the beginning of their professional journey who are eager to learn, work with real market data, and develop their understanding of digital asset markets.\nAbout the Role\nThis is an entry-level position combining market monitoring, basic research, and operational support.\nYou will work alongside experienced market specialists, gradually developing the skills needed to understand market movements, interpret relevant data, and support informed decision-making.\nYour work will involve observing digital asset markets, following price movements and liquidity, reviewing market developments, and helping the team maintain an up-to-date understanding of market activity.\nNo previous professional experience is required. We value curiosity, analytical thinking, responsibility, and a willingness to learn.\nMarket Monitoring\nMonitor digital asset markets and follow daily price movements and market activity.\nObserve liquidity, trading volumes, and emerging market trends.\nFollow relevant financial news and developments that may influence market conditions.\nIdentify notable market movements and share observations with the team.\nMaintain awareness of changes in market behavior and trading activity.\nMarket Research and Analysis\nCollect, organize, and review data related to digital asset market activity.\nAssist with basic market research and the preparation of analytical materials.\nReview price charts, market indicators, and other relevant information.\nHelp identify patterns and changes in market conditions.\nDevelop an understanding of how different market factors influence asset prices.\nTrading and Operational Support\nAssist with day-to-day market operations under the guidance of experienced specialists.\nObserve and support internal trading-related processes.\nWork with analytical platforms, market data sources, and internal tools.\nFollow established procedures and help maintain accurate internal records.\nGradually take on additional responsibilities as your knowledge and skills develop.\nTeam Collaboration and Development\nParticipate in team discussions and share market observations.\nWork closely with mentors and experienced market specialists.\nApply feedback and develop practical market knowledge.\nContribute to improving internal research and monitoring processes.\nAbout You\nStrong interest in financial markets, digital assets, and cryptocurrency.\nMotivation to learn about market behavior, trading activity, and financial analysis.\nComfortable working with numbers, information, and basic analytical tools.\nAnalytical mindset and attention to detail.\nAbility to follow structured processes and guidance.\nResponsible, organized, and able to work independently in a remote environment.\nGood communication skills and willingness to collaborate with an international team.\nPrevious experience in trading, finance, or analytics is an advantage, but not required.\nWhat We Offer\nFully remote work with no geographical restrictions.\nFlexible working arrangements.\nStructured onboarding and training from the beginning.\nPractical exposure to digital asset markets and real market data.\nGuidance and ongoing support from experienced market specialists.\nOpportunity to develop professional skills in market research and analysis.\nGradually increasing responsibilities based on your progress.\nOpportunity to grow within an international team.\nPlease mention the word **CAPABILITY** and tag RMTcyLjE4Mi4yMjYuMTMw when applying to show you read the job post completely (#RMTcyLjE4Mi4yMjYuMTMw). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "body": "other analyst crypto finance remote remote work part time education\nTo apply for this position, please complete our online application form:\nhttps://quintoltd.com/work/11\nQuinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment.\nWe are looking for a Market Specialist to support our market research and day-to-day analytical operations. This position is suitable for candidates at the beginning of their professional journey who are eager to learn, work with real market data, and develop their understanding of digital asset markets.\nAbout the Role\nThis is an entry-level position combining market monitoring, basic research, and operational support.\nYou will work alongside experienced market specialists, gradually developing the skills needed to understand market movements, interpret relevant data, and support informed decision-making.\nYour work will involve observing digital asset markets, following price movements and liquidity, reviewing market developments, and helping the team maintain an up-to-date understanding of market activity.\nNo previous professional experience is required. We value curiosity, analytical thinking, responsibility, and a willingness to learn.\nMarket Monitoring\nMonitor digital asset markets and follow daily price movements and market activity.\nObserve liquidity, trading volumes, and emerging market trends.\nFollow relevant financial news and developments that may influence market conditions.\nIdentify notable market movements and share observations with the team.\nMaintain awareness of changes in market behavior and trading activity.\nMarket Research and Analysis\nCollect, organize, and review data related to digital asset market activity.\nAssist with basic market research and the preparation of analytical materials.\nReview price charts, market indicators, and other relevant information.\nHelp identify patterns and changes in market conditions.\nDevelop an understanding of how different market factors influence asset prices.\nTrading and Operational Support\nAssist with day-to-day market operations under the guidance of experienced specialists.\nObserve and support internal trading-related processes.\nWork with analytical platforms, market data sources, and internal tools.\nFollow established procedures and help maintain accurate internal records.\nGradually take on additional responsibilities as your knowledge and skills develop.\nTeam Collaboration and Development\nParticipate in team discussions and share market observations.\nWork closely with mentors and experienced market specialists.\nApply feedback and develop practical market knowledge.\nContribute to improving internal research and monitoring processes.\nAbout You\nStrong interest in financial markets, digital assets, and cryptocurrency.\nMotivation to learn about market behavior, trading activity, and financial analysis.\nComfortable working with numbers, information, and basic analytical tools.\nAnalytical mindset and attention to detail.\nAbility to follow structured processes and guidance.\nResponsible, organized, and able to work independently in a remote environment.\nGood communication skills and willingness to collaborate with an international team.\nPrevious experience in trading, finance, or analytics is an advantage, but not required.\nWhat We Offer\nFully remote work with no geographical restrictions.\nFlexible working arrangements.\nStructured onboarding and training from the beginning.\nPractical exposure to digital asset markets and real market data.\nGuidance and ongoing support from experienced market specialists.\nOpportunity to develop professional skills in market research and analysis.\nGradually increasing responsibilities based on your progress.\nOpportunity to grow within an international team.\nPlease mention the word **CAPABILITY** and tag RMTQ1LjEzMi4xMDEuMjAw when applying to show you read the job post completely (#RMTQ1LjEzMi4xMDEuMjAw). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "budget": "$40,000 to $50,000/yr",
       "score": 3,
       "matched": [
@@ -389,6 +584,37 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder?utm_source=api",
       "expires": "2026-12-30T07:56:05+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/c-team-lead",
+      "source": "Himalayas",
+      "title": "SME Careers: C++ Team Lead",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/c-team-lead",
+      "posted": "2026-12-02T15:32:10+00:00",
+      "body": "In this hourly, remote contractor role, you will work as a C++ Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across C++ AI training projects. You will review AI-generated C++ code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, memory safety, performance, algorithmic reasoning, debugging accuracy, readability, maintainability, formatting, instruction-following, and adherence to project-specific rubrics. This role requires strong C++ expertise, English communication skills, excellent attention to detail, and the ability to manage quality workflows across remote technical teams.This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your C++ quality leadership will help ensure C++ training data is accurate, compilable, efficient, safe, clearly explained, and aligned with client expectations.Selection process involves an AI interview, a domain-specific task, and an interview with a recruiter.Important:There is no immediate project for this role; however, if qualified, you will be among the first experts we reach out to when relevant opportunities arise. This will also provide you with access to future projects available through our expert network.Requirements:Bachelor’s or Master’s degree in Computer Science, Software Engineering, Computer Engineering, or equivalent professional software engineering experience.Strong grasp of English to follow guidelines and provide clear technical feedback.3+ years of professional experience in C++ development, systems programming, performance engineering, embedded software, backend engineering, code review, QA, or technical mentoring.Strong understanding of modern C++ standards, RAII, smart pointers, templates, STL containers/algorithms, object lifetime, move semantics, concurrency, exceptions, memory management, and build systems.Ability to identify issues such as undefined behavior, memory leaks, dangling references, race conditions, inefficient algorithms, non-compilable code, hallucinated APIs, or incomplete explanations.Familiarity with CMake, GCC/Clang/MSVC, GDB/LLDB, sanitizers, Valgrind, GoogleTest, Catch2, Boost, GitHub, CI/CD, profiling, and static analysis tools is preferred.Experience leading or supporting remote teams of trainers, reviewers, engineers, coding mentors, or QAs is strongly preferred.Comfortable using Discord, Google Sheets, Google Docs, trackers, dashboards, GitHub, and project management systems.Highly organized and able to maintain style guides, FAQs, trackers, onboarding materials, honeypots, calibration tasks, and quality documentation.Experience with AI training, data annotation, LLM evaluation, code QA, or rubric-based code review is a strong plus.Responsibilities:Quality monitoring: Spot-check C++ items, identify issues, provide feedback through DMs, and escalate recurring or critical quality problems.Code review: Evaluate AI-generated C++ code, debugging responses, algorithmic solutions, tests, explanations, and performance recommendations.Trainer/QA communication: Update contributors on Discord about guideline changes, workflow updates, and C++-specific review standards.Question handling: Respond to questions around memory safety, compilation, templates, STL usage, concurrency, complexity, testing, and rubric interpretation.Activation management: DM inactive contributors, track follow-ups, and flag availability issues.Documentation: Create and maintain C++ style guides, trackers, FAQs, examples, honeypots, calibration tasks, and onboarding materials.Onboarding: Run onboarding/training calls covering project expectations, rubrics, and C++ quality standards.Risk review: Flag unsafe, non-compilable, misleading, inefficient, or non-production-ready C++ recommendations.Process improvement: Identify recurring quality gaps and build scalable QA processes.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "google sheets",
+        "workflow",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 14,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/c-team-lead?utm_source=api",
+      "expires": "2027-01-31T15:32:09+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -490,6 +716,66 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/kannada-expert-with-mathematical-background",
+      "source": "Himalayas",
+      "title": "SME Careers: Kannada Expert with Mathematical Background",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/kannada-expert-with-mathematical-background",
+      "posted": "2026-12-02T15:00:21+00:00",
+      "body": "In this hourly, remote contractor role, you will work as a Kannada Language Specialist (SME) to review AI-generated Kannada content and/or create high-quality Kannada reference content, evaluating language quality and step-by-step reasoning while providing precise written feedback. You will assess outputs for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, and adherence to the prompt; identify errors in meaning, mistranslation, register (formal vs informal), ambiguity, and logical consistency; fact-check claims when needed; write high-quality rewrites and model answers that demonstrate best practices in Kannada writing; and rate and compare multiple AI responses based on correctness and overall quality.This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your Kannada expertise directly helps improve the world’s premier AI models by making their Kannada language output more natural, reliable, culturally accurate, and clearly written.Selection process involves an AI interview, a domain-specific task, and an interview with a recruiter.Requirements:Bachelor’s degree (or higher) in MathematicsNative or near-native Kannada proficiency (reading and writing required).Strong professional proficiency in English (minimum C1) to follow guidelines and provide detailed feedback in English.3+ years of professional experience in writing, editing, localization, translation, content QA, journalism, education, or related language-focused work.Deep understanding of Kannada grammar, spelling conventions, punctuation, and style—able to explain why something is wrong and how to fix it.Comfortable handling multiple registers (formal/informal), regional variation (e.g., Bengaluru/standard usage vs regional dialect influence), and audience adaptation (India vs diaspora).High attention to detail when spotting subtle meaning shifts, hallucinated claims, or culturally awkward phrasing.Reliable, self-directed, and able to deliver consistent quality in an hourly, remote contractor workflow across time zones.Prior experience with AI data training/annotation, translation QA, editorial QA, or rubric-based evaluation is strongly preferred.Responsibilities:Develop AI Training Content: Create prompts and gold-standard Kannada answers across multiple domains (general knowledge, customer support, education, conversational writing).Optimize AI Performance: Evaluate and rank AI outputs to improve fluency, correctness, tone match, and cultural appropriateness.Ensure Model Integrity: Detect unsafe or misleading content, factual hallucinations, bias, and policy-risk language; validate reliability across use cases.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "workflow",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 12,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: India, Malaysia, Saudi Arabia, United Arab Emirates, United States"
+      ],
+      "aliases": [],
+      "location": "India, Malaysia, Saudi Arabia, United Arab Emirates, United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/kannada-expert-with-mathematical-background?utm_source=api",
+      "expires": "2027-01-31T15:00:20+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/excel-team-lead",
+      "source": "Himalayas",
+      "title": "SME Careers: Excel Team Lead",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/excel-team-lead",
+      "posted": "2026-12-02T14:40:38+00:00",
+      "body": "In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, formatting, instruction-following, and adherence to project-specific rubrics. You will spot recurring quality issues, communicate updates to trainers and QAs, support onboarding, maintain documentation, and help activate contributors who are not working consistently.This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your Excel quality leadership will help ensure spreadsheet training data is accurate, practical, clearly explained, and aligned with client expectations.Selection process involves an AI interview, a domain-specific task, and an interview with a recruiter.Important:There is no immediate project for this role; however, if qualified, you will be among the first experts we reach out to when relevant opportunities arise. This will also provide you with access to future projects available through our expert network.Requirements:Bachelor’s or Master’s degree in Finance, Accounting, Business, Data Analytics, Economics, Statistics, Operations, Information Systems, or equivalent professional experience.Strong grasp of English to follow guidelines and provide clear feedback.3+ years of professional experience using Excel for analysis, reporting, financial modeling, operations, BI, accounting, data cleaning, training, or spreadsheet QA.Strong understanding of formulas, functions, cell references, lookup logic, dynamic arrays, pivot tables, charts, conditional formatting, data validation, and spreadsheet modeling best practices.Ability to identify issues such as incorrect formulas, wrong references, circular logic, poor assumptions, missing edge cases, fragile models, misleading charts, or incomplete explanations.Familiarity with advanced Excel features such as XLOOKUP, INDEX/MATCH, SUMIFS, COUNTIFS, FILTER, SORT, UNIQUE, LET, LAMBDA, Power Query, Power Pivot, VBA/macros, Solver, and scenario modeling is preferred.Experience leading or supporting remote teams of trainers, analysts, reviewers, finance professionals, educators, or QAs is strongly preferred.Comfortable with Discord, Google Sheets, Google Docs, trackers, dashboards, Excel Online, Google Sheets, and PM systems.Highly organized and able to maintain style guides, trackers, FAQs, honeypots, calibration tasks, and onboarding materials.Experience with AI training, data annotation, LLM evaluation, spreadsheet QA, or rubric-based review is a strong plus.Responsibilities:Spot-check Excel/spreadsheet items and provide feedback through DMs.Review AI-generated formulas, spreadsheet workflows, financial models, data-cleaning steps, pivot-table guidance, charts, and explanations.Communicate guideline changes and Excel-specific standards on Discord.Answer questions around formulas, references, lookup logic, dynamic arrays, pivot tables, Power Query, modeling assumptions, and rubric interpretation.DM inactive contributors and manage activation follow-ups.Create Excel documentation, style guides, examples, trackers, FAQs, honeypots, and onboarding materials.Run onboarding/training calls for Excel contributors.Flag misleading analysis, fragile spreadsheet logic, incorrect formulas, or risky business/financial assumptions.Improve QA processes based on recurring spreadsheet-quality gaps.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "google sheets",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 12,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/excel-team-lead?utm_source=api",
+      "expires": "2027-01-31T14:40:38+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/cad-design-engineer-ai-evaluation",
       "source": "Himalayas",
       "title": "Mercor: CAD Design Engineer - AI Evaluation",
@@ -580,6 +866,41 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/anyone-ai/jobs/accountant-ale?utm_source=api",
       "expires": "2027-01-29T16:02:49+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/ascending/jobs/sr-software-engineer-cloud-platform",
+      "source": "Himalayas",
+      "title": "ASCENDING: Sr. Software Engineer, Cloud Platform",
+      "url": "https://himalayas.app/companies/ascending/jobs/sr-software-engineer-cloud-platform",
+      "posted": "2026-12-02T14:45:14+00:00",
+      "body": "Senior Software Engineer, Cloud Platform\nLong term contract- 2+ years\n100% remote in the continental US\nOur client, a premier national healthcare provider, is currently looking for a Senior Software Engineer on their Cloud Infrastructure team. You will be helping to build a new platform built on AWS & Azure cloud technologies. \nOur client's Cloud Platform Engineering team builds reusable software and platform capabilities that enable secure infrastructure across Microsoft Azure and Amazon Web Services. This senior software engineering role combines advanced Infrastructure as Code development, domain-level cloud architecture, operational ownership and technical mentoring. Our platform uses sophisticated Terraform composition, reusable multi-cloud abstractions, internal SDKs and libraries, code generation, automated testing and policy controls to manage thousands of cloud resources. You will own shared modules and frameworks, lead technical delivery, mentor engineers and apply AI-assisted and agentic engineering practices to improve platform delivery and operations.\nPrimary Responsibilities: \nDesign, own and evolve major Terraform modules, composition patterns, shared abstractions, internal SDKs, code-generation capabilities, test frameworks and policy controls\nLead detailed architecture and design within an assigned platform domain, translating product and operational needs into secure, scalable and supportable solutions\nDevelop platform components in Java, C# or TypeScript and integrate them with Terraform, cloud APIs, GitOps workflows and cloud-native automation patterns where appropriate\nApply advanced software engineering practices to complex frameworks, dependency graphs, APIs, reusable abstractions, testing strategies and system design\nLead code and design reviews for complex changes, identifying issues in abstraction boundaries, security, testability, performance, compatibility and lifecycle maintainability\nCreate and improve GitLab CI/CD pipelines, automated validation, policy gates, release controls and deployment practices for shared platform components\nMentor engineers through design discussions, pairing, code reviews and incident learning, and lead medium-sized technical initiatives from discovery through operational stabilization\nParticipate in the team's weekly on-call rotation; lead or coordinate significant incidents, root-cause analysis and corrective actions, converting recurring failures into durable platform improvements\nImprove Agile delivery through refinement, story readiness, dependency visibility, acceptance criteria, technical documentation and operational-readiness practices\nDesign and implement practical AI-assisted and agentic workflows, including MCP-based integrations where appropriate, to improve engineering productivity, testing, troubleshooting, platform operations or developer experience\nRequired Qualifications: \n5+ years of software engineering, platform engineering, cloud engineering or equivalent practical experience.\nSolid production development experience in Java, C#, TypeScript, or another comparable general-purpose programming language, including design, automated testing, debugging, algorithmic reasoning and code-review leadership\nAdvanced Terraform experience with reusable module architecture, composition, complex iteration and dynamic patterns, state strategies, testing, policy controls and CI/CD delivery\nDemonstrate deep expertise in at least three to four of the following cloud infrastructure domains in either Azure or AWS: networking, DNS, identity and access management (IAM), certificates/PKI, private and hybrid connectivity, and Kubernetes. Equivalent depth in both cloud providers is not required\nProven ability to design maintainable abstractions, reason about complex dependency graphs and evolve shared frameworks without destabilizing consumers\nExperience mentoring individual engineers and leading technical delivery across multiple contributors\nProven ability to participate in weekly on-call rotations, coordinate significant incident response and lead root-cause and corrective-action work\nExperience improving Agile refinement, story quality, technical documentation, operational readiness and delivery flow\nUnited States citizenship\nPreferred Qualifications: \nExperience in one or more of the following areas is valuable. Candidates are not expected to have experience with every technology or domain listed.\nRelevant Azure or AWS certification; associate, professional or specialty credentials are appropriate, and demonstrated practical expertise is more important than certification alone\nExperience with multi-cloud platform frameworks managing hundreds or thousands of resources, including internal libraries, code generation or custom policy frameworks\nExperience with GitLab CI/CD, Argo CD, CDK8s, AKS, EKS, Kubernetes networking, ingress, service mesh or other Kubernetes and GitOps technologies\nDeep specialization in one or more of the listed cloud infrastructure domains\nExperience building MCP tools, agentic workflows or solutions using Azure AI Foundry, AWS Bedrock AgentCore, LangGraph/LangChain, RAG, knowledge systems or comparable AI engineering patterns\nExperience leading incident reviews and converting recurring failure modes into durable improvements in platform design, observability, testing, policy or automation\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 5,
+      "matched": [
+        "automation",
+        "typescript",
+        "langchain",
+        "rag",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 11,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/ascending/jobs/sr-software-engineer-cloud-platform?utm_source=api",
+      "expires": "2027-01-31T14:45:14+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -764,6 +1085,39 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert",
+      "source": "Himalayas",
+      "title": "SME Careers: Copywriter & Content Expert",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert",
+      "posted": "2026-12-02T16:58:33+00:00",
+      "body": "In this hourly, remote contractor role, you will work as a Copywriting & Content Subject Matter Expert (SME) to review AI-generated marketing/content-writing outputs and/or create expert copy and content, evaluating reasoning quality, intent alignment, and step-by-step writing decisions while providing precise written feedback. You will assess solutions for accuracy, clarity, brand fit, tone, and adherence to the prompt; identify issues in logic, messaging, audience targeting, claims/compliance risk, structure, and style; fact-check statements where needed; write high-quality explanations and model outputs that demonstrate strong copywriting technique; and rate and compare multiple responses based on effectiveness, correctness, and reasoning quality. This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your copywriting expertise directly helps improve the world’s premier AI models by making their writing more persuasive, accurate, on-brand, and clearly explained.Important:There is no immediate project for this role; however, if qualified, you will be among the first experts we reach out to when relevant opportunities arise. This will also provide you with access to future projects available through our expert network.Requirements:Bachelor’s degree (or higher) in Communications, Marketing, Journalism, English, or a related field (or equivalent professional experience).5+ years of professional experience in copywriting, content writing, editorial, content marketing, or brand storytelling.Strong command of brand voice, tone adaptation, and audience-aware writing (B2B and/or B2C).Ability to evaluate and improve writing for clarity, structure, persuasion, and consistency, including headlines, CTAs, and narrative flow.Demonstrated ability to spot and correct factual errors, weak reasoning, overclaims, and potential compliance issues (especially in regulated domains).Familiarity with common content formats: landing pages, email campaigns, blog posts, ads, social posts, product copy, scripts, and long-form guides.Comfort providing specific, actionable feedback and writing gold-standard rewrites with rationale; minimum C1 English proficiency.Reliable, self-directed, and able to deliver consistent quality in an hourly, remote contractor workflow across time zones.Prior experience with AI data training/annotation, content QA, editorial operations, or style-guide governance is strongly preferred.Responsibilities:Develop AI Training Content: Create detailed prompts and gold-standard copy/content across multiple formats and industries to guide AI learning.Optimize AI Performance: Evaluate and rank AI responses to improve clarity, persuasion, tone match, and factual reliability.Ensure Model Integrity: Test AI outputs for inaccuracies, hallucinated claims, bias, unsafe advice, and brand-risk issues; validate reliability across use cases.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "workflow",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 8,
+      "reasons": [
+        "posted within 6 hours"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert?utm_source=api",
+      "expires": "2027-01-31T16:58:32+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "hn:50716744",
       "source": "HN Who is hiring",
       "title": "Location: Jaipur, India",
@@ -888,6 +1242,130 @@
       "currency": "",
       "apply_url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist?utm_source=api",
       "expires": "2027-01-29T19:43:27+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/python-engineer",
+      "source": "Himalayas",
+      "title": "SME Careers: Python Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/python-engineer",
+      "posted": "2026-12-02T15:25:48+00:00",
+      "body": "As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will assess solutions for correctness, code quality, performance, and adherence to the prompt; identify errors in logic, architecture, or methodology; fact-check technical information; craft clear, step-by-step explanations and exemplary solutions; and rate and compare multiple AI responses based on their reasoning quality and implementation soundness. This is a fully remote, hourly paid contractor role with SME Careers, a fast-growing AI data services company and subsidiary of SuperAnnotate that provides AI training data to many of the world’s largest AI companies and foundation model labs, where your Python expertise will directly help improve the world’s premier AI models.Requirements:Bachelor’s degree or higher in Computer Science, Software Engineering, Mathematics, or a closely related technical field.7+ years of professional software engineering experience, with significant hands-on work in Python on production systems.Deep knowledge of Python language features, the standard library, and common ecosystems such as web frameworks, data tooling, or backend services.Strong understanding of algorithms, data structures, system design, and performance optimization in Python applications.Proven experience designing, reviewing, and improving high-quality Python codebases, including code review and mentoring responsibilities.Minimum C1 English proficiency (written and spoken), with the ability to write clear technical explanations and follow detailed English-language guidelines.Comfort working with modern tooling such as version control systems, CI/CD pipelines, testing frameworks, and containerization technologies.Previous experience with AI data training, annotation, or evaluating AI-generated technical content is a strong plus.Highly detail-oriented, with a structured and methodical approach to evaluating reasoning quality and identifying subtle errors in technical solutions.Minimum C1 Chinese proficiency (written and spoken)Responsibilities:Develop AI Training Content: Create detailed prompts in various topics and responses to guide AI learning, ensuring the models reflect a comprehensive understanding of diverse subjects.Optimize AI Performance: Evaluate and rank AI responses to enhance the model's accuracy, fluency, and contextual relevance.Ensure Model Integrity: Test AI models for potential inaccuracies or biases, validating their reliability across use cases.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "prompt",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 4,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/python-engineer?utm_source=api",
+      "expires": "2027-01-31T15:25:47+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/pr-communications-expert",
+      "source": "Himalayas",
+      "title": "SME Careers: PR & Communications Expert",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/pr-communications-expert",
+      "posted": "2026-12-02T13:07:57+00:00",
+      "body": "In this hourly, remote contractor role, you will work as a PR & Communications Subject Matter Expert (SME) to review AI-generated PR/communications outputs and/or create expert communications content, evaluating reasoning quality, messaging discipline, and step-by-step decision-making while providing precise written feedback. You will assess solutions for clarity, accuracy, tone, stakeholder fit, and adherence to the prompt; identify issues in narrative coherence, positioning, media readiness, reputational risk, claims/compliance, and crisis-response logic; fact-check statements where needed; write high-quality explanations and model deliverables (e.g., press releases, statements, FAQs, pitches, comms plans) that demonstrate best practices; and rate and compare multiple responses based on effectiveness, correctness, and reasoning quality.This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your PR and communications expertise directly helps improve the world’s premier AI models by making their public-facing writing more accurate, on-message, risk-aware, and clearly explained.Important:There is no immediate project for this role; however, if qualified, you will be among the first experts we reach out to when relevant opportunities arise. This will also provide you with access to future projects available through our expert network.Requirements:Bachelor’s degree (or higher) in Communications, Journalism, Public Relations, Marketing, or a related field (or equivalent professional experience).5+ years of professional experience in PR and/or communications (agency or in-house), including writing and media-facing deliverables.Strong command of message development: narratives, proof points, objection handling, Q&A/FAQ frameworks, and tone control.Experience producing core comms assets: press releases, media pitches, bylines, statements, talking points, internal comms, and executive notes.Ability to evaluate outputs for accuracy, defensibility, and risk (overclaims, legal/compliance sensitivity, forward-looking statements, confidentiality).Familiarity with crisis comms principles: rapid response, stakeholder mapping, escalation paths, holding statements, and post-incident learnings.Strong editing and QA skills; ability to provide specific, actionable feedback and write gold-standard rewrites with rationale; minimum C1 English proficiency.Reliable, self-directed, and able to deliver consistent quality in an hourly, remote contractor workflow across time zones.Prior experience with AI data training/annotation, editorial QA, newsroom/press office workflows, or comms review is strongly preferred.Responsibilities:Develop AI Training Content: Create detailed prompts and gold-standard PR/comms outputs (press releases, statements, pitches, FAQs, comms plans) to guide AI learning.Optimize AI Performance: Evaluate and rank AI responses to improve message discipline, clarity, credibility, and stakeholder fit.Ensure Model Integrity: Test AI outputs for inaccuracies, reputational risk, bias, and unsafe claims; validate reliability across scenarios (product launch, incident response, policy change).\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "workflow",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 2,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/pr-communications-expert?utm_source=api",
+      "expires": "2027-01-31T13:07:56+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/dentist",
+      "source": "Himalayas",
+      "title": "SME Careers: Dentist",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/dentist",
+      "posted": "2026-12-02T12:33:48+00:00",
+      "body": "In this hourly, remote contractor role, you will work as a Dentist Subject Matter Expert (SME) to review AI-generated dental and oral-health responses and/or create expert dental content, evaluating reasoning quality and step-by-step clinical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, safety, and adherence to the prompt; identify errors in diagnostic reasoning, treatment planning, pharmacology/antibiotic stewardship, radiographic interpretation logic, contraindications, and patient-safety considerations; fact-check dental/medical information; write high-quality explanations and model solutions that demonstrate correct reasoning; and rate and compare multiple responses based on correctness and reasoning quality. This role is with SME Careers, a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world’s largest AI companies and foundation-model labs. Your dentistry expertise directly helps improve the world’s premier AI models by making their clinical dental reasoning, patient communication, and safety guidance more accurate, reliable, and clearly explained.Important:There is no immediate project for this role; however, if qualified, you will be among the first experts we reach out to when relevant opportunities arise. This will also provide you with access to future projects available through our expert network.Requirements:DDS/DMD (or equivalent dental degree) and active dental licensure (or eligibility), with strong grounding in oral diagnosis, treatment planning, and patient care.5+ years of professional experience in clinical dentistry (general practice, hospital dentistry, community dentistry, or a dental specialty).Confident in clinical reasoning (differential diagnosis, red-flag recognition, urgent vs routine triage) and explaining why a conclusion follows from the evidence.Strong understanding of oral disease processes (caries, periodontal disease, endodontic pathology, oral lesions), dental materials, and procedural fundamentals.Exceptional attention to detail when fact-checking clinical content and identifying unsafe assumptions, missing contraindications (e.g., anticoagulants, immunosuppression), medication risks, or misinterpretation of findings; minimum C1 English proficiency.Comfortable evaluating answers for internal consistency (history/exam → diagnosis → plan), appropriateness for setting (ED vs dental clinic), and patient-safety implications.Reliable, self-directed, and able to deliver consistent quality in an hourly, remote contractor workflow across time zones.Previous experience with AI data training/annotation, clinical documentation review, peer review, utilization review, dental editorial QA, or guideline-based content work is strongly preferred.Responsibilities:Develop AI Training Content: Create detailed prompts and gold-standard answers across oral health, dental diagnosis, treatment planning, emergencies, prescribing, and patient counseling.Optimize AI Performance: Evaluate and rank AI responses to improve correctness, safety, clarity, and contextual relevance.Ensure Model Integrity: Test AI outputs for inaccuracies, unsafe recommendations, and bias; validate reliability across patient populations and use cases.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "workflow",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 2,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, United States, Vietnam",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, United States, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/dentist?utm_source=api",
+      "expires": "2027-01-31T12:33:47+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sparq/jobs/principal-security-architect-1-month-contract",
+      "source": "Himalayas",
+      "title": "Sparq: Principal Security Architect (1-Month Contract)",
+      "url": "https://himalayas.app/companies/sparq/jobs/principal-security-architect-1-month-contract",
+      "posted": "2026-12-02T11:08:26+00:00",
+      "body": "At Sparq, we help companies solve the right problems—not just build more technology.\nWe’re a modern product engineering partner blending strategy, craftsmanship, and speed to help organizations modernize confidently in the age of AI. From data ecosystems to digital products and AI acceleration, we turn complexity into clarity and ideas into impact.\nIf you’re driven to build what’s next, lead with empathy, and deliver excellence without ego, you’ll feel right at home at Sparq.\nC2C is not available\nMust be authorized to work in the U.S. without sponsorship\nA Day in the Life:\nDesign and evaluate security architectures for AI and large language model (LLM) solutions within Google Cloud Platform (GCP) environments.\nAssess and define security controls for identity and access management (IAM), VPC Service Controls, and secure data access patterns.\nEstablish security best practices for AI deployments, including data handling, logging, monitoring, and least-privilege access.\nEvaluate security architectures and controls to ensure alignment with HIPAA requirements and the protection of protected health information (PHI).\nCollaborate with technical and business stakeholders to conduct security reviews, identify risks, and recommend mitigation strategies.\nProvide architectural guidance on secure enterprise AI deployments, administrative controls, and agent-based solutions.\nDocument security recommendations, architectural decisions, and implementation guidelines to support secure and compliant AI adoption.\nWhat it takes:\nConsultative approach and problem solving skills to successfully align digital solutions with long-term business goals of the client\nHands-on experience using AI tools to enhance daily work, or a strong desire to do so, including a willingness to experiment, learn, and champion AI adoption within your role\nClaude Certified Developer or Architect highly preferred; possible opportunity to obtain as a Sparq colleague\nCommitment to understanding and exceeding client expectations\nAbility to perform project oversight and execution of deliverables\nFlexibility to adapt within a high-growth organization\nAbility to lead, mentor and motivate those around them\nHunger for continuous learning and professional development\nIntellectual curiosity to provide creative solutions\nFull understanding of the software development life cycle\nAbility to positively impact fellow colleagues through effective leadership, presentations, coaching, etc. \nDesire to work in a team environment\nGood interpersonal, written and verbal communication skills\nRegardless of your specific role, we seek individuals who are excited to explore, adopt, and evangelize AI tools and methodologies. If you have experience in AI or a proven track record of rapidly learning and mentoring others on emerging tech, you’ll fit right in.\nEqual Employment Opportunity Policy: Sparq is proud to offer equal employment opportunity without regard to age, color, disability, gender, gender identity, genetic information, marital status, military status, national origin, race, religion, sexual orientation, veteran status, or any other legally protected characteristic.\nWe are committed to providing equal employment opportunities and believe in an inclusive workplace. If you require reasonable accommodations to participate in the job application or interview process, please let us know by contacting \nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "claude",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 2,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/sparq/jobs/principal-security-architect-1-month-contract?utm_source=api",
+      "expires": "2027-01-31T11:08:26+00:00",
       "imported": false,
       "date_basis": "posted"
     },

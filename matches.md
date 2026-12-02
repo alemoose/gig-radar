@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 22:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,9 +20,19 @@ Updated 2026-12-02 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | posted within 6 hours; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | https://silkline.ai PO #HN-2611 [Need-by: yesterday Status: AWAITING SUPPLIER ACK] -- Line 1: Software Engineer (qty 1) -- Line 2: Deployment Strategist (qty 1) Every hardware buyer knows this PO. It goes out, and then nothing happens: no ack, no ship date, just chasing over email while the spreadsheet and the ERP disagree. Silkline is the AI operating system for procurement at companies building satellites, launch vehicles, reactors, and robots (Machina Labs, Astranis, K2 Space, Casteli...
+- [SME Careers: Chemical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/chemical-engineer-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 02 17:09 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
+  Fit: 24 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Chemical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across chemical engineering AI training projects. You will review AI-generated chemical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, calculation correctness, unit consistency, process safety awareness, standard...
+- [SME Careers: English Language Expert](https://himalayas.app/companies/sme-careers/jobs/english-language-expert)  
+  Himalayas | posted Dec 02 17:28 UTC | score 5 | workflow, chatgpt, gemini, prompt, ai
+  Fit: 22 | posted within 6 hours
+  Check: budget unknown; check eligibility: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Gibraltar, Greece, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, Malta, Monaco, Netherlands, New Zealand, Norway, Portugal, San Marino, Spain, Sweden, Switzerland, United Kingdom, United States
+  > In this hourly, remote contractor role, you will review AI-generated English-language responses and/or generate expert language content, evaluating reasoning quality and step-by-step edits while providing precise, actionable feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in logic, meaning, methodology, or conceptual understanding; fact-check information when needed; write high-quality explanations and model revisions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quality...
 - [Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person pr...](https://news.ycombinator.com/item?id=50731465)  
   HN Who is hiring | posted Dec 02 16:33 UTC | score 7 | full stack, full-stack, javascript, typescript, workflow, ai
-  Fit: 26 | posted within 6 hours
+  Fit: 20 | 
   Check: budget unknown
   > Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | REMOTE (UK) considered | https://www.immersivegamebox.com Immersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount). We need a contract full stack developer in Growth to ship work on our website, checkout, pricing and tracking. Stack: Astro front end, TypeScript back end, CI/CD, GitHub, Cloudflare and AWS. You own what you ship. We expect an AI-assisted workflow. You will own quality and safe releases: no breaki...
 - [Location: (+3) But Worldwide — open to working with companies and clients in any country.](https://news.ycombinator.com/item?id=50717278)  
@@ -35,11 +45,31 @@ Updated 2026-12-02 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
+- [SME Careers: Kotlin Team Lead](https://himalayas.app/companies/sme-careers/jobs/kotlin-team-lead)  
+  Himalayas | posted Dec 02 17:13 UTC | score 3 | google sheets, llm, ai
+  Fit: 18 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Kotlin Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Kotlin AI training projects. You will review AI-generated Kotlin code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected standards.You will assess work for code correctness, type safety, coroutine behavior, Android/JVM awareness, debugging accuracy, readability, maintainability, performance, security, test coverage, formatting, instruction-...
 - [*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*](https://news.ycombinator.com/item?id=50717205)  
   HN Who is hiring | posted Dec 01 16:39 UTC | score 11 | automation, full-stack, javascript, typescript, node.js, agents
   Fit: 17 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions. We're seeking mid-level and senior-level professionals for three positions: *1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation. *2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web applic...
+- [SME Careers: Persian Team Lead](https://himalayas.app/companies/sme-careers/jobs/persian-team-lead)  
+  Himalayas | posted Dec 02 15:44 UTC | score 5 | google sheets, workflow, prompt, llm, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: Armenia, Canada, Pakistan, Tajikistan, United Arab Emirates, United Kingdom, United States, Uzbekistan
+  > In this hourly, remote contractor role, you will work as a Persian (Farsi) Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Persian/Farsi AI training projects. You will review AI-generated Persian/Farsi content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherenc...
+- [EVT: Engenheiro de IA Sênior (68450)](https://himalayas.app/companies/evt/jobs/engenheiro-de-ia-senior-68450)  
+  Himalayas | posted Dec 02 15:38 UTC | score 5 | embeddings, prompt, python, rag, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: United States
+  > Há mais de 20 anos, a EVT é referência em soluções corporativas de TI, promovendo a transformação digital de seus parceiros e clientes. Com uma equipe altamente qualificada, atuamos tanto no desenvolvimento de soluções quanto na alocação de profissionais especializados dentro dos nossos clientes. Atendemos grandes empresas dos mais diversos segmentos, sempre com foco em oferecer tecnologia de ponta, contato próximo e resultados que geram valor real para os negócios. 🤝💙 Na EVT, vivemos nossos valores no dia a dia: Respeito, Parceria, Eficiência, Inovação e Resultados. É isso que garante entr...
+- [SME Careers: Data Scientist Team Lead](https://himalayas.app/companies/sme-careers/jobs/data-scientist-team-lead)  
+  Himalayas | posted Dec 02 15:33 UTC | score 5 | google sheets, workflow, python, llm, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Data Scientist Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across data science AI training projects. You will review AI-generated data science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for statistical accuracy, data reasoning, model-selection quality, code correctness, reproducibility, metric interpretation, business-context awareness, clarit...
 - [Location: Huntington Beach, CA, USA](https://news.ycombinator.com/item?id=50722404)  
   HN Who is hiring | posted Dec 01 23:12 UTC | score 5 | postgresql, typescript, claude, react, ai
   Fit: 16 | 
@@ -60,6 +90,11 @@ Updated 2026-12-02 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills and experience (One combined PDF + proof links) An AI project for your application (Send together with the other two documents) Email subject: [AI Orchestrator] Your name · Open year-round Apply by email: circuscompany · Making technology fun and delicious AI Orchestrator (AI Product Builder) We're looking for someo...
+- [SME Careers: C++ Team Lead](https://himalayas.app/companies/sme-careers/jobs/c-team-lead)  
+  Himalayas | posted Dec 02 15:32 UTC | score 4 | google sheets, workflow, llm, ai
+  Fit: 14 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a C++ Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across C++ AI training projects. You will review AI-generated C++ code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, memory safety, performance, algorithmic reasoning, debugging accuracy, readability, maintainability, formatting, instruction-fol...
 - [Mercor: Fraud Engineer - AI Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer)  
   Himalayas | posted Dec 01 19:42 UTC | score 5 | **USD 80 to 80/hourly** | agents, claude, gemini, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -75,6 +110,16 @@ Updated 2026-12-02 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
+- [SME Careers: Kannada Expert with Mathematical Background](https://himalayas.app/companies/sme-careers/jobs/kannada-expert-with-mathematical-background)  
+  Himalayas | posted Dec 02 15:00 UTC | score 3 | workflow, prompt, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: India, Malaysia, Saudi Arabia, United Arab Emirates, United States
+  > In this hourly, remote contractor role, you will work as a Kannada Language Specialist (SME) to review AI-generated Kannada content and/or create high-quality Kannada reference content, evaluating language quality and step-by-step reasoning while providing precise written feedback. You will assess outputs for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, and adherence to the prompt; identify errors in meaning, mistranslation, register (formal vs informal), ambiguity, and logical consistency; fact-check claims when needed; write high-quality rewrites and model answers...
+- [SME Careers: Excel Team Lead](https://himalayas.app/companies/sme-careers/jobs/excel-team-lead)  
+  Himalayas | posted Dec 02 14:40 UTC | score 3 | google sheets, llm, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, format...
 - [Mercor: CAD Design Engineer - AI Evaluation](https://himalayas.app/companies/mercor/jobs/cad-design-engineer-ai-evaluation)  
   Himalayas | posted Dec 01 18:04 UTC | score 4 | **USD 60 to 100/hourly** | agents, python, ai
   Fit: 12 | budget stated, verify scope and currency
@@ -90,6 +135,11 @@ Updated 2026-12-02 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Accountants to create realistic tasks that assess AI agents’ ability to complete everyday accounting workflows. You will develop original tasks and reference solutions, then evaluate agents working with financial records, spreadsheets, and accounting software. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Create tasks involving bookkeeping, journal entries, accounts payable and receivable, bank reconciliations, an...
+- [ASCENDING: Sr. Software Engineer, Cloud Platform](https://himalayas.app/companies/ascending/jobs/sr-software-engineer-cloud-platform)  
+  Himalayas | posted Dec 02 14:45 UTC | score 5 | automation, typescript, langchain, rag, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Senior Software Engineer, Cloud Platform Long term contract- 2+ years 100% remote in the continental US Our client, a premier national healthcare provider, is currently looking for a Senior Software Engineer on their Cloud Infrastructure team. You will be helping to build a new platform built on AWS & Azure cloud technologies. Our client's Cloud Platform Engineering team builds reusable software and platform capabilities that enable secure infrastructure across Microsoft Azure and Amazon Web Services. This senior software engineering role combines advanced Infrastructure as Code development...
 - [Kaplan: Part-time Engineering or Architecture Subject Matter Expert, AI Content Develope](https://himalayas.app/companies/kaplan/jobs/part-time-engineering-or-architecture-subject-matter-expert-ai-content-develope)  
   Himalayas | posted Dec 01 20:26 UTC | score 3 | **USD 35 to 35/hourly** | prompt, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -120,6 +170,11 @@ Updated 2026-12-02 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Chat Generalist Type:Contract Compensation:$30/hour Location:Remote Commitment:10 hours/weekRole Responsibilities Write short, realistic requests similar to those a real user would type. Collaborate with the AI assistant on tasks, guiding it, answering questions, and correcting errors. Evaluate the experience and deliverables, providing conci...
+- [SME Careers: Copywriter & Content Expert](https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert)  
+  Himalayas | posted Dec 02 16:58 UTC | score 3 | workflow, prompt, ai
+  Fit: 8 | posted within 6 hours
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Copywriting & Content Subject Matter Expert (SME) to review AI-generated marketing/content-writing outputs and/or create expert copy and content, evaluating reasoning quality, intent alignment, and step-by-step writing decisions while providing precise written feedback. You will assess solutions for accuracy, clarity, brand fit, tone, and adherence to the prompt; identify issues in logic, messaging, audience targeting, claims/compliance risk, structure, and style; fact-check statements where needed; write high-quality explanations a...
 - [Location: Jaipur, India](https://news.ycombinator.com/item?id=50716744)  
   HN Who is hiring | posted Dec 01 16:08 UTC | score 7 | **$500K** | postgresql, langchain, agents, python, react, rag
   Fit: 8 | budget stated, verify scope and currency
@@ -140,6 +195,26 @@ Updated 2026-12-02 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
+- [SME Careers: Python Engineer](https://himalayas.app/companies/sme-careers/jobs/python-engineer)  
+  Himalayas | posted Dec 02 15:25 UTC | score 4 | prompt, python, ai
+  Fit: 4 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will assess solutions for correctness, code quality, performance, and adherence to the prompt; identify errors in logic, architecture, or methodology; fact-check technical information; craft clear, step-by-step explanations and exemplary solutions; and rate and compare multiple AI responses based on their reasoning quality and implementati...
+- [SME Careers: PR & Communications Expert](https://himalayas.app/companies/sme-careers/jobs/pr-communications-expert)  
+  Himalayas | posted Dec 02 13:07 UTC | score 3 | workflow, prompt, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a PR & Communications Subject Matter Expert (SME) to review AI-generated PR/communications outputs and/or create expert communications content, evaluating reasoning quality, messaging discipline, and step-by-step decision-making while providing precise written feedback. You will assess solutions for clarity, accuracy, tone, stakeholder fit, and adherence to the prompt; identify issues in narrative coherence, positioning, media readiness, reputational risk, claims/compliance, and crisis-response logic; fact-check statements where neede...
+- [SME Careers: Dentist](https://himalayas.app/companies/sme-careers/jobs/dentist)  
+  Himalayas | posted Dec 02 12:33 UTC | score 3 | workflow, prompt, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Dentist Subject Matter Expert (SME) to review AI-generated dental and oral-health responses and/or create expert dental content, evaluating reasoning quality and step-by-step clinical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, safety, and adherence to the prompt; identify errors in diagnostic reasoning, treatment planning, pharmacology/antibiotic stewardship, radiographic interpretation logic, contraindications, and patient-safety considerations; fact-check dental/medic...
+- [Sparq: Principal Security Architect (1-Month Contract)](https://himalayas.app/companies/sparq/jobs/principal-security-architect-1-month-contract)  
+  Himalayas | posted Dec 02 11:08 UTC | score 3 | claude, llm, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > At Sparq, we help companies solve the right problems—not just build more technology. We’re a modern product engineering partner blending strategy, craftsmanship, and speed to help organizations modernize confidently in the age of AI. From data ecosystems to digital products and AI acceleration, we turn complexity into clarity and ideas into impact. If you’re driven to build what’s next, lead with empathy, and deliver excellence without ego, you’ll feel right at home at Sparq. C2C is not available Must be authorized to work in the U.S. without sponsorship A Day in the Life: Design and evalua...
 - [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
   We Work Remotely | posted Dec 01 18:40 UTC | score 4 | langchain, openai, ai
   Fit: -2 | 
