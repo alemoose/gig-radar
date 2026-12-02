@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 14:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 14:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -310,8 +310,3 @@ Updated 2026-12-02 14:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you a master of isolating pathogens eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, accelerate infectious disease research, and support diagnostic laboratories around the world. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for specialists who live and breathe pathogen isolation, microbial culture techniques, enrichment and selective media, ase...
-- [Invisible Technologies: German Language Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/german-language-specialist-ai-trainer-6801048840)  
-  Himalayas | posted Nov 29 14:17 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you a German language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline communication for German speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for German language specialists who live and breathe German grammar, syntax, morphology, phonology, semantics, and pragmatic...
