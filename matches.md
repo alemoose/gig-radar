@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 22:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,6 +15,11 @@ Updated 2026-12-02 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 28 | 
   Check: budget unknown
   > Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Next.js, React, React Native, TypeScript, Node, Supabase/PostgreSQL, WordPress, OpenAI API integrations Résumé/Portfolio: [link 1] · [link 2] Email: sales@onetdigitalsolution.com Full-stack product engineer available for remote contract/freelance work. I build web apps, mobile apps, and AI features, and ship fast — happy to own a project end to end. Also do full MVP builds (idea → launch), e-commerce, and dashboards. Open to short gigs or ongoing.
+- [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
+  HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
+  Fit: 26 | posted within 6 hours
+  Check: budget unknown
+  > Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production...
 - [Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | http...](https://news.ycombinator.com/item?id=50735983)  
   HN Who is hiring | posted Dec 02 20:52 UTC | score 5 | **$150k-$250k** | full-stack, typescript, next.js, react, ai
   Fit: 26 | posted within 6 hours; budget stated, verify scope and currency
@@ -170,11 +175,6 @@ Updated 2026-12-02 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Chat Generalist Type:Contract Compensation:$30/hour Location:Remote Commitment:10 hours/weekRole Responsibilities Write short, realistic requests similar to those a real user would type. Collaborate with the AI assistant on tasks, guiding it, answering questions, and correcting errors. Evaluate the experience and deliverables, providing conci...
-- [SME Careers: Copywriter & Content Expert](https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert)  
-  Himalayas | posted Dec 02 16:58 UTC | score 3 | workflow, prompt, ai
-  Fit: 8 | posted within 6 hours
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > In this hourly, remote contractor role, you will work as a Copywriting & Content Subject Matter Expert (SME) to review AI-generated marketing/content-writing outputs and/or create expert copy and content, evaluating reasoning quality, intent alignment, and step-by-step writing decisions while providing precise written feedback. You will assess solutions for accuracy, clarity, brand fit, tone, and adherence to the prompt; identify issues in logic, messaging, audience targeting, claims/compliance risk, structure, and style; fact-check statements where needed; write high-quality explanations a...
 - [Location: Jaipur, India](https://news.ycombinator.com/item?id=50716744)  
   HN Who is hiring | posted Dec 01 16:08 UTC | score 7 | **$500K** | postgresql, langchain, agents, python, react, rag
   Fit: 8 | budget stated, verify scope and currency
@@ -200,6 +200,11 @@ Updated 2026-12-02 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will assess solutions for correctness, code quality, performance, and adherence to the prompt; identify errors in logic, architecture, or methodology; fact-check technical information; craft clear, step-by-step explanations and exemplary solutions; and rate and compare multiple AI responses based on their reasoning quality and implementati...
+- [SME Careers: Copywriter & Content Expert](https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert)  
+  Himalayas | posted Dec 02 16:58 UTC | score 3 | workflow, prompt, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Copywriting & Content Subject Matter Expert (SME) to review AI-generated marketing/content-writing outputs and/or create expert copy and content, evaluating reasoning quality, intent alignment, and step-by-step writing decisions while providing precise written feedback. You will assess solutions for accuracy, clarity, brand fit, tone, and adherence to the prompt; identify issues in logic, messaging, audience targeting, claims/compliance risk, structure, and style; fact-check statements where needed; write high-quality explanations a...
 - [SME Careers: PR & Communications Expert](https://himalayas.app/companies/sme-careers/jobs/pr-communications-expert)  
   Himalayas | posted Dec 02 13:07 UTC | score 3 | workflow, prompt, ai
   Fit: 2 | 
