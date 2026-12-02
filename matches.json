@@ -69,10 +69,8 @@
         "ai"
       ],
       "queue": "contract",
-      "priority": 34,
-      "reasons": [
-        "posted within 6 hours"
-      ],
+      "priority": 28,
+      "reasons": [],
       "flags": [
         "budget unknown"
       ],
