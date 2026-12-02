@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 15:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-02 16:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -290,8 +290,3 @@ Updated 2026-12-02 15:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Are you an experienced Backend Engineer eager to shape the future of AI? Large-scale language models are evolving rapidly, moving beyond simple chatbots into powerful engines of research, learning, and applied problem-solving. With high-quality training data, tomorrow’s AI can provide more accurate, practical, and innovative solutions across industries. That training data begins with you—your expertise will help power the next generation of AI. We’re looking for a highly skilled Backend Engineering specialist who can bring technical depth, coding expertise, and architectural insight to trai...
-- [Invisible Technologies: Art History Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/art-history-specialist-ai-trainer)  
-  Himalayas | posted Nov 29 15:53 UTC | score 3 | **USD 6 to 65/hourly** | prompt, ai
-  Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Are you an art history expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of cultural and historical understanding. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with curatorial research, and streamline academic work for scholars everywhere. That training data begins with you—we need your expertise to help power the next generation of AI. We’re looking for art history specialists who live and breathe visual analysis, iconography, curatorial practice, historiography, mat...
