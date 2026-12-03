@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 09:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 09:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,6 +30,11 @@ Updated 2026-12-03 09:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers...
+- [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
+  HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
+  Fit: 25 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown
+  > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
 - [Location: Gwalior, India](https://news.ycombinator.com/item?id=50723353)  
   HN Who is hiring | posted Dec 02 00:36 UTC | score 11 | react native, full-stack, postgresql, typescript, supabase, next.js
   Fit: 22 | 
