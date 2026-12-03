@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 22:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,6 +20,11 @@ Updated 2026-12-03 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 29 | lead intake; explicit hiring intent
   Check: budget unknown
   > Location: India (IST, UTC+5:30) Remote: Yes, remote only Willing to relocate: No Technologies: Go, Python (FastAPI), TypeScript, Node.js, React, Next.js, PostgreSQL, Redis, AWS (Lambda, EC2, S3, RDS, EKS, CDK, IAM, Organizations), Terraform, Docker, Kubernetes, Supabase, OpenAI API, n8n, Make.com, Zapier Resume/CV: linkedin.com/in/aayush-m-542a78114 | github.com/CartoonSavage32 (PDF resume on request) Email: aayushmishra4@gmail.com Backend and cloud engineer with 3+ years of experience, working remotely with UK and German product teams. Open to contract or full-time, and I can start immedia...
+- [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
+  Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
+  Fit: 28 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a JavaScript Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across JavaScript AI training projects. You will review AI-generated JavaScript code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for code correctness, reasoning quality, runtime behavior, debugging accuracy, readability, maintainability, performance, security awareness, test coverage,...
 - [Location: Gwalior, India](https://news.ycombinator.com/item?id=50723353)  
   HN Who is hiring | posted Dec 02 00:36 UTC | score 11 | react native, full-stack, postgresql, typescript, supabase, next.js
   Fit: 22 | 
@@ -35,11 +40,6 @@ Updated 2026-12-03 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers...
-- [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
-  HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
-  Fit: 20 | 
-  Check: budget unknown
-  > Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production...
 - [Location: (+3) But Worldwide — open to working with companies and clients in any country.](https://news.ycombinator.com/item?id=50717278)  
   HN Who is hiring | posted Dec 01 16:44 UTC | score 10 | ai integration, automation, javascript, workflow, node.js, claude
   Fit: 20 | 
@@ -50,6 +50,11 @@ Updated 2026-12-03 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown
   > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
+- [SME Careers: Electrical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/electrical-engineer-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 08:15 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
+  Fit: 18 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as an Electrical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across electrical engineering AI training projects. You will review AI-generated electrical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, circuit analysis correctness, calculation validity, standards awarenes...
 - [Reddit: Senior Backend Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering)  
   We Work Remotely | posted Dec 03 18:33 UTC | score 3 | **$190,800** | postgres, python, ai
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
@@ -65,11 +70,66 @@ Updated 2026-12-03 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions. We're seeking mid-level and senior-level professionals for three positions: *1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation. *2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web applic...
+- [SME Careers: Ukrainian Team Lead](https://himalayas.app/companies/sme-careers/jobs/ukrainian-team-lead)  
+  Himalayas | posted Dec 03 10:13 UTC | score 5 | google sheets, workflow, prompt, llm, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: Canada, Kazakhstan, Moldova, Poland, Ukraine, United States
+  > In this hourly, remote contractor role, you will work as a Ukrainian Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Ukrainian AI training projects. You will review AI-generated Ukrainian content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-s...
+- [SME Careers: Japanese Team Lead](https://himalayas.app/companies/sme-careers/jobs/japanese-team-lead)  
+  Himalayas | posted Dec 03 10:10 UTC | score 5 | google sheets, workflow, prompt, llm, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: Australia, Brazil, Canada, Japan, Peru, Philippines, United States
+  > In this hourly, remote contractor role, you will work as a Japanese Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Japanese AI training projects. You will review AI-generated Japanese content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-spec...
+- [SME Careers: Neuroscience Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/neuroscience-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 10:07 UTC | score 5 | google sheets, workflow, python, llm, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Neuroscience / Cognitive Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across neuroscience and cognitive science AI training projects. You will review AI-generated neuroscience/cognitive science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for scientific accuracy, conceptual precision, research literacy, experimental-method un...
+- [SME Careers: Bash Team Lead](https://himalayas.app/companies/sme-careers/jobs/bash-team-lead)  
+  Himalayas | posted Dec 03 09:37 UTC | score 5 | google sheets, automation, workflow, llm, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Bash Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Bash/shell scripting AI training projects. You will review AI-generated Bash code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that contributors follow expected quality standards.You will assess work for script correctness, command safety, portability, debugging accuracy, error handling, security awareness, readability, maintainability, formatting, instruction-foll...
+- [SME Careers: Red-Teaming Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/red-teaming-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 08:48 UTC | score 5 | google sheets, workflow, prompt, llm, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Red-Teaming Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across AI red-teaming and safety-evaluation projects. You will review AI-generated safety evaluations, adversarial prompts, risk analyses, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure that all contributors follow the expected quality standards.You will assess work for risk identification, adversarial reasoning, policy awareness, safety taxonomy alignment, prompt qu...
+- [SME Careers: Economics Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/economics-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 07:34 UTC | score 5 | google sheets, workflow, python, llm, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: India, United States
+  > In this hourly, remote contractor role, you will work as an Economics Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across economics-focused AI training projects. You will review AI-generated economics content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for economic accuracy, model reasoning, assumptions, data interpretation, calculation correctness, graph interpretation, policy nuance, clarity, for...
+- [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
+  Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
+  Fit: 15 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > TypeScript Developer (AI Training)About the Role What if your deep TypeScript expertise could directly influence how AI writes code for millions of developers around the world? We're looking for experienced TypeScript developers to evaluate, critique, and guide AI-generated code — ensuring it's type-safe, idiomatic, scalable, and built to modern standards. This is a fully remote, flexible contract role designed for seasoned TypeScript professionals who know the language inside and out. You'll work alongside leading AI research teams to help shape the next generation of AI coding tools. Orga...
 - [Quinto: Market Specialist](https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383)  
   Remote OK | posted Dec 01 10:49 UTC | score 3 | **$40,000 to $50,000/yr** | problem: data collection
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > other analyst crypto finance remote remote work part time education To apply for this position, please complete our online application form: https://quintoltd.com/work/11 Quinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment. We are looking for a Market Specialist to support our market research and day-to-day analyti...
+- [SME Careers: Political Science Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/political-science-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 10:13 UTC | score 4 | google sheets, workflow, llm, ai
+  Fit: 14 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Political Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across political science AI training projects. You will review AI-generated political science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for conceptual accuracy, institutional knowledge, comparative context, political theory accuracy, policy reasoning, source awareness,...
+- [SME Careers: Go Team Lead](https://himalayas.app/companies/sme-careers/jobs/go-team-lead)  
+  Himalayas | posted Dec 03 09:34 UTC | score 4 | google sheets, workflow, llm, ai
+  Fit: 14 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Go Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Go AI training projects. You will review AI-generated Go code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, concurrency safety, error handling, readability, maintainability, performance, security awareness, test coverage, formatting, instr...
+- [SME Careers: Psychology Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/psychology-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 07:24 UTC | score 4 | google sheets, workflow, llm, ai
+  Fit: 14 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Psychology Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across psychology-focused AI training projects. You will review AI-generated psychology content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for psychological accuracy, theory application, research literacy, ethical awareness, mental-health safety, diagnostic caution, clarity, formattin...
+- [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
+  HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
+  Fit: 14 | 
+  Check: budget unknown
+  > Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production...
 - [Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | http...](https://news.ycombinator.com/item?id=50735983)  
   HN Who is hiring | posted Dec 02 20:52 UTC | score 5 | **$150k-$250k** | full-stack, typescript, next.js, react, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -95,6 +155,11 @@ Updated 2026-12-03 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
+- [SME Careers: C# Engineer](https://himalayas.app/companies/sme-careers/jobs/c-engineer-364472060)  
+  Himalayas | posted Dec 03 08:55 UTC | score 3 | postgresql, prompt, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam
+  > This is an hourly-paid, fully remote contractor role where you will review AI-generated responses and/or generate C#/.NET engineering content, evaluating reasoning quality and step-by-step problem-solving. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology or conceptual understanding; fact-check technical claims; and rate/compare multiple responses based on correctness and reasoning quality. You will also produce high-quality explanations and model solutions that demonstrate correct methods and clear communication. This role is with...
 - [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret)  
   We Work Remotely | posted Dec 03 08:40 UTC | score 6 | **$125,000** | javascript, postgresql, typescript, node.js, python, react
   Fit: 12 | budget stated, verify scope and currency
@@ -175,6 +240,16 @@ Updated 2026-12-03 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Chat Generalist Type:Contract Compensation:$30/hour Location:Remote Commitment:10 hours/weekRole Responsibilities Write short, realistic requests similar to those a real user would type. Collaborate with the AI assistant on tasks, guiding it, answering questions, and correcting errors. Evaluate the experience and deliverables, providing conci...
+- [Alignerr: Python Insfrastructure Engineer - Model Evaluation](https://himalayas.app/companies/alignerr/jobs/python-insfrastructure-engineer-model-evaluation)  
+  Himalayas | posted Dec 03 08:04 UTC | score 4 | full-stack, python, ai
+  Fit: 9 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Python Infrastructure Engineer — Model Evaluation (AI Training)About the Role What if your Python engineering skills could directly shape how the world's most advanced AI models are built, tested, and improved? We're looking for a Senior Python Infrastructure Engineer to design and build the data pipelines, annotation tooling, and evaluation systems that sit at the heart of cutting-edge AI research. This is a fully remote, flexible contract role working alongside leading AI labs on real production infrastructure. If you're a seasoned Python engineer who wants meaningful, high-impact work —...
+- [Brillio: IVR Product Owner with Conversational AI - R01573697](https://himalayas.app/companies/brillio/jobs/ivr-product-owner-with-conversational-ai-r01573697)  
+  Himalayas | posted Dec 03 07:19 UTC | score 4 | **USD 78 to 80/hourly** | agents, prompt, ai
+  Fit: 8 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About Brillio: Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption into a competitive advantage through innovative digital adoption. Brillio, renowned for its world-class professionals, referred to as "Brillians", distinguishes itself through their capacity to seamlessly integrate cutting-edge digital and design thinking skills with an unwavering dedication to client satisfaction. Brillio takes pride in its status as an employer of choice, consistently attracting the most exceptional an...
 - [SME Careers: C++ Team Lead](https://himalayas.app/companies/sme-careers/jobs/c-team-lead)  
   Himalayas | posted Dec 02 15:32 UTC | score 4 | google sheets, workflow, llm, ai
   Fit: 8 | 
@@ -185,6 +260,16 @@ Updated 2026-12-03 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Location: Jaipur, India Remote: Yes (Global Remote / Independent Contractor / W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8/11/17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform, RAG Architecture, AI Agents (MCP), llamaindex, langchain, langgraph Resume: https://www.linkedin.com/in/kimesh-gupta-6b47086a/ (full resume can be shared on request) Email: kimeshgupta@gmail.com GitHub: https://github.com/Kimesh/ LinkedIn: https://www.linkedin.com/in/kimesh-gupta-6b47086a Senior Software Engineer & Distributed Systems...
+- [Alignerr: Backend Developer - AI Data Services](https://himalayas.app/companies/alignerr/jobs/backend-developer-ai-data-services)  
+  Himalayas | posted Dec 03 10:07 UTC | score 3 | full-stack, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Backend Developer — AI Data ServicesAbout the Role What if your C# expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a Senior C# Full-Stack Engineer to build and optimize the data pipelines, annotation tooling, and evaluation systems that leading AI labs depend on every day. This is a fully remote contract role working on real production systems — not toy projects. You'll collaborate with data, research, and engineering teams at the frontier of AI development, solving hard infrastructure problems that matter. Organization: Ali...
+- [Alignerr: Principal Systems Engineer (C++) - AI Infrastructure](https://himalayas.app/companies/alignerr/jobs/principal-systems-engineer-c-ai-infrastructure)  
+  Himalayas | posted Dec 03 07:12 UTC | score 3 | full-stack, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Principal Systems Engineer (C++) — AI InfrastructureAbout the Role What if your deep C++ expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a seasoned C++ Systems Engineer to design and build high-performance pipelines, annotation tooling, and evaluation infrastructure used by leading AI labs at the frontier of model development. This is a fully remote, flexible contract role for engineers who thrive on complex systems problems and want their work to matter at scale. Organization: Alignerr Type: Hourly Contract Location: Remote...
 - [Silverback Strategies: Growth Manager, Marketing & Sales](https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445)  
   Remote OK | posted Dec 02 10:20 UTC | score 4 | **$100,000 to $125,000/yr** | automation, automate, claude, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -220,6 +305,31 @@ Updated 2026-12-03 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > design hr sys admin infosec education customer support dev marketing exec payroll c admin senior ops golang medical recruiter digital nomad Senior Associate, People Team Coefficient Giving is growing fast, and how we work is changing. Now is an unusually high-leverage moment to help build the People side of our organization: the structure, systems, and everyday experience that enable our team to do its best work on some of the world's most pressing problems. What you build today will shape how CG works for years to come. We're hiring at least one Senior Associate across our People Operation...
+- [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://himalayas.app/companies/bounteous/jobs/ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
+  Himalayas | posted Dec 03 08:27 UTC | score 4 | langchain, openai, ai
+  Fit: 4 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This role will be responsible for dr...
+- [SME Careers: Financial Analyst](https://himalayas.app/companies/sme-careers/jobs/financial-analyst)  
+  Himalayas | posted Dec 03 10:11 UTC | score 3 | workflow, prompt, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Financial Analysis Subject Matter Expert (SME) to review AI-generated financial analysis and business-finance responses and/or create expert finance content, evaluating reasoning quality and step-by-step analytical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in financial modeling logic, assumptions, unit economics, valuation reasoning, forecasting, and metric interpretation; fact-check finance concepts and calculations; write...
+- [SME Careers: Medical Doctor (Specialist)](https://himalayas.app/companies/sme-careers/jobs/medical-doctor-specialist)  
+  Himalayas | posted Dec 03 08:41 UTC | score 3 | workflow, prompt, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Medical Doctor (Specialist) Subject Matter Expert (SME) to review AI-generated clinical responses and/or create expert medical content, evaluating reasoning quality and step-by-step clinical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, safety, and adherence to the prompt; identify errors in clinical methodology, differential diagnosis, risk stratification, red-flag recognition, test interpretation, and treatment planning; fact-check medical information; write high-quality...
+- [SME Careers: Data Scientist](https://himalayas.app/companies/sme-careers/jobs/data-scientist)  
+  Himalayas | posted Dec 03 08:31 UTC | score 3 | prompt, python, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: Germany, India, United States; seniority requirement needs review
+  > As a Data Scientist, you will work remotely on an hourly paid basis to review AI-generated analytical reasoning, code, and model outputs, as well as generate high-quality reference solutions and explanations for complex data problems. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology, modeling choices, or statistical reasoning; fact-check quantitative claims; write clear, step-by-step explanations and model solutions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quali...
+- [SME Careers: Tax and Audit Expert](https://himalayas.app/companies/sme-careers/jobs/tax-and-audit-expert)  
+  Himalayas | posted Dec 03 07:36 UTC | score 3 | workflow, prompt, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Tax & Audit Subject Matter Expert (SME) to review AI-generated tax and audit responses and/or create expert accounting content, evaluating reasoning quality and step-by-step problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, completeness, and adherence to the prompt; identify errors in tax treatment, compliance logic, audit methodology, risk assessment, internal controls, and financial reporting linkages; fact-check technical claims; write high-quality explanations and model so...
 - [SME Careers: Python Engineer](https://himalayas.app/companies/sme-careers/jobs/python-engineer)  
   Himalayas | posted Dec 02 15:25 UTC | score 4 | prompt, python, ai
   Fit: -2 | 
