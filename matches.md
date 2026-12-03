@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 04:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 04:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -17,7 +17,7 @@ Updated 2026-12-03 04:30 UTC. Projects first, ranked by fit and freshness.
   > Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic workflows across product, GTM, and support. We are a start-up in San Francisco, ex YC and Oxford PhD, and backed by top investors like IA Ventures, LVMH, and Tuesday.vc. You can learn more about us from our Show HN today: https://news.ycombinat...
 - [Location: India (IST, UTC+5:30)](https://news.ycombinator.com/item?id=50725050)  
   HN Who is hiring | posted Dec 02 04:32 UTC | score 17 | automation, postgresql, typescript, make.com, supabase, next.js
-  Fit: 35 | lead intake; explicit hiring intent
+  Fit: 29 | lead intake; explicit hiring intent
   Check: budget unknown
   > Location: India (IST, UTC+5:30) Remote: Yes, remote only Willing to relocate: No Technologies: Go, Python (FastAPI), TypeScript, Node.js, React, Next.js, PostgreSQL, Redis, AWS (Lambda, EC2, S3, RDS, EKS, CDK, IAM, Organizations), Terraform, Docker, Kubernetes, Supabase, OpenAI API, n8n, Make.com, Zapier Resume/CV: linkedin.com/in/aayush-m-542a78114 | github.com/CartoonSavage32 (PDF resume on request) Email: aayushmishra4@gmail.com Backend and cloud engineer with 3+ years of experience, working remotely with UK and German product teams. Open to contract or full-time, and I can start immedia...
 - [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
