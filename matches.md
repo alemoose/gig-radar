@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-03 02:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 02:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Frac...](https://news.ycombinator.com/item?id=50739801)  
+  HN Who is hiring | posted Dec 03 02:12 UTC | score 10 | automation, automate, workflow, agents, n8n, ai
+  Fit: 37 | workflow repair; posted within 6 hours; explicit hiring intent
+  Check: budget unknown
+  > Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic workflows across product, GTM, and support. We are a start-up in San Francisco, ex YC and Oxford PhD, and backed by top investors like IA Ventures, LVMH, and Tuesday.vc. You can learn more about us from our Show HN today: https://news.ycombinat...
 - [Location: India (IST, UTC+5:30)](https://news.ycombinator.com/item?id=50725050)  
   HN Who is hiring | posted Dec 02 04:32 UTC | score 17 | automation, postgresql, typescript, make.com, supabase, next.js
   Fit: 35 | lead intake; explicit hiring intent
