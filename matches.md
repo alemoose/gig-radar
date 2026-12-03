@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 03:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,16 +20,16 @@ Updated 2026-12-03 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | posted within 6 hours
   Check: budget unknown
   > Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production...
-- [Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | http...](https://news.ycombinator.com/item?id=50735983)  
-  HN Who is hiring | posted Dec 02 20:52 UTC | score 5 | **$150k-$250k** | full-stack, typescript, next.js, react, ai
-  Fit: 26 | posted within 6 hours; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | https://silkline.ai PO #HN-2611 [Need-by: yesterday Status: AWAITING SUPPLIER ACK] -- Line 1: Software Engineer (qty 1) -- Line 2: Deployment Strategist (qty 1) Every hardware buyer knows this PO. It goes out, and then nothing happens: no ack, no ship date, just chasing over email while the spreadsheet and the ERP disagree. Silkline is the AI operating system for procurement at companies building satellites, launch vehicles, reactors, and robots (Machina Labs, Astranis, K2 Space, Casteli...
 - [Location: Gwalior, India](https://news.ycombinator.com/item?id=50723353)  
   HN Who is hiring | posted Dec 02 00:36 UTC | score 11 | react native, full-stack, postgresql, typescript, supabase, next.js
   Fit: 22 | 
   Check: budget unknown
   > Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Next.js, React, React Native, TypeScript, Node, Supabase/PostgreSQL, WordPress, OpenAI API integrations Résumé/Portfolio: [link 1] · [link 2] Email: sales@onetdigitalsolution.com Full-stack product engineer available for remote contract/freelance work. I build web apps, mobile apps, and AI features, and ship fast — happy to own a project end to end. Also do full MVP builds (idea → launch), e-commerce, and dashboards. Open to short gigs or ongoing.
+- [Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | http...](https://news.ycombinator.com/item?id=50735983)  
+  HN Who is hiring | posted Dec 02 20:52 UTC | score 5 | **$150k-$250k** | full-stack, typescript, next.js, react, ai
+  Fit: 20 | budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | https://silkline.ai PO #HN-2611 [Need-by: yesterday Status: AWAITING SUPPLIER ACK] -- Line 1: Software Engineer (qty 1) -- Line 2: Deployment Strategist (qty 1) Every hardware buyer knows this PO. It goes out, and then nothing happens: no ack, no ship date, just chasing over email while the spreadsheet and the ERP disagree. Silkline is the AI operating system for procurement at companies building satellites, launch vehicles, reactors, and robots (Machina Labs, Astranis, K2 Space, Casteli...
 - [Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person pr...](https://news.ycombinator.com/item?id=50731465)  
   HN Who is hiring | posted Dec 02 16:33 UTC | score 7 | full stack, full-stack, javascript, typescript, workflow, ai
   Fit: 20 | 
