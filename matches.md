@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 10:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 10:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -215,6 +215,11 @@ Updated 2026-12-03 10:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Location: Jaipur, India Remote: Yes (Global Remote / Independent Contractor / W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8/11/17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform, RAG Architecture, AI Agents (MCP), llamaindex, langchain, langgraph Resume: https://www.linkedin.com/in/kimesh-gupta-6b47086a/ (full resume can be shared on request) Email: kimeshgupta@gmail.com GitHub: https://github.com/Kimesh/ LinkedIn: https://www.linkedin.com/in/kimesh-gupta-6b47086a Senior Software Engineer & Distributed Systems...
+- [Silverback Strategies: Growth Manager, Marketing & Sales](https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445)  
+  Remote OK | posted Dec 02 10:20 UTC | score 4 | **$100,000 to $125,000/yr** | automation, automate, claude, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > marketing Silverback Strategies is a performance marketing agency built to help marketers grow and capitalize on change. Ad Age, Inc Magazine, The Washington Post, The Washingtonian, and The Washington Business Journal have recognized Silverback as one of the best places to work. We hire the best and help them get better. Silverbackers are supported, challenged and inspired by their peers. Regardless of title or tenure, every Silverbacker plays a role in helping our agency get better. This is a place where you can make a difference. Job Highlights: Role: Growth Manager, Marketing & Sales De...
 - [Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total...](https://news.ycombinator.com/item?id=50717457)  
   HN Who is hiring | posted Dec 01 16:56 UTC | score 6 | typescript, postgres, python, react, ai
   Fit: 7 | explicit hiring intent
