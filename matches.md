@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 16:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 17:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -245,11 +245,6 @@ Updated 2026-12-03 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > design hr sys admin infosec education customer support dev marketing exec payroll c admin senior ops golang medical recruiter digital nomad Senior Associate, People Team Coefficient Giving is growing fast, and how we work is changing. Now is an unusually high-leverage moment to help build the People side of our organization: the structure, systems, and everyday experience that enable our team to do its best work on some of the world's most pressing problems. What you build today will shape how CG works for years to come. We're hiring at least one Senior Associate across our People Operation...
-- [SME Careers: Copywriter & Content Expert](https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert)  
-  Himalayas | posted Dec 02 16:58 UTC | score 3 | workflow, prompt, ai
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > In this hourly, remote contractor role, you will work as a Copywriting & Content Subject Matter Expert (SME) to review AI-generated marketing/content-writing outputs and/or create expert copy and content, evaluating reasoning quality, intent alignment, and step-by-step writing decisions while providing precise written feedback. You will assess solutions for accuracy, clarity, brand fit, tone, and adherence to the prompt; identify issues in logic, messaging, audience targeting, claims/compliance risk, structure, and style; fact-check statements where needed; write high-quality explanations a...
 - [SME Careers: Python Engineer](https://himalayas.app/companies/sme-careers/jobs/python-engineer)  
   Himalayas | posted Dec 02 15:25 UTC | score 4 | prompt, python, ai
   Fit: -2 | 
@@ -265,6 +260,11 @@ Updated 2026-12-03 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -3 | budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
+- [SME Careers: Copywriter & Content Expert](https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert)  
+  Himalayas | posted Dec 02 16:58 UTC | score 3 | workflow, prompt, ai
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Copywriting & Content Subject Matter Expert (SME) to review AI-generated marketing/content-writing outputs and/or create expert copy and content, evaluating reasoning quality, intent alignment, and step-by-step writing decisions while providing precise written feedback. You will assess solutions for accuracy, clarity, brand fit, tone, and adherence to the prompt; identify issues in logic, messaging, audience targeting, claims/compliance risk, structure, and style; fact-check statements where needed; write high-quality explanations a...
 - [SME Careers: PR & Communications Expert](https://himalayas.app/companies/sme-careers/jobs/pr-communications-expert)  
   Himalayas | posted Dec 02 13:07 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
