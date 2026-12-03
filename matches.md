@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 13:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 13:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -250,11 +250,6 @@ Updated 2026-12-03 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > In this hourly, remote contractor role, you will work as a Copywriting & Content Subject Matter Expert (SME) to review AI-generated marketing/content-writing outputs and/or create expert copy and content, evaluating reasoning quality, intent alignment, and step-by-step writing decisions while providing precise written feedback. You will assess solutions for accuracy, clarity, brand fit, tone, and adherence to the prompt; identify issues in logic, messaging, audience targeting, claims/compliance risk, structure, and style; fact-check statements where needed; write high-quality explanations a...
-- [SME Careers: PR & Communications Expert](https://himalayas.app/companies/sme-careers/jobs/pr-communications-expert)  
-  Himalayas | posted Dec 02 13:07 UTC | score 3 | workflow, prompt, ai
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > In this hourly, remote contractor role, you will work as a PR & Communications Subject Matter Expert (SME) to review AI-generated PR/communications outputs and/or create expert communications content, evaluating reasoning quality, messaging discipline, and step-by-step decision-making while providing precise written feedback. You will assess solutions for clarity, accuracy, tone, stakeholder fit, and adherence to the prompt; identify issues in narrative coherence, positioning, media readiness, reputational risk, claims/compliance, and crisis-response logic; fact-check statements where neede...
 - [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
   We Work Remotely | posted Dec 01 18:40 UTC | score 4 | langchain, openai, ai
   Fit: -2 | 
@@ -265,6 +260,11 @@ Updated 2026-12-03 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -3 | budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
+- [SME Careers: PR & Communications Expert](https://himalayas.app/companies/sme-careers/jobs/pr-communications-expert)  
+  Himalayas | posted Dec 02 13:07 UTC | score 3 | workflow, prompt, ai
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a PR & Communications Subject Matter Expert (SME) to review AI-generated PR/communications outputs and/or create expert communications content, evaluating reasoning quality, messaging discipline, and step-by-step decision-making while providing precise written feedback. You will assess solutions for clarity, accuracy, tone, stakeholder fit, and adherence to the prompt; identify issues in narrative coherence, positioning, media readiness, reputational risk, claims/compliance, and crisis-response logic; fact-check statements where neede...
 - [SME Careers: Dentist](https://himalayas.app/companies/sme-careers/jobs/dentist)  
   Himalayas | posted Dec 02 12:33 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
