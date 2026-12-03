@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 23:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 23:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,6 +50,11 @@ Updated 2026-12-03 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown
   > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
+- [Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) |...](https://news.ycombinator.com/item?id=50753951)  
+  HN Who is hiring | posted Dec 03 23:23 UTC | score 3 | python, ai
+  Fit: 18 | posted within 6 hours
+  Check: budget unknown
+  > Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) | Starts around mid-2027 if our research proposal is funded Mokarran Industries is a small defense research and development company in Charleston, South Carolina. We're lining up a part-time developer for a research project of several months, starting around mid-2027 if it's funded. You'd review and write simulation and reinforcement-learning code in Python (numpy, Gymnasium, Stable-Baselines3). Much of the code is written with an AI coding tool, so you'd check AI-written code closely,...
 - [SME Careers: Electrical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/electrical-engineer-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 08:15 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
   Fit: 18 | 
