@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 16:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 16:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-03 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | https://silkline.ai PO #HN-2611 [Need-by: yesterday Status: AWAITING SUPPLIER ACK] -- Line 1: Software Engineer (qty 1) -- Line 2: Deployment Strategist (qty 1) Every hardware buyer knows this PO. It goes out, and then nothing happens: no ack, no ship date, just chasing over email while the spreadsheet and the ERP disagree. Silkline is the AI operating system for procurement at companies building satellites, launch vehicles, reactors, and robots (Machina Labs, Astranis, K2 Space, Casteli...
-- [Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person pr...](https://news.ycombinator.com/item?id=50731465)  
-  HN Who is hiring | posted Dec 02 16:33 UTC | score 7 | full stack, full-stack, javascript, typescript, workflow, ai
-  Fit: 20 | 
-  Check: budget unknown
-  > Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | REMOTE (UK) considered | https://www.immersivegamebox.com Immersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount). We need a contract full stack developer in Growth to ship work on our website, checkout, pricing and tracking. Stack: Astro front end, TypeScript back end, CI/CD, GitHub, Cloudflare and AWS. You own what you ship. We expect an AI-assisted workflow. You will own quality and safe releases: no breaki...
 - [Location: (+3) But Worldwide — open to working with companies and clients in any country.](https://news.ycombinator.com/item?id=50717278)  
   HN Who is hiring | posted Dec 01 16:44 UTC | score 10 | ai integration, automation, javascript, workflow, node.js, claude
   Fit: 20 | 
@@ -100,6 +95,11 @@ Updated 2026-12-03 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills and experience (One combined PDF + proof links) An AI project for your application (Send together with the other two documents) Email subject: [AI Orchestrator] Your name · Open year-round Apply by email: circuscompany · Making technology fun and delicious AI Orchestrator (AI Product Builder) We're looking for someo...
+- [Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person pr...](https://news.ycombinator.com/item?id=50731465)  
+  HN Who is hiring | posted Dec 02 16:33 UTC | score 7 | full stack, full-stack, javascript, typescript, workflow, ai
+  Fit: 14 | 
+  Check: budget unknown
+  > Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | REMOTE (UK) considered | https://www.immersivegamebox.com Immersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount). We need a contract full stack developer in Growth to ship work on our website, checkout, pricing and tracking. Stack: Astro front end, TypeScript back end, CI/CD, GitHub, Cloudflare and AWS. You own what you ship. We expect an AI-assisted workflow. You will own quality and safe releases: no breaki...
 - [Mercor: Fraud Engineer - AI Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer)  
   Himalayas | posted Dec 01 19:42 UTC | score 5 | **USD 80 to 80/hourly** | agents, claude, gemini, ai
   Fit: 14 | budget stated, verify scope and currency
