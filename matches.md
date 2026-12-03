@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 08:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 08:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,6 +60,11 @@ Updated 2026-12-03 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
+- [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret)  
+  We Work Remotely | posted Dec 03 08:40 UTC | score 6 | **$125,000** | javascript, postgresql, typescript, node.js, python, react
+  Fit: 18 | posted within 6 hours; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectation...
 - [SME Careers: Chemical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/chemical-engineer-quality-assurance-lead-qal)  
   Himalayas | posted Dec 02 17:09 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
   Fit: 18 | 
