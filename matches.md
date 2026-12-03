@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 04:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 05:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,16 +20,16 @@ Updated 2026-12-03 04:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 29 | lead intake; explicit hiring intent
   Check: budget unknown
   > Location: India (IST, UTC+5:30) Remote: Yes, remote only Willing to relocate: No Technologies: Go, Python (FastAPI), TypeScript, Node.js, React, Next.js, PostgreSQL, Redis, AWS (Lambda, EC2, S3, RDS, EKS, CDK, IAM, Organizations), Terraform, Docker, Kubernetes, Supabase, OpenAI API, n8n, Make.com, Zapier Resume/CV: linkedin.com/in/aayush-m-542a78114 | github.com/CartoonSavage32 (PDF resume on request) Email: aayushmishra4@gmail.com Backend and cloud engineer with 3+ years of experience, working remotely with UK and German product teams. Open to contract or full-time, and I can start immedia...
-- [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
-  HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
-  Fit: 26 | posted within 6 hours
-  Check: budget unknown
-  > Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production...
 - [Location: Gwalior, India](https://news.ycombinator.com/item?id=50723353)  
   HN Who is hiring | posted Dec 02 00:36 UTC | score 11 | react native, full-stack, postgresql, typescript, supabase, next.js
   Fit: 22 | 
   Check: budget unknown
   > Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Next.js, React, React Native, TypeScript, Node, Supabase/PostgreSQL, WordPress, OpenAI API integrations Résumé/Portfolio: [link 1] · [link 2] Email: sales@onetdigitalsolution.com Full-stack product engineer available for remote contract/freelance work. I build web apps, mobile apps, and AI features, and ship fast — happy to own a project end to end. Also do full MVP builds (idea → launch), e-commerce, and dashboards. Open to short gigs or ongoing.
+- [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
+  HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
+  Fit: 20 | 
+  Check: budget unknown
+  > Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production...
 - [Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | http...](https://news.ycombinator.com/item?id=50735983)  
   HN Who is hiring | posted Dec 02 20:52 UTC | score 5 | **$150k-$250k** | full-stack, typescript, next.js, react, ai
   Fit: 20 | budget stated, verify scope and currency
