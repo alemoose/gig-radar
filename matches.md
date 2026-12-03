@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 14:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 15:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -140,11 +140,6 @@ Updated 2026-12-03 14:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Kotlin Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Kotlin AI training projects. You will review AI-generated Kotlin code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected standards.You will assess work for code correctness, type safety, coroutine behavior, Android/JVM awareness, debugging accuracy, readability, maintainability, performance, security, test coverage, formatting, instruction-...
-- [SME Careers: Kannada Expert with Mathematical Background](https://himalayas.app/companies/sme-careers/jobs/kannada-expert-with-mathematical-background)  
-  Himalayas | posted Dec 02 15:00 UTC | score 3 | workflow, prompt, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: India, Malaysia, Saudi Arabia, United Arab Emirates, United States
-  > In this hourly, remote contractor role, you will work as a Kannada Language Specialist (SME) to review AI-generated Kannada content and/or create high-quality Kannada reference content, evaluating language quality and step-by-step reasoning while providing precise written feedback. You will assess outputs for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, and adherence to the prompt; identify errors in meaning, mistranslation, register (formal vs informal), ambiguity, and logical consistency; fact-check claims when needed; write high-quality rewrites and model answers...
 - [Ontrac Solutions: Senior Full Stack Software Engineer â Java & GCP](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442)  
   Remote OK | posted Dec 02 05:00 UTC | score 9 | **$960 to $1,200/yr** | full stack, postgresql, typescript, workflow, agents, claude
   Fit: 12 | budget stated, verify scope and currency
@@ -215,6 +210,11 @@ Updated 2026-12-03 14:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total Compensation + Generous Bonus Package We're a NYC hedge fund with an in-house AI research platform that our PMs and analysts use every day. Our agent workflows have directly contributed to our fund’s success and we are looking for talented engineers to join our team and scale our pipelines. You’ll be our firm’s dedicated engineer working on the cutting edge of applied AI in finance. If you’re excited about quick iteration, seeing your work make a direct impact, and working tightly wi...
+- [SME Careers: Kannada Expert with Mathematical Background](https://himalayas.app/companies/sme-careers/jobs/kannada-expert-with-mathematical-background)  
+  Himalayas | posted Dec 02 15:00 UTC | score 3 | workflow, prompt, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: India, Malaysia, Saudi Arabia, United Arab Emirates, United States
+  > In this hourly, remote contractor role, you will work as a Kannada Language Specialist (SME) to review AI-generated Kannada content and/or create high-quality Kannada reference content, evaluating language quality and step-by-step reasoning while providing precise written feedback. You will assess outputs for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, and adherence to the prompt; identify errors in meaning, mistranslation, register (formal vs informal), ambiguity, and logical consistency; fact-check claims when needed; write high-quality rewrites and model answers...
 - [SME Careers: Excel Team Lead](https://himalayas.app/companies/sme-careers/jobs/excel-team-lead)  
   Himalayas | posted Dec 02 14:40 UTC | score 3 | google sheets, llm, ai
   Fit: 6 | 
