@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 05:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 05:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -130,6 +130,11 @@ Updated 2026-12-03 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, format...
+- [Ontrac Solutions: Senior Full Stack Software Engineer â Java & GCP](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442)  
+  Remote OK | posted Dec 02 05:00 UTC | score 9 | **$960 to $1,200/yr** | full stack, postgresql, typescript, workflow, agents, claude
+  Fit: 12 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > programming ABOUT ONTRAC SOLUTIONS Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline processes, and deliver tangible results. By creating value beyond the hype, we help businesses modernize technology and build new strategies that fuel growth. Our team is committed to innovation, collaboration, and excellence, empowering our clients to succeed in an evolving digital landscape. OVERVIEW Ontrac is seeking a Senior Full Stack Software En...
 - [Mercor: CAD Design Engineer - AI Evaluation](https://himalayas.app/companies/mercor/jobs/cad-design-engineer-ai-evaluation)  
   Himalayas | posted Dec 01 18:04 UTC | score 4 | **USD 60 to 100/hourly** | agents, python, ai
   Fit: 12 | budget stated, verify scope and currency
