@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-02 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 00:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -195,6 +195,11 @@ Updated 2026-12-02 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
+- [Coefficient Giving: Senior Associate People Team](https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428)  
+  Remote OK | posted Dec 02 00:00 UTC | score 3 | **$8** | automation, automate, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > design hr sys admin infosec education customer support dev marketing exec payroll c admin senior ops golang medical recruiter digital nomad Senior Associate, People Team Coefficient Giving is growing fast, and how we work is changing. Now is an unusually high-leverage moment to help build the People side of our organization: the structure, systems, and everyday experience that enable our team to do its best work on some of the world's most pressing problems. What you build today will shape how CG works for years to come. We're hiring at least one Senior Associate across our People Operation...
 - [SME Careers: Python Engineer](https://himalayas.app/companies/sme-careers/jobs/python-engineer)  
   Himalayas | posted Dec 02 15:25 UTC | score 4 | prompt, python, ai
   Fit: 4 | 
