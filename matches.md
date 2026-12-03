@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 17:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 17:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,11 +70,6 @@ Updated 2026-12-03 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions. We're seeking mid-level and senior-level professionals for three positions: *1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation. *2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web applic...
-- [SME Careers: English Language Expert](https://himalayas.app/companies/sme-careers/jobs/english-language-expert)  
-  Himalayas | posted Dec 02 17:28 UTC | score 5 | workflow, chatgpt, gemini, prompt, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Gibraltar, Greece, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, Malta, Monaco, Netherlands, New Zealand, Norway, Portugal, San Marino, Spain, Sweden, Switzerland, United Kingdom, United States
-  > In this hourly, remote contractor role, you will review AI-generated English-language responses and/or generate expert language content, evaluating reasoning quality and step-by-step edits while providing precise, actionable feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in logic, meaning, methodology, or conceptual understanding; fact-check information when needed; write high-quality explanations and model revisions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quality...
 - [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
   Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
   Fit: 16 | 
@@ -135,11 +130,11 @@ Updated 2026-12-03 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown
   > Location: Moline, IL Remote: Yes Willing to relocate: No Technologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, React Résumé/CV: https://bradjasper.com/ Email: brad@bradjasper.com -- I've spent two decades building successful products, using many different stacks. (LAMP, Ruby on Rails, Django, Objective-C, Swift, Mac, iOS). For the last 4 years I've been building AI applications, agents, LLM infrastructure and more. From open-source LLM projects, to custom agents, novel harnesses, AI memory systems, knowledge systems and more. I'm open to full-time, part-time or contracting work.
-- [Anyone AI: Accountant (ALE)](https://himalayas.app/companies/anyone-ai/jobs/accountant-ale)  
-  Himalayas | posted Nov 30 17:19 UTC | score 4 | **USD 80 to 150/hourly** | google sheets, agents, ai
-  Fit: 12 | budget stated, verify scope and currency
-  Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
-  > About the opportunity Anyone AI is seeking Accountants to create realistic tasks that assess AI agents’ ability to complete everyday accounting workflows. You will develop original tasks and reference solutions, then evaluate agents working with financial records, spreadsheets, and accounting software. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Create tasks involving bookkeeping, journal entries, accounts payable and receivable, bank reconciliations, an...
+- [SME Careers: English Language Expert](https://himalayas.app/companies/sme-careers/jobs/english-language-expert)  
+  Himalayas | posted Dec 02 17:28 UTC | score 5 | workflow, chatgpt, gemini, prompt, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Gibraltar, Greece, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, Malta, Monaco, Netherlands, New Zealand, Norway, Portugal, San Marino, Spain, Sweden, Switzerland, United Kingdom, United States
+  > In this hourly, remote contractor role, you will review AI-generated English-language responses and/or generate expert language content, evaluating reasoning quality and step-by-step edits while providing precise, actionable feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in logic, meaning, methodology, or conceptual understanding; fact-check information when needed; write high-quality explanations and model revisions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quality...
 - [SME Careers: Persian Team Lead](https://himalayas.app/companies/sme-careers/jobs/persian-team-lead)  
   Himalayas | posted Dec 02 15:44 UTC | score 5 | google sheets, workflow, prompt, llm, ai
   Fit: 10 | 
