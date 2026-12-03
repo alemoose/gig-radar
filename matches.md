@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 12:01 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 12:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-03 12:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | posted within 6 hours; explicit hiring intent
   Check: budget unknown
   > StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a probl...
-- [Reddit: Full-Stack Software Engineer, Signals](https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals)  
-  We Work Remotely | posted Dec 03 06:03 UTC | score 3 | **$190,800** | full-stack, ai
-  Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers...
 - [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
   HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
   Fit: 25 | posted within 6 hours; explicit hiring intent
@@ -40,6 +35,11 @@ Updated 2026-12-03 12:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown
   > Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Next.js, React, React Native, TypeScript, Node, Supabase/PostgreSQL, WordPress, OpenAI API integrations Résumé/Portfolio: [link 1] · [link 2] Email: sales@onetdigitalsolution.com Full-stack product engineer available for remote contract/freelance work. I build web apps, mobile apps, and AI features, and ship fast — happy to own a project end to end. Also do full MVP builds (idea → launch), e-commerce, and dashboards. Open to short gigs or ongoing.
+- [Reddit: Full-Stack Software Engineer, Signals](https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals)  
+  We Work Remotely | posted Dec 03 06:03 UTC | score 3 | **$190,800** | full-stack, ai
+  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers...
 - [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
   HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
   Fit: 20 | 
