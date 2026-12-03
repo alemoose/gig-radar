@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,11 @@ Updated 2026-12-03 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown
   > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
-- [Maven Clinic: Staff Software Engineer, AI/ML](https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml)  
-  We Work Remotely | posted Nov 30 18:33 UTC | score 10 | **$425** | langchain, agents, gemini, openai, python, vector
-  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
+- [Reddit: Senior Backend Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering)  
+  We Work Remotely | posted Dec 03 18:33 UTC | score 3 | **$190,800** | postgres, python, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
 - [*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*](https://news.ycombinator.com/item?id=50717205)  
   HN Who is hiring | posted Dec 01 16:39 UTC | score 11 | automation, full-stack, javascript, typescript, node.js, agents
   Fit: 17 | explicit hiring intent
