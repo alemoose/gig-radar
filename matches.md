@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 14:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 14:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-12-03 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platfo...
-- [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret)  
-  We Work Remotely | posted Dec 03 08:40 UTC | score 6 | **$125,000** | javascript, postgresql, typescript, node.js, python, react
-  Fit: 18 | posted within 6 hours; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectation...
 - [SME Careers: Chemical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/chemical-engineer-quality-assurance-lead-qal)  
   Himalayas | posted Dec 02 17:09 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
   Fit: 18 | 
@@ -135,6 +130,11 @@ Updated 2026-12-03 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
+- [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret)  
+  We Work Remotely | posted Dec 03 08:40 UTC | score 6 | **$125,000** | javascript, postgresql, typescript, node.js, python, react
+  Fit: 12 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectation...
 - [SME Careers: Kotlin Team Lead](https://himalayas.app/companies/sme-careers/jobs/kotlin-team-lead)  
   Himalayas | posted Dec 02 17:13 UTC | score 3 | google sheets, llm, ai
   Fit: 12 | 
@@ -145,11 +145,6 @@ Updated 2026-12-03 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: India, Malaysia, Saudi Arabia, United Arab Emirates, United States
   > In this hourly, remote contractor role, you will work as a Kannada Language Specialist (SME) to review AI-generated Kannada content and/or create high-quality Kannada reference content, evaluating language quality and step-by-step reasoning while providing precise written feedback. You will assess outputs for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, and adherence to the prompt; identify errors in meaning, mistranslation, register (formal vs informal), ambiguity, and logical consistency; fact-check claims when needed; write high-quality rewrites and model answers...
-- [SME Careers: Excel Team Lead](https://himalayas.app/companies/sme-careers/jobs/excel-team-lead)  
-  Himalayas | posted Dec 02 14:40 UTC | score 3 | google sheets, llm, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, format...
 - [Ontrac Solutions: Senior Full Stack Software Engineer â Java & GCP](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442)  
   Remote OK | posted Dec 02 05:00 UTC | score 9 | **$960 to $1,200/yr** | full stack, postgresql, typescript, workflow, agents, claude
   Fit: 12 | budget stated, verify scope and currency
@@ -170,11 +165,6 @@ Updated 2026-12-03 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Accountants to create realistic tasks that assess AI agents’ ability to complete everyday accounting workflows. You will develop original tasks and reference solutions, then evaluate agents working with financial records, spreadsheets, and accounting software. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Create tasks involving bookkeeping, journal entries, accounts payable and receivable, bank reconciliations, an...
-- [ASCENDING: Sr. Software Engineer, Cloud Platform](https://himalayas.app/companies/ascending/jobs/sr-software-engineer-cloud-platform)  
-  Himalayas | posted Dec 02 14:45 UTC | score 5 | automation, typescript, langchain, rag, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Senior Software Engineer, Cloud Platform Long term contract- 2+ years 100% remote in the continental US Our client, a premier national healthcare provider, is currently looking for a Senior Software Engineer on their Cloud Infrastructure team. You will be helping to build a new platform built on AWS & Azure cloud technologies. Our client's Cloud Platform Engineering team builds reusable software and platform capabilities that enable secure infrastructure across Microsoft Azure and Amazon Web Services. This senior software engineering role combines advanced Infrastructure as Code development...
 - [Location: Huntington Beach, CA, USA](https://news.ycombinator.com/item?id=50722404)  
   HN Who is hiring | posted Dec 01 23:12 UTC | score 5 | postgresql, typescript, claude, react, ai
   Fit: 10 | 
@@ -225,6 +215,11 @@ Updated 2026-12-03 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total Compensation + Generous Bonus Package We're a NYC hedge fund with an in-house AI research platform that our PMs and analysts use every day. Our agent workflows have directly contributed to our fund’s success and we are looking for talented engineers to join our team and scale our pipelines. You’ll be our firm’s dedicated engineer working on the cutting edge of applied AI in finance. If you’re excited about quick iteration, seeing your work make a direct impact, and working tightly wi...
+- [SME Careers: Excel Team Lead](https://himalayas.app/companies/sme-careers/jobs/excel-team-lead)  
+  Himalayas | posted Dec 02 14:40 UTC | score 3 | google sheets, llm, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, format...
 - [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
   Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
   Fit: 6 | 
@@ -235,6 +230,11 @@ Updated 2026-12-03 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
+- [ASCENDING: Sr. Software Engineer, Cloud Platform](https://himalayas.app/companies/ascending/jobs/sr-software-engineer-cloud-platform)  
+  Himalayas | posted Dec 02 14:45 UTC | score 5 | automation, typescript, langchain, rag, ai
+  Fit: 5 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Senior Software Engineer, Cloud Platform Long term contract- 2+ years 100% remote in the continental US Our client, a premier national healthcare provider, is currently looking for a Senior Software Engineer on their Cloud Infrastructure team. You will be helping to build a new platform built on AWS & Azure cloud technologies. Our client's Cloud Platform Engineering team builds reusable software and platform capabilities that enable secure infrastructure across Microsoft Azure and Amazon Web Services. This senior software engineering role combines advanced Infrastructure as Code development...
 - [Coefficient Giving: Senior Associate People Team](https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428)  
   Remote OK | posted Dec 02 00:00 UTC | score 3 | **$8** | automation, automate, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
