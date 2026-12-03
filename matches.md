@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -217,11 +217,6 @@ Updated 2026-12-03 19:30 UTC. Projects first, ranked by fit and freshness.
   > In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, format...
 - [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
   Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
-- [Rise Data Labs: AI Data Annotation and SQL Specialist](https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist)  
-  Himalayas | posted Nov 30 19:43 UTC | score 3 | python, ai
   Fit: 6 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
