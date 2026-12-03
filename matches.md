@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-03 03:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 03:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract...](https://news.ycombinator.com/item?id=50740373)  
+  HN Who is hiring | posted Dec 03 03:31 UTC | score 11 | **$120k** | typescript, workflow, agents, claude, gemini, openai
+  Fit: 38 | posted within 6 hours; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US...
 - [Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Frac...](https://news.ycombinator.com/item?id=50739801)  
   HN Who is hiring | posted Dec 03 02:12 UTC | score 10 | automation, automate, workflow, agents, n8n, ai
   Fit: 37 | workflow repair; posted within 6 hours; explicit hiring intent
