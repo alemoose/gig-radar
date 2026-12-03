@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 22:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -215,11 +215,6 @@ Updated 2026-12-03 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, format...
-- [Rise Data Labs: Mathematics AI Training Specialist](https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist)  
-  Himalayas | posted Nov 30 21:50 UTC | score 3 | python, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [ASCENDING: Sr. Software Engineer, Cloud Platform](https://himalayas.app/companies/ascending/jobs/sr-software-engineer-cloud-platform)  
   Himalayas | posted Dec 02 14:45 UTC | score 5 | automation, typescript, langchain, rag, ai
   Fit: 5 | explicit hiring intent
@@ -240,11 +235,6 @@ Updated 2026-12-03 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This rol...
-- [Rise Data Labs: AI Training Specialist - Python Developer](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-developer)  
-  Himalayas | posted Nov 30 21:47 UTC | score 4 | **USD 15 to 45/hourly** | python, ai
-  Fit: -3 | budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: Worldwide (check timezone)
-  > About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ours...
 - [SME Careers: Copywriter & Content Expert](https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert)  
   Himalayas | posted Dec 02 16:58 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
