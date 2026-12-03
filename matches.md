@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 15:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 15:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-03 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 29 | lead intake; explicit hiring intent
   Check: budget unknown
   > Location: India (IST, UTC+5:30) Remote: Yes, remote only Willing to relocate: No Technologies: Go, Python (FastAPI), TypeScript, Node.js, React, Next.js, PostgreSQL, Redis, AWS (Lambda, EC2, S3, RDS, EKS, CDK, IAM, Organizations), Terraform, Docker, Kubernetes, Supabase, OpenAI API, n8n, Make.com, Zapier Resume/CV: linkedin.com/in/aayush-m-542a78114 | github.com/CartoonSavage32 (PDF resume on request) Email: aayushmishra4@gmail.com Backend and cloud engineer with 3+ years of experience, working remotely with UK and German product teams. Open to contract or full-time, and I can start immedia...
-- [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
-  HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
-  Fit: 25 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown
-  > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
 - [Location: Gwalior, India](https://news.ycombinator.com/item?id=50723353)  
   HN Who is hiring | posted Dec 02 00:36 UTC | score 11 | react native, full-stack, postgresql, typescript, supabase, next.js
   Fit: 22 | 
@@ -60,6 +55,11 @@ Updated 2026-12-03 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | 
   Check: budget unknown
   > Location: (+3) But Worldwide — open to working with companies and clients in any country. Remote: Yes Availability: Full-time, part-time, freelance, contract, long-term collaboration. Technologies: React, JavaScript, Vite, Node.js, REST APIs, Claude API, OpenAI, Redis, Vercel, GitHub, MapLibre, AI integration, multilingual applications. Portfolio: https://www.plainwork.website/ I'm an independent AI Product Developer and founder of Plainwork Studio, where I design, build, launch and maintain production-ready AI-powered applications. My experience covers the entire product lifecycle, from co...
+- [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
+  HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
+  Fit: 19 | explicit hiring intent
+  Check: budget unknown
+  > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
 - [Maven Clinic: Staff Software Engineer, AI/ML](https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml)  
   We Work Remotely | posted Nov 30 18:33 UTC | score 10 | **$425** | langchain, agents, gemini, openai, python, vector
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -240,16 +240,16 @@ Updated 2026-12-03 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > design hr sys admin infosec education customer support dev marketing exec payroll c admin senior ops golang medical recruiter digital nomad Senior Associate, People Team Coefficient Giving is growing fast, and how we work is changing. Now is an unusually high-leverage moment to help build the People side of our organization: the structure, systems, and everyday experience that enable our team to do its best work on some of the world's most pressing problems. What you build today will shape how CG works for years to come. We're hiring at least one Senior Associate across our People Operation...
-- [SME Careers: Python Engineer](https://himalayas.app/companies/sme-careers/jobs/python-engineer)  
-  Himalayas | posted Dec 02 15:25 UTC | score 4 | prompt, python, ai
-  Fit: 4 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will assess solutions for correctness, code quality, performance, and adherence to the prompt; identify errors in logic, architecture, or methodology; fact-check technical information; craft clear, step-by-step explanations and exemplary solutions; and rate and compare multiple AI responses based on their reasoning quality and implementati...
 - [SME Careers: Copywriter & Content Expert](https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert)  
   Himalayas | posted Dec 02 16:58 UTC | score 3 | workflow, prompt, ai
   Fit: 2 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > In this hourly, remote contractor role, you will work as a Copywriting & Content Subject Matter Expert (SME) to review AI-generated marketing/content-writing outputs and/or create expert copy and content, evaluating reasoning quality, intent alignment, and step-by-step writing decisions while providing precise written feedback. You will assess solutions for accuracy, clarity, brand fit, tone, and adherence to the prompt; identify issues in logic, messaging, audience targeting, claims/compliance risk, structure, and style; fact-check statements where needed; write high-quality explanations a...
+- [SME Careers: Python Engineer](https://himalayas.app/companies/sme-careers/jobs/python-engineer)  
+  Himalayas | posted Dec 02 15:25 UTC | score 4 | prompt, python, ai
+  Fit: -2 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will assess solutions for correctness, code quality, performance, and adherence to the prompt; identify errors in logic, architecture, or methodology; fact-check technical information; craft clear, step-by-step explanations and exemplary solutions; and rate and compare multiple AI responses based on their reasoning quality and implementati...
 - [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
   We Work Remotely | posted Dec 01 18:40 UTC | score 4 | langchain, openai, ai
   Fit: -2 | 
