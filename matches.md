@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 15:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 15:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,21 +80,6 @@ Updated 2026-12-03 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown; check eligibility: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Gibraltar, Greece, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, Malta, Monaco, Netherlands, New Zealand, Norway, Portugal, San Marino, Spain, Sweden, Switzerland, United Kingdom, United States
   > In this hourly, remote contractor role, you will review AI-generated English-language responses and/or generate expert language content, evaluating reasoning quality and step-by-step edits while providing precise, actionable feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in logic, meaning, methodology, or conceptual understanding; fact-check information when needed; write high-quality explanations and model revisions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quality...
-- [SME Careers: Persian Team Lead](https://himalayas.app/companies/sme-careers/jobs/persian-team-lead)  
-  Himalayas | posted Dec 02 15:44 UTC | score 5 | google sheets, workflow, prompt, llm, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: Armenia, Canada, Pakistan, Tajikistan, United Arab Emirates, United Kingdom, United States, Uzbekistan
-  > In this hourly, remote contractor role, you will work as a Persian (Farsi) Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Persian/Farsi AI training projects. You will review AI-generated Persian/Farsi content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherenc...
-- [EVT: Engenheiro de IA Sênior (68450)](https://himalayas.app/companies/evt/jobs/engenheiro-de-ia-senior-68450)  
-  Himalayas | posted Dec 02 15:38 UTC | score 5 | embeddings, prompt, python, rag, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: United States
-  > Há mais de 20 anos, a EVT é referência em soluções corporativas de TI, promovendo a transformação digital de seus parceiros e clientes. Com uma equipe altamente qualificada, atuamos tanto no desenvolvimento de soluções quanto na alocação de profissionais especializados dentro dos nossos clientes. Atendemos grandes empresas dos mais diversos segmentos, sempre com foco em oferecer tecnologia de ponta, contato próximo e resultados que geram valor real para os negócios. 🤝💙 Na EVT, vivemos nossos valores no dia a dia: Respeito, Parceria, Eficiência, Inovação e Resultados. É isso que garante entr...
-- [SME Careers: Data Scientist Team Lead](https://himalayas.app/companies/sme-careers/jobs/data-scientist-team-lead)  
-  Himalayas | posted Dec 02 15:33 UTC | score 5 | google sheets, workflow, python, llm, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Data Scientist Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across data science AI training projects. You will review AI-generated data science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for statistical accuracy, data reasoning, model-selection quality, code correctness, reproducibility, metric interpretation, business-context awareness, clarit...
 - [CENSUS SA: Front End Software Engineer (6-Month Fixed Term)](https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term)  
   Himalayas | posted Nov 30 18:04 UTC | score 8 | api integration, full-stack, javascript, playwright, typescript, react
   Fit: 16 | 
@@ -110,11 +95,6 @@ Updated 2026-12-03 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills and experience (One combined PDF + proof links) An AI project for your application (Send together with the other two documents) Email subject: [AI Orchestrator] Your name · Open year-round Apply by email: circuscompany · Making technology fun and delicious AI Orchestrator (AI Product Builder) We're looking for someo...
-- [SME Careers: C++ Team Lead](https://himalayas.app/companies/sme-careers/jobs/c-team-lead)  
-  Himalayas | posted Dec 02 15:32 UTC | score 4 | google sheets, workflow, llm, ai
-  Fit: 14 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a C++ Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across C++ AI training projects. You will review AI-generated C++ code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, memory safety, performance, algorithmic reasoning, debugging accuracy, readability, maintainability, formatting, instruction-fol...
 - [Mercor: Fraud Engineer - AI Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer)  
   Himalayas | posted Dec 01 19:42 UTC | score 5 | **USD 80 to 80/hourly** | agents, claude, gemini, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -160,6 +140,21 @@ Updated 2026-12-03 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Australia, Canada, Ireland, New Zealand, United Kingdom, United States
   > About the opportunity Anyone AI is seeking Accountants to create realistic tasks that assess AI agents’ ability to complete everyday accounting workflows. You will develop original tasks and reference solutions, then evaluate agents working with financial records, spreadsheets, and accounting software. Company: Anyone AI Location: Remote Engagement: Project-based with flexible hours Compensation: US$80–US$150 per hour, depending on expertise and project requirementsResponsibilities Create tasks involving bookkeeping, journal entries, accounts payable and receivable, bank reconciliations, an...
+- [SME Careers: Persian Team Lead](https://himalayas.app/companies/sme-careers/jobs/persian-team-lead)  
+  Himalayas | posted Dec 02 15:44 UTC | score 5 | google sheets, workflow, prompt, llm, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: Armenia, Canada, Pakistan, Tajikistan, United Arab Emirates, United Kingdom, United States, Uzbekistan
+  > In this hourly, remote contractor role, you will work as a Persian (Farsi) Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Persian/Farsi AI training projects. You will review AI-generated Persian/Farsi content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherenc...
+- [EVT: Engenheiro de IA Sênior (68450)](https://himalayas.app/companies/evt/jobs/engenheiro-de-ia-senior-68450)  
+  Himalayas | posted Dec 02 15:38 UTC | score 5 | embeddings, prompt, python, rag, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: United States
+  > Há mais de 20 anos, a EVT é referência em soluções corporativas de TI, promovendo a transformação digital de seus parceiros e clientes. Com uma equipe altamente qualificada, atuamos tanto no desenvolvimento de soluções quanto na alocação de profissionais especializados dentro dos nossos clientes. Atendemos grandes empresas dos mais diversos segmentos, sempre com foco em oferecer tecnologia de ponta, contato próximo e resultados que geram valor real para os negócios. 🤝💙 Na EVT, vivemos nossos valores no dia a dia: Respeito, Parceria, Eficiência, Inovação e Resultados. É isso que garante entr...
+- [SME Careers: Data Scientist Team Lead](https://himalayas.app/companies/sme-careers/jobs/data-scientist-team-lead)  
+  Himalayas | posted Dec 02 15:33 UTC | score 5 | google sheets, workflow, python, llm, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Data Scientist Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across data science AI training projects. You will review AI-generated data science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for statistical accuracy, data reasoning, model-selection quality, code correctness, reproducibility, metric interpretation, business-context awareness, clarit...
 - [Location: Huntington Beach, CA, USA](https://news.ycombinator.com/item?id=50722404)  
   HN Who is hiring | posted Dec 01 23:12 UTC | score 5 | postgresql, typescript, claude, react, ai
   Fit: 10 | 
@@ -195,6 +190,11 @@ Updated 2026-12-03 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Chat Generalist Type:Contract Compensation:$30/hour Location:Remote Commitment:10 hours/weekRole Responsibilities Write short, realistic requests similar to those a real user would type. Collaborate with the AI assistant on tasks, guiding it, answering questions, and correcting errors. Evaluate the experience and deliverables, providing conci...
+- [SME Careers: C++ Team Lead](https://himalayas.app/companies/sme-careers/jobs/c-team-lead)  
+  Himalayas | posted Dec 02 15:32 UTC | score 4 | google sheets, workflow, llm, ai
+  Fit: 8 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a C++ Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across C++ AI training projects. You will review AI-generated C++ code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, memory safety, performance, algorithmic reasoning, debugging accuracy, readability, maintainability, formatting, instruction-fol...
 - [Location: Jaipur, India](https://news.ycombinator.com/item?id=50716744)  
   HN Who is hiring | posted Dec 01 16:08 UTC | score 7 | **$500K** | postgresql, langchain, agents, python, react, rag
   Fit: 8 | budget stated, verify scope and currency
