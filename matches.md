@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 22:01 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-03 22:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,11 +70,6 @@ Updated 2026-12-03 22:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > other analyst crypto finance remote remote work part time education To apply for this position, please complete our online application form: https://quintoltd.com/work/11 Quinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment. We are looking for a Market Specialist to support our market research and day-to-day analyti...
-- [circuscompany: AI Orchestrator (AI Product Builder)](https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder)  
-  Himalayas | posted Nov 30 22:13 UTC | score 3 | **USD 37450 to 112350/annual** | agents, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills and experience (One combined PDF + proof links) An AI project for your application (Send together with the other two documents) Email subject: [AI Orchestrator] Your name · Open year-round Apply by email: circuscompany · Making technology fun and delicious AI Orchestrator (AI Product Builder) We're looking for someo...
 - [Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | http...](https://news.ycombinator.com/item?id=50735983)  
   HN Who is hiring | posted Dec 02 20:52 UTC | score 5 | **$150k-$250k** | full-stack, typescript, next.js, react, ai
   Fit: 14 | budget stated, verify scope and currency
