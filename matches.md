@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 20:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -170,11 +170,6 @@ Updated 2026-12-04 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown
   > Location: Huntington Beach, CA, USA Remote: Yes Willing to relocate: No Technologies: C#/.NET, TypeScript, React, PostgreSQL, Linux, AI-assisted development (Claude Code and similar) Résumé/CV: https://aiwebcenter.com/about/resume/ Email: hello@aiwebcenter.com Fractional CTO and contract work: web apps that do real work (booking, ordering, portals, quoting), modernizing older systems, and shipping faster with AI coding tools without losing quality. Twelve working examples you can click through: https://aiwebcenter.com/work/examples/
-- [Kaplan: Part-time Engineering or Architecture Subject Matter Expert, AI Content Develope](https://himalayas.app/companies/kaplan/jobs/part-time-engineering-or-architecture-subject-matter-expert-ai-content-develope)  
-  Himalayas | posted Dec 01 20:26 UTC | score 3 | **USD 35 to 35/hourly** | prompt, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Job Title Part-time Engineering or Architecture Subject Matter Expert, AI Content DeveloperJob Description Mandatory Qualifications – Read Before Applying Applicants must hold an active professional license (PE or RA) to be considered for this role. Candidates who possess a degree but have not yet obtained licensure do not meet the requirements for this position.About Us Kaplan is a global leader in education, with over 80 years of experience expanding educational access and innovating instructional methods. We are committed to helping professionals achieve their licensure goals through hig...
 - [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
   Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
   Fit: 9 | explicit hiring intent
