@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,11 @@ Updated 2026-12-04 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 37 | posted within 6 hours; explicit hiring intent
   Check: budget unknown
   > Location: Bhilai, India Remote: Yes (can overlap with US Eastern / Europe hours) Willing to relocate: Yes Technologies: Python, PyTorch, Scikit-learn, LLMs (OpenAI API, LlamaIndex, LangChain), RAG, AI agents, Qdrant, YOLO / OpenCV, FastAPI, PostgreSQL, Docker, AWS, TypeScript/React, GitHub Actions Résumé/CV: https://amanparganiha.github.io Email: aman.parganiha.16@gmail.com M.Tech (AI/ML) student who ships ML to production. Built and deployed a real-time computer vision system that runs live on an industrial client's production line (0 missed detections, ~2.6 mm error). Built an ML ranking...
+- [Reddit: Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering)  
+  We Work Remotely | posted Dec 04 18:31 UTC | score 5 | **$164,200** | javascript, typescript, next.js, react, ai
+  Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
 - [Location: India (IST, UTC+5:30)](https://news.ycombinator.com/item?id=50725050)  
   HN Who is hiring | posted Dec 02 04:32 UTC | score 17 | automation, postgresql, typescript, make.com, supabase, next.js
   Fit: 29 | lead intake; explicit hiring intent
@@ -30,6 +35,11 @@ Updated 2026-12-04 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | workflow repair; explicit hiring intent
   Check: budget unknown
   > Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic workflows across product, GTM, and support. We are a start-up in San Francisco, ex YC and Oxford PhD, and backed by top investors like IA Ventures, LVMH, and Tuesday.vc. You can learn more about us from our Show HN today: https://news.ycombinat...
+- [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida)  
+  We Work Remotely | posted Dec 04 18:32 UTC | score 6 | **$200,000 - $230,000** | automation, playwright, agents, claude, llm, ai
+  Fit: 23 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Hybrid @ Bellevue or Remote @ Florida About the role OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and sellers use every day. That changes what quality means and how it gets done. We're hiring an Engineering Manager, Quality, reporting to the SVP of Engineering, to lead that shift. Your mission: let engineering move faster without breaking things. You'll turn QA from a gate at the end of the pipeline into a platform that's built into how we ship. You'll own OfferUp's quality strat...
 - [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
   Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
   Fit: 22 | 
@@ -85,11 +95,6 @@ Updated 2026-12-04 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Fraud Engineer (Coding Agent Experience) Type:Contract Compensation:$80/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex fraud and risk engineering tasks. Review model-generated implementations involving fraud detection systems, risk scoring models, abuse prevention tooling, and transaction...
-- [Mercor: AI Developer Trace Task Auditor](https://himalayas.app/companies/mercor/jobs/ai-developer-trace-task-auditor)  
-  Himalayas | posted Dec 01 18:38 UTC | score 5 | **USD 70 to 90/hourly** | full-stack, workflow, claude, ai
-  Fit: 14 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Developer Trace Task Auditor Type:Contract Compensation:$70–$90/hour Location:RemoteRole Responsibilities Evaluate the quality and correctness of AI-assisted software-development traces to enhance model training and evaluation. Assess end-to-end coding sessions produced with AI-assisted developer tools for correctness, workflow soundness, and...
 - [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
   HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
   Fit: 13 | explicit hiring intent
@@ -115,11 +120,6 @@ Updated 2026-12-04 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming ABOUT ONTRAC SOLUTIONS Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline processes, and deliver tangible results. By creating value beyond the hype, we help businesses modernize technology and build new strategies that fuel growth. Our team is committed to innovation, collaboration, and excellence, empowering our clients to succeed in an evolving digital landscape. OVERVIEW Ontrac is seeking a Senior Full Stack Software En...
-- [Reddit: Senior Backend Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering)  
-  We Work Remotely | posted Dec 03 18:33 UTC | score 3 | **$190,800** | postgres, python, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
 - [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps)  
   We Work Remotely | posted Dec 03 16:20 UTC | score 6 | **$1** | automation, full-stack, automate, agents, react, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -260,6 +260,11 @@ Updated 2026-12-04 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, format...
+- [Reddit: Senior Backend Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering)  
+  We Work Remotely | posted Dec 03 18:33 UTC | score 3 | **$190,800** | postgres, python, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
 - [ASCENDING: Sr. Software Engineer, Cloud Platform](https://himalayas.app/companies/ascending/jobs/sr-software-engineer-cloud-platform)  
   Himalayas | posted Dec 02 14:45 UTC | score 5 | automation, typescript, langchain, rag, ai
   Fit: 5 | explicit hiring intent
@@ -300,11 +305,6 @@ Updated 2026-12-04 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will assess solutions for correctness, code quality, performance, and adherence to the prompt; identify errors in logic, architecture, or methodology; fact-check technical information; craft clear, step-by-step explanations and exemplary solutions; and rate and compare multiple AI responses based on their reasoning quality and implementati...
-- [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
-  We Work Remotely | posted Dec 01 18:40 UTC | score 4 | langchain, openai, ai
-  Fit: -2 | 
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This rol...
 - [SME Careers: Financial Analyst](https://himalayas.app/companies/sme-careers/jobs/financial-analyst)  
   Himalayas | posted Dec 03 10:11 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
