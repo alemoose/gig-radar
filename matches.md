@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 08:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 08:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,6 +45,11 @@ Updated 2026-12-04 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote Kit is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better marketing hub to rely on to grow audiences, automate email marketing, and sell digital products — all within one platform. More importantly, there isn't a team more committed to helping creators earn a living. We're on a mission to help creators earn $1 billion using our creator marketing platform. We have always been 100% independent a...
+- [TRM Labs: Partnerships Operations Associate](https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505)  
+  Remote OK | posted Dec 03 08:40 UTC | score 4 | **$220** | automation, automate, saas, ai
+  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
+  > sales Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Data Partnerships Associate, youâll help grow our data partner network and manage relationships with existing partners. Youâll identify and qualify prospective partners, lead outreach and follow-up, and suppo...
 - [*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*](https://news.ycombinator.com/item?id=50717205)  
   HN Who is hiring | posted Dec 01 16:39 UTC | score 11 | automation, full-stack, javascript, typescript, node.js, agents
   Fit: 17 | explicit hiring intent
@@ -140,11 +145,6 @@ Updated 2026-12-04 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam
   > This is an hourly-paid, fully remote contractor role where you will review AI-generated responses and/or generate C#/.NET engineering content, evaluating reasoning quality and step-by-step problem-solving. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology or conceptual understanding; fact-check technical claims; and rate/compare multiple responses based on correctness and reasoning quality. You will also produce high-quality explanations and model solutions that demonstrate correct methods and clear communication. This role is with...
-- [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret)  
-  We Work Remotely | posted Dec 03 08:40 UTC | score 6 | **$125,000** | javascript, postgresql, typescript, node.js, python, react
-  Fit: 12 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectation...
 - [SME Careers: Electrical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/electrical-engineer-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 08:15 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
   Fit: 12 | 
@@ -270,6 +270,11 @@ Updated 2026-12-04 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total Compensation + Generous Bonus Package We're a NYC hedge fund with an in-house AI research platform that our PMs and analysts use every day. Our agent workflows have directly contributed to our fund’s success and we are looking for talented engineers to join our team and scale our pipelines. You’ll be our firm’s dedicated engineer working on the cutting edge of applied AI in finance. If you’re excited about quick iteration, seeing your work make a direct impact, and working tightly wi...
+- [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret)  
+  We Work Remotely | posted Dec 03 08:40 UTC | score 6 | **$125,000** | javascript, postgresql, typescript, node.js, python, react
+  Fit: 6 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectation...
 - [SME Careers: Kotlin Team Lead](https://himalayas.app/companies/sme-careers/jobs/kotlin-team-lead)  
   Himalayas | posted Dec 02 17:13 UTC | score 3 | google sheets, llm, ai
   Fit: 6 | 
@@ -305,16 +310,6 @@ Updated 2026-12-04 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > In this hourly, remote contractor role, you will work as a Financial Analysis Subject Matter Expert (SME) to review AI-generated financial analysis and business-finance responses and/or create expert finance content, evaluating reasoning quality and step-by-step analytical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in financial modeling logic, assumptions, unit economics, valuation reasoning, forecasting, and metric interpretation; fact-check finance concepts and calculations; write...
-- [SME Careers: Medical Doctor (Specialist)](https://himalayas.app/companies/sme-careers/jobs/medical-doctor-specialist)  
-  Himalayas | posted Dec 03 08:41 UTC | score 3 | workflow, prompt, ai
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > In this hourly, remote contractor role, you will work as a Medical Doctor (Specialist) Subject Matter Expert (SME) to review AI-generated clinical responses and/or create expert medical content, evaluating reasoning quality and step-by-step clinical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, safety, and adherence to the prompt; identify errors in clinical methodology, differential diagnosis, risk stratification, red-flag recognition, test interpretation, and treatment planning; fact-check medical information; write high-quality...
-- [SME Careers: Data Scientist](https://himalayas.app/companies/sme-careers/jobs/data-scientist)  
-  Himalayas | posted Dec 03 08:31 UTC | score 3 | prompt, python, ai
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: Germany, India, United States; seniority requirement needs review
-  > As a Data Scientist, you will work remotely on an hourly paid basis to review AI-generated analytical reasoning, code, and model outputs, as well as generate high-quality reference solutions and explanations for complex data problems. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology, modeling choices, or statistical reasoning; fact-check quantitative claims; write clear, step-by-step explanations and model solutions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quali...
 - [Brillio: IVR Product Owner with Conversational AI - R01573697](https://himalayas.app/companies/brillio/jobs/ivr-product-owner-with-conversational-ai-r01573697)  
   Himalayas | posted Dec 03 07:19 UTC | score 4 | **USD 78 to 80/hourly** | agents, prompt, ai
   Fit: 2 | budget stated, verify scope and currency
@@ -340,6 +335,16 @@ Updated 2026-12-04 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This rol...
+- [SME Careers: Medical Doctor (Specialist)](https://himalayas.app/companies/sme-careers/jobs/medical-doctor-specialist)  
+  Himalayas | posted Dec 03 08:41 UTC | score 3 | workflow, prompt, ai
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Medical Doctor (Specialist) Subject Matter Expert (SME) to review AI-generated clinical responses and/or create expert medical content, evaluating reasoning quality and step-by-step clinical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, safety, and adherence to the prompt; identify errors in clinical methodology, differential diagnosis, risk stratification, red-flag recognition, test interpretation, and treatment planning; fact-check medical information; write high-quality...
+- [SME Careers: Data Scientist](https://himalayas.app/companies/sme-careers/jobs/data-scientist)  
+  Himalayas | posted Dec 03 08:31 UTC | score 3 | prompt, python, ai
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: Germany, India, United States; seniority requirement needs review
+  > As a Data Scientist, you will work remotely on an hourly paid basis to review AI-generated analytical reasoning, code, and model outputs, as well as generate high-quality reference solutions and explanations for complex data problems. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology, modeling choices, or statistical reasoning; fact-check quantitative claims; write clear, step-by-step explanations and model solutions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quali...
 - [SME Careers: Tax and Audit Expert](https://himalayas.app/companies/sme-careers/jobs/tax-and-audit-expert)  
   Himalayas | posted Dec 03 07:36 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
