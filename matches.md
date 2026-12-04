@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 07:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 07:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-04 07:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Red-Teaming Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across AI red-teaming and safety-evaluation projects. You will review AI-generated safety evaluations, adversarial prompts, risk analyses, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure that all contributors follow the expected quality standards.You will assess work for risk identification, adversarial reasoning, policy awareness, safety taxonomy alignment, prompt qu...
-- [SME Careers: Economics Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/economics-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 07:34 UTC | score 5 | google sheets, workflow, python, llm, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: India, United States
-  > In this hourly, remote contractor role, you will work as an Economics Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across economics-focused AI training projects. You will review AI-generated economics content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for economic accuracy, model reasoning, assumptions, data interpretation, calculation correctness, graph interpretation, policy nuance, clarity, for...
 - [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
   Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
   Fit: 15 | explicit hiring intent
@@ -185,6 +180,11 @@ Updated 2026-12-04 07:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
+- [SME Careers: Economics Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/economics-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 07:34 UTC | score 5 | google sheets, workflow, python, llm, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: India, United States
+  > In this hourly, remote contractor role, you will work as an Economics Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across economics-focused AI training projects. You will review AI-generated economics content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for economic accuracy, model reasoning, assumptions, data interpretation, calculation correctness, graph interpretation, policy nuance, clarity, for...
 - [SME Careers: English Language Expert](https://himalayas.app/companies/sme-careers/jobs/english-language-expert)  
   Himalayas | posted Dec 02 17:28 UTC | score 5 | workflow, chatgpt, gemini, prompt, ai
   Fit: 10 | 
@@ -320,11 +320,6 @@ Updated 2026-12-04 07:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; check eligibility: Germany, India, United States; seniority requirement needs review
   > As a Data Scientist, you will work remotely on an hourly paid basis to review AI-generated analytical reasoning, code, and model outputs, as well as generate high-quality reference solutions and explanations for complex data problems. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology, modeling choices, or statistical reasoning; fact-check quantitative claims; write clear, step-by-step explanations and model solutions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quali...
-- [SME Careers: Tax and Audit Expert](https://himalayas.app/companies/sme-careers/jobs/tax-and-audit-expert)  
-  Himalayas | posted Dec 03 07:36 UTC | score 3 | workflow, prompt, ai
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > In this hourly, remote contractor role, you will work as a Tax & Audit Subject Matter Expert (SME) to review AI-generated tax and audit responses and/or create expert accounting content, evaluating reasoning quality and step-by-step problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, completeness, and adherence to the prompt; identify errors in tax treatment, compliance logic, audit methodology, risk assessment, internal controls, and financial reporting linkages; fact-check technical claims; write high-quality explanations and model so...
 - [Brillio: IVR Product Owner with Conversational AI - R01573697](https://himalayas.app/companies/brillio/jobs/ivr-product-owner-with-conversational-ai-r01573697)  
   Himalayas | posted Dec 03 07:19 UTC | score 4 | **USD 78 to 80/hourly** | agents, prompt, ai
   Fit: 2 | budget stated, verify scope and currency
@@ -345,6 +340,11 @@ Updated 2026-12-04 07:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This rol...
+- [SME Careers: Tax and Audit Expert](https://himalayas.app/companies/sme-careers/jobs/tax-and-audit-expert)  
+  Himalayas | posted Dec 03 07:36 UTC | score 3 | workflow, prompt, ai
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Tax & Audit Subject Matter Expert (SME) to review AI-generated tax and audit responses and/or create expert accounting content, evaluating reasoning quality and step-by-step problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, completeness, and adherence to the prompt; identify errors in tax treatment, compliance logic, audit methodology, risk assessment, internal controls, and financial reporting linkages; fact-check technical claims; write high-quality explanations and model so...
 - [PeopleGrove: Senior Vice President, Client Success & Implementation](https://remoteOK.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478)  
   Remote OK | posted Dec 03 00:00 UTC | score 3 | automation, saas, ai
   Fit: -4 | 
