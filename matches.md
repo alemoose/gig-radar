@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 08:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 08:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-04 08:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 29 | lead intake; explicit hiring intent
   Check: budget unknown
   > Location: India (IST, UTC+5:30) Remote: Yes, remote only Willing to relocate: No Technologies: Go, Python (FastAPI), TypeScript, Node.js, React, Next.js, PostgreSQL, Redis, AWS (Lambda, EC2, S3, RDS, EKS, CDK, IAM, Organizations), Terraform, Docker, Kubernetes, Supabase, OpenAI API, n8n, Make.com, Zapier Resume/CV: linkedin.com/in/aayush-m-542a78114 | github.com/CartoonSavage32 (PDF resume on request) Email: aayushmishra4@gmail.com Backend and cloud engineer with 3+ years of experience, working remotely with UK and German product teams. Open to contract or full-time, and I can start immedia...
-- [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
-  Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
-  Fit: 28 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a JavaScript Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across JavaScript AI training projects. You will review AI-generated JavaScript code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for code correctness, reasoning quality, runtime behavior, debugging accuracy, readability, maintainability, performance, security awareness, test coverage,...
 - [Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract...](https://news.ycombinator.com/item?id=50740373)  
   HN Who is hiring | posted Dec 03 03:31 UTC | score 11 | **$120k** | typescript, workflow, agents, claude, gemini, openai
   Fit: 26 | budget stated, verify scope and currency
@@ -25,6 +20,11 @@ Updated 2026-12-04 08:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | workflow repair; explicit hiring intent
   Check: budget unknown
   > Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic workflows across product, GTM, and support. We are a start-up in San Francisco, ex YC and Oxford PhD, and backed by top investors like IA Ventures, LVMH, and Tuesday.vc. You can learn more about us from our Show HN today: https://news.ycombinat...
+- [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
+  Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
+  Fit: 22 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a JavaScript Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across JavaScript AI training projects. You will review AI-generated JavaScript code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for code correctness, reasoning quality, runtime behavior, debugging accuracy, readability, maintainability, performance, security awareness, test coverage,...
 - [Location: Gwalior, India](https://news.ycombinator.com/item?id=50723353)  
   HN Who is hiring | posted Dec 02 00:36 UTC | score 11 | react native, full-stack, postgresql, typescript, supabase, next.js
   Fit: 22 | 
@@ -80,11 +80,6 @@ Updated 2026-12-04 08:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Red-Teaming Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across AI red-teaming and safety-evaluation projects. You will review AI-generated safety evaluations, adversarial prompts, risk analyses, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure that all contributors follow the expected quality standards.You will assess work for risk identification, adversarial reasoning, policy awareness, safety taxonomy alignment, prompt qu...
-- [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
-  Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
-  Fit: 15 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > TypeScript Developer (AI Training)About the Role What if your deep TypeScript expertise could directly influence how AI writes code for millions of developers around the world? We're looking for experienced TypeScript developers to evaluate, critique, and guide AI-generated code — ensuring it's type-safe, idiomatic, scalable, and built to modern standards. This is a fully remote, flexible contract role designed for seasoned TypeScript professionals who know the language inside and out. You'll work alongside leading AI research teams to help shape the next generation of AI coding tools. Orga...
 - [StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract](https://news.ycombinator.com/item?id=50742258)  
   HN Who is hiring | posted Dec 03 07:54 UTC | score 5 | typescript, agents, react, ai
   Fit: 15 | explicit hiring intent
@@ -240,11 +235,11 @@ Updated 2026-12-04 08:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Chat Generalist Type:Contract Compensation:$30/hour Location:Remote Commitment:10 hours/weekRole Responsibilities Write short, realistic requests similar to those a real user would type. Collaborate with the AI assistant on tasks, guiding it, answering questions, and correcting errors. Evaluate the experience and deliverables, providing conci...
-- [Alignerr: Python Insfrastructure Engineer - Model Evaluation](https://himalayas.app/companies/alignerr/jobs/python-insfrastructure-engineer-model-evaluation)  
-  Himalayas | posted Dec 03 08:04 UTC | score 4 | full-stack, python, ai
+- [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
+  Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Python Infrastructure Engineer — Model Evaluation (AI Training)About the Role What if your Python engineering skills could directly shape how the world's most advanced AI models are built, tested, and improved? We're looking for a Senior Python Infrastructure Engineer to design and build the data pipelines, annotation tooling, and evaluation systems that sit at the heart of cutting-edge AI research. This is a fully remote, flexible contract role working alongside leading AI labs on real production infrastructure. If you're a seasoned Python engineer who wants meaningful, high-impact work —...
+  > TypeScript Developer (AI Training)About the Role What if your deep TypeScript expertise could directly influence how AI writes code for millions of developers around the world? We're looking for experienced TypeScript developers to evaluate, critique, and guide AI-generated code — ensuring it's type-safe, idiomatic, scalable, and built to modern standards. This is a fully remote, flexible contract role designed for seasoned TypeScript professionals who know the language inside and out. You'll work alongside leading AI research teams to help shape the next generation of AI coding tools. Orga...
 - [SME Careers: Psychology Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/psychology-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 07:24 UTC | score 4 | google sheets, workflow, llm, ai
   Fit: 8 | 
@@ -305,6 +300,11 @@ Updated 2026-12-04 08:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This role will be responsible for dr...
+- [Alignerr: Python Insfrastructure Engineer - Model Evaluation](https://himalayas.app/companies/alignerr/jobs/python-insfrastructure-engineer-model-evaluation)  
+  Himalayas | posted Dec 03 08:04 UTC | score 4 | full-stack, python, ai
+  Fit: 3 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Python Infrastructure Engineer — Model Evaluation (AI Training)About the Role What if your Python engineering skills could directly shape how the world's most advanced AI models are built, tested, and improved? We're looking for a Senior Python Infrastructure Engineer to design and build the data pipelines, annotation tooling, and evaluation systems that sit at the heart of cutting-edge AI research. This is a fully remote, flexible contract role working alongside leading AI labs on real production infrastructure. If you're a seasoned Python engineer who wants meaningful, high-impact work —...
 - [SME Careers: Financial Analyst](https://himalayas.app/companies/sme-careers/jobs/financial-analyst)  
   Himalayas | posted Dec 03 10:11 UTC | score 3 | workflow, prompt, ai
   Fit: 2 | 
