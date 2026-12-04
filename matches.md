@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 08:55 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -135,11 +135,6 @@ Updated 2026-12-04 08:55 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown
   > Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) | Starts around mid-2027 if our research proposal is funded Mokarran Industries is a small defense research and development company in Charleston, South Carolina. We're lining up a part-time developer for a research project of several months, starting around mid-2027 if it's funded. You'd review and write simulation and reinforcement-learning code in Python (numpy, Gymnasium, Stable-Baselines3). Much of the code is written with an AI coding tool, so you'd check AI-written code closely,...
-- [SME Careers: C# Engineer](https://himalayas.app/companies/sme-careers/jobs/c-engineer-364472060)  
-  Himalayas | posted Dec 03 08:55 UTC | score 3 | postgresql, prompt, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam
-  > This is an hourly-paid, fully remote contractor role where you will review AI-generated responses and/or generate C#/.NET engineering content, evaluating reasoning quality and step-by-step problem-solving. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology or conceptual understanding; fact-check technical claims; and rate/compare multiple responses based on correctness and reasoning quality. You will also produce high-quality explanations and model solutions that demonstrate correct methods and clear communication. This role is with...
 - [SME Careers: Electrical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/electrical-engineer-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 08:15 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
   Fit: 12 | 
@@ -270,6 +265,11 @@ Updated 2026-12-04 08:55 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Newtyn Management | Senior AI Engineer (Full Time) | NYC preferred / Hybrid 2-3 days | 185k - 215k USD Total Compensation + Generous Bonus Package We're a NYC hedge fund with an in-house AI research platform that our PMs and analysts use every day. Our agent workflows have directly contributed to our fund’s success and we are looking for talented engineers to join our team and scale our pipelines. You’ll be our firm’s dedicated engineer working on the cutting edge of applied AI in finance. If you’re excited about quick iteration, seeing your work make a direct impact, and working tightly wi...
+- [SME Careers: C# Engineer](https://himalayas.app/companies/sme-careers/jobs/c-engineer-364472060)  
+  Himalayas | posted Dec 03 08:55 UTC | score 3 | postgresql, prompt, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam
+  > This is an hourly-paid, fully remote contractor role where you will review AI-generated responses and/or generate C#/.NET engineering content, evaluating reasoning quality and step-by-step problem-solving. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology or conceptual understanding; fact-check technical claims; and rate/compare multiple responses based on correctness and reasoning quality. You will also produce high-quality explanations and model solutions that demonstrate correct methods and clear communication. This role is with...
 - [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret)  
   We Work Remotely | posted Dec 03 08:40 UTC | score 6 | **$125,000** | javascript, postgresql, typescript, node.js, python, react
   Fit: 6 | budget stated, verify scope and currency
