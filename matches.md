@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 09:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 09:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-04 09:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | 
   Check: budget unknown
   > Location: (+3) But Worldwide — open to working with companies and clients in any country. Remote: Yes Availability: Full-time, part-time, freelance, contract, long-term collaboration. Technologies: React, JavaScript, Vite, Node.js, REST APIs, Claude API, OpenAI, Redis, Vercel, GitHub, MapLibre, AI integration, multilingual applications. Portfolio: https://www.plainwork.website/ I'm an independent AI Product Developer and founder of Plainwork Studio, where I design, build, launch and maintain production-ready AI-powered applications. My experience covers the entire product lifecycle, from co...
-- [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
-  HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
-  Fit: 19 | explicit hiring intent
-  Check: budget unknown
-  > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
 - [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps)  
   We Work Remotely | posted Dec 03 16:20 UTC | score 6 | **$1** | automation, full-stack, automate, agents, react, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -130,6 +125,11 @@ Updated 2026-12-04 09:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
+- [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
+  HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
+  Fit: 13 | explicit hiring intent
+  Check: budget unknown
+  > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
 - [Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) |...](https://news.ycombinator.com/item?id=50753951)  
   HN Who is hiring | posted Dec 03 23:23 UTC | score 3 | python, ai
   Fit: 12 | 
