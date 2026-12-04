@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-04 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 23:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Xperteez Technology: Sr. Full-Stack Software Engineer | Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241)  
+  Himalayas | posted Dec 04 19:10 UTC | score 9 | **USD 50 to 100/hourly** | full-stack, javascript, typescript, workflow, node.js, python
+  Fit: 39 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Job DescriptionFull-Stack Software Engineer Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired as long as there is activity. We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks across front-end and back-end systems and h...
 - [Reddit: Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering)  
   We Work Remotely | posted Dec 04 18:31 UTC | score 5 | **$164,200** | javascript, typescript, next.js, react, ai
   Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
@@ -30,11 +35,41 @@ Updated 2026-12-04 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | workflow repair; explicit hiring intent
   Check: budget unknown
   > Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic workflows across product, GTM, and support. We are a start-up in San Francisco, ex YC and Oxford PhD, and backed by top investors like IA Ventures, LVMH, and Tuesday.vc. You can learn more about us from our Show HN today: https://news.ycombinat...
+- [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
+  Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
+  Fit: 24 | posted within 6 hours
+  Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, United States
+  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Go, as well as in Python, JavaScript (including ReactJS), C/C++, Java, and Rust; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
+- [Turing: Java Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/java-developer-ai-training-code-evaluation)  
+  Himalayas | posted Dec 04 18:34 UTC | score 6 | full-stack, javascript, agents, python, ai
+  Fit: 24 | posted within 6 hours
+  Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States
+  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Java, as well as in Python, JavaScript (including ReactJS), C/C++, Rust, and Go; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
+- [Turing: Registered Nurse](https://himalayas.app/companies/turing/jobs/registered-nurse)  
+  Himalayas | posted Dec 04 22:34 UTC | score 3 | fine-tune, agents, ai
+  Fit: 23 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Role Overview Turing is looking for candidates who have solid experience in nursing care, patient assessment, and clinical documentation, particularly at the level expected for licensed registered nurses working in hospital or outpatient care settings. In this role, you will be working on projects to help fine-tune large language models (LLMs) using your clinical expertise and healthcare knowledge. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, decision support, and patient communication. What...
+- [Turing: Nurse Practitioner](https://himalayas.app/companies/turing/jobs/nurse-practitioner)  
+  Himalayas | posted Dec 04 22:13 UTC | score 3 | fine-tune, agents, ai
+  Fit: 23 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Role Overview Turing is looking for candidates who have solid experience in advanced clinical practice, diagnosis, and patient management, particularly at the level expected for licensed Nurse Practitioners working in hospital, outpatient, or specialty care settings. In this role, you will be working on projects to help fine-tune large language models using your advanced clinical expertise and patient care experience. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, diagnostic support, and patien...
 - [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida)  
   We Work Remotely | posted Dec 04 18:32 UTC | score 6 | **$200,000 - $230,000** | automation, playwright, agents, claude, llm, ai
   Fit: 23 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Hybrid @ Bellevue or Remote @ Florida About the role OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and sellers use every day. That changes what quality means and how it gets done. We're hiring an Engineering Manager, Quality, reporting to the SVP of Engineering, to lead that shift. Your mission: let engineering move faster without breaking things. You'll turn QA from a gate at the end of the pipeline into a platform that's built into how we ship. You'll own OfferUp's quality strat...
+- [Turing: Real Estate & Property Law Expert](https://himalayas.app/companies/turing/jobs/real-estate-property-law-expert)  
+  Himalayas | posted Dec 04 22:10 UTC | score 5 | fine-tune, chatgpt, agents, llm, ai
+  Fit: 22 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States
+  > Role Overview Turing invites Real Estate and Property Law experts to join projects that fine-tune AI models like ChatGPT. You will apply your expertise in commercial real estate transactions, land use and zoning, title examination, and landlord-tenant disputes to evaluate how AI reasons about property law. If you enjoy analyzing easement disputes, commercial lease negotiations, and eminent domain cases, this is your opportunity. No prior AI experience is required — your background in U.S. real estate law is exactly what’s needed.What does day-to-day look like? Review and evaluate AI-generat...
+- [Turing: Senior JavaScript/React Engineer – AI Training (US-based)](https://himalayas.app/companies/turing/jobs/senior-javascript-react-engineer-ai-training-us-based)  
+  Himalayas | posted Dec 04 17:34 UTC | score 10 | full-stack, javascript, agents, python, stripe, react
+  Fit: 22 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections — with a primary focus on Python across backend services, data pipelines, and ML infrastructure, alongside JavaScript (including ReactJS), C/C++, Java, Rust, and Go. You will evaluate and refine AI-generated code for efficiency, scalability, and reliability, and work with cross-functional teams to enhance enterp...
 - [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
   Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
   Fit: 22 | 
@@ -45,11 +80,26 @@ Updated 2026-12-04 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown
   > Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Next.js, React, React Native, TypeScript, Node, Supabase/PostgreSQL, WordPress, OpenAI API integrations Résumé/Portfolio: [link 1] · [link 2] Email: sales@onetdigitalsolution.com Full-stack product engineer available for remote contract/freelance work. I build web apps, mobile apps, and AI features, and ship fast — happy to own a project end to end. Also do full MVP builds (idea → launch), e-commerce, and dashboards. Open to short gigs or ongoing.
+- [Babel Audio: English Video Conversation Partner for AI Training](https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training)  
+  Himalayas | posted Dec 04 21:29 UTC | score 5 | **USD 35 to 50/hourly** | ai, problem: data collection
+  Fit: 21 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Canada, United States; seniority requirement needs review
+  > 📌 This job is intended for participants based in the United States or Canada. ## About Babel AudioBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.## About the RoleWe're looking for individuals who can engage in authentic, natural, and emotionally rich **five-minute video conversations** with other participants. This should feel like meeting someone new and gett...
+- [Turing: AI Assistant Raters - US Based](https://himalayas.app/companies/turing/jobs/ai-assistant-raters-us-based)  
+  Himalayas | posted Dec 04 23:14 UTC | score 4 | agents, gemini, ai
+  Fit: 20 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States
+  > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
 - [Lemon.io: Senior .NET Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer)  
   We Work Remotely | posted Dec 04 12:49 UTC | score 9 | react native, automation, full-stack, typescript, python, react
   Fit: 19 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior .NET Developers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support you through the process. Becaus...
+- [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
+  Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
+  Fit: 18 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone); seniority requirement needs review
+  > Senior Webflow DeveloperJob Type: Part-timeLocation: RemoteJob Summary: Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance, SEO, and advanced web animation. This is a fantastic opportunity for an expert developer passionate about building standout digital experiences and collaborating with cross-functional teams.Key Responsibilities: Own the end-to-end development of Web...
 - [ClickHouse: Sr. Software Engineer - Control Plane Platform](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform)  
   We Work Remotely | posted Dec 04 09:40 UTC | score 6 | **$500** | postgresql, typescript, agents, react, node, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -60,6 +110,11 @@ Updated 2026-12-04 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > sales Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Data Partnerships Associate, youâll help grow our data partner network and manage relationships with existing partners. Youâll identify and qualify prospective partners, lead outreach and follow-up, and suppo...
+- [enterprisedb: People Enablement Specialist- Contract](https://himalayas.app/companies/enterprisedb/jobs/people-enablement-specialist-contract)  
+  Himalayas | posted Dec 04 20:23 UTC | score 7 | automation, postgresql, automate, postgres, workflow, saas
+  Fit: 16 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally and as the leading contributor to the vibrant and fast-growing PostgreSQL community, EDB supports major government organizations, financial services, media and information technology companies. EDB’s data-driven solutions enable customers to modernize l...
 - [StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract](https://news.ycombinator.com/item?id=50742258)  
   HN Who is hiring | posted Dec 03 07:54 UTC | score 5 | typescript, agents, react, ai
   Fit: 15 | explicit hiring intent
@@ -70,6 +125,11 @@ Updated 2026-12-04 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers...
+- [Ogletree Deakins’ Immigration Practice Group: Temporary Full Stack Software Developer](https://himalayas.app/companies/ogletree-deakins-immigration-practice-group/jobs/temporary-full-stack-software-developer-3106201250)  
+  Himalayas | posted Dec 04 20:16 UTC | score 4 | **USD 113006 to 136635/annual** | full stack, full-stack, ai
+  Fit: 14 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Overview The Senior Full Stack Software Developer is responsible for designing, developing, deploying, and supporting enterprise-grade software solutions that support Ogletree Deakins’ legal, operational, and client service objectives. This role carries accountability for application quality, performance, security, scalability, and long-term maintainability.This position partners closely with our Business Analysts and Project Managers to translate business and legal requirements into secure, reliable, and scalable technical solutions.Responsibilities Design, develop, and maintain full-stack...
 - [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
   HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
   Fit: 14 | 
@@ -85,11 +145,21 @@ Updated 2026-12-04 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | REMOTE (UK) considered | https://www.immersivegamebox.com Immersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount). We need a contract full stack developer in Growth to ship work on our website, checkout, pricing and tracking. Stack: Astro front end, TypeScript back end, CI/CD, GitHub, Cloudflare and AWS. You own what you ship. We expect an AI-assisted workflow. You will own quality and safe releases: no breaki...
+- [Handshake: Civil/Structural Engineer (Buildings)](https://himalayas.app/companies/handshake/jobs/civil-structural-engineer-buildings)  
+  Himalayas | posted Dec 04 22:36 UTC | score 3 | workflow, prompt, ai
+  Fit: 13 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Opportunity Overview Handshake is looking for experienced civil and structural engineers with plan review experience to support AI research through flexible, part-time contract work. This is not a traditional job. You’ll work from real building project materials, including drawings, specifications, and permit records, to build expert-level review tasks that test how well AI models handle professional plan review and drawing-set coordination workflows. The Handshake AI program runs year-round, with project opportunities opening periodically across different areas of expertise. This is an ong...
 - [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
   HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
   Fit: 13 | explicit hiring intent
   Check: budget unknown
   > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
+- [OTK Network: Storefront Specialist](https://himalayas.app/companies/otk-network/jobs/storefront-specialist)  
+  Himalayas | posted Dec 04 21:45 UTC | score 3 | **USD 22 to 30/hourly** | problem: website build
+  Fit: 12 | website build; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
 - [Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) |...](https://news.ycombinator.com/item?id=50753951)  
   HN Who is hiring | posted Dec 03 23:23 UTC | score 3 | python, ai
   Fit: 12 | 
@@ -165,11 +235,6 @@ Updated 2026-12-04 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Data Scientist Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across data science AI training projects. You will review AI-generated data science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for statistical accuracy, data reasoning, model-selection quality, code correctness, reproducibility, metric interpretation, business-context awareness, clarit...
-- [Location: Huntington Beach, CA, USA](https://news.ycombinator.com/item?id=50722404)  
-  HN Who is hiring | posted Dec 01 23:12 UTC | score 5 | postgresql, typescript, claude, react, ai
-  Fit: 10 | 
-  Check: budget unknown
-  > Location: Huntington Beach, CA, USA Remote: Yes Willing to relocate: No Technologies: C#/.NET, TypeScript, React, PostgreSQL, Linux, AI-assisted development (Claude Code and similar) Résumé/CV: https://aiwebcenter.com/about/resume/ Email: hello@aiwebcenter.com Fractional CTO and contract work: web apps that do real work (booking, ordering, portals, quoting), modernizing older systems, and shipping faster with AI coding tools without losing quality. Twelve working examples you can click through: https://aiwebcenter.com/work/examples/
 - [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
   Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
   Fit: 9 | explicit hiring intent
@@ -250,6 +315,11 @@ Updated 2026-12-04 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Python Infrastructure Engineer — Model Evaluation (AI Training)About the Role What if your Python engineering skills could directly shape how the world's most advanced AI models are built, tested, and improved? We're looking for a Senior Python Infrastructure Engineer to design and build the data pipelines, annotation tooling, and evaluation systems that sit at the heart of cutting-edge AI research. This is a fully remote, flexible contract role working alongside leading AI labs on real production infrastructure. If you're a seasoned Python engineer who wants meaningful, high-impact work —...
+- [Volga Partners: U.S. Gov. SME - AI Evaluator | T1](https://himalayas.app/companies/volga-partners/jobs/u-s-gov-sme-ai-evaluator-t1)  
+  Himalayas | posted Dec 04 17:54 UTC | score 3 | **USD 22 to 55/hourly** | workflow, ai
+  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, New Zealand, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands; seniority requirement needs review
+  > About Us Volga Partners is preparing for upcoming projects in the U.S. Government domain and is seeking experienced professionals to support Artificial Intelligence (AI) content evaluation work. We are building a pipeline of Subject Matter Experts (SMEs) across multiple government-focused specialties to review specialized content, identify inaccuracies, validate domain information, and ensure AI-generated outputs meet established quality standards. This is not a traditional government advisory, representation, or direct-service role. Instead, you will evaluate domain-specific information, a...
 - [Brillio: IVR Product Owner with Conversational AI - R01573697](https://himalayas.app/companies/brillio/jobs/ivr-product-owner-with-conversational-ai-r01573697)  
   Himalayas | posted Dec 03 07:19 UTC | score 4 | **USD 78 to 80/hourly** | agents, prompt, ai
   Fit: 2 | budget stated, verify scope and currency
@@ -275,6 +345,11 @@ Updated 2026-12-04 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will assess solutions for correctness, code quality, performance, and adherence to the prompt; identify errors in logic, architecture, or methodology; fact-check technical information; craft clear, step-by-step explanations and exemplary solutions; and rate and compare multiple AI responses based on their reasoning quality and implementati...
+- [Volga Partners: AI Evaluators, T1 | Real Estate SME - Real Estate Agent/Broker](https://himalayas.app/companies/volga-partners/jobs/ai-evaluators-t1-real-estate-sme-real-estate-agent-broker)  
+  Himalayas | posted Dec 04 18:31 UTC | score 3 | **USD 18 to 50/hourly** | agents, ai
+  Fit: -3 | posted within 6 hours; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, New Zealand, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands; seniority requirement needs review
+  > About the Opportunity Volga Partners is seeking experienced Real Estate Brokers to support an upcoming Artificial Intelligence (AI) Content Evaluation Pilot. We are recruiting Subject Matter Experts (SMEs) to review specialized real estate content, identify inaccuracies, validate domain information, and ensure AI-generated outputs meet established quality standards. This is not a traditional real estate brokerage, advisory, or representation role. Instead, you will evaluate real estate information, assess analytical reasoning, and provide structured feedback that improves the accuracy and r...
 - [SME Careers: Financial Analyst](https://himalayas.app/companies/sme-careers/jobs/financial-analyst)  
   Himalayas | posted Dec 03 10:11 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
