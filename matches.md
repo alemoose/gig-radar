@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 08:55 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,11 +75,6 @@ Updated 2026-12-04 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Bash Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Bash/shell scripting AI training projects. You will review AI-generated Bash code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that contributors follow expected quality standards.You will assess work for script correctness, command safety, portability, debugging accuracy, error handling, security awareness, readability, maintainability, formatting, instruction-foll...
-- [SME Careers: Red-Teaming Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/red-teaming-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 08:48 UTC | score 5 | google sheets, workflow, prompt, llm, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Red-Teaming Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across AI red-teaming and safety-evaluation projects. You will review AI-generated safety evaluations, adversarial prompts, risk analyses, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure that all contributors follow the expected quality standards.You will assess work for risk identification, adversarial reasoning, policy awareness, safety taxonomy alignment, prompt qu...
 - [StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract](https://news.ycombinator.com/item?id=50742258)  
   HN Who is hiring | posted Dec 03 07:54 UTC | score 5 | typescript, agents, react, ai
   Fit: 15 | explicit hiring intent
@@ -175,6 +170,11 @@ Updated 2026-12-04 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
+- [SME Careers: Red-Teaming Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/red-teaming-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 08:48 UTC | score 5 | google sheets, workflow, prompt, llm, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Red-Teaming Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across AI red-teaming and safety-evaluation projects. You will review AI-generated safety evaluations, adversarial prompts, risk analyses, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure that all contributors follow the expected quality standards.You will assess work for risk identification, adversarial reasoning, policy awareness, safety taxonomy alignment, prompt qu...
 - [SME Careers: Economics Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/economics-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 07:34 UTC | score 5 | google sheets, workflow, python, llm, ai
   Fit: 10 | 
