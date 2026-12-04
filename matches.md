@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2026-12-04 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | REMOTE (UK) considered | https://www.immersivegamebox.com Immersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount). We need a contract full stack developer in Growth to ship work on our website, checkout, pricing and tracking. Stack: Astro front end, TypeScript back end, CI/CD, GitHub, Cloudflare and AWS. You own what you ship. We expect an AI-assisted workflow. You will own quality and safe releases: no breaki...
-- [Mercor: Fraud Engineer - AI Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer)  
-  Himalayas | posted Dec 01 19:42 UTC | score 5 | **USD 80 to 80/hourly** | agents, claude, gemini, ai
-  Fit: 14 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Fraud Engineer (Coding Agent Experience) Type:Contract Compensation:$80/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex fraud and risk engineering tasks. Review model-generated implementations involving fraud detection systems, risk scoring models, abuse prevention tooling, and transaction...
 - [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
   HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
   Fit: 13 | explicit hiring intent
