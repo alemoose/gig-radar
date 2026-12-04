@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 16:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 16:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-04 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown
   > Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Next.js, React, React Native, TypeScript, Node, Supabase/PostgreSQL, WordPress, OpenAI API integrations Résumé/Portfolio: [link 1] · [link 2] Email: sales@onetdigitalsolution.com Full-stack product engineer available for remote contract/freelance work. I build web apps, mobile apps, and AI features, and ship fast — happy to own a project end to end. Also do full MVP builds (idea → launch), e-commerce, and dashboards. Open to short gigs or ongoing.
-- [Location: (+3) But Worldwide — open to working with companies and clients in any country.](https://news.ycombinator.com/item?id=50717278)  
-  HN Who is hiring | posted Dec 01 16:44 UTC | score 10 | ai integration, automation, javascript, workflow, node.js, claude
-  Fit: 20 | 
-  Check: budget unknown
-  > Location: (+3) But Worldwide — open to working with companies and clients in any country. Remote: Yes Availability: Full-time, part-time, freelance, contract, long-term collaboration. Technologies: React, JavaScript, Vite, Node.js, REST APIs, Claude API, OpenAI, Redis, Vercel, GitHub, MapLibre, AI integration, multilingual applications. Portfolio: https://www.plainwork.website/ I'm an independent AI Product Developer and founder of Plainwork Studio, where I design, build, launch and maintain production-ready AI-powered applications. My experience covers the entire product lifecycle, from co...
 - [ClickHouse: Sr. Software Engineer - Control Plane Platform](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform)  
   We Work Remotely | posted Dec 04 09:40 UTC | score 6 | **$500** | postgresql, typescript, agents, react, node, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -55,11 +50,6 @@ Updated 2026-12-04 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > sales Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Data Partnerships Associate, youâll help grow our data partner network and manage relationships with existing partners. Youâll identify and qualify prospective partners, lead outreach and follow-up, and suppo...
-- [*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)*](https://news.ycombinator.com/item?id=50717205)  
-  HN Who is hiring | posted Dec 01 16:39 UTC | score 11 | automation, full-stack, javascript, typescript, node.js, agents
-  Fit: 17 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions. We're seeking mid-level and senior-level professionals for three positions: *1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation. *2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web applic...
 - [StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract](https://news.ycombinator.com/item?id=50742258)  
   HN Who is hiring | posted Dec 03 07:54 UTC | score 5 | typescript, agents, react, ai
   Fit: 15 | explicit hiring intent
