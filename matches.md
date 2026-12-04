@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 16:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 16:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-04 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability.About the role We’re...
-- [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps)  
-  We Work Remotely | posted Dec 03 16:20 UTC | score 6 | **$1** | automation, full-stack, automate, agents, react, ai
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote Kit is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better marketing hub to rely on to grow audiences, automate email marketing, and sell digital products — all within one platform. More importantly, there isn't a team more committed to helping creators earn a living. We're on a mission to help creators earn $1 billion using our creator marketing platform. We have always been 100% independent a...
 - [TRM Labs: Partnerships Operations Associate](https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505)  
   Remote OK | posted Dec 03 08:40 UTC | score 4 | **$220** | automation, automate, saas, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -145,6 +140,11 @@ Updated 2026-12-04 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
+- [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps)  
+  We Work Remotely | posted Dec 03 16:20 UTC | score 6 | **$1** | automation, full-stack, automate, agents, react, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote Kit is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better marketing hub to rely on to grow audiences, automate email marketing, and sell digital products — all within one platform. More importantly, there isn't a team more committed to helping creators earn a living. We're on a mission to help creators earn $1 billion using our creator marketing platform. We have always been 100% independent a...
 - [SME Careers: Ukrainian Team Lead](https://himalayas.app/companies/sme-careers/jobs/ukrainian-team-lead)  
   Himalayas | posted Dec 03 10:13 UTC | score 5 | google sheets, workflow, prompt, llm, ai
   Fit: 10 | 
