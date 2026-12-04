@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 07:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 08:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-04 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown
   > Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Next.js, React, React Native, TypeScript, Node, Supabase/PostgreSQL, WordPress, OpenAI API integrations Résumé/Portfolio: [link 1] · [link 2] Email: sales@onetdigitalsolution.com Full-stack product engineer available for remote contract/freelance work. I build web apps, mobile apps, and AI features, and ship fast — happy to own a project end to end. Also do full MVP builds (idea → launch), e-commerce, and dashboards. Open to short gigs or ongoing.
-- [StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract](https://news.ycombinator.com/item?id=50742258)  
-  HN Who is hiring | posted Dec 03 07:54 UTC | score 5 | typescript, agents, react, ai
-  Fit: 21 | explicit hiring intent
-  Check: budget unknown
-  > StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a probl...
 - [Location: (+3) But Worldwide — open to working with companies and clients in any country.](https://news.ycombinator.com/item?id=50717278)  
   HN Who is hiring | posted Dec 01 16:44 UTC | score 10 | ai integration, automation, javascript, workflow, node.js, claude
   Fit: 20 | 
@@ -90,6 +85,11 @@ Updated 2026-12-04 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > TypeScript Developer (AI Training)About the Role What if your deep TypeScript expertise could directly influence how AI writes code for millions of developers around the world? We're looking for experienced TypeScript developers to evaluate, critique, and guide AI-generated code — ensuring it's type-safe, idiomatic, scalable, and built to modern standards. This is a fully remote, flexible contract role designed for seasoned TypeScript professionals who know the language inside and out. You'll work alongside leading AI research teams to help shape the next generation of AI coding tools. Orga...
+- [StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract](https://news.ycombinator.com/item?id=50742258)  
+  HN Who is hiring | posted Dec 03 07:54 UTC | score 5 | typescript, agents, react, ai
+  Fit: 15 | explicit hiring intent
+  Check: budget unknown
+  > StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a probl...
 - [Reddit: Full-Stack Software Engineer, Signals](https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals)  
   We Work Remotely | posted Dec 03 06:03 UTC | score 3 | **$190,800** | full-stack, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
