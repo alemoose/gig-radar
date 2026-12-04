@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 00:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-04 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as an Electrical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across electrical engineering AI training projects. You will review AI-generated electrical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, circuit analysis correctness, calculation validity, standards awarenes...
-- [Reddit: Senior Backend Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering)  
-  We Work Remotely | posted Dec 03 18:33 UTC | score 3 | **$190,800** | postgres, python, ai
-  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
 - [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps)  
   We Work Remotely | posted Dec 03 16:20 UTC | score 6 | **$1** | automation, full-stack, automate, agents, react, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -190,6 +185,11 @@ Updated 2026-12-04 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown
   > Location: Moline, IL Remote: Yes Willing to relocate: No Technologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, React Résumé/CV: https://bradjasper.com/ Email: brad@bradjasper.com -- I've spent two decades building successful products, using many different stacks. (LAMP, Ruby on Rails, Django, Objective-C, Swift, Mac, iOS). For the last 4 years I've been building AI applications, agents, LLM infrastructure and more. From open-source LLM projects, to custom agents, novel harnesses, AI memory systems, knowledge systems and more. I'm open to full-time, part-time or contracting work.
+- [Reddit: Senior Backend Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering)  
+  We Work Remotely | posted Dec 03 18:33 UTC | score 3 | **$190,800** | postgres, python, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
 - [SME Careers: English Language Expert](https://himalayas.app/companies/sme-careers/jobs/english-language-expert)  
   Himalayas | posted Dec 02 17:28 UTC | score 5 | workflow, chatgpt, gemini, prompt, ai
   Fit: 10 | 
