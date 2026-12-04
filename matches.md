@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 07:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 07:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -270,11 +270,6 @@ Updated 2026-12-04 07:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Backend Developer — AI Data ServicesAbout the Role What if your C# expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a Senior C# Full-Stack Engineer to build and optimize the data pipelines, annotation tooling, and evaluation systems that leading AI labs depend on every day. This is a fully remote contract role working on real production systems — not toy projects. You'll collaborate with data, research, and engineering teams at the frontier of AI development, solving hard infrastructure problems that matter. Organization: Ali...
-- [Alignerr: Principal Systems Engineer (C++) - AI Infrastructure](https://himalayas.app/companies/alignerr/jobs/principal-systems-engineer-c-ai-infrastructure)  
-  Himalayas | posted Dec 03 07:12 UTC | score 3 | full-stack, ai
-  Fit: 7 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Principal Systems Engineer (C++) — AI InfrastructureAbout the Role What if your deep C++ expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a seasoned C++ Systems Engineer to design and build high-performance pipelines, annotation tooling, and evaluation infrastructure used by leading AI labs at the frontier of model development. This is a fully remote, flexible contract role for engineers who thrive on complex systems problems and want their work to matter at scale. Organization: Alignerr Type: Hourly Contract Location: Remote...
 - [Silverback Strategies: Growth Manager, Marketing & Sales](https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445)  
   Remote OK | posted Dec 02 10:20 UTC | score 4 | **$100,000 to $125,000/yr** | automation, automate, claude, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -335,6 +330,11 @@ Updated 2026-12-04 07:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > In this hourly, remote contractor role, you will work as a Tax & Audit Subject Matter Expert (SME) to review AI-generated tax and audit responses and/or create expert accounting content, evaluating reasoning quality and step-by-step problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, completeness, and adherence to the prompt; identify errors in tax treatment, compliance logic, audit methodology, risk assessment, internal controls, and financial reporting linkages; fact-check technical claims; write high-quality explanations and model so...
+- [Alignerr: Principal Systems Engineer (C++) - AI Infrastructure](https://himalayas.app/companies/alignerr/jobs/principal-systems-engineer-c-ai-infrastructure)  
+  Himalayas | posted Dec 03 07:12 UTC | score 3 | full-stack, ai
+  Fit: 1 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Principal Systems Engineer (C++) — AI InfrastructureAbout the Role What if your deep C++ expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a seasoned C++ Systems Engineer to design and build high-performance pipelines, annotation tooling, and evaluation infrastructure used by leading AI labs at the frontier of model development. This is a fully remote, flexible contract role for engineers who thrive on complex systems problems and want their work to matter at scale. Organization: Alignerr Type: Hourly Contract Location: Remote...
 - [SME Careers: Python Engineer](https://himalayas.app/companies/sme-careers/jobs/python-engineer)  
   Himalayas | posted Dec 02 15:25 UTC | score 4 | prompt, python, ai
   Fit: -2 | 
