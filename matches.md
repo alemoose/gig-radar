@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 20:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 20:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,11 +70,6 @@ Updated 2026-12-04 20:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers...
-- [Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com](https://news.ycombinator.com/item?id=50761026)  
-  HN Who is hiring | posted Dec 04 14:11 UTC | score 6 | full stack, postgres, web app, python, ai
-  Fit: 14 | posted within 6 hours
-  Check: budget unknown; seniority requirement needs review
-  > Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com Intrinio delivers real-time and historical financial data on 40+ data feeds via APIs and WebSockets to fintechs, trading platforms, and analytics apps. We take messy exchange and market data and turn it into clean, developer-friendly infrastructure. Small team, real ownership: you'll help shape architecture, not just close tickets. You'll work across a variety of projects depending on what matters most, from our customer-facing web app and AI features to real-time data feeds, high-volume finan...
 - [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
   HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
   Fit: 14 | 
@@ -185,6 +180,11 @@ Updated 2026-12-04 20:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > TypeScript Developer (AI Training)About the Role What if your deep TypeScript expertise could directly influence how AI writes code for millions of developers around the world? We're looking for experienced TypeScript developers to evaluate, critique, and guide AI-generated code — ensuring it's type-safe, idiomatic, scalable, and built to modern standards. This is a fully remote, flexible contract role designed for seasoned TypeScript professionals who know the language inside and out. You'll work alongside leading AI research teams to help shape the next generation of AI coding tools. Orga...
+- [Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com](https://news.ycombinator.com/item?id=50761026)  
+  HN Who is hiring | posted Dec 04 14:11 UTC | score 6 | full stack, postgres, web app, python, ai
+  Fit: 8 | 
+  Check: budget unknown; seniority requirement needs review
+  > Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com Intrinio delivers real-time and historical financial data on 40+ data feeds via APIs and WebSockets to fintechs, trading platforms, and analytics apps. We take messy exchange and market data and turn it into clean, developer-friendly infrastructure. Small team, real ownership: you'll help shape architecture, not just close tickets. You'll work across a variety of projects depending on what matters most, from our customer-facing web app and AI features to real-time data feeds, high-volume finan...
 - [SME Careers: Political Science Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/political-science-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 10:13 UTC | score 4 | google sheets, workflow, llm, ai
   Fit: 8 | 
