@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 09:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 10:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,6 +20,11 @@ Updated 2026-12-04 09:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | workflow repair; explicit hiring intent
   Check: budget unknown
   > Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic workflows across product, GTM, and support. We are a start-up in San Francisco, ex YC and Oxford PhD, and backed by top investors like IA Ventures, LVMH, and Tuesday.vc. You can learn more about us from our Show HN today: https://news.ycombinat...
+- [ClickHouse: Sr. Software Engineer - Control Plane Platform](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform)  
+  We Work Remotely | posted Dec 04 09:40 UTC | score 6 | **$500** | postgresql, typescript, agents, react, node, ai
+  Fit: 23 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability.About the role We’re...
 - [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
   Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
   Fit: 22 | 
