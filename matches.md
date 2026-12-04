@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 19:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 19:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -185,11 +185,6 @@ Updated 2026-12-04 19:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Job Title Part-time Engineering or Architecture Subject Matter Expert, AI Content DeveloperJob Description Mandatory Qualifications – Read Before Applying Applicants must hold an active professional license (PE or RA) to be considered for this role. Candidates who possess a degree but have not yet obtained licensure do not meet the requirements for this position.About Us Kaplan is a global leader in education, with over 80 years of experience expanding educational access and innovating instructional methods. We are committed to helping professionals achieve their licensure goals through hig...
-- [Mercor: Adolescent Mental Health Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/adolescent-mental-health-specialist-ai-trainer)  
-  Himalayas | posted Dec 01 19:24 UTC | score 3 | **USD 80 to 150/hourly** | chatbot, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Child & Adolescent Mental Health Clinical Advisor (AI Safety Benchmark Project) Type:Contract Compensation:$80–$150/hour Location:Remote Commitment:10–15 hours/weekRole Responsibilities Author fictionalized adolescent mental health case scenarios based on real-world clinical expertise. Review scenarios for clinical realism, developmental appropr...
 - [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
   Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
   Fit: 9 | explicit hiring intent
