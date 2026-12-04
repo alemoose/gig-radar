@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 09:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 09:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-12-04 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Neuroscience / Cognitive Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across neuroscience and cognitive science AI training projects. You will review AI-generated neuroscience/cognitive science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for scientific accuracy, conceptual precision, research literacy, experimental-method un...
-- [SME Careers: Bash Team Lead](https://himalayas.app/companies/sme-careers/jobs/bash-team-lead)  
-  Himalayas | posted Dec 03 09:37 UTC | score 5 | google sheets, automation, workflow, llm, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Bash Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Bash/shell scripting AI training projects. You will review AI-generated Bash code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that contributors follow expected quality standards.You will assess work for script correctness, command safety, portability, debugging accuracy, error handling, security awareness, readability, maintainability, formatting, instruction-foll...
 - [StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract](https://news.ycombinator.com/item?id=50742258)  
   HN Who is hiring | posted Dec 03 07:54 UTC | score 5 | typescript, agents, react, ai
   Fit: 15 | explicit hiring intent
@@ -90,11 +85,6 @@ Updated 2026-12-04 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Political Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across political science AI training projects. You will review AI-generated political science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for conceptual accuracy, institutional knowledge, comparative context, political theory accuracy, policy reasoning, source awareness,...
-- [SME Careers: Go Team Lead](https://himalayas.app/companies/sme-careers/jobs/go-team-lead)  
-  Himalayas | posted Dec 03 09:34 UTC | score 4 | google sheets, workflow, llm, ai
-  Fit: 14 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Go Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Go AI training projects. You will review AI-generated Go code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, concurrency safety, error handling, readability, maintainability, performance, security awareness, test coverage, formatting, instr...
 - [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
   HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
   Fit: 14 | 
@@ -165,6 +155,11 @@ Updated 2026-12-04 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
+- [SME Careers: Bash Team Lead](https://himalayas.app/companies/sme-careers/jobs/bash-team-lead)  
+  Himalayas | posted Dec 03 09:37 UTC | score 5 | google sheets, automation, workflow, llm, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Bash Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Bash/shell scripting AI training projects. You will review AI-generated Bash code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that contributors follow expected quality standards.You will assess work for script correctness, command safety, portability, debugging accuracy, error handling, security awareness, readability, maintainability, formatting, instruction-foll...
 - [SME Careers: Red-Teaming Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/red-teaming-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 08:48 UTC | score 5 | google sheets, workflow, prompt, llm, ai
   Fit: 10 | 
@@ -235,6 +230,11 @@ Updated 2026-12-04 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > TypeScript Developer (AI Training)About the Role What if your deep TypeScript expertise could directly influence how AI writes code for millions of developers around the world? We're looking for experienced TypeScript developers to evaluate, critique, and guide AI-generated code — ensuring it's type-safe, idiomatic, scalable, and built to modern standards. This is a fully remote, flexible contract role designed for seasoned TypeScript professionals who know the language inside and out. You'll work alongside leading AI research teams to help shape the next generation of AI coding tools. Orga...
+- [SME Careers: Go Team Lead](https://himalayas.app/companies/sme-careers/jobs/go-team-lead)  
+  Himalayas | posted Dec 03 09:34 UTC | score 4 | google sheets, workflow, llm, ai
+  Fit: 8 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Go Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Go AI training projects. You will review AI-generated Go code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, concurrency safety, error handling, readability, maintainability, performance, security awareness, test coverage, formatting, instr...
 - [SME Careers: Psychology Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/psychology-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 07:24 UTC | score 4 | google sheets, workflow, llm, ai
   Fit: 8 | 
