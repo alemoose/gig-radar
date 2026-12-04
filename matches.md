@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 19:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-04 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US...
-- [Lemon.io: Senior .NET Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer)  
-  We Work Remotely | posted Dec 04 12:49 UTC | score 9 | react native, automation, full-stack, typescript, python, react
-  Fit: 25 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior .NET Developers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support you through the process. Becaus...
 - [Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Frac...](https://news.ycombinator.com/item?id=50739801)  
   HN Who is hiring | posted Dec 03 02:12 UTC | score 10 | automation, automate, workflow, agents, n8n, ai
   Fit: 25 | workflow repair; explicit hiring intent
@@ -50,6 +45,11 @@ Updated 2026-12-04 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown
   > Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Next.js, React, React Native, TypeScript, Node, Supabase/PostgreSQL, WordPress, OpenAI API integrations Résumé/Portfolio: [link 1] · [link 2] Email: sales@onetdigitalsolution.com Full-stack product engineer available for remote contract/freelance work. I build web apps, mobile apps, and AI features, and ship fast — happy to own a project end to end. Also do full MVP builds (idea → launch), e-commerce, and dashboards. Open to short gigs or ongoing.
+- [Lemon.io: Senior .NET Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer)  
+  We Work Remotely | posted Dec 04 12:49 UTC | score 9 | react native, automation, full-stack, typescript, python, react
+  Fit: 19 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior .NET Developers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support you through the process. Becaus...
 - [ClickHouse: Sr. Software Engineer - Control Plane Platform](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform)  
   We Work Remotely | posted Dec 04 09:40 UTC | score 6 | **$500** | postgresql, typescript, agents, react, node, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -200,11 +200,6 @@ Updated 2026-12-04 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: BioInformatics Experts Type:Contract Compensation:$90–$110/hour Location:RemoteRole Responsibilities Complete realistic, multi-step scientific data-analysis tasks in bioinformatics. Write original bioinformatics questions with exact and objective answers. Choose and anonymize data from public archives like GEO, SRA/ENA, ArrayExpress, PRIDE, PDB,...
-- [Mercor: Executive Communication Specialist - Fortune 500 - AI Trainer](https://himalayas.app/companies/mercor/jobs/executive-communication-specialist-fortune-500-ai-trainer)  
-  Himalayas | posted Dec 01 18:54 UTC | score 3 | **USD 70 to 75/hourly** | stripe, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Executive Communicator Type:Contract Compensation:$70–$75/hour Location:Remote Commitment:25 hours/weekRole Responsibilities Review paired AI-generated executive communications such as CEO memos and all-hands updates. Judge the tone for a workplace audience and assess if it addresses what a busy reader needs. Select a preferred sample, write a c...
 - [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
   Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
   Fit: 9 | explicit hiring intent
