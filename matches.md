@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 10:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 11:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-12-04 10:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers...
-- [Quinto: Market Specialist](https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383)  
-  Remote OK | posted Dec 01 10:49 UTC | score 3 | **$40,000 to $50,000/yr** | problem: data collection
-  Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > other analyst crypto finance remote remote work part time education To apply for this position, please complete our online application form: https://quintoltd.com/work/11 Quinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment. We are looking for a Market Specialist to support our market research and day-to-day analyti...
 - [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
   HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
   Fit: 14 | 
