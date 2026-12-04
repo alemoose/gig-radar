@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-04 16:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 16:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Location: Bhilai, India](https://news.ycombinator.com/item?id=50762690)  
+  HN Who is hiring | posted Dec 04 16:07 UTC | score 10 | postgresql, typescript, langchain, agents, openai, python
+  Fit: 37 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown
+  > Location: Bhilai, India Remote: Yes (can overlap with US Eastern / Europe hours) Willing to relocate: Yes Technologies: Python, PyTorch, Scikit-learn, LLMs (OpenAI API, LlamaIndex, LangChain), RAG, AI agents, Qdrant, YOLO / OpenCV, FastAPI, PostgreSQL, Docker, AWS, TypeScript/React, GitHub Actions Résumé/CV: https://amanparganiha.github.io Email: aman.parganiha.16@gmail.com M.Tech (AI/ML) student who ships ML to production. Built and deployed a real-time computer vision system that runs live on an industrial client's production line (0 missed detections, ~2.6 mm error). Built an ML ranking...
 - [Location: India (IST, UTC+5:30)](https://news.ycombinator.com/item?id=50725050)  
   HN Who is hiring | posted Dec 02 04:32 UTC | score 17 | automation, postgresql, typescript, make.com, supabase, next.js
   Fit: 29 | lead intake; explicit hiring intent
@@ -100,11 +105,6 @@ Updated 2026-12-04 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Developer Trace Task Auditor Type:Contract Compensation:$70–$90/hour Location:RemoteRole Responsibilities Evaluate the quality and correctness of AI-assisted software-development traces to enhance model training and evaluation. Assess end-to-end coding sessions produced with AI-assisted developer tools for correctness, workflow soundness, and...
-- [Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in per...](https://news.ycombinator.com/item?id=50716810)  
-  HN Who is hiring | posted Dec 01 16:12 UTC | score 7 | postgresql, typescript, next.js, node.js, agents, stripe
-  Fit: 14 | 
-  Check: budget unknown
-  > Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sa...
 - [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
   HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
   Fit: 13 | explicit hiring intent
@@ -255,11 +255,6 @@ Updated 2026-12-04 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a C++ Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across C++ AI training projects. You will review AI-generated C++ code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, memory safety, performance, algorithmic reasoning, debugging accuracy, readability, maintainability, formatting, instruction-fol...
-- [Location: Jaipur, India](https://news.ycombinator.com/item?id=50716744)  
-  HN Who is hiring | posted Dec 01 16:08 UTC | score 7 | **$500K** | postgresql, langchain, agents, python, react, rag
-  Fit: 8 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Location: Jaipur, India Remote: Yes (Global Remote / Independent Contractor / W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8/11/17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform, RAG Architecture, AI Agents (MCP), llamaindex, langchain, langgraph Resume: https://www.linkedin.com/in/kimesh-gupta-6b47086a/ (full resume can be shared on request) Email: kimeshgupta@gmail.com GitHub: https://github.com/Kimesh/ LinkedIn: https://www.linkedin.com/in/kimesh-gupta-6b47086a Senior Software Engineer & Distributed Systems...
 - [Silverback Strategies: Growth Manager, Marketing & Sales](https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445)  
   Remote OK | posted Dec 02 10:20 UTC | score 4 | **$100,000 to $125,000/yr** | automation, automate, claude, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
