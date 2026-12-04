@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 08:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 08:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-04 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown
   > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
-- [SME Careers: Electrical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/electrical-engineer-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 08:15 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
-  Fit: 18 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as an Electrical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across electrical engineering AI training projects. You will review AI-generated electrical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, circuit analysis correctness, calculation validity, standards awarenes...
 - [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps)  
   We Work Remotely | posted Dec 03 16:20 UTC | score 6 | **$1** | automation, full-stack, automate, agents, react, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -150,6 +145,11 @@ Updated 2026-12-04 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectation...
+- [SME Careers: Electrical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/electrical-engineer-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 08:15 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as an Electrical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across electrical engineering AI training projects. You will review AI-generated electrical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, circuit analysis correctness, calculation validity, standards awarenes...
 - [SME Careers: Chemical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/chemical-engineer-quality-assurance-lead-qal)  
   Himalayas | posted Dec 02 17:09 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
   Fit: 12 | 
@@ -295,11 +295,6 @@ Updated 2026-12-04 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > design hr sys admin infosec education customer support dev marketing exec payroll c admin senior ops golang medical recruiter digital nomad Senior Associate, People Team Coefficient Giving is growing fast, and how we work is changing. Now is an unusually high-leverage moment to help build the People side of our organization: the structure, systems, and everyday experience that enable our team to do its best work on some of the world's most pressing problems. What you build today will shape how CG works for years to come. We're hiring at least one Senior Associate across our People Operation...
-- [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://himalayas.app/companies/bounteous/jobs/ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
-  Himalayas | posted Dec 03 08:27 UTC | score 4 | langchain, openai, ai
-  Fit: 4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This role will be responsible for dr...
 - [Alignerr: Python Insfrastructure Engineer - Model Evaluation](https://himalayas.app/companies/alignerr/jobs/python-insfrastructure-engineer-model-evaluation)  
   Himalayas | posted Dec 03 08:04 UTC | score 4 | full-stack, python, ai
   Fit: 3 | explicit hiring intent
@@ -330,6 +325,11 @@ Updated 2026-12-04 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Principal Systems Engineer (C++) — AI InfrastructureAbout the Role What if your deep C++ expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a seasoned C++ Systems Engineer to design and build high-performance pipelines, annotation tooling, and evaluation infrastructure used by leading AI labs at the frontier of model development. This is a fully remote, flexible contract role for engineers who thrive on complex systems problems and want their work to matter at scale. Organization: Alignerr Type: Hourly Contract Location: Remote...
+- [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://himalayas.app/companies/bounteous/jobs/ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
+  Himalayas | posted Dec 03 08:27 UTC | score 4 | langchain, openai, ai
+  Fit: -2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This role will be responsible for dr...
 - [SME Careers: Python Engineer](https://himalayas.app/companies/sme-careers/jobs/python-engineer)  
   Himalayas | posted Dec 02 15:25 UTC | score 4 | prompt, python, ai
   Fit: -2 | 
