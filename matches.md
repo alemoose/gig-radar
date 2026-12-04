@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 07:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 07:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -115,11 +115,6 @@ Updated 2026-12-04 07:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Go Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Go AI training projects. You will review AI-generated Go code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, concurrency safety, error handling, readability, maintainability, performance, security awareness, test coverage, formatting, instr...
-- [SME Careers: Psychology Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/psychology-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 07:24 UTC | score 4 | google sheets, workflow, llm, ai
-  Fit: 14 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Psychology Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across psychology-focused AI training projects. You will review AI-generated psychology content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for psychological accuracy, theory application, research literacy, ethical awareness, mental-health safety, diagnostic caution, clarity, formattin...
 - [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
   HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
   Fit: 14 | 
@@ -250,11 +245,11 @@ Updated 2026-12-04 07:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Python Infrastructure Engineer — Model Evaluation (AI Training)About the Role What if your Python engineering skills could directly shape how the world's most advanced AI models are built, tested, and improved? We're looking for a Senior Python Infrastructure Engineer to design and build the data pipelines, annotation tooling, and evaluation systems that sit at the heart of cutting-edge AI research. This is a fully remote, flexible contract role working alongside leading AI labs on real production infrastructure. If you're a seasoned Python engineer who wants meaningful, high-impact work —...
-- [Brillio: IVR Product Owner with Conversational AI - R01573697](https://himalayas.app/companies/brillio/jobs/ivr-product-owner-with-conversational-ai-r01573697)  
-  Himalayas | posted Dec 03 07:19 UTC | score 4 | **USD 78 to 80/hourly** | agents, prompt, ai
-  Fit: 8 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About Brillio: Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption into a competitive advantage through innovative digital adoption. Brillio, renowned for its world-class professionals, referred to as "Brillians", distinguishes itself through their capacity to seamlessly integrate cutting-edge digital and design thinking skills with an unwavering dedication to client satisfaction. Brillio takes pride in its status as an employer of choice, consistently attracting the most exceptional an...
+- [SME Careers: Psychology Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/psychology-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 07:24 UTC | score 4 | google sheets, workflow, llm, ai
+  Fit: 8 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Psychology Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across psychology-focused AI training projects. You will review AI-generated psychology content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for psychological accuracy, theory application, research literacy, ethical awareness, mental-health safety, diagnostic caution, clarity, formattin...
 - [SME Careers: C++ Team Lead](https://himalayas.app/companies/sme-careers/jobs/c-team-lead)  
   Himalayas | posted Dec 02 15:32 UTC | score 4 | google sheets, workflow, llm, ai
   Fit: 8 | 
@@ -330,6 +325,11 @@ Updated 2026-12-04 07:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > In this hourly, remote contractor role, you will work as a Tax & Audit Subject Matter Expert (SME) to review AI-generated tax and audit responses and/or create expert accounting content, evaluating reasoning quality and step-by-step problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, completeness, and adherence to the prompt; identify errors in tax treatment, compliance logic, audit methodology, risk assessment, internal controls, and financial reporting linkages; fact-check technical claims; write high-quality explanations and model so...
+- [Brillio: IVR Product Owner with Conversational AI - R01573697](https://himalayas.app/companies/brillio/jobs/ivr-product-owner-with-conversational-ai-r01573697)  
+  Himalayas | posted Dec 03 07:19 UTC | score 4 | **USD 78 to 80/hourly** | agents, prompt, ai
+  Fit: 2 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About Brillio: Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption into a competitive advantage through innovative digital adoption. Brillio, renowned for its world-class professionals, referred to as "Brillians", distinguishes itself through their capacity to seamlessly integrate cutting-edge digital and design thinking skills with an unwavering dedication to client satisfaction. Brillio takes pride in its status as an employer of choice, consistently attracting the most exceptional an...
 - [Alignerr: Principal Systems Engineer (C++) - AI Infrastructure](https://himalayas.app/companies/alignerr/jobs/principal-systems-engineer-c-ai-infrastructure)  
   Himalayas | posted Dec 03 07:12 UTC | score 3 | full-stack, ai
   Fit: 1 | explicit hiring intent
