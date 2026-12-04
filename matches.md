@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 23:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 23:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -160,11 +160,6 @@ Updated 2026-12-04 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | website build; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States
   > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
-- [Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) |...](https://news.ycombinator.com/item?id=50753951)  
-  HN Who is hiring | posted Dec 03 23:23 UTC | score 3 | python, ai
-  Fit: 12 | 
-  Check: budget unknown
-  > Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) | Starts around mid-2027 if our research proposal is funded Mokarran Industries is a small defense research and development company in Charleston, South Carolina. We're lining up a part-time developer for a research project of several months, starting around mid-2027 if it's funded. You'd review and write simulation and reinforcement-learning code in Python (numpy, Gymnasium, Stable-Baselines3). Much of the code is written with an AI coding tool, so you'd check AI-written code closely,...
 - [SME Careers: Electrical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/electrical-engineer-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 08:15 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
   Fit: 12 | 
@@ -270,6 +265,11 @@ Updated 2026-12-04 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > marketing Silverback Strategies is a performance marketing agency built to help marketers grow and capitalize on change. Ad Age, Inc Magazine, The Washington Post, The Washingtonian, and The Washington Business Journal have recognized Silverback as one of the best places to work. We hire the best and help them get better. Silverbackers are supported, challenged and inspired by their peers. Regardless of title or tenure, every Silverbacker plays a role in helping our agency get better. This is a place where you can make a difference. Job Highlights: Role: Growth Manager, Marketing & Sales De...
+- [Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) |...](https://news.ycombinator.com/item?id=50753951)  
+  HN Who is hiring | posted Dec 03 23:23 UTC | score 3 | python, ai
+  Fit: 6 | 
+  Check: budget unknown
+  > Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) | Starts around mid-2027 if our research proposal is funded Mokarran Industries is a small defense research and development company in Charleston, South Carolina. We're lining up a part-time developer for a research project of several months, starting around mid-2027 if it's funded. You'd review and write simulation and reinforcement-learning code in Python (numpy, Gymnasium, Stable-Baselines3). Much of the code is written with an AI coding tool, so you'd check AI-written code closely,...
 - [SME Careers: C# Engineer](https://himalayas.app/companies/sme-careers/jobs/c-engineer-364472060)  
   Himalayas | posted Dec 03 08:55 UTC | score 3 | postgresql, prompt, ai
   Fit: 6 | 
