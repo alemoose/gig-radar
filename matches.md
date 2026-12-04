@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-03 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 00:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -345,6 +345,11 @@ Updated 2026-12-03 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This rol...
+- [PeopleGrove: Senior Vice President, Client Success & Implementation](https://remoteOK.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478)  
+  Remote OK | posted Dec 03 00:00 UTC | score 3 | automation, saas, ai
+  Fit: -4 | 
+  Check: budget unknown; seniority requirement needs review
+  > customer support About the Role PeopleGrove is seeking a Senior Vice President of Client Success & Implementation to lead the full post-sale customer journey, from onboarding and implementation through adoption, renewal, and growth. Reporting directly to the CEO and serving on the executive leadership team, this leader owns gross revenue retention, renewal revenue, and annual price-increase targets across all PeopleGrove product families, with shared accountability for net revenue retention alongside Sales. This leader is responsible for identifying and qualifying expansion opportunities an...
 - [SME Careers: Copywriter & Content Expert](https://himalayas.app/companies/sme-careers/jobs/copywriter-content-expert)  
   Himalayas | posted Dec 02 16:58 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
