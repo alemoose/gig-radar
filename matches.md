@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 10:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-04 10:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,21 +55,6 @@ Updated 2026-12-04 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions. We're seeking mid-level and senior-level professionals for three positions: *1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation. *2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web applic...
-- [SME Careers: Ukrainian Team Lead](https://himalayas.app/companies/sme-careers/jobs/ukrainian-team-lead)  
-  Himalayas | posted Dec 03 10:13 UTC | score 5 | google sheets, workflow, prompt, llm, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: Canada, Kazakhstan, Moldova, Poland, Ukraine, United States
-  > In this hourly, remote contractor role, you will work as a Ukrainian Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Ukrainian AI training projects. You will review AI-generated Ukrainian content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-s...
-- [SME Careers: Japanese Team Lead](https://himalayas.app/companies/sme-careers/jobs/japanese-team-lead)  
-  Himalayas | posted Dec 03 10:10 UTC | score 5 | google sheets, workflow, prompt, llm, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: Australia, Brazil, Canada, Japan, Peru, Philippines, United States
-  > In this hourly, remote contractor role, you will work as a Japanese Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Japanese AI training projects. You will review AI-generated Japanese content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-spec...
-- [SME Careers: Neuroscience Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/neuroscience-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 10:07 UTC | score 5 | google sheets, workflow, python, llm, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Neuroscience / Cognitive Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across neuroscience and cognitive science AI training projects. You will review AI-generated neuroscience/cognitive science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for scientific accuracy, conceptual precision, research literacy, experimental-method un...
 - [StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract](https://news.ycombinator.com/item?id=50742258)  
   HN Who is hiring | posted Dec 03 07:54 UTC | score 5 | typescript, agents, react, ai
   Fit: 15 | explicit hiring intent
@@ -85,11 +70,6 @@ Updated 2026-12-04 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > other analyst crypto finance remote remote work part time education To apply for this position, please complete our online application form: https://quintoltd.com/work/11 Quinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment. We are looking for a Market Specialist to support our market research and day-to-day analyti...
-- [SME Careers: Political Science Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/political-science-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 10:13 UTC | score 4 | google sheets, workflow, llm, ai
-  Fit: 14 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Political Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across political science AI training projects. You will review AI-generated political science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for conceptual accuracy, institutional knowledge, comparative context, political theory accuracy, policy reasoning, source awareness,...
 - [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
   HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
   Fit: 14 | 
@@ -160,6 +140,21 @@ Updated 2026-12-04 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
+- [SME Careers: Ukrainian Team Lead](https://himalayas.app/companies/sme-careers/jobs/ukrainian-team-lead)  
+  Himalayas | posted Dec 03 10:13 UTC | score 5 | google sheets, workflow, prompt, llm, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: Canada, Kazakhstan, Moldova, Poland, Ukraine, United States
+  > In this hourly, remote contractor role, you will work as a Ukrainian Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Ukrainian AI training projects. You will review AI-generated Ukrainian content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-s...
+- [SME Careers: Japanese Team Lead](https://himalayas.app/companies/sme-careers/jobs/japanese-team-lead)  
+  Himalayas | posted Dec 03 10:10 UTC | score 5 | google sheets, workflow, prompt, llm, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: Australia, Brazil, Canada, Japan, Peru, Philippines, United States
+  > In this hourly, remote contractor role, you will work as a Japanese Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Japanese AI training projects. You will review AI-generated Japanese content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-spec...
+- [SME Careers: Neuroscience Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/neuroscience-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 10:07 UTC | score 5 | google sheets, workflow, python, llm, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Neuroscience / Cognitive Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across neuroscience and cognitive science AI training projects. You will review AI-generated neuroscience/cognitive science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for scientific accuracy, conceptual precision, research literacy, experimental-method un...
 - [SME Careers: Bash Team Lead](https://himalayas.app/companies/sme-careers/jobs/bash-team-lead)  
   Himalayas | posted Dec 03 09:37 UTC | score 5 | google sheets, automation, workflow, llm, ai
   Fit: 10 | 
@@ -235,6 +230,11 @@ Updated 2026-12-04 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > TypeScript Developer (AI Training)About the Role What if your deep TypeScript expertise could directly influence how AI writes code for millions of developers around the world? We're looking for experienced TypeScript developers to evaluate, critique, and guide AI-generated code — ensuring it's type-safe, idiomatic, scalable, and built to modern standards. This is a fully remote, flexible contract role designed for seasoned TypeScript professionals who know the language inside and out. You'll work alongside leading AI research teams to help shape the next generation of AI coding tools. Orga...
+- [SME Careers: Political Science Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/political-science-quality-assurance-lead-qal)  
+  Himalayas | posted Dec 03 10:13 UTC | score 4 | google sheets, workflow, llm, ai
+  Fit: 8 | 
+  Check: budget unknown; check eligibility: United States
+  > In this hourly, remote contractor role, you will work as a Political Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across political science AI training projects. You will review AI-generated political science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for conceptual accuracy, institutional knowledge, comparative context, political theory accuracy, policy reasoning, source awareness,...
 - [SME Careers: Go Team Lead](https://himalayas.app/companies/sme-careers/jobs/go-team-lead)  
   Himalayas | posted Dec 03 09:34 UTC | score 4 | google sheets, workflow, llm, ai
   Fit: 8 | 
@@ -255,11 +255,6 @@ Updated 2026-12-04 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Location: Jaipur, India Remote: Yes (Global Remote / Independent Contractor / W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8/11/17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform, RAG Architecture, AI Agents (MCP), llamaindex, langchain, langgraph Resume: https://www.linkedin.com/in/kimesh-gupta-6b47086a/ (full resume can be shared on request) Email: kimeshgupta@gmail.com GitHub: https://github.com/Kimesh/ LinkedIn: https://www.linkedin.com/in/kimesh-gupta-6b47086a Senior Software Engineer & Distributed Systems...
-- [Alignerr: Backend Developer - AI Data Services](https://himalayas.app/companies/alignerr/jobs/backend-developer-ai-data-services)  
-  Himalayas | posted Dec 03 10:07 UTC | score 3 | full-stack, ai
-  Fit: 7 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Backend Developer — AI Data ServicesAbout the Role What if your C# expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a Senior C# Full-Stack Engineer to build and optimize the data pipelines, annotation tooling, and evaluation systems that leading AI labs depend on every day. This is a fully remote contract role working on real production systems — not toy projects. You'll collaborate with data, research, and engineering teams at the frontier of AI development, solving hard infrastructure problems that matter. Organization: Ali...
 - [Silverback Strategies: Growth Manager, Marketing & Sales](https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445)  
   Remote OK | posted Dec 02 10:20 UTC | score 4 | **$100,000 to $125,000/yr** | automation, automate, claude, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -310,16 +305,16 @@ Updated 2026-12-04 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Python Infrastructure Engineer — Model Evaluation (AI Training)About the Role What if your Python engineering skills could directly shape how the world's most advanced AI models are built, tested, and improved? We're looking for a Senior Python Infrastructure Engineer to design and build the data pipelines, annotation tooling, and evaluation systems that sit at the heart of cutting-edge AI research. This is a fully remote, flexible contract role working alongside leading AI labs on real production infrastructure. If you're a seasoned Python engineer who wants meaningful, high-impact work —...
-- [SME Careers: Financial Analyst](https://himalayas.app/companies/sme-careers/jobs/financial-analyst)  
-  Himalayas | posted Dec 03 10:11 UTC | score 3 | workflow, prompt, ai
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > In this hourly, remote contractor role, you will work as a Financial Analysis Subject Matter Expert (SME) to review AI-generated financial analysis and business-finance responses and/or create expert finance content, evaluating reasoning quality and step-by-step analytical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in financial modeling logic, assumptions, unit economics, valuation reasoning, forecasting, and metric interpretation; fact-check finance concepts and calculations; write...
 - [Brillio: IVR Product Owner with Conversational AI - R01573697](https://himalayas.app/companies/brillio/jobs/ivr-product-owner-with-conversational-ai-r01573697)  
   Himalayas | posted Dec 03 07:19 UTC | score 4 | **USD 78 to 80/hourly** | agents, prompt, ai
   Fit: 2 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About Brillio: Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption into a competitive advantage through innovative digital adoption. Brillio, renowned for its world-class professionals, referred to as "Brillians", distinguishes itself through their capacity to seamlessly integrate cutting-edge digital and design thinking skills with an unwavering dedication to client satisfaction. Brillio takes pride in its status as an employer of choice, consistently attracting the most exceptional an...
+- [Alignerr: Backend Developer - AI Data Services](https://himalayas.app/companies/alignerr/jobs/backend-developer-ai-data-services)  
+  Himalayas | posted Dec 03 10:07 UTC | score 3 | full-stack, ai
+  Fit: 1 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Backend Developer — AI Data ServicesAbout the Role What if your C# expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a Senior C# Full-Stack Engineer to build and optimize the data pipelines, annotation tooling, and evaluation systems that leading AI labs depend on every day. This is a fully remote contract role working on real production systems — not toy projects. You'll collaborate with data, research, and engineering teams at the frontier of AI development, solving hard infrastructure problems that matter. Organization: Ali...
 - [Alignerr: Principal Systems Engineer (C++) - AI Infrastructure](https://himalayas.app/companies/alignerr/jobs/principal-systems-engineer-c-ai-infrastructure)  
   Himalayas | posted Dec 03 07:12 UTC | score 3 | full-stack, ai
   Fit: 1 | explicit hiring intent
@@ -340,6 +335,11 @@ Updated 2026-12-04 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This rol...
+- [SME Careers: Financial Analyst](https://himalayas.app/companies/sme-careers/jobs/financial-analyst)  
+  Himalayas | posted Dec 03 10:11 UTC | score 3 | workflow, prompt, ai
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
+  > In this hourly, remote contractor role, you will work as a Financial Analysis Subject Matter Expert (SME) to review AI-generated financial analysis and business-finance responses and/or create expert finance content, evaluating reasoning quality and step-by-step analytical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in financial modeling logic, assumptions, unit economics, valuation reasoning, forecasting, and metric interpretation; fact-check finance concepts and calculations; write...
 - [SME Careers: Medical Doctor (Specialist)](https://himalayas.app/companies/sme-careers/jobs/medical-doctor-specialist)  
   Himalayas | posted Dec 03 08:41 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
