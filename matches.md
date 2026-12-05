@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 04:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 04:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,16 +40,6 @@ Updated 2026-12-05 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Role Overview Turing is looking for candidates who have solid experience in nursing care, patient assessment, and clinical documentation, particularly at the level expected for licensed registered nurses working in hospital or outpatient care settings. In this role, you will be working on projects to help fine-tune large language models (LLMs) using your clinical expertise and healthcare knowledge. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, decision support, and patient communication. What...
-- [Turing: Nurse Practitioner](https://himalayas.app/companies/turing/jobs/nurse-practitioner)  
-  Himalayas | posted Dec 04 22:13 UTC | score 3 | fine-tune, agents, ai
-  Fit: 23 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Role Overview Turing is looking for candidates who have solid experience in advanced clinical practice, diagnosis, and patient management, particularly at the level expected for licensed Nurse Practitioners working in hospital, outpatient, or specialty care settings. In this role, you will be working on projects to help fine-tune large language models using your advanced clinical expertise and patient care experience. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, diagnostic support, and patien...
-- [Turing: Real Estate & Property Law Expert](https://himalayas.app/companies/turing/jobs/real-estate-property-law-expert)  
-  Himalayas | posted Dec 04 22:10 UTC | score 5 | fine-tune, chatgpt, agents, llm, ai
-  Fit: 22 | posted within 6 hours
-  Check: budget unknown; check eligibility: United States
-  > Role Overview Turing invites Real Estate and Property Law experts to join projects that fine-tune AI models like ChatGPT. You will apply your expertise in commercial real estate transactions, land use and zoning, title examination, and landlord-tenant disputes to evaluate how AI reasons about property law. If you enjoy analyzing easement disputes, commercial lease negotiations, and eminent domain cases, this is your opportunity. No prior AI experience is required — your background in U.S. real estate law is exactly what’s needed.What does day-to-day look like? Review and evaluate AI-generat...
 - [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
   Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
   Fit: 22 | 
@@ -85,11 +75,21 @@ Updated 2026-12-05 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | 
   Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Java, as well as in Python, JavaScript (including ReactJS), C/C++, Rust, and Go; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
+- [Turing: Nurse Practitioner](https://himalayas.app/companies/turing/jobs/nurse-practitioner)  
+  Himalayas | posted Dec 04 22:13 UTC | score 3 | fine-tune, agents, ai
+  Fit: 17 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Role Overview Turing is looking for candidates who have solid experience in advanced clinical practice, diagnosis, and patient management, particularly at the level expected for licensed Nurse Practitioners working in hospital, outpatient, or specialty care settings. In this role, you will be working on projects to help fine-tune large language models using your advanced clinical expertise and patient care experience. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, diagnostic support, and patien...
 - [TRM Labs: Partnerships Operations Associate](https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505)  
   Remote OK | posted Dec 03 08:40 UTC | score 4 | **$220** | automation, automate, saas, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > sales Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Data Partnerships Associate, youâll help grow our data partner network and manage relationships with existing partners. Youâll identify and qualify prospective partners, lead outreach and follow-up, and suppo...
+- [Turing: Real Estate & Property Law Expert](https://himalayas.app/companies/turing/jobs/real-estate-property-law-expert)  
+  Himalayas | posted Dec 04 22:10 UTC | score 5 | fine-tune, chatgpt, agents, llm, ai
+  Fit: 16 | 
+  Check: budget unknown; check eligibility: United States
+  > Role Overview Turing invites Real Estate and Property Law experts to join projects that fine-tune AI models like ChatGPT. You will apply your expertise in commercial real estate transactions, land use and zoning, title examination, and landlord-tenant disputes to evaluate how AI reasons about property law. If you enjoy analyzing easement disputes, commercial lease negotiations, and eminent domain cases, this is your opportunity. No prior AI experience is required — your background in U.S. real estate law is exactly what’s needed.What does day-to-day look like? Review and evaluate AI-generat...
 - [Turing: Senior JavaScript/React Engineer – AI Training (US-based)](https://himalayas.app/companies/turing/jobs/senior-javascript-react-engineer-ai-training-us-based)  
   Himalayas | posted Dec 04 17:34 UTC | score 10 | full-stack, javascript, agents, python, stripe, react
   Fit: 16 | 
