@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 01:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 02:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,7 +25,7 @@ Updated 2026-12-05 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US...
-- [Reddit: Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering)  
+- [Reddit: Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
   We Work Remotely | posted Dec 04 18:31 UTC | score 5 | **$164,200** | javascript, typescript, next.js, react, ai
   Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
@@ -65,11 +65,21 @@ Updated 2026-12-05 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | posted within 6 hours
   Check: budget unknown; check eligibility: United States
   > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
-- [Lemon.io: Senior .NET Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer)  
+- [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 04 18:32 UTC | score 7 | **$200,000 - $230,000** | automation, full-stack, playwright, agents, claude, llm
+  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Hybrid @ Bellevue or Remote @ Florida About the role OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and sellers use every day. That changes what quality means and how it gets done. We're hiring an Engineering Manager, Quality, reporting to the SVP of Engineering, to lead that shift. Your mission: let engineering move faster without breaking things. You'll turn QA from a gate at the end of the pipeline into a platform that's built into how we ship. You'll own OfferUp's quality strat...
+- [Lemon.io: Senior .NET Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 12:49 UTC | score 9 | react native, automation, full-stack, typescript, python, react
   Fit: 19 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior .NET Developers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support you through the process. Becaus...
+- [ClickHouse: Sr. Software Engineer - Control Plane Platform](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 04 09:40 UTC | score 7 | **$500** | full-stack, postgresql, typescript, agents, react, node
+  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability.About the role We’re...
 - [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
   Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
   Fit: 18 | posted within 6 hours; budget stated, verify scope and currency
@@ -85,16 +95,6 @@ Updated 2026-12-05 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | 
   Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Java, as well as in Python, JavaScript (including ReactJS), C/C++, Rust, and Go; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
-- [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida)  
-  We Work Remotely | posted Dec 04 18:32 UTC | score 6 | **$200,000 - $230,000** | automation, playwright, agents, claude, llm, ai
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Hybrid @ Bellevue or Remote @ Florida About the role OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and sellers use every day. That changes what quality means and how it gets done. We're hiring an Engineering Manager, Quality, reporting to the SVP of Engineering, to lead that shift. Your mission: let engineering move faster without breaking things. You'll turn QA from a gate at the end of the pipeline into a platform that's built into how we ship. You'll own OfferUp's quality strat...
-- [ClickHouse: Sr. Software Engineer - Control Plane Platform](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform)  
-  We Work Remotely | posted Dec 04 09:40 UTC | score 6 | **$500** | postgresql, typescript, agents, react, node, ai
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability.About the role We’re...
 - [TRM Labs: Partnerships Operations Associate](https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505)  
   Remote OK | posted Dec 03 08:40 UTC | score 4 | **$220** | automation, automate, saas, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -115,7 +115,7 @@ Updated 2026-12-05 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent
   Check: budget unknown
   > StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a probl...
-- [Reddit: Full-Stack Software Engineer, Signals](https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals)  
+- [Reddit: Full-Stack Software Engineer, Signals](https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 03 06:03 UTC | score 3 | **$190,800** | full-stack, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
@@ -170,7 +170,12 @@ Updated 2026-12-05 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming ABOUT ONTRAC SOLUTIONS Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline processes, and deliver tangible results. By creating value beyond the hype, we help businesses modernize technology and build new strategies that fuel growth. Our team is committed to innovation, collaboration, and excellence, empowering our clients to succeed in an evolving digital landscape. OVERVIEW Ontrac is seeking a Senior Full Stack Software En...
-- [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps)  
+- [Wrike: Lead HRBP Sales and Marketing](https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 04 06:02 UTC | score 3 | **$40** | full-stack, saas, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: US - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work. Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, a...
+- [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 03 16:20 UTC | score 6 | **$1** | automation, full-stack, automate, agents, react, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
@@ -245,6 +250,11 @@ Updated 2026-12-05 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Go Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Go AI training projects. You will review AI-generated Go code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, concurrency safety, error handling, readability, maintainability, performance, security awareness, test coverage, formatting, instr...
+- [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 03 08:40 UTC | score 7 | **$125,000** | full-stack, javascript, postgresql, typescript, node.js, python
+  Fit: 8 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectation...
 - [SME Careers: Psychology Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/psychology-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 07:24 UTC | score 4 | google sheets, workflow, llm, ai
   Fit: 8 | 
@@ -270,11 +280,6 @@ Updated 2026-12-05 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam
   > This is an hourly-paid, fully remote contractor role where you will review AI-generated responses and/or generate C#/.NET engineering content, evaluating reasoning quality and step-by-step problem-solving. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology or conceptual understanding; fact-check technical claims; and rate/compare multiple responses based on correctness and reasoning quality. You will also produce high-quality explanations and model solutions that demonstrate correct methods and clear communication. This role is with...
-- [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret)  
-  We Work Remotely | posted Dec 03 08:40 UTC | score 6 | **$125,000** | javascript, postgresql, typescript, node.js, python, react
-  Fit: 6 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectation...
 - [SME Careers: Kotlin Team Lead](https://himalayas.app/companies/sme-careers/jobs/kotlin-team-lead)  
   Himalayas | posted Dec 02 17:13 UTC | score 3 | google sheets, llm, ai
   Fit: 6 | 
@@ -290,7 +295,7 @@ Updated 2026-12-05 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, format...
-- [Reddit: Senior Backend Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering)  
+- [Reddit: Senior Backend Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)  
   We Work Remotely | posted Dec 03 18:33 UTC | score 3 | **$190,800** | postgres, python, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
