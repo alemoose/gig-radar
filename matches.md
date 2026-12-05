@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 11:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 11:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -370,11 +370,6 @@ Updated 2026-12-05 11:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, United States, Vietnam; seniority requirement needs review
   > In this hourly, remote contractor role, you will work as a Dentist Subject Matter Expert (SME) to review AI-generated dental and oral-health responses and/or create expert dental content, evaluating reasoning quality and step-by-step clinical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, safety, and adherence to the prompt; identify errors in diagnostic reasoning, treatment planning, pharmacology/antibiotic stewardship, radiographic interpretation logic, contraindications, and patient-safety considerations; fact-check dental/medic...
-- [Sparq: Principal Security Architect (1-Month Contract)](https://himalayas.app/companies/sparq/jobs/principal-security-architect-1-month-contract)  
-  Himalayas | posted Dec 02 11:08 UTC | score 3 | claude, llm, ai
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > At Sparq, we help companies solve the right problems—not just build more technology. We’re a modern product engineering partner blending strategy, craftsmanship, and speed to help organizations modernize confidently in the age of AI. From data ecosystems to digital products and AI acceleration, we turn complexity into clarity and ideas into impact. If you’re driven to build what’s next, lead with empathy, and deliver excellence without ego, you’ll feel right at home at Sparq. C2C is not available Must be authorized to work in the U.S. without sponsorship A Day in the Life: Design and evalua...
 - [Volga Partners: AI Evaluators, T1 | Real Estate SME - Real Estate Agent/Broker](https://himalayas.app/companies/volga-partners/jobs/ai-evaluators-t1-real-estate-sme-real-estate-agent-broker)  
   Himalayas | posted Dec 04 18:31 UTC | score 3 | **USD 18 to 50/hourly** | agents, ai
   Fit: -9 | budget stated, verify scope and currency
