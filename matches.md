@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,11 +95,6 @@ Updated 2026-12-05 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production...
-- [Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | http...](https://news.ycombinator.com/item?id=50735983)  
-  HN Who is hiring | posted Dec 02 20:52 UTC | score 5 | **$150k-$250k** | full-stack, typescript, next.js, react, ai
-  Fit: 14 | budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | https://silkline.ai PO #HN-2611 [Need-by: yesterday Status: AWAITING SUPPLIER ACK] -- Line 1: Software Engineer (qty 1) -- Line 2: Deployment Strategist (qty 1) Every hardware buyer knows this PO. It goes out, and then nothing happens: no ack, no ship date, just chasing over email while the spreadsheet and the ERP disagree. Silkline is the AI operating system for procurement at companies building satellites, launch vehicles, reactors, and robots (Machina Labs, Astranis, K2 Space, Casteli...
 - [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 18:32 UTC | score 7 | **$200,000 - $230,000** | automation, full-stack, playwright, agents, claude, llm
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
