@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-05 19:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 19:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Miratech: Software Development Engineer in Test](https://weworkremotely.com/remote-jobs/miratech-software-development-engineer-in-test?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 05 13:20 UTC | score 14 | automation, full-stack, javascript, playwright, typescript, automate
-  Fit: 31 | API connection; lead intake; posted within 6 hours; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Toronto, , Canada Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization and our culture of Relentless Performance has enabled over 99%...
 - [Xperteez Technology: Sr. Full-Stack Software Engineer | Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241)  
   Himalayas | posted Dec 04 19:10 UTC | score 9 | **USD 50 to 100/hourly** | full-stack, javascript, typescript, workflow, node.js, python
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
@@ -20,6 +15,11 @@ Updated 2026-12-05 19:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US...
+- [Miratech: Software Development Engineer in Test](https://weworkremotely.com/remote-jobs/miratech-software-development-engineer-in-test?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 05 13:20 UTC | score 14 | automation, full-stack, javascript, playwright, typescript, automate
+  Fit: 25 | API connection; lead intake; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: Toronto, , Canada Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization and our culture of Relentless Performance has enabled over 99%...
 - [Location: Bhilai, India](https://news.ycombinator.com/item?id=50762690)  
   HN Who is hiring | posted Dec 04 16:07 UTC | score 10 | postgresql, typescript, langchain, agents, openai, python
   Fit: 25 | explicit hiring intent
