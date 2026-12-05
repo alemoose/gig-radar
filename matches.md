@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 23:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,6 +15,11 @@ Updated 2026-12-05 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US...
+- [TransPerfect: Player Support Agent (German) - Remote](https://himalayas.app/companies/transperfect/jobs/player-support-agent-german-remote-6567284380)  
+  Himalayas | posted Dec 05 22:56 UTC | score 4 | agents, problem: lead intake
+  Fit: 25 | lead intake; posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: Egypt, Hungary, Morocco, Poland, Romania, Serbia, Tunisia, United States
+  > TransPerfect Gaming is a global team of passionate gamers offering world-class player support, community management, testing, localization, cybersecurity, co-development and more. Valuing innovation and teamwork, we're driven by our love of gaming. Our mission is to make every game enjoyable as our teams break language barriers and develop inclusive player communities. Together, we can create immersive experiences that resonate with players worldwide. Are you a passionate gamer, determined to advance your career in the gaming industry? Are you skilled in building, raising, and supporting on...
 - [Miratech: Software Development Engineer in Test](https://weworkremotely.com/remote-jobs/miratech-software-development-engineer-in-test?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 05 13:20 UTC | score 14 | automation, full-stack, javascript, playwright, typescript, automate
   Fit: 25 | API connection; lead intake; explicit hiring intent
@@ -30,16 +35,36 @@ Updated 2026-12-05 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | workflow repair; explicit hiring intent
   Check: budget unknown
   > Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic workflows across product, GTM, and support. We are a start-up in San Francisco, ex YC and Oxford PhD, and backed by top investors like IA Ventures, LVMH, and Tuesday.vc. You can learn more about us from our Show HN today: https://news.ycombinat...
+- [Sigma: American English Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/american-english-data-collection-projects-sigma-ai)  
+  Himalayas | posted Dec 05 21:51 UTC | score 3 | agents, ai
+  Fit: 23 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > 🌟 JoinSigma.AI– Shaping the Future of Artificial Intelligence 🌍 🔹 What is Sigma? Sigma is a leading global technology company specializing in data collection and annotation for Artificial Intelligence. With over 30 years of experience, offices in Spain, the US, and the UK, and operations in more than 700 languages, we support top multinational clients in developing cutting-edge AI solutions.👍 Soft Skills We Value Are you a proactive professional who thrives on challenges, values collaboration, and approaches every task with empathy, integrity, and a passion for learning?If so, we’d love to...
+- [Sigma: Kannada Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/kannada-data-collection-projects-sigma-ai)  
+  Himalayas | posted Dec 05 19:18 UTC | score 3 | agents, ai
+  Fit: 23 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > 🌟 JoinSigma.AI– Shaping the Future of Artificial Intelligence 🌍 🔹 What is Sigma? Sigma is a leading global technology company specializing in data collection and annotation for Artificial Intelligence. With over 30 years of experience, offices in Spain, the US, and the UK, and operations in more than 700 languages, we support top multinational clients in developing cutting-edge AI solutions.👍 Soft Skills We Value Are you a proactive professional who thrives on challenges, values collaboration, and approaches every task with empathy, integrity, and a passion for learning?If so, we’d love to...
 - [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
   Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
   Fit: 22 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a JavaScript Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across JavaScript AI training projects. You will review AI-generated JavaScript code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for code correctness, reasoning quality, runtime behavior, debugging accuracy, readability, maintainability, performance, security awareness, test coverage,...
+- [Clera: Coding Expert, AI Trainer](https://himalayas.app/companies/clera/jobs/coding-expert-ai-trainer)  
+  Himalayas | posted Dec 05 22:31 UTC | score 5 | **$100** | typescript, agents, python, ai
+  Fit: 21 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
+  > Clera Labs is recruiting software engineers for a remote AI training project with Sovrano AI. You’ll turn real engineering problems into coding tasks, test how AI agents handle them, and explain where their solutions go wrong. Think of it as reviewing a pull request: catch the missed edge case, the regression, or the test that passes without proving the fix. What you’ll do Write realistic coding and debugging tasks using problems you’ve encountered in your own work, without sharing proprietary code or data. Build tests and reference solutions, then review agent output for correctness and ex...
 - [Reddit: Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
   We Work Remotely | posted Dec 04 18:31 UTC | score 5 | **$164,200** | javascript, typescript, next.js, react, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
+- [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
+  Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
+  Fit: 18 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States
+  > Overview Handshake is seeking accomplished Marketing and Sales Professionals to join our AI research community as subject-matter experts in business communication, strategy, and corporate storytelling. This program assembles leaders with deep expertise in building board-level presentations, strategic business cases, investor presentations, client proposals, and executive communications. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is...
 - [Reddit: Senior Data Scientist, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 05 18:32 UTC | score 3 | **$190,800** | full-stack, python, ai
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
@@ -65,11 +90,6 @@ Updated 2026-12-05 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers...
-- [Turing: AI Assistant Raters - US Based](https://himalayas.app/companies/turing/jobs/ai-assistant-raters-us-based)  
-  Himalayas | posted Dec 04 23:14 UTC | score 4 | agents, gemini, ai
-  Fit: 14 | 
-  Check: budget unknown; check eligibility: United States
-  > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
 - [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 18:32 UTC | score 7 | **$200,000 - $230,000** | automation, full-stack, playwright, agents, claude, llm
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
@@ -90,6 +110,11 @@ Updated 2026-12-05 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown
   > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
+- [National Association of State Departments of Agriculture: Field/Phone Enumerator - Giles, Montgomery, Pulaski, and Roanoke County, Virgini](https://himalayas.app/companies/national-association-of-state-departments-of-agriculture/jobs/field-phone-enumerator-giles-montgomery-pulaski-and-roanoke-county-virgini)  
+  Himalayas | posted Dec 05 23:02 UTC | score 3 | **USD 17.75 to 17.75/hourly** | problem: data collection
+  Fit: 12 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > The National Association of State Departments of Agriculture (NASDA)is looking to hire a detail-oriented part-time Field Enumerator to perform tasks that support our organization. Are you looking for a job with flexible hours? Would you like to work for an agriculture nonprofit that cares about its community and employees? If so, please read on! This field enumerator position earns a competitive wage of $17.75/hour, plus mileage with opportunities for a promotion based on hours worked and performance ratings. We also offer exceptional perks, including a flexible schedule, the opportunity to...
 - [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
   Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
   Fit: 12 | 
@@ -170,6 +195,11 @@ Updated 2026-12-05 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > TypeScript Developer (AI Training)About the Role What if your deep TypeScript expertise could directly influence how AI writes code for millions of developers around the world? We're looking for experienced TypeScript developers to evaluate, critique, and guide AI-generated code — ensuring it's type-safe, idiomatic, scalable, and built to modern standards. This is a fully remote, flexible contract role designed for seasoned TypeScript professionals who know the language inside and out. You'll work alongside leading AI research teams to help shape the next generation of AI coding tools. Orga...
+- [Turing: AI Assistant Raters - US Based](https://himalayas.app/companies/turing/jobs/ai-assistant-raters-us-based)  
+  Himalayas | posted Dec 04 23:14 UTC | score 4 | agents, gemini, ai
+  Fit: 8 | 
+  Check: budget unknown; check eligibility: United States
+  > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
 - [SME Careers: Political Science Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/political-science-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 10:13 UTC | score 4 | google sheets, workflow, llm, ai
   Fit: 8 | 
@@ -190,6 +220,11 @@ Updated 2026-12-05 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Psychology Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across psychology-focused AI training projects. You will review AI-generated psychology content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for psychological accuracy, theory application, research literacy, ethical awareness, mental-health safety, diagnostic caution, clarity, formattin...
+- [TalentTekPro: AI Trainer (evaluation for model and human check)](https://himalayas.app/companies/talenttekpro/jobs/ai-trainer-evaluation-for-model-and-human-check)  
+  Himalayas | posted Dec 05 21:32 UTC | score 5 | **USD 20 to 65/hourly** | javascript, typescript, python, ai
+  Fit: 6 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Bulgaria, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Ireland, Isle of Man, Italy, Jamaica, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Martinique, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Romania, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Serbia, Sint Maarten (Dutch part), Slovakia, Slovenia, South Georgia and the South Sandwich Islands, Spain, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Trinidad and Tobago, Turks and Caicos Islands, Ukraine, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Åland Islands; seniority requirement needs review
+  > Company: TalentTekPro Job Type: Remote Experience Level: Junior to Senior, depending on technical background Employment Type: Flexible, based on project requirementsAbout the Role TalentTekPro is looking for detail-oriented AI Response Evaluators to help improve the quality, reliability, and performance of AI systems. In this role, you will review AI-generated responses, assess their accuracy and relevance, identify errors, and provide structured feedback that helps improve model performance. This position combines critical thinking, analytical skills, language proficiency, and technical kn...
 - [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
   Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
   Fit: 6 | budget stated, verify scope and currency
