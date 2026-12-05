@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 14:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 14:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -220,11 +220,6 @@ Updated 2026-12-05 14:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview The Senior Full Stack Software Developer is responsible for designing, developing, deploying, and supporting enterprise-grade software solutions that support Ogletree Deakins’ legal, operational, and client service objectives. This role carries accountability for application quality, performance, security, scalability, and long-term maintainability.This position partners closely with our Business Analysts and Project Managers to translate business and legal requirements into secure, reliable, and scalable technical solutions.Responsibilities Design, develop, and maintain full-stack...
-- [Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com](https://news.ycombinator.com/item?id=50761026)  
-  HN Who is hiring | posted Dec 04 14:11 UTC | score 6 | full stack, postgres, web app, python, ai
-  Fit: 8 | 
-  Check: budget unknown; seniority requirement needs review
-  > Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com Intrinio delivers real-time and historical financial data on 40+ data feeds via APIs and WebSockets to fintechs, trading platforms, and analytics apps. We take messy exchange and market data and turn it into clean, developer-friendly infrastructure. Small team, real ownership: you'll help shape architecture, not just close tickets. You'll work across a variety of projects depending on what matters most, from our customer-facing web app and AI features to real-time data feeds, high-volume finan...
 - [SME Careers: Political Science Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/political-science-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 10:13 UTC | score 4 | google sheets, workflow, llm, ai
   Fit: 8 | 
@@ -305,6 +300,11 @@ Updated 2026-12-05 14:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Python Infrastructure Engineer — Model Evaluation (AI Training)About the Role What if your Python engineering skills could directly shape how the world's most advanced AI models are built, tested, and improved? We're looking for a Senior Python Infrastructure Engineer to design and build the data pipelines, annotation tooling, and evaluation systems that sit at the heart of cutting-edge AI research. This is a fully remote, flexible contract role working alongside leading AI labs on real production infrastructure. If you're a seasoned Python engineer who wants meaningful, high-impact work —...
+- [Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com](https://news.ycombinator.com/item?id=50761026)  
+  HN Who is hiring | posted Dec 04 14:11 UTC | score 6 | full stack, postgres, web app, python, ai
+  Fit: 2 | 
+  Check: budget unknown; seniority requirement needs review
+  > Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com Intrinio delivers real-time and historical financial data on 40+ data feeds via APIs and WebSockets to fintechs, trading platforms, and analytics apps. We take messy exchange and market data and turn it into clean, developer-friendly infrastructure. Small team, real ownership: you'll help shape architecture, not just close tickets. You'll work across a variety of projects depending on what matters most, from our customer-facing web app and AI features to real-time data feeds, high-volume finan...
 - [Brillio: IVR Product Owner with Conversational AI - R01573697](https://himalayas.app/companies/brillio/jobs/ivr-product-owner-with-conversational-ai-r01573697)  
   Himalayas | posted Dec 03 07:19 UTC | score 4 | **USD 78 to 80/hourly** | agents, prompt, ai
   Fit: 2 | budget stated, verify scope and currency
