@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 05:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 05:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-05 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a JavaScript Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across JavaScript AI training projects. You will review AI-generated JavaScript code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for code correctness, reasoning quality, runtime behavior, debugging accuracy, readability, maintainability, performance, security awareness, test coverage,...
-- [Turing: AI Assistant Raters - US Based](https://himalayas.app/companies/turing/jobs/ai-assistant-raters-us-based)  
-  Himalayas | posted Dec 04 23:14 UTC | score 4 | agents, gemini, ai
-  Fit: 20 | posted within 6 hours
-  Check: budget unknown; check eligibility: United States
-  > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
 - [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 18:32 UTC | score 7 | **$200,000 - $230,000** | automation, full-stack, playwright, agents, claude, llm
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -105,6 +100,11 @@ Updated 2026-12-05 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers...
+- [Turing: AI Assistant Raters - US Based](https://himalayas.app/companies/turing/jobs/ai-assistant-raters-us-based)  
+  Himalayas | posted Dec 04 23:14 UTC | score 4 | agents, gemini, ai
+  Fit: 14 | 
+  Check: budget unknown; check eligibility: United States
+  > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
 - [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
   HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
   Fit: 14 | 
@@ -140,11 +140,6 @@ Updated 2026-12-05 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Chemical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across chemical engineering AI training projects. You will review AI-generated chemical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, calculation correctness, unit consistency, process safety awareness, standard...
-- [Ontrac Solutions: Senior Full Stack Software Engineer â Java & GCP](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442)  
-  Remote OK | posted Dec 02 05:00 UTC | score 9 | **$960 to $1,200/yr** | full stack, postgresql, typescript, workflow, agents, claude
-  Fit: 12 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > programming ABOUT ONTRAC SOLUTIONS Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline processes, and deliver tangible results. By creating value beyond the hype, we help businesses modernize technology and build new strategies that fuel growth. Our team is committed to innovation, collaboration, and excellence, empowering our clients to succeed in an evolving digital landscape. OVERVIEW Ontrac is seeking a Senior Full Stack Software En...
 - [Wrike: Lead HRBP Sales and Marketing](https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 06:02 UTC | score 3 | **$40** | full-stack, saas, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
