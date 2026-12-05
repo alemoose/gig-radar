@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-05 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US...
-- [Reddit: Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
-  We Work Remotely | posted Dec 04 18:31 UTC | score 5 | **$164,200** | javascript, typescript, next.js, react, ai
-  Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
 - [Location: Bhilai, India](https://news.ycombinator.com/item?id=50762690)  
   HN Who is hiring | posted Dec 04 16:07 UTC | score 10 | postgresql, typescript, langchain, agents, openai, python
   Fit: 25 | explicit hiring intent
@@ -40,21 +35,21 @@ Updated 2026-12-05 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a JavaScript Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across JavaScript AI training projects. You will review AI-generated JavaScript code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for code correctness, reasoning quality, runtime behavior, debugging accuracy, readability, maintainability, performance, security awareness, test coverage,...
-- [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 04 18:32 UTC | score 7 | **$200,000 - $230,000** | automation, full-stack, playwright, agents, claude, llm
+- [Reddit: Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
+  We Work Remotely | posted Dec 04 18:31 UTC | score 5 | **$164,200** | javascript, typescript, next.js, react, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Hybrid @ Bellevue or Remote @ Florida About the role OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and sellers use every day. That changes what quality means and how it gets done. We're hiring an Engineering Manager, Quality, reporting to the SVP of Engineering, to lead that shift. Your mission: let engineering move faster without breaking things. You'll turn QA from a gate at the end of the pipeline into a platform that's built into how we ship. You'll own OfferUp's quality strat...
+  Check: dollar currency unverified
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
 - [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
   Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
   Fit: 18 | 
   Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, United States
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Go, as well as in Python, JavaScript (including ReactJS), C/C++, Java, and Rust; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
-- [Turing: Java Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/java-developer-ai-training-code-evaluation)  
-  Himalayas | posted Dec 04 18:34 UTC | score 6 | full-stack, javascript, agents, python, ai
-  Fit: 18 | 
-  Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States
-  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Java, as well as in Python, JavaScript (including ReactJS), C/C++, Rust, and Go; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
+- [Reddit: Senior Data Scientist, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 05 18:32 UTC | score 3 | **$190,800** | full-stack, python, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly Reddit has a flexible first workforce. At Reddit we continue to grow our team...
 - [Turing: Registered Nurse](https://himalayas.app/companies/turing/jobs/registered-nurse)  
   Himalayas | posted Dec 04 22:34 UTC | score 3 | fine-tune, agents, ai
   Fit: 17 | explicit hiring intent
@@ -110,6 +105,11 @@ Updated 2026-12-05 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Silkline | Software Engineer, Deployment Strategist | Seattle, Chicago | ONSITE | $150k-$250k + equity | https://silkline.ai PO #HN-2611 [Need-by: yesterday Status: AWAITING SUPPLIER ACK] -- Line 1: Software Engineer (qty 1) -- Line 2: Deployment Strategist (qty 1) Every hardware buyer knows this PO. It goes out, and then nothing happens: no ack, no ship date, just chasing over email while the spreadsheet and the ERP disagree. Silkline is the AI operating system for procurement at companies building satellites, launch vehicles, reactors, and robots (Machina Labs, Astranis, K2 Space, Casteli...
+- [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 04 18:32 UTC | score 7 | **$200,000 - $230,000** | automation, full-stack, playwright, agents, claude, llm
+  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Hybrid @ Bellevue or Remote @ Florida About the role OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and sellers use every day. That changes what quality means and how it gets done. We're hiring an Engineering Manager, Quality, reporting to the SVP of Engineering, to lead that shift. Your mission: let engineering move faster without breaking things. You'll turn QA from a gate at the end of the pipeline into a platform that's built into how we ship. You'll own OfferUp's quality strat...
 - [Lemon.io: Senior .NET Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 12:49 UTC | score 9 | react native, automation, full-stack, typescript, python, react
   Fit: 13 | explicit hiring intent
@@ -130,6 +130,11 @@ Updated 2026-12-05 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone); seniority requirement needs review
   > Senior Webflow DeveloperJob Type: Part-timeLocation: RemoteJob Summary: Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance, SEO, and advanced web animation. This is a fantastic opportunity for an expert developer passionate about building standout digital experiences and collaborating with cross-functional teams.Key Responsibilities: Own the end-to-end development of Web...
+- [Turing: Java Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/java-developer-ai-training-code-evaluation)  
+  Himalayas | posted Dec 04 18:34 UTC | score 6 | full-stack, javascript, agents, python, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States
+  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Java, as well as in Python, JavaScript (including ReactJS), C/C++, Rust, and Go; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
 - [SME Careers: Electrical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/electrical-engineer-quality-assurance-lead-qal)  
   Himalayas | posted Dec 03 08:15 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
   Fit: 12 | 
@@ -295,13 +300,13 @@ Updated 2026-12-05 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; seniority requirement needs review
   > customer support About the Role PeopleGrove is seeking a Senior Vice President of Client Success & Implementation to lead the full post-sale customer journey, from onboarding and implementation through adoption, renewal, and growth. Reporting directly to the CEO and serving on the executive leadership team, this leader owns gross revenue retention, renewal revenue, and annual price-increase targets across all PeopleGrove product families, with shared accountability for net revenue retention alongside Sales. This leader is responsible for identifying and qualifying expansion opportunities an...
-- [Volga Partners: AI Evaluators, T1 | Real Estate SME - Real Estate Agent/Broker](https://himalayas.app/companies/volga-partners/jobs/ai-evaluators-t1-real-estate-sme-real-estate-agent-broker)  
-  Himalayas | posted Dec 04 18:31 UTC | score 3 | **USD 18 to 50/hourly** | agents, ai
-  Fit: -9 | budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, New Zealand, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands; seniority requirement needs review
-  > About the Opportunity Volga Partners is seeking experienced Real Estate Brokers to support an upcoming Artificial Intelligence (AI) Content Evaluation Pilot. We are recruiting Subject Matter Experts (SMEs) to review specialized real estate content, identify inaccuracies, validate domain information, and ensure AI-generated outputs meet established quality standards. This is not a traditional real estate brokerage, advisory, or representation role. Instead, you will evaluate real estate information, assess analytical reasoning, and provide structured feedback that improves the accuracy and r...
 - [Volga Partners: U.S. Gov. SME - AI Evaluator | T1](https://himalayas.app/companies/volga-partners/jobs/u-s-gov-sme-ai-evaluator-t1)  
   Himalayas | posted Dec 04 17:54 UTC | score 3 | **USD 22 to 55/hourly** | workflow, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, New Zealand, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands; seniority requirement needs review
   > About Us Volga Partners is preparing for upcoming projects in the U.S. Government domain and is seeking experienced professionals to support Artificial Intelligence (AI) content evaluation work. We are building a pipeline of Subject Matter Experts (SMEs) across multiple government-focused specialties to review specialized content, identify inaccuracies, validate domain information, and ensure AI-generated outputs meet established quality standards. This is not a traditional government advisory, representation, or direct-service role. Instead, you will evaluate domain-specific information, a...
+- [Volga Partners: AI Evaluators, T1 | Real Estate SME - Real Estate Agent/Broker](https://himalayas.app/companies/volga-partners/jobs/ai-evaluators-t1-real-estate-sme-real-estate-agent-broker)  
+  Himalayas | posted Dec 04 18:31 UTC | score 3 | **USD 18 to 50/hourly** | agents, ai
+  Fit: -15 | budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, New Zealand, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands; seniority requirement needs review
+  > About the Opportunity Volga Partners is seeking experienced Real Estate Brokers to support an upcoming Artificial Intelligence (AI) Content Evaluation Pilot. We are recruiting Subject Matter Experts (SMEs) to review specialized real estate content, identify inaccuracies, validate domain information, and ensure AI-generated outputs meet established quality standards. This is not a traditional real estate brokerage, advisory, or representation role. Instead, you will evaluate real estate information, assess analytical reasoning, and provide structured feedback that improves the accuracy and r...
