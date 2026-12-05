@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 14:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 14:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -275,11 +275,6 @@ Updated 2026-12-05 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: India, Malaysia, Saudi Arabia, United Arab Emirates, United States
   > In this hourly, remote contractor role, you will work as a Kannada Language Specialist (SME) to review AI-generated Kannada content and/or create high-quality Kannada reference content, evaluating language quality and step-by-step reasoning while providing precise written feedback. You will assess outputs for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, and adherence to the prompt; identify errors in meaning, mistranslation, register (formal vs informal), ambiguity, and logical consistency; fact-check claims when needed; write high-quality rewrites and model answers...
-- [SME Careers: Excel Team Lead](https://himalayas.app/companies/sme-careers/jobs/excel-team-lead)  
-  Himalayas | posted Dec 02 14:40 UTC | score 3 | google sheets, llm, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as an Excel Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Excel and spreadsheet AI training projects. You will review AI-generated Excel formulas, spreadsheet workflows, analysis explanations, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure contributors follow expected quality standards.You will assess work for formula correctness, spreadsheet logic, data-analysis accuracy, model structure, clarity, reproducibility, format...
 - [Wrike: Lead HRBP Sales and Marketing](https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 06:02 UTC | score 3 | **$40** | full-stack, saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
@@ -290,11 +285,6 @@ Updated 2026-12-05 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
-- [ASCENDING: Sr. Software Engineer, Cloud Platform](https://himalayas.app/companies/ascending/jobs/sr-software-engineer-cloud-platform)  
-  Himalayas | posted Dec 02 14:45 UTC | score 5 | automation, typescript, langchain, rag, ai
-  Fit: 5 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Senior Software Engineer, Cloud Platform Long term contract- 2+ years 100% remote in the continental US Our client, a premier national healthcare provider, is currently looking for a Senior Software Engineer on their Cloud Infrastructure team. You will be helping to build a new platform built on AWS & Azure cloud technologies. Our client's Cloud Platform Engineering team builds reusable software and platform capabilities that enable secure infrastructure across Microsoft Azure and Amazon Web Services. This senior software engineering role combines advanced Infrastructure as Code development...
 - [Alignerr: Python Insfrastructure Engineer - Model Evaluation](https://himalayas.app/companies/alignerr/jobs/python-insfrastructure-engineer-model-evaluation)  
   Himalayas | posted Dec 03 08:04 UTC | score 4 | full-stack, python, ai
   Fit: 3 | explicit hiring intent
