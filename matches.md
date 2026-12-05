@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 17:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 17:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,11 +75,6 @@ Updated 2026-12-05 17:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown; check eligibility: United States
   > Role Overview Turing invites Real Estate and Property Law experts to join projects that fine-tune AI models like ChatGPT. You will apply your expertise in commercial real estate transactions, land use and zoning, title examination, and landlord-tenant disputes to evaluate how AI reasons about property law. If you enjoy analyzing easement disputes, commercial lease negotiations, and eminent domain cases, this is your opportunity. No prior AI experience is required — your background in U.S. real estate law is exactly what’s needed.What does day-to-day look like? Review and evaluate AI-generat...
-- [Turing: Senior JavaScript/React Engineer – AI Training (US-based)](https://himalayas.app/companies/turing/jobs/senior-javascript-react-engineer-ai-training-us-based)  
-  Himalayas | posted Dec 04 17:34 UTC | score 10 | full-stack, javascript, agents, python, stripe, react
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections — with a primary focus on Python across backend services, data pipelines, and ML infrastructure, alongside JavaScript (including ReactJS), C/C++, Java, Rust, and Go. You will evaluate and refine AI-generated code for efficiency, scalability, and reliability, and work with cross-functional teams to enhance enterp...
 - [Babel Audio: English Video Conversation Partner for AI Training](https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training)  
   Himalayas | posted Dec 04 21:29 UTC | score 5 | **USD 35 to 50/hourly** | ai, problem: data collection
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -150,6 +145,11 @@ Updated 2026-12-05 17:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally and as the leading contributor to the vibrant and fast-growing PostgreSQL community, EDB supports major government organizations, financial services, media and information technology companies. EDB’s data-driven solutions enable customers to modernize l...
+- [Turing: Senior JavaScript/React Engineer – AI Training (US-based)](https://himalayas.app/companies/turing/jobs/senior-javascript-react-engineer-ai-training-us-based)  
+  Himalayas | posted Dec 04 17:34 UTC | score 10 | full-stack, javascript, agents, python, stripe, react
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections — with a primary focus on Python across backend services, data pipelines, and ML infrastructure, alongside JavaScript (including ReactJS), C/C++, Java, Rust, and Go. You will evaluate and refine AI-generated code for efficiency, scalability, and reliability, and work with cross-functional teams to enhance enterp...
 - [SME Careers: Ukrainian Team Lead](https://himalayas.app/companies/sme-careers/jobs/ukrainian-team-lead)  
   Himalayas | posted Dec 03 10:13 UTC | score 5 | google sheets, workflow, prompt, llm, ai
   Fit: 10 | 
