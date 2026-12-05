@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-05 01:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 01:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Xperteez Technology: Sr. Full-Stack Software Engineer | Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241)  
   Himalayas | posted Dec 04 19:10 UTC | score 9 | **USD 50 to 100/hourly** | full-stack, javascript, typescript, workflow, node.js, python
-  Fit: 39 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Fit: 33 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Job DescriptionFull-Stack Software Engineer Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired as long as there is activity. We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks across front-end and back-end systems and h...
 - [Location: Bhilai, India](https://news.ycombinator.com/item?id=50762690)  
