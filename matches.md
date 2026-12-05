@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 21:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 21:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-12-05 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown; check eligibility: United States
   > Role Overview Turing invites Real Estate and Property Law experts to join projects that fine-tune AI models like ChatGPT. You will apply your expertise in commercial real estate transactions, land use and zoning, title examination, and landlord-tenant disputes to evaluate how AI reasons about property law. If you enjoy analyzing easement disputes, commercial lease negotiations, and eminent domain cases, this is your opportunity. No prior AI experience is required — your background in U.S. real estate law is exactly what’s needed.What does day-to-day look like? Review and evaluate AI-generat...
-- [Babel Audio: English Video Conversation Partner for AI Training](https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training)  
-  Himalayas | posted Dec 04 21:29 UTC | score 5 | **USD 35 to 50/hourly** | ai, problem: data collection
-  Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Canada, United States; seniority requirement needs review
-  > 📌 This job is intended for participants based in the United States or Canada. ## About Babel AudioBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.## About the RoleWe're looking for individuals who can engage in authentic, natural, and emotionally rich **five-minute video conversations** with other participants. This should feel like meeting someone new and gett...
 - [EverAI: Junior Performance Marketer (Remote - Ukraine)](https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561)  
   Remote OK | posted Dec 04 09:20 UTC | score 8 | **$37,000 to $47,000/yr** | chatbot, chatgpt, claude, llm, ai, problem: data collection
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -115,11 +110,6 @@ Updated 2026-12-05 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown
   > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
-- [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
-  Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
-  Fit: 12 | budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone); seniority requirement needs review
-  > Senior Webflow DeveloperJob Type: Part-timeLocation: RemoteJob Summary: Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance, SEO, and advanced web animation. This is a fantastic opportunity for an expert developer passionate about building standout digital experiences and collaborating with cross-functional teams.Key Responsibilities: Own the end-to-end development of Web...
 - [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
   Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
   Fit: 12 | 
@@ -175,6 +165,11 @@ Updated 2026-12-05 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: India, United States
   > In this hourly, remote contractor role, you will work as an Economics Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across economics-focused AI training projects. You will review AI-generated economics content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for economic accuracy, model reasoning, assumptions, data interpretation, calculation correctness, graph interpretation, policy nuance, clarity, for...
+- [Babel Audio: English Video Conversation Partner for AI Training](https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training)  
+  Himalayas | posted Dec 04 21:29 UTC | score 5 | **USD 35 to 50/hourly** | ai, problem: data collection
+  Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Canada, United States; seniority requirement needs review
+  > 📌 This job is intended for participants based in the United States or Canada. ## About Babel AudioBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.## About the RoleWe're looking for individuals who can engage in authentic, natural, and emotionally rich **five-minute video conversations** with other participants. This should feel like meeting someone new and gett...
 - [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
   Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
   Fit: 9 | explicit hiring intent
@@ -210,6 +205,11 @@ Updated 2026-12-05 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | website build; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States
   > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
+- [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
+  Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
+  Fit: 6 | budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone); seniority requirement needs review
+  > Senior Webflow DeveloperJob Type: Part-timeLocation: RemoteJob Summary: Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance, SEO, and advanced web animation. This is a fantastic opportunity for an expert developer passionate about building standout digital experiences and collaborating with cross-functional teams.Key Responsibilities: Own the end-to-end development of Web...
 - [Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) |...](https://news.ycombinator.com/item?id=50753951)  
   HN Who is hiring | posted Dec 03 23:23 UTC | score 3 | python, ai
   Fit: 6 | 
