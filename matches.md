@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 00:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 01:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-05 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | workflow repair; explicit hiring intent
   Check: budget unknown
   > Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic workflows across product, GTM, and support. We are a start-up in San Francisco, ex YC and Oxford PhD, and backed by top investors like IA Ventures, LVMH, and Tuesday.vc. You can learn more about us from our Show HN today: https://news.ycombinat...
-- [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
-  Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
-  Fit: 24 | posted within 6 hours
-  Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, United States
-  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Go, as well as in Python, JavaScript (including ReactJS), C/C++, Java, and Rust; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
 - [Turing: Registered Nurse](https://himalayas.app/companies/turing/jobs/registered-nurse)  
   Himalayas | posted Dec 04 22:34 UTC | score 3 | fine-tune, agents, ai
   Fit: 23 | posted within 6 hours; explicit hiring intent
@@ -80,6 +75,11 @@ Updated 2026-12-05 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | posted within 6 hours; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone); seniority requirement needs review
   > Senior Webflow DeveloperJob Type: Part-timeLocation: RemoteJob Summary: Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance, SEO, and advanced web animation. This is a fantastic opportunity for an expert developer passionate about building standout digital experiences and collaborating with cross-functional teams.Key Responsibilities: Own the end-to-end development of Web...
+- [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
+  Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
+  Fit: 18 | 
+  Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, United States
+  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Go, as well as in Python, JavaScript (including ReactJS), C/C++, Java, and Rust; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
 - [Turing: Java Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/java-developer-ai-training-code-evaluation)  
   Himalayas | posted Dec 04 18:34 UTC | score 6 | full-stack, javascript, agents, python, ai
   Fit: 18 | 
