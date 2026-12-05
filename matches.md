@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 14:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 15:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -270,11 +270,6 @@ Updated 2026-12-05 14:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Kotlin Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Kotlin AI training projects. You will review AI-generated Kotlin code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected standards.You will assess work for code correctness, type safety, coroutine behavior, Android/JVM awareness, debugging accuracy, readability, maintainability, performance, security, test coverage, formatting, instruction-...
-- [SME Careers: Kannada Expert with Mathematical Background](https://himalayas.app/companies/sme-careers/jobs/kannada-expert-with-mathematical-background)  
-  Himalayas | posted Dec 02 15:00 UTC | score 3 | workflow, prompt, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: India, Malaysia, Saudi Arabia, United Arab Emirates, United States
-  > In this hourly, remote contractor role, you will work as a Kannada Language Specialist (SME) to review AI-generated Kannada content and/or create high-quality Kannada reference content, evaluating language quality and step-by-step reasoning while providing precise written feedback. You will assess outputs for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, and adherence to the prompt; identify errors in meaning, mistranslation, register (formal vs informal), ambiguity, and logical consistency; fact-check claims when needed; write high-quality rewrites and model answers...
 - [Wrike: Lead HRBP Sales and Marketing](https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 06:02 UTC | score 3 | **$40** | full-stack, saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
