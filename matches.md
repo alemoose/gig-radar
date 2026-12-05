@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 22:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,11 +70,6 @@ Updated 2026-12-05 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown; check eligibility: United States
   > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
-- [Springshare | AI/ML Developer | Full-time/Contract | Remote](https://news.ycombinator.com/item?id=50737649)  
-  HN Who is hiring | posted Dec 02 22:48 UTC | score 7 | automation, workflow, python, saas, rag, ai
-  Fit: 14 | 
-  Check: budget unknown
-  > Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production...
 - [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 18:32 UTC | score 7 | **$200,000 - $230,000** | automation, full-stack, playwright, agents, claude, llm
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
