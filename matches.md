@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 04:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 04:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-05 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 31 | explicit hiring intent
   Check: budget unknown
   > Location: Bhilai, India Remote: Yes (can overlap with US Eastern / Europe hours) Willing to relocate: Yes Technologies: Python, PyTorch, Scikit-learn, LLMs (OpenAI API, LlamaIndex, LangChain), RAG, AI agents, Qdrant, YOLO / OpenCV, FastAPI, PostgreSQL, Docker, AWS, TypeScript/React, GitHub Actions Résumé/CV: https://amanparganiha.github.io Email: aman.parganiha.16@gmail.com M.Tech (AI/ML) student who ships ML to production. Built and deployed a real-time computer vision system that runs live on an industrial client's production line (0 missed detections, ~2.6 mm error). Built an ML ranking...
-- [Location: India (IST, UTC+5:30)](https://news.ycombinator.com/item?id=50725050)  
-  HN Who is hiring | posted Dec 02 04:32 UTC | score 17 | automation, postgresql, typescript, make.com, supabase, next.js
-  Fit: 29 | lead intake; explicit hiring intent
-  Check: budget unknown
-  > Location: India (IST, UTC+5:30) Remote: Yes, remote only Willing to relocate: No Technologies: Go, Python (FastAPI), TypeScript, Node.js, React, Next.js, PostgreSQL, Redis, AWS (Lambda, EC2, S3, RDS, EKS, CDK, IAM, Organizations), Terraform, Docker, Kubernetes, Supabase, OpenAI API, n8n, Make.com, Zapier Resume/CV: linkedin.com/in/aayush-m-542a78114 | github.com/CartoonSavage32 (PDF resume on request) Email: aayushmishra4@gmail.com Backend and cloud engineer with 3+ years of experience, working remotely with UK and German product teams. Open to contract or full-time, and I can start immedia...
 - [Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract...](https://news.ycombinator.com/item?id=50740373)  
   HN Who is hiring | posted Dec 03 03:31 UTC | score 11 | **$120k** | typescript, workflow, agents, claude, gemini, openai
   Fit: 26 | budget stated, verify scope and currency
@@ -35,11 +30,6 @@ Updated 2026-12-05 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | workflow repair; explicit hiring intent
   Check: budget unknown
   > Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic workflows across product, GTM, and support. We are a start-up in San Francisco, ex YC and Oxford PhD, and backed by top investors like IA Ventures, LVMH, and Tuesday.vc. You can learn more about us from our Show HN today: https://news.ycombinat...
-- [Turing: Registered Nurse](https://himalayas.app/companies/turing/jobs/registered-nurse)  
-  Himalayas | posted Dec 04 22:34 UTC | score 3 | fine-tune, agents, ai
-  Fit: 23 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Role Overview Turing is looking for candidates who have solid experience in nursing care, patient assessment, and clinical documentation, particularly at the level expected for licensed registered nurses working in hospital or outpatient care settings. In this role, you will be working on projects to help fine-tune large language models (LLMs) using your clinical expertise and healthcare knowledge. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, decision support, and patient communication. What...
 - [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
   Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
   Fit: 22 | 
@@ -75,6 +65,11 @@ Updated 2026-12-05 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | 
   Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Java, as well as in Python, JavaScript (including ReactJS), C/C++, Rust, and Go; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
+- [Turing: Registered Nurse](https://himalayas.app/companies/turing/jobs/registered-nurse)  
+  Himalayas | posted Dec 04 22:34 UTC | score 3 | fine-tune, agents, ai
+  Fit: 17 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Role Overview Turing is looking for candidates who have solid experience in nursing care, patient assessment, and clinical documentation, particularly at the level expected for licensed registered nurses working in hospital or outpatient care settings. In this role, you will be working on projects to help fine-tune large language models (LLMs) using your clinical expertise and healthcare knowledge. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, decision support, and patient communication. What...
 - [Turing: Nurse Practitioner](https://himalayas.app/companies/turing/jobs/nurse-practitioner)  
   Himalayas | posted Dec 04 22:13 UTC | score 3 | fine-tune, agents, ai
   Fit: 17 | explicit hiring intent
@@ -125,11 +120,6 @@ Updated 2026-12-05 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | REMOTE (UK) considered | https://www.immersivegamebox.com Immersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount). We need a contract full stack developer in Growth to ship work on our website, checkout, pricing and tracking. Stack: Astro front end, TypeScript back end, CI/CD, GitHub, Cloudflare and AWS. You own what you ship. We expect an AI-assisted workflow. You will own quality and safe releases: no breaki...
-- [Handshake: Civil/Structural Engineer (Buildings)](https://himalayas.app/companies/handshake/jobs/civil-structural-engineer-buildings)  
-  Himalayas | posted Dec 04 22:36 UTC | score 3 | workflow, prompt, ai
-  Fit: 13 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Opportunity Overview Handshake is looking for experienced civil and structural engineers with plan review experience to support AI research through flexible, part-time contract work. This is not a traditional job. You’ll work from real building project materials, including drawings, specifications, and permit records, to build expert-level review tasks that test how well AI models handle professional plan review and drawing-set coordination workflows. The Handshake AI program runs year-round, with project opportunities opening periodically across different areas of expertise. This is an ong...
 - [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
   HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
   Fit: 13 | explicit hiring intent
@@ -260,6 +250,11 @@ Updated 2026-12-05 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a C++ Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across C++ AI training projects. You will review AI-generated C++ code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, memory safety, performance, algorithmic reasoning, debugging accuracy, readability, maintainability, formatting, instruction-fol...
+- [Handshake: Civil/Structural Engineer (Buildings)](https://himalayas.app/companies/handshake/jobs/civil-structural-engineer-buildings)  
+  Himalayas | posted Dec 04 22:36 UTC | score 3 | workflow, prompt, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Opportunity Overview Handshake is looking for experienced civil and structural engineers with plan review experience to support AI research through flexible, part-time contract work. This is not a traditional job. You’ll work from real building project materials, including drawings, specifications, and permit records, to build expert-level review tasks that test how well AI models handle professional plan review and drawing-set coordination workflows. The Handshake AI program runs year-round, with project opportunities opening periodically across different areas of expertise. This is an ong...
 - [Silverback Strategies: Growth Manager, Marketing & Sales](https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445)  
   Remote OK | posted Dec 02 10:20 UTC | score 4 | **$100,000 to $125,000/yr** | automation, automate, claude, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
