@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 17:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 17:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -140,11 +140,6 @@ Updated 2026-12-05 17:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as an Electrical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across electrical engineering AI training projects. You will review AI-generated electrical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, circuit analysis correctness, calculation validity, standards awarenes...
-- [SME Careers: Chemical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/chemical-engineer-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 02 17:09 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Chemical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across chemical engineering AI training projects. You will review AI-generated chemical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, calculation correctness, unit consistency, process safety awareness, standard...
 - [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 03 16:20 UTC | score 6 | **$1** | automation, full-stack, automate, agents, react, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -240,11 +235,6 @@ Updated 2026-12-05 17:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam
   > This is an hourly-paid, fully remote contractor role where you will review AI-generated responses and/or generate C#/.NET engineering content, evaluating reasoning quality and step-by-step problem-solving. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology or conceptual understanding; fact-check technical claims; and rate/compare multiple responses based on correctness and reasoning quality. You will also produce high-quality explanations and model solutions that demonstrate correct methods and clear communication. This role is with...
-- [SME Careers: Kotlin Team Lead](https://himalayas.app/companies/sme-careers/jobs/kotlin-team-lead)  
-  Himalayas | posted Dec 02 17:13 UTC | score 3 | google sheets, llm, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Kotlin Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Kotlin AI training projects. You will review AI-generated Kotlin code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected standards.You will assess work for code correctness, type safety, coroutine behavior, Android/JVM awareness, debugging accuracy, readability, maintainability, performance, security, test coverage, formatting, instruction-...
 - [Wrike: Lead HRBP Sales and Marketing](https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 06:02 UTC | score 3 | **$40** | full-stack, saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
