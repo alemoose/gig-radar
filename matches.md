@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 12:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 12:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -365,11 +365,6 @@ Updated 2026-12-05 12:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > In this hourly, remote contractor role, you will work as a PR & Communications Subject Matter Expert (SME) to review AI-generated PR/communications outputs and/or create expert communications content, evaluating reasoning quality, messaging discipline, and step-by-step decision-making while providing precise written feedback. You will assess solutions for clarity, accuracy, tone, stakeholder fit, and adherence to the prompt; identify issues in narrative coherence, positioning, media readiness, reputational risk, claims/compliance, and crisis-response logic; fact-check statements where neede...
-- [SME Careers: Dentist](https://himalayas.app/companies/sme-careers/jobs/dentist)  
-  Himalayas | posted Dec 02 12:33 UTC | score 3 | workflow, prompt, ai
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, United States, Vietnam; seniority requirement needs review
-  > In this hourly, remote contractor role, you will work as a Dentist Subject Matter Expert (SME) to review AI-generated dental and oral-health responses and/or create expert dental content, evaluating reasoning quality and step-by-step clinical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, safety, and adherence to the prompt; identify errors in diagnostic reasoning, treatment planning, pharmacology/antibiotic stewardship, radiographic interpretation logic, contraindications, and patient-safety considerations; fact-check dental/medic...
 - [Volga Partners: AI Evaluators, T1 | Real Estate SME - Real Estate Agent/Broker](https://himalayas.app/companies/volga-partners/jobs/ai-evaluators-t1-real-estate-sme-real-estate-agent-broker)  
   Himalayas | posted Dec 04 18:31 UTC | score 3 | **USD 18 to 50/hourly** | agents, ai
   Fit: -9 | budget stated, verify scope and currency
