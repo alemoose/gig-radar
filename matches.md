@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 15:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 15:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -310,11 +310,6 @@ Updated 2026-12-05 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This role will be responsible for dr...
-- [SME Careers: Python Engineer](https://himalayas.app/companies/sme-careers/jobs/python-engineer)  
-  Himalayas | posted Dec 02 15:25 UTC | score 4 | prompt, python, ai
-  Fit: -2 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will assess solutions for correctness, code quality, performance, and adherence to the prompt; identify errors in logic, architecture, or methodology; fact-check technical information; craft clear, step-by-step explanations and exemplary solutions; and rate and compare multiple AI responses based on their reasoning quality and implementati...
 - [Volga Partners: U.S. Gov. SME - AI Evaluator | T1](https://himalayas.app/companies/volga-partners/jobs/u-s-gov-sme-ai-evaluator-t1)  
   Himalayas | posted Dec 04 17:54 UTC | score 3 | **USD 22 to 55/hourly** | workflow, ai
   Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
