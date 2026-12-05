@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 22:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-12-05 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly Reddit has a flexible first workforce. At Reddit we continue to grow our team...
-- [Turing: Registered Nurse](https://himalayas.app/companies/turing/jobs/registered-nurse)  
-  Himalayas | posted Dec 04 22:34 UTC | score 3 | fine-tune, agents, ai
-  Fit: 17 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Role Overview Turing is looking for candidates who have solid experience in nursing care, patient assessment, and clinical documentation, particularly at the level expected for licensed registered nurses working in hospital or outpatient care settings. In this role, you will be working on projects to help fine-tune large language models (LLMs) using your clinical expertise and healthcare knowledge. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, decision support, and patient communication. What...
 - [TRM Labs: Partnerships Operations Associate](https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505)  
   Remote OK | posted Dec 03 08:40 UTC | score 4 | **$220** | automation, automate, saas, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -115,6 +110,11 @@ Updated 2026-12-05 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as an Electrical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across electrical engineering AI training projects. You will review AI-generated electrical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, circuit analysis correctness, calculation validity, standards awarenes...
+- [Turing: Registered Nurse](https://himalayas.app/companies/turing/jobs/registered-nurse)  
+  Himalayas | posted Dec 04 22:34 UTC | score 3 | fine-tune, agents, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Role Overview Turing is looking for candidates who have solid experience in nursing care, patient assessment, and clinical documentation, particularly at the level expected for licensed registered nurses working in hospital or outpatient care settings. In this role, you will be working on projects to help fine-tune large language models (LLMs) using your clinical expertise and healthcare knowledge. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, decision support, and patient communication. What...
 - [Turing: Nurse Practitioner](https://himalayas.app/companies/turing/jobs/nurse-practitioner)  
   Himalayas | posted Dec 04 22:13 UTC | score 3 | fine-tune, agents, ai
   Fit: 11 | explicit hiring intent
@@ -195,11 +195,6 @@ Updated 2026-12-05 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Psychology Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across psychology-focused AI training projects. You will review AI-generated psychology content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for psychological accuracy, theory application, research literacy, ethical awareness, mental-health safety, diagnostic caution, clarity, formattin...
-- [Handshake: Civil/Structural Engineer (Buildings)](https://himalayas.app/companies/handshake/jobs/civil-structural-engineer-buildings)  
-  Himalayas | posted Dec 04 22:36 UTC | score 3 | workflow, prompt, ai
-  Fit: 7 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Opportunity Overview Handshake is looking for experienced civil and structural engineers with plan review experience to support AI research through flexible, part-time contract work. This is not a traditional job. You’ll work from real building project materials, including drawings, specifications, and permit records, to build expert-level review tasks that test how well AI models handle professional plan review and drawing-set coordination workflows. The Handshake AI program runs year-round, with project opportunities opening periodically across different areas of expertise. This is an ong...
 - [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
   Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
   Fit: 6 | budget stated, verify scope and currency
@@ -250,6 +245,11 @@ Updated 2026-12-05 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About Brillio: Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption into a competitive advantage through innovative digital adoption. Brillio, renowned for its world-class professionals, referred to as "Brillians", distinguishes itself through their capacity to seamlessly integrate cutting-edge digital and design thinking skills with an unwavering dedication to client satisfaction. Brillio takes pride in its status as an employer of choice, consistently attracting the most exceptional an...
+- [Handshake: Civil/Structural Engineer (Buildings)](https://himalayas.app/companies/handshake/jobs/civil-structural-engineer-buildings)  
+  Himalayas | posted Dec 04 22:36 UTC | score 3 | workflow, prompt, ai
+  Fit: 1 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Opportunity Overview Handshake is looking for experienced civil and structural engineers with plan review experience to support AI research through flexible, part-time contract work. This is not a traditional job. You’ll work from real building project materials, including drawings, specifications, and permit records, to build expert-level review tasks that test how well AI models handle professional plan review and drawing-set coordination workflows. The Handshake AI program runs year-round, with project opportunities opening periodically across different areas of expertise. This is an ong...
 - [Alignerr: Backend Developer - AI Data Services](https://himalayas.app/companies/alignerr/jobs/backend-developer-ai-data-services)  
   Himalayas | posted Dec 03 10:07 UTC | score 3 | full-stack, ai
   Fit: 1 | explicit hiring intent
