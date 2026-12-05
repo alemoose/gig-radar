@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-04 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 00:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -305,21 +305,11 @@ Updated 2026-12-04 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Senior Software Engineer, Cloud Platform Long term contract- 2+ years 100% remote in the continental US Our client, a premier national healthcare provider, is currently looking for a Senior Software Engineer on their Cloud Infrastructure team. You will be helping to build a new platform built on AWS & Azure cloud technologies. Our client's Cloud Platform Engineering team builds reusable software and platform capabilities that enable secure infrastructure across Microsoft Azure and Amazon Web Services. This senior software engineering role combines advanced Infrastructure as Code development...
-- [Coefficient Giving: Senior Associate People Team](https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428)  
-  Remote OK | posted Dec 02 00:00 UTC | score 3 | **$8** | automation, automate, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > design hr sys admin infosec education customer support dev marketing exec payroll c admin senior ops golang medical recruiter digital nomad Senior Associate, People Team Coefficient Giving is growing fast, and how we work is changing. Now is an unusually high-leverage moment to help build the People side of our organization: the structure, systems, and everyday experience that enable our team to do its best work on some of the world's most pressing problems. What you build today will shape how CG works for years to come. We're hiring at least one Senior Associate across our People Operation...
 - [Alignerr: Python Insfrastructure Engineer - Model Evaluation](https://himalayas.app/companies/alignerr/jobs/python-insfrastructure-engineer-model-evaluation)  
   Himalayas | posted Dec 03 08:04 UTC | score 4 | full-stack, python, ai
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Python Infrastructure Engineer — Model Evaluation (AI Training)About the Role What if your Python engineering skills could directly shape how the world's most advanced AI models are built, tested, and improved? We're looking for a Senior Python Infrastructure Engineer to design and build the data pipelines, annotation tooling, and evaluation systems that sit at the heart of cutting-edge AI research. This is a fully remote, flexible contract role working alongside leading AI labs on real production infrastructure. If you're a seasoned Python engineer who wants meaningful, high-impact work —...
-- [Volga Partners: U.S. Gov. SME - AI Evaluator | T1](https://himalayas.app/companies/volga-partners/jobs/u-s-gov-sme-ai-evaluator-t1)  
-  Himalayas | posted Dec 04 17:54 UTC | score 3 | **USD 22 to 55/hourly** | workflow, ai
-  Fit: 2 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, New Zealand, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands; seniority requirement needs review
-  > About Us Volga Partners is preparing for upcoming projects in the U.S. Government domain and is seeking experienced professionals to support Artificial Intelligence (AI) content evaluation work. We are building a pipeline of Subject Matter Experts (SMEs) across multiple government-focused specialties to review specialized content, identify inaccuracies, validate domain information, and ensure AI-generated outputs meet established quality standards. This is not a traditional government advisory, representation, or direct-service role. Instead, you will evaluate domain-specific information, a...
 - [Brillio: IVR Product Owner with Conversational AI - R01573697](https://himalayas.app/companies/brillio/jobs/ivr-product-owner-with-conversational-ai-r01573697)  
   Himalayas | posted Dec 03 07:19 UTC | score 4 | **USD 78 to 80/hourly** | agents, prompt, ai
   Fit: 2 | budget stated, verify scope and currency
@@ -350,6 +340,11 @@ Updated 2026-12-04 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -3 | posted within 6 hours; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, New Zealand, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands; seniority requirement needs review
   > About the Opportunity Volga Partners is seeking experienced Real Estate Brokers to support an upcoming Artificial Intelligence (AI) Content Evaluation Pilot. We are recruiting Subject Matter Experts (SMEs) to review specialized real estate content, identify inaccuracies, validate domain information, and ensure AI-generated outputs meet established quality standards. This is not a traditional real estate brokerage, advisory, or representation role. Instead, you will evaluate real estate information, assess analytical reasoning, and provide structured feedback that improves the accuracy and r...
+- [Volga Partners: U.S. Gov. SME - AI Evaluator | T1](https://himalayas.app/companies/volga-partners/jobs/u-s-gov-sme-ai-evaluator-t1)  
+  Himalayas | posted Dec 04 17:54 UTC | score 3 | **USD 22 to 55/hourly** | workflow, ai
+  Fit: -4 | explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, New Zealand, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands; seniority requirement needs review
+  > About Us Volga Partners is preparing for upcoming projects in the U.S. Government domain and is seeking experienced professionals to support Artificial Intelligence (AI) content evaluation work. We are building a pipeline of Subject Matter Experts (SMEs) across multiple government-focused specialties to review specialized content, identify inaccuracies, validate domain information, and ensure AI-generated outputs meet established quality standards. This is not a traditional government advisory, representation, or direct-service role. Instead, you will evaluate domain-specific information, a...
 - [SME Careers: Financial Analyst](https://himalayas.app/companies/sme-careers/jobs/financial-analyst)  
   Himalayas | posted Dec 03 10:11 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
