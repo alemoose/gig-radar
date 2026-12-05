@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 03:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 04:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -135,11 +135,6 @@ Updated 2026-12-05 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown
   > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
-- [OTK Network: Storefront Specialist](https://himalayas.app/companies/otk-network/jobs/storefront-specialist)  
-  Himalayas | posted Dec 04 21:45 UTC | score 3 | **USD 22 to 30/hourly** | problem: website build
-  Fit: 12 | website build; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States
-  > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
 - [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
   Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
   Fit: 12 | budget stated, verify scope and currency
@@ -270,6 +265,11 @@ Updated 2026-12-05 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > marketing Silverback Strategies is a performance marketing agency built to help marketers grow and capitalize on change. Ad Age, Inc Magazine, The Washington Post, The Washingtonian, and The Washington Business Journal have recognized Silverback as one of the best places to work. We hire the best and help them get better. Silverbackers are supported, challenged and inspired by their peers. Regardless of title or tenure, every Silverbacker plays a role in helping our agency get better. This is a place where you can make a difference. Job Highlights: Role: Growth Manager, Marketing & Sales De...
+- [OTK Network: Storefront Specialist](https://himalayas.app/companies/otk-network/jobs/storefront-specialist)  
+  Himalayas | posted Dec 04 21:45 UTC | score 3 | **USD 22 to 30/hourly** | problem: website build
+  Fit: 6 | website build; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
 - [Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) |...](https://news.ycombinator.com/item?id=50753951)  
   HN Who is hiring | posted Dec 03 23:23 UTC | score 3 | python, ai
   Fit: 6 | 
