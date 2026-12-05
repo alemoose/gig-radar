@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 23:54 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,6 +65,11 @@ Updated 2026-12-05 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | posted within 6 hours
   Check: budget unknown; check eligibility: United States
   > Overview Handshake is seeking accomplished Marketing and Sales Professionals to join our AI research community as subject-matter experts in business communication, strategy, and corporate storytelling. This program assembles leaders with deep expertise in building board-level presentations, strategic business cases, investor presentations, client proposals, and executive communications. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is...
+- [Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr)](https://news.ycombinator.com/item?id=50779278)  
+  HN Who is hiring | posted Dec 05 23:48 UTC | score 3 | **$100/hr** | agents, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor / freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD/hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https://clera-labs.c...
 - [Reddit: Senior Data Scientist, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 05 18:32 UTC | score 3 | **$190,800** | full-stack, python, ai
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
