@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 19:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-05 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
-- [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
-  Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
-  Fit: 18 | 
-  Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, United States
-  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Go, as well as in Python, JavaScript (including ReactJS), C/C++, Java, and Rust; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
 - [Reddit: Senior Data Scientist, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 05 18:32 UTC | score 3 | **$190,800** | full-stack, python, ai
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
@@ -130,6 +125,11 @@ Updated 2026-12-05 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone); seniority requirement needs review
   > Senior Webflow DeveloperJob Type: Part-timeLocation: RemoteJob Summary: Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance, SEO, and advanced web animation. This is a fantastic opportunity for an expert developer passionate about building standout digital experiences and collaborating with cross-functional teams.Key Responsibilities: Own the end-to-end development of Web...
+- [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
+  Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, United States
+  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Go, as well as in Python, JavaScript (including ReactJS), C/C++, Java, and Rust; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
 - [Turing: Java Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/java-developer-ai-training-code-evaluation)  
   Himalayas | posted Dec 04 18:34 UTC | score 6 | full-stack, javascript, agents, python, ai
   Fit: 12 | 
