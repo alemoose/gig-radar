@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 17:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 17:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -180,11 +180,6 @@ Updated 2026-12-05 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: India, United States
   > In this hourly, remote contractor role, you will work as an Economics Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across economics-focused AI training projects. You will review AI-generated economics content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for economic accuracy, model reasoning, assumptions, data interpretation, calculation correctness, graph interpretation, policy nuance, clarity, for...
-- [SME Careers: English Language Expert](https://himalayas.app/companies/sme-careers/jobs/english-language-expert)  
-  Himalayas | posted Dec 02 17:28 UTC | score 5 | workflow, chatgpt, gemini, prompt, ai
-  Fit: 10 | 
-  Check: budget unknown; check eligibility: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Gibraltar, Greece, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, Malta, Monaco, Netherlands, New Zealand, Norway, Portugal, San Marino, Spain, Sweden, Switzerland, United Kingdom, United States
-  > In this hourly, remote contractor role, you will review AI-generated English-language responses and/or generate expert language content, evaluating reasoning quality and step-by-step edits while providing precise, actionable feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in logic, meaning, methodology, or conceptual understanding; fact-check information when needed; write high-quality explanations and model revisions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quality...
 - [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
   Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
   Fit: 9 | explicit hiring intent
