@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-05 22:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -200,11 +200,6 @@ Updated 2026-12-05 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Opportunity Overview Handshake is looking for experienced civil and structural engineers with plan review experience to support AI research through flexible, part-time contract work. This is not a traditional job. You’ll work from real building project materials, including drawings, specifications, and permit records, to build expert-level review tasks that test how well AI models handle professional plan review and drawing-set coordination workflows. The Handshake AI program runs year-round, with project opportunities opening periodically across different areas of expertise. This is an ong...
-- [OTK Network: Storefront Specialist](https://himalayas.app/companies/otk-network/jobs/storefront-specialist)  
-  Himalayas | posted Dec 04 21:45 UTC | score 3 | **USD 22 to 30/hourly** | problem: website build
-  Fit: 6 | website build; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States
-  > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
 - [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
   Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
   Fit: 6 | budget stated, verify scope and currency
@@ -265,6 +260,11 @@ Updated 2026-12-05 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Principal Systems Engineer (C++) — AI InfrastructureAbout the Role What if your deep C++ expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a seasoned C++ Systems Engineer to design and build high-performance pipelines, annotation tooling, and evaluation infrastructure used by leading AI labs at the frontier of model development. This is a fully remote, flexible contract role for engineers who thrive on complex systems problems and want their work to matter at scale. Organization: Alignerr Type: Hourly Contract Location: Remote...
+- [OTK Network: Storefront Specialist](https://himalayas.app/companies/otk-network/jobs/storefront-specialist)  
+  Himalayas | posted Dec 04 21:45 UTC | score 3 | **USD 22 to 30/hourly** | problem: website build
+  Fit: 0 | website build; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
 - [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://himalayas.app/companies/bounteous/jobs/ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
   Himalayas | posted Dec 03 08:27 UTC | score 4 | langchain, openai, ai
   Fit: -2 | 
