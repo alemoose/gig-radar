@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 08:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 08:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-06 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > 🌟 JoinSigma.AI– Shaping the Future of Artificial Intelligence 🌍 🔹 What is Sigma? Sigma is a leading global technology company specializing in data collection and annotation for Artificial Intelligence. With over 30 years of experience, offices in Spain, the US, and the UK, and operations in more than 700 languages, we support top multinational clients in developing cutting-edge AI solutions.👍 Soft Skills We Value Are you a proactive professional who thrives on challenges, values collaboration, and approaches every task with empathy, integrity, and a passion for learning?If so, we’d love to...
-- [TRM Labs: Partnerships Operations Associate](https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505)  
-  Remote OK | posted Dec 03 08:40 UTC | score 4 | **$220** | automation, automate, saas, ai
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
-  > sales Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Data Partnerships Associate, youâll help grow our data partner network and manage relationships with existing partners. Youâll identify and qualify prospective partners, lead outreach and follow-up, and suppo...
 - [Clera: Coding Expert, AI Trainer](https://himalayas.app/companies/clera/jobs/coding-expert-ai-trainer)  
   Himalayas | posted Dec 05 22:31 UTC | score 5 | **$100** | typescript, agents, python, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -185,11 +180,6 @@ Updated 2026-12-06 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Go Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Go AI training projects. You will review AI-generated Go code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, concurrency safety, error handling, readability, maintainability, performance, security awareness, test coverage, formatting, instr...
-- [HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)](https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 03 08:40 UTC | score 7 | **$125,000** | full-stack, javascript, postgresql, typescript, node.js, python
-  Fit: 8 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectation...
 - [National Association of State Departments of Agriculture: Field/Phone Enumerator - Giles, Montgomery, Pulaski, and Roanoke County, Virgini](https://himalayas.app/companies/national-association-of-state-departments-of-agriculture/jobs/field-phone-enumerator-giles-montgomery-pulaski-and-roanoke-county-virgini)  
   Himalayas | posted Dec 05 23:02 UTC | score 3 | **USD 17.75 to 17.75/hourly** | problem: data collection
   Fit: 6 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -270,16 +260,6 @@ Updated 2026-12-06 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > In this hourly, remote contractor role, you will work as a Financial Analysis Subject Matter Expert (SME) to review AI-generated financial analysis and business-finance responses and/or create expert finance content, evaluating reasoning quality and step-by-step analytical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in financial modeling logic, assumptions, unit economics, valuation reasoning, forecasting, and metric interpretation; fact-check finance concepts and calculations; write...
-- [SME Careers: Medical Doctor (Specialist)](https://himalayas.app/companies/sme-careers/jobs/medical-doctor-specialist)  
-  Himalayas | posted Dec 03 08:41 UTC | score 3 | workflow, prompt, ai
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > In this hourly, remote contractor role, you will work as a Medical Doctor (Specialist) Subject Matter Expert (SME) to review AI-generated clinical responses and/or create expert medical content, evaluating reasoning quality and step-by-step clinical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, safety, and adherence to the prompt; identify errors in clinical methodology, differential diagnosis, risk stratification, red-flag recognition, test interpretation, and treatment planning; fact-check medical information; write high-quality...
-- [SME Careers: Data Scientist](https://himalayas.app/companies/sme-careers/jobs/data-scientist)  
-  Himalayas | posted Dec 03 08:31 UTC | score 3 | prompt, python, ai
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: Germany, India, United States; seniority requirement needs review
-  > As a Data Scientist, you will work remotely on an hourly paid basis to review AI-generated analytical reasoning, code, and model outputs, as well as generate high-quality reference solutions and explanations for complex data problems. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology, modeling choices, or statistical reasoning; fact-check quantitative claims; write clear, step-by-step explanations and model solutions that demonstrate correct methods; and rate and compare multiple AI responses based on correctness and reasoning quali...
 - [Volga Partners: U.S. Gov. SME - AI Evaluator | T1](https://himalayas.app/companies/volga-partners/jobs/u-s-gov-sme-ai-evaluator-t1)  
   Himalayas | posted Dec 04 17:54 UTC | score 3 | **USD 22 to 55/hourly** | workflow, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
