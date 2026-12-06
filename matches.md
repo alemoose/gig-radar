@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 09:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 09:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -150,11 +150,6 @@ Updated 2026-12-06 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Neuroscience / Cognitive Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across neuroscience and cognitive science AI training projects. You will review AI-generated neuroscience/cognitive science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for scientific accuracy, conceptual precision, research literacy, experimental-method un...
-- [SME Careers: Bash Team Lead](https://himalayas.app/companies/sme-careers/jobs/bash-team-lead)  
-  Himalayas | posted Dec 03 09:37 UTC | score 5 | google sheets, automation, workflow, llm, ai
-  Fit: 10 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Bash Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Bash/shell scripting AI training projects. You will review AI-generated Bash code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that contributors follow expected quality standards.You will assess work for script correctness, command safety, portability, debugging accuracy, error handling, security awareness, readability, maintainability, formatting, instruction-foll...
 - [Babel Audio: English Video Conversation Partner for AI Training](https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training)  
   Himalayas | posted Dec 04 21:29 UTC | score 5 | **USD 35 to 50/hourly** | ai, problem: data collection
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -170,11 +165,6 @@ Updated 2026-12-06 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Political Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across political science AI training projects. You will review AI-generated political science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for conceptual accuracy, institutional knowledge, comparative context, political theory accuracy, policy reasoning, source awareness,...
-- [SME Careers: Go Team Lead](https://himalayas.app/companies/sme-careers/jobs/go-team-lead)  
-  Himalayas | posted Dec 03 09:34 UTC | score 4 | google sheets, workflow, llm, ai
-  Fit: 8 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Go Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Go AI training projects. You will review AI-generated Go code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure contributors follow expected quality standards.You will assess work for code correctness, compile-time validity, runtime behavior, concurrency safety, error handling, readability, maintainability, performance, security awareness, test coverage, formatting, instr...
 - [National Association of State Departments of Agriculture: Field/Phone Enumerator - Giles, Montgomery, Pulaski, and Roanoke County, Virgini](https://himalayas.app/companies/national-association-of-state-departments-of-agriculture/jobs/field-phone-enumerator-giles-montgomery-pulaski-and-roanoke-county-virgini)  
   Himalayas | posted Dec 05 23:02 UTC | score 3 | **USD 17.75 to 17.75/hourly** | problem: data collection
   Fit: 6 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -240,6 +230,11 @@ Updated 2026-12-06 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Bulgaria, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Ireland, Isle of Man, Italy, Jamaica, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Martinique, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Romania, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Serbia, Sint Maarten (Dutch part), Slovakia, Slovenia, South Georgia and the South Sandwich Islands, Spain, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Trinidad and Tobago, Turks and Caicos Islands, Ukraine, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Åland Islands; seniority requirement needs review
   > Company: TalentTekPro Job Type: Remote Experience Level: Junior to Senior, depending on technical background Employment Type: Flexible, based on project requirementsAbout the Role TalentTekPro is looking for detail-oriented AI Response Evaluators to help improve the quality, reliability, and performance of AI systems. In this role, you will review AI-generated responses, assess their accuracy and relevance, identify errors, and provide structured feedback that helps improve model performance. This position combines critical thinking, analytical skills, language proficiency, and technical kn...
+- [AireSpring: Managed Enterprise Account Executive - US (Remote)](https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611)  
+  Remote OK | posted Dec 05 09:40 UTC | score 3 | **$1** | automation, agents, ai
+  Fit: 0 | budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > sales Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and communications to serve businesses around the world. Spectrotel is redefining managed network services by moving beyond reactive and proactive support toward predictive, prescriptive network management. Its technology-enabled solutions bring together automation, AI-powered intelligence, and human expertise to help reduce downtime, minimize service degradation, and strengthen communications p...
 - [OTK Network: Storefront Specialist](https://himalayas.app/companies/otk-network/jobs/storefront-specialist)  
   Himalayas | posted Dec 04 21:45 UTC | score 3 | **USD 22 to 30/hourly** | problem: website build
   Fit: 0 | website build; explicit hiring intent; budget stated, verify scope and currency
