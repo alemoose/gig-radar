@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-06 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability.About the role We’re...
-- [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
-  Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: United States
-  > Overview Handshake is seeking accomplished Marketing and Sales Professionals to join our AI research community as subject-matter experts in business communication, strategy, and corporate storytelling. This program assembles leaders with deep expertise in building board-level presentations, strategic business cases, investor presentations, client proposals, and executive communications. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is...
 - [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
   Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
   Fit: 12 | 
@@ -150,6 +145,11 @@ Updated 2026-12-06 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States
   > The National Association of State Departments of Agriculture (NASDA)is looking to hire a detail-oriented part-time Field Enumerator to perform tasks that support our organization. Are you looking for a job with flexible hours? Would you like to work for an agriculture nonprofit that cares about its community and employees? If so, please read on! This field enumerator position earns a competitive wage of $17.75/hour, plus mileage with opportunities for a promotion based on hours worked and performance ratings. We also offer exceptional perks, including a flexible schedule, the opportunity to...
+- [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
+  Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: United States
+  > Overview Handshake is seeking accomplished Marketing and Sales Professionals to join our AI research community as subject-matter experts in business communication, strategy, and corporate storytelling. This program assembles leaders with deep expertise in building board-level presentations, strategic business cases, investor presentations, client proposals, and executive communications. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is...
 - [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
   Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
   Fit: 6 | budget stated, verify scope and currency
