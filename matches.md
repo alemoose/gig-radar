@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 03:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-06 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
-- [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
-  Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
-  Fit: 18 | posted within 6 hours
-  Check: budget unknown; check eligibility: United States
-  > Overview Handshake is seeking accomplished Marketing and Sales Professionals to join our AI research community as subject-matter experts in business communication, strategy, and corporate storytelling. This program assembles leaders with deep expertise in building board-level presentations, strategic business cases, investor presentations, client proposals, and executive communications. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is...
 - [Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr)](https://news.ycombinator.com/item?id=50779278)  
   HN Who is hiring | posted Dec 05 23:48 UTC | score 3 | **$100/hr** | agents, ai
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
@@ -115,6 +110,11 @@ Updated 2026-12-06 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States
   > The National Association of State Departments of Agriculture (NASDA)is looking to hire a detail-oriented part-time Field Enumerator to perform tasks that support our organization. Are you looking for a job with flexible hours? Would you like to work for an agriculture nonprofit that cares about its community and employees? If so, please read on! This field enumerator position earns a competitive wage of $17.75/hour, plus mileage with opportunities for a promotion based on hours worked and performance ratings. We also offer exceptional perks, including a flexible schedule, the opportunity to...
+- [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
+  Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: United States
+  > Overview Handshake is seeking accomplished Marketing and Sales Professionals to join our AI research community as subject-matter experts in business communication, strategy, and corporate storytelling. This program assembles leaders with deep expertise in building board-level presentations, strategic business cases, investor presentations, client proposals, and executive communications. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is...
 - [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
   Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
   Fit: 12 | 
