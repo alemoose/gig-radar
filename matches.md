@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 19:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 19:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -47,11 +47,6 @@ Updated 2026-12-06 19:15 UTC. Projects first, ranked by fit and freshness.
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
 - [Sigma: American English Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/american-english-data-collection-projects-sigma-ai)  
   Himalayas | posted Dec 05 21:51 UTC | score 3 | agents, ai
-  Fit: 17 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > 🌟 JoinSigma.AI– Shaping the Future of Artificial Intelligence 🌍 🔹 What is Sigma? Sigma is a leading global technology company specializing in data collection and annotation for Artificial Intelligence. With over 30 years of experience, offices in Spain, the US, and the UK, and operations in more than 700 languages, we support top multinational clients in developing cutting-edge AI solutions.👍 Soft Skills We Value Are you a proactive professional who thrives on challenges, values collaboration, and approaches every task with empathy, integrity, and a passion for learning?If so, we’d love to...
-- [Sigma: Kannada Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/kannada-data-collection-projects-sigma-ai)  
-  Himalayas | posted Dec 05 19:18 UTC | score 3 | agents, ai
   Fit: 17 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > 🌟 JoinSigma.AI– Shaping the Future of Artificial Intelligence 🌍 🔹 What is Sigma? Sigma is a leading global technology company specializing in data collection and annotation for Artificial Intelligence. With over 30 years of experience, offices in Spain, the US, and the UK, and operations in more than 700 languages, we support top multinational clients in developing cutting-edge AI solutions.👍 Soft Skills We Value Are you a proactive professional who thrives on challenges, values collaboration, and approaches every task with empathy, integrity, and a passion for learning?If so, we’d love to...
@@ -115,6 +110,11 @@ Updated 2026-12-06 19:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor / freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD/hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https://clera-labs.c...
+- [Sigma: Kannada Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/kannada-data-collection-projects-sigma-ai)  
+  Himalayas | posted Dec 05 19:18 UTC | score 3 | agents, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > 🌟 JoinSigma.AI– Shaping the Future of Artificial Intelligence 🌍 🔹 What is Sigma? Sigma is a leading global technology company specializing in data collection and annotation for Artificial Intelligence. With over 30 years of experience, offices in Spain, the US, and the UK, and operations in more than 700 languages, we support top multinational clients in developing cutting-edge AI solutions.👍 Soft Skills We Value Are you a proactive professional who thrives on challenges, values collaboration, and approaches every task with empathy, integrity, and a passion for learning?If so, we’d love to...
 - [Turing: Registered Nurse](https://himalayas.app/companies/turing/jobs/registered-nurse)  
   Himalayas | posted Dec 04 22:34 UTC | score 3 | fine-tune, agents, ai
   Fit: 11 | explicit hiring intent
