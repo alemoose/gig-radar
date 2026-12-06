@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-05 23:54 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 00:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -325,11 +325,6 @@ Updated 2026-12-05 23:54 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
   > In this hourly, remote contractor role, you will work as a Tax & Audit Subject Matter Expert (SME) to review AI-generated tax and audit responses and/or create expert accounting content, evaluating reasoning quality and step-by-step problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, completeness, and adherence to the prompt; identify errors in tax treatment, compliance logic, audit methodology, risk assessment, internal controls, and financial reporting linkages; fact-check technical claims; write high-quality explanations and model so...
-- [PeopleGrove: Senior Vice President, Client Success & Implementation](https://remoteOK.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478)  
-  Remote OK | posted Dec 03 00:00 UTC | score 3 | automation, saas, ai
-  Fit: -4 | 
-  Check: budget unknown; seniority requirement needs review
-  > customer support About the Role PeopleGrove is seeking a Senior Vice President of Client Success & Implementation to lead the full post-sale customer journey, from onboarding and implementation through adoption, renewal, and growth. Reporting directly to the CEO and serving on the executive leadership team, this leader owns gross revenue retention, renewal revenue, and annual price-increase targets across all PeopleGrove product families, with shared accountability for net revenue retention alongside Sales. This leader is responsible for identifying and qualifying expansion opportunities an...
 - [Volga Partners: U.S. Gov. SME - AI Evaluator | T1](https://himalayas.app/companies/volga-partners/jobs/u-s-gov-sme-ai-evaluator-t1)  
   Himalayas | posted Dec 04 17:54 UTC | score 3 | **USD 22 to 55/hourly** | workflow, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
