@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 07:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 08:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,6 +20,11 @@ Updated 2026-12-06 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent
   Check: budget unknown
   > Location: Bhilai, India Remote: Yes (can overlap with US Eastern / Europe hours) Willing to relocate: Yes Technologies: Python, PyTorch, Scikit-learn, LLMs (OpenAI API, LlamaIndex, LangChain), RAG, AI agents, Qdrant, YOLO / OpenCV, FastAPI, PostgreSQL, Docker, AWS, TypeScript/React, GitHub Actions Résumé/CV: https://amanparganiha.github.io Email: aman.parganiha.16@gmail.com M.Tech (AI/ML) student who ships ML to production. Built and deployed a real-time computer vision system that runs live on an industrial client's production line (0 missed detections, ~2.6 mm error). Built an ML ranking...
+- [EverAI: Security Lead (Remote - Europe)](https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606)  
+  Remote OK | posted Dec 05 08:00 UTC | score 13 | **$90,000 to $150,000/yr** | automation, chatbot, chatgpt, web app, claude, prompt
+  Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > devops Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're not just building products â we're creating entirely new categories. Our flagship product is the worldâs largest AI companionship platform, redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard â an internal AI designed...
 - [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
   Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
   Fit: 22 | 
@@ -65,11 +70,6 @@ Updated 2026-12-06 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're not just building products â we're creating entirely new categories. Our flagship product is the worldâs largest AI companionship platform, redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard â an internal AI desi...
-- [StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract](https://news.ycombinator.com/item?id=50742258)  
-  HN Who is hiring | posted Dec 03 07:54 UTC | score 5 | typescript, agents, react, ai
-  Fit: 15 | explicit hiring intent
-  Check: budget unknown
-  > StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a probl...
 - [Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europ...](https://news.ycombinator.com/item?id=50779805)  
   HN Who is hiring | posted Dec 06 01:09 UTC | score 9 | full-stack, typescript, postgres, supabase, react
   Fit: 14 | 
