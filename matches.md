@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 08:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 08:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -105,11 +105,6 @@ Updated 2026-12-06 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Java, as well as in Python, JavaScript (including ReactJS), C/C++, Rust, and Go; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
-- [SME Careers: Electrical Engineer Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/electrical-engineer-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 08:15 UTC | score 6 | google sheets, workflow, prompt, python, llm, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as an Electrical Engineering Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across electrical engineering AI training projects. You will review AI-generated electrical engineering content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for technical accuracy, engineering reasoning, circuit analysis correctness, calculation validity, standards awarenes...
 - [Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr)](https://news.ycombinator.com/item?id=50779278)  
   HN Who is hiring | posted Dec 05 23:48 UTC | score 3 | **$100/hr** | agents, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -270,11 +265,6 @@ Updated 2026-12-06 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | website build; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States
   > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
-- [Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)](https://himalayas.app/companies/bounteous/jobs/ai-application-architect-engineer-ai-lead-backend-architecture-contract)  
-  Himalayas | posted Dec 03 08:27 UTC | score 4 | langchain, openai, ai
-  Fit: -2 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. This role will be responsible for dr...
 - [SME Careers: Financial Analyst](https://himalayas.app/companies/sme-careers/jobs/financial-analyst)  
   Himalayas | posted Dec 03 10:11 UTC | score 3 | workflow, prompt, ai
   Fit: -4 | 
