@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -155,11 +155,6 @@ Updated 2026-12-06 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a Bash Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Bash/shell scripting AI training projects. You will review AI-generated Bash code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that contributors follow expected quality standards.You will assess work for script correctness, command safety, portability, debugging accuracy, error handling, security awareness, readability, maintainability, formatting, instruction-foll...
-- [SME Careers: Red-Teaming Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/red-teaming-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 08:48 UTC | score 5 | google sheets, workflow, prompt, llm, ai
-  Fit: 10 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Red-Teaming Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across AI red-teaming and safety-evaluation projects. You will review AI-generated safety evaluations, adversarial prompts, risk analyses, and trainer/QA work; evaluate output quality against project guidelines; provide precise written feedback; and ensure that all contributors follow the expected quality standards.You will assess work for risk identification, adversarial reasoning, policy awareness, safety taxonomy alignment, prompt qu...
 - [Babel Audio: English Video Conversation Partner for AI Training](https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training)  
   Himalayas | posted Dec 04 21:29 UTC | score 5 | **USD 35 to 50/hourly** | ai, problem: data collection
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -195,11 +190,6 @@ Updated 2026-12-06 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown
   > Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) | Starts around mid-2027 if our research proposal is funded Mokarran Industries is a small defense research and development company in Charleston, South Carolina. We're lining up a part-time developer for a research project of several months, starting around mid-2027 if it's funded. You'd review and write simulation and reinforcement-learning code in Python (numpy, Gymnasium, Stable-Baselines3). Much of the code is written with an AI coding tool, so you'd check AI-written code closely,...
-- [SME Careers: C# Engineer](https://himalayas.app/companies/sme-careers/jobs/c-engineer-364472060)  
-  Himalayas | posted Dec 03 08:55 UTC | score 3 | postgresql, prompt, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam
-  > This is an hourly-paid, fully remote contractor role where you will review AI-generated responses and/or generate C#/.NET engineering content, evaluating reasoning quality and step-by-step problem-solving. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in methodology or conceptual understanding; fact-check technical claims; and rate/compare multiple responses based on correctness and reasoning quality. You will also produce high-quality explanations and model solutions that demonstrate correct methods and clear communication. This role is with...
 - [Wrike: Lead HRBP Sales and Marketing](https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 06:02 UTC | score 3 | **$40** | full-stack, saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
