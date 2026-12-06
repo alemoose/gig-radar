@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 00:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 01:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -280,6 +280,11 @@ Updated 2026-12-06 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About Brillio: Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption into a competitive advantage through innovative digital adoption. Brillio, renowned for its world-class professionals, referred to as "Brillians", distinguishes itself through their capacity to seamlessly integrate cutting-edge digital and design thinking skills with an unwavering dedication to client satisfaction. Brillio takes pride in its status as an employer of choice, consistently attracting the most exceptional an...
+- [Reddit: Senior Account Executive App Dev, APAC](https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585)  
+  Remote OK | posted Dec 05 01:00 UTC | score 3 | google sheets, mobile app, ai
+  Fit: 1 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > sales Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Location: This role is based in Singapore. We're looking for a sharp, positive, and motivated self-starter to join our founding App D...
 - [Handshake: Civil/Structural Engineer (Buildings)](https://himalayas.app/companies/handshake/jobs/civil-structural-engineer-buildings)  
   Himalayas | posted Dec 04 22:36 UTC | score 3 | workflow, prompt, ai
   Fit: 1 | explicit hiring intent
