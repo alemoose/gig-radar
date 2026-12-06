@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 08:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 08:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-06 08:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're not just building products â we're creating entirely new categories. Our flagship product is the worldâs largest AI companionship platform, redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard â an internal AI designed...
-- [SME Careers: JavaScript Team Lead](https://himalayas.app/companies/sme-careers/jobs/javascript-team-lead)  
-  Himalayas | posted Dec 03 08:01 UTC | score 11 | google sheets, full-stack, javascript, playwright, workflow, node.js
-  Fit: 22 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a JavaScript Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across JavaScript AI training projects. You will review AI-generated JavaScript code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for code correctness, reasoning quality, runtime behavior, debugging accuracy, readability, maintainability, performance, security awareness, test coverage,...
 - [TransPerfect: Player Support Agent (German) - Remote](https://himalayas.app/companies/transperfect/jobs/player-support-agent-german-remote-6567284380)  
   Himalayas | posted Dec 05 22:56 UTC | score 4 | agents, problem: lead intake
   Fit: 19 | lead intake; explicit hiring intent
@@ -180,11 +175,6 @@ Updated 2026-12-06 08:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Canada, United States; seniority requirement needs review
   > 📌 This job is intended for participants based in the United States or Canada. ## About Babel AudioBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.## About the RoleWe're looking for individuals who can engage in authentic, natural, and emotionally rich **five-minute video conversations** with other participants. This should feel like meeting someone new and gett...
-- [Alignerr: TypeScript Developer](https://himalayas.app/companies/alignerr/jobs/typescript-developer)  
-  Himalayas | posted Dec 03 08:08 UTC | score 7 | full-stack, typescript, next.js, node.js, react, ai
-  Fit: 9 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > TypeScript Developer (AI Training)About the Role What if your deep TypeScript expertise could directly influence how AI writes code for millions of developers around the world? We're looking for experienced TypeScript developers to evaluate, critique, and guide AI-generated code — ensuring it's type-safe, idiomatic, scalable, and built to modern standards. This is a fully remote, flexible contract role designed for seasoned TypeScript professionals who know the language inside and out. You'll work alongside leading AI research teams to help shape the next generation of AI coding tools. Orga...
 - [Turing: AI Assistant Raters - US Based](https://himalayas.app/companies/turing/jobs/ai-assistant-raters-us-based)  
   Himalayas | posted Dec 04 23:14 UTC | score 4 | agents, gemini, ai
   Fit: 8 | 
@@ -245,11 +235,6 @@ Updated 2026-12-06 08:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > sales Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Location: This role is based in Singapore. We're looking for a sharp, positive, and motivated self-starter to join our founding App D...
-- [Alignerr: Python Insfrastructure Engineer - Model Evaluation](https://himalayas.app/companies/alignerr/jobs/python-insfrastructure-engineer-model-evaluation)  
-  Himalayas | posted Dec 03 08:04 UTC | score 4 | full-stack, python, ai
-  Fit: 3 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Python Infrastructure Engineer — Model Evaluation (AI Training)About the Role What if your Python engineering skills could directly shape how the world's most advanced AI models are built, tested, and improved? We're looking for a Senior Python Infrastructure Engineer to design and build the data pipelines, annotation tooling, and evaluation systems that sit at the heart of cutting-edge AI research. This is a fully remote, flexible contract role working alongside leading AI labs on real production infrastructure. If you're a seasoned Python engineer who wants meaningful, high-impact work —...
 - [Ogletree Deakins’ Immigration Practice Group: Temporary Full Stack Software Developer](https://himalayas.app/companies/ogletree-deakins-immigration-practice-group/jobs/temporary-full-stack-software-developer-3106201250)  
   Himalayas | posted Dec 04 20:16 UTC | score 4 | **USD 113006 to 136635/annual** | full stack, full-stack, ai
   Fit: 2 | budget stated, verify scope and currency
