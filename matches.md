@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 13:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 13:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-06 13:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Job DescriptionFull-Stack Software Engineer Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired as long as there is activity. We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks across front-end and back-end systems and h...
-- [Miratech: Software Development Engineer in Test](https://weworkremotely.com/remote-jobs/miratech-software-development-engineer-in-test?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 05 13:20 UTC | score 14 | automation, full-stack, javascript, playwright, typescript, automate
-  Fit: 25 | API connection; lead intake; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Toronto, , Canada Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization and our culture of Relentless Performance has enabled over 99%...
 - [Location: Bhilai, India](https://news.ycombinator.com/item?id=50762690)  
   HN Who is hiring | posted Dec 04 16:07 UTC | score 10 | postgresql, typescript, langchain, agents, openai, python
   Fit: 25 | explicit hiring intent
@@ -35,6 +30,11 @@ Updated 2026-12-06 13:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Egypt, Hungary, Morocco, Poland, Romania, Serbia, Tunisia, United States
   > TransPerfect Gaming is a global team of passionate gamers offering world-class player support, community management, testing, localization, cybersecurity, co-development and more. Valuing innovation and teamwork, we're driven by our love of gaming. Our mission is to make every game enjoyable as our teams break language barriers and develop inclusive player communities. Together, we can create immersive experiences that resonate with players worldwide. Are you a passionate gamer, determined to advance your career in the gaming industry? Are you skilled in building, raising, and supporting on...
+- [Miratech: Software Development Engineer in Test](https://weworkremotely.com/remote-jobs/miratech-software-development-engineer-in-test?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 05 13:20 UTC | score 14 | automation, full-stack, javascript, playwright, typescript, automate
+  Fit: 19 | API connection; lead intake; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: Toronto, , Canada Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization and our culture of Relentless Performance has enabled over 99%...
 - [Reddit: Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
   We Work Remotely | posted Dec 04 18:31 UTC | score 5 | **$164,200** | javascript, typescript, next.js, react, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
