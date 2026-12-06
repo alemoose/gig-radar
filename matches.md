@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 12:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 12:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-06 12:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
-- [Reddit: Senior Data Scientist - Consumer](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-consumer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 06 06:01 UTC | score 3 | **$190,800** | full-stack, python, ai
-  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly or any office location - SF, LA, CHI, NY The Data Science Team at Reddit is g...
 - [Sigma: American English Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/american-english-data-collection-projects-sigma-ai)  
   Himalayas | posted Dec 05 21:51 UTC | score 3 | agents, ai
   Fit: 17 | explicit hiring intent
@@ -100,6 +95,11 @@ Updated 2026-12-06 12:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Java, as well as in Python, JavaScript (including ReactJS), C/C++, Rust, and Go; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
+- [Reddit: Senior Data Scientist - Consumer](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-consumer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 06 06:01 UTC | score 3 | **$190,800** | full-stack, python, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly or any office location - SF, LA, CHI, NY The Data Science Team at Reddit is g...
 - [Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr)](https://news.ycombinator.com/item?id=50779278)  
   HN Who is hiring | posted Dec 05 23:48 UTC | score 3 | **$100/hr** | agents, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
