@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 10:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 10:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -135,21 +135,6 @@ Updated 2026-12-06 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections — with a primary focus on Python across backend services, data pipelines, and ML infrastructure, alongside JavaScript (including ReactJS), C/C++, Java, Rust, and Go. You will evaluate and refine AI-generated code for efficiency, scalability, and reliability, and work with cross-functional teams to enhance enterp...
-- [SME Careers: Ukrainian Team Lead](https://himalayas.app/companies/sme-careers/jobs/ukrainian-team-lead)  
-  Himalayas | posted Dec 03 10:13 UTC | score 5 | google sheets, workflow, prompt, llm, ai
-  Fit: 10 | 
-  Check: budget unknown; check eligibility: Canada, Kazakhstan, Moldova, Poland, Ukraine, United States
-  > In this hourly, remote contractor role, you will work as a Ukrainian Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Ukrainian AI training projects. You will review AI-generated Ukrainian content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-s...
-- [SME Careers: Japanese Team Lead](https://himalayas.app/companies/sme-careers/jobs/japanese-team-lead)  
-  Himalayas | posted Dec 03 10:10 UTC | score 5 | google sheets, workflow, prompt, llm, ai
-  Fit: 10 | 
-  Check: budget unknown; check eligibility: Australia, Brazil, Canada, Japan, Peru, Philippines, United States
-  > In this hourly, remote contractor role, you will work as a Japanese Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Japanese AI training projects. You will review AI-generated Japanese content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-spec...
-- [SME Careers: Neuroscience Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/neuroscience-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 10:07 UTC | score 5 | google sheets, workflow, python, llm, ai
-  Fit: 10 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Neuroscience / Cognitive Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across neuroscience and cognitive science AI training projects. You will review AI-generated neuroscience/cognitive science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for scientific accuracy, conceptual precision, research literacy, experimental-method un...
 - [Babel Audio: English Video Conversation Partner for AI Training](https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training)  
   Himalayas | posted Dec 04 21:29 UTC | score 5 | **USD 35 to 50/hourly** | ai, problem: data collection
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -160,11 +145,6 @@ Updated 2026-12-06 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
-- [SME Careers: Political Science Quality Assurance Lead (QAL)](https://himalayas.app/companies/sme-careers/jobs/political-science-quality-assurance-lead-qal)  
-  Himalayas | posted Dec 03 10:13 UTC | score 4 | google sheets, workflow, llm, ai
-  Fit: 8 | 
-  Check: budget unknown; check eligibility: United States
-  > In this hourly, remote contractor role, you will work as a Political Science Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across political science AI training projects. You will review AI-generated political science content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for conceptual accuracy, institutional knowledge, comparative context, political theory accuracy, policy reasoning, source awareness,...
 - [National Association of State Departments of Agriculture: Field/Phone Enumerator - Giles, Montgomery, Pulaski, and Roanoke County, Virgini](https://himalayas.app/companies/national-association-of-state-departments-of-agriculture/jobs/field-phone-enumerator-giles-montgomery-pulaski-and-roanoke-county-virgini)  
   Himalayas | posted Dec 05 23:02 UTC | score 3 | **USD 17.75 to 17.75/hourly** | problem: data collection
   Fit: 6 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -220,11 +200,6 @@ Updated 2026-12-06 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Opportunity Overview Handshake is looking for experienced civil and structural engineers with plan review experience to support AI research through flexible, part-time contract work. This is not a traditional job. You’ll work from real building project materials, including drawings, specifications, and permit records, to build expert-level review tasks that test how well AI models handle professional plan review and drawing-set coordination workflows. The Handshake AI program runs year-round, with project opportunities opening periodically across different areas of expertise. This is an ong...
-- [Alignerr: Backend Developer - AI Data Services](https://himalayas.app/companies/alignerr/jobs/backend-developer-ai-data-services)  
-  Himalayas | posted Dec 03 10:07 UTC | score 3 | full-stack, ai
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Backend Developer — AI Data ServicesAbout the Role What if your C# expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a Senior C# Full-Stack Engineer to build and optimize the data pipelines, annotation tooling, and evaluation systems that leading AI labs depend on every day. This is a fully remote contract role working on real production systems — not toy projects. You'll collaborate with data, research, and engineering teams at the frontier of AI development, solving hard infrastructure problems that matter. Organization: Ali...
 - [TalentTekPro: AI Trainer (evaluation for model and human check)](https://himalayas.app/companies/talenttekpro/jobs/ai-trainer-evaluation-for-model-and-human-check)  
   Himalayas | posted Dec 05 21:32 UTC | score 5 | **USD 20 to 65/hourly** | javascript, typescript, python, ai
   Fit: 0 | explicit hiring intent; budget stated, verify scope and currency
@@ -240,11 +215,6 @@ Updated 2026-12-06 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | website build; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States
   > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
-- [SME Careers: Financial Analyst](https://himalayas.app/companies/sme-careers/jobs/financial-analyst)  
-  Himalayas | posted Dec 03 10:11 UTC | score 3 | workflow, prompt, ai
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam; seniority requirement needs review
-  > In this hourly, remote contractor role, you will work as a Financial Analysis Subject Matter Expert (SME) to review AI-generated financial analysis and business-finance responses and/or create expert finance content, evaluating reasoning quality and step-by-step analytical problem-solving while providing precise written feedback. You will assess solutions for accuracy, clarity, and adherence to the prompt; identify errors in financial modeling logic, assumptions, unit economics, valuation reasoning, forecasting, and metric interpretation; fact-check finance concepts and calculations; write...
 - [Volga Partners: U.S. Gov. SME - AI Evaluator | T1](https://himalayas.app/companies/volga-partners/jobs/u-s-gov-sme-ai-evaluator-t1)  
   Himalayas | posted Dec 04 17:54 UTC | score 3 | **USD 22 to 55/hourly** | workflow, ai
   Fit: -10 | explicit hiring intent; budget stated, verify scope and currency
