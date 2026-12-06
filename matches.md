@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 04:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 04:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-06 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a JavaScript Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across JavaScript AI training projects. You will review AI-generated JavaScript code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for code correctness, reasoning quality, runtime behavior, debugging accuracy, readability, maintainability, performance, security awareness, test coverage,...
-- [Clera: Coding Expert, AI Trainer](https://himalayas.app/companies/clera/jobs/coding-expert-ai-trainer)  
-  Himalayas | posted Dec 05 22:31 UTC | score 5 | **$100** | typescript, agents, python, ai
-  Fit: 21 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
-  > Clera Labs is recruiting software engineers for a remote AI training project with Sovrano AI. You’ll turn real engineering problems into coding tasks, test how AI agents handle them, and explain where their solutions go wrong. Think of it as reviewing a pull request: catch the missed edge case, the regression, or the test that passes without proving the fix. What you’ll do Write realistic coding and debugging tasks using problems you’ve encountered in your own work, without sharing proprietary code or data. Build tests and reference solutions, then review agent output for correctness and ex...
 - [Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europ...](https://news.ycombinator.com/item?id=50779805)  
   HN Who is hiring | posted Dec 06 01:09 UTC | score 9 | full-stack, typescript, postgres, supabase, react
   Fit: 20 | posted within 6 hours
@@ -65,6 +60,11 @@ Updated 2026-12-06 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > sales Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Data Partnerships Associate, youâll help grow our data partner network and manage relationships with existing partners. Youâll identify and qualify prospective partners, lead outreach and follow-up, and suppo...
+- [Clera: Coding Expert, AI Trainer](https://himalayas.app/companies/clera/jobs/coding-expert-ai-trainer)  
+  Himalayas | posted Dec 05 22:31 UTC | score 5 | **$100** | typescript, agents, python, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
+  > Clera Labs is recruiting software engineers for a remote AI training project with Sovrano AI. You’ll turn real engineering problems into coding tasks, test how AI agents handle them, and explain where their solutions go wrong. Think of it as reviewing a pull request: catch the missed edge case, the regression, or the test that passes without proving the fix. What you’ll do Write realistic coding and debugging tasks using problems you’ve encountered in your own work, without sharing proprietary code or data. Build tests and reference solutions, then review agent output for correctness and ex...
 - [EverAI: Junior Performance Marketer (Remote - Ukraine)](https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561)  
   Remote OK | posted Dec 04 09:20 UTC | score 8 | **$37,000 to $47,000/yr** | chatbot, chatgpt, claude, llm, ai, problem: data collection
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
