@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 23:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -140,11 +140,6 @@ Updated 2026-12-06 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
-- [National Association of State Departments of Agriculture: Field/Phone Enumerator - Giles, Montgomery, Pulaski, and Roanoke County, Virgini](https://himalayas.app/companies/national-association-of-state-departments-of-agriculture/jobs/field-phone-enumerator-giles-montgomery-pulaski-and-roanoke-county-virgini)  
-  Himalayas | posted Dec 05 23:02 UTC | score 3 | **USD 17.75 to 17.75/hourly** | problem: data collection
-  Fit: 6 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States
-  > The National Association of State Departments of Agriculture (NASDA)is looking to hire a detail-oriented part-time Field Enumerator to perform tasks that support our organization. Are you looking for a job with flexible hours? Would you like to work for an agriculture nonprofit that cares about its community and employees? If so, please read on! This field enumerator position earns a competitive wage of $17.75/hour, plus mileage with opportunities for a promotion based on hours worked and performance ratings. We also offer exceptional perks, including a flexible schedule, the opportunity to...
 - [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
   Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
   Fit: 6 | 
@@ -200,6 +195,11 @@ Updated 2026-12-06 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Opportunity Overview Handshake is looking for experienced civil and structural engineers with plan review experience to support AI research through flexible, part-time contract work. This is not a traditional job. You’ll work from real building project materials, including drawings, specifications, and permit records, to build expert-level review tasks that test how well AI models handle professional plan review and drawing-set coordination workflows. The Handshake AI program runs year-round, with project opportunities opening periodically across different areas of expertise. This is an ong...
+- [National Association of State Departments of Agriculture: Field/Phone Enumerator - Giles, Montgomery, Pulaski, and Roanoke County, Virgini](https://himalayas.app/companies/national-association-of-state-departments-of-agriculture/jobs/field-phone-enumerator-giles-montgomery-pulaski-and-roanoke-county-virgini)  
+  Himalayas | posted Dec 05 23:02 UTC | score 3 | **USD 17.75 to 17.75/hourly** | problem: data collection
+  Fit: 0 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States
+  > The National Association of State Departments of Agriculture (NASDA)is looking to hire a detail-oriented part-time Field Enumerator to perform tasks that support our organization. Are you looking for a job with flexible hours? Would you like to work for an agriculture nonprofit that cares about its community and employees? If so, please read on! This field enumerator position earns a competitive wage of $17.75/hour, plus mileage with opportunities for a promotion based on hours worked and performance ratings. We also offer exceptional perks, including a flexible schedule, the opportunity to...
 - [AireSpring: Managed Enterprise Account Executive - US (Remote)](https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611)  
   Remote OK | posted Dec 05 09:40 UTC | score 3 | **$1** | automation, agents, ai
   Fit: 0 | budget stated, verify scope and currency
