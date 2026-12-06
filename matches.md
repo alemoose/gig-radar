@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 01:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 02:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -265,6 +265,11 @@ Updated 2026-12-06 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally and as the leading contributor to the vibrant and fast-growing PostgreSQL community, EDB supports major government organizations, financial services, media and information technology companies. EDB’s data-driven solutions enable customers to modernize l...
+- [Reddit: Senior Client Account Manager App Dev, APAC](https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588)  
+  Remote OK | posted Dec 05 02:00 UTC | score 4 | google sheets, mobile app, workflow, ai
+  Fit: 3 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > sales Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Location: This role is based in Singapore. We're looking for a sharp, positive, and motivated self-starter to join our founding App D...
 - [Alignerr: Python Insfrastructure Engineer - Model Evaluation](https://himalayas.app/companies/alignerr/jobs/python-insfrastructure-engineer-model-evaluation)  
   Himalayas | posted Dec 03 08:04 UTC | score 4 | full-stack, python, ai
   Fit: 3 | explicit hiring intent
