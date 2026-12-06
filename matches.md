@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 16:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 16:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -125,11 +125,6 @@ Updated 2026-12-06 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Role Overview Turing is looking for candidates who have solid experience in advanced clinical practice, diagnosis, and patient management, particularly at the level expected for licensed Nurse Practitioners working in hospital, outpatient, or specialty care settings. In this role, you will be working on projects to help fine-tune large language models using your advanced clinical expertise and patient care experience. No prior AI experience is required. These projects will help you learn how to leverage AI to advance your field by improving clinical reasoning, diagnostic support, and patien...
-- [Kit: Senior Software Engineer II, Agentic Apps](https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 03 16:20 UTC | score 6 | **$1** | automation, full-stack, automate, agents, react, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote Kit is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better marketing hub to rely on to grow audiences, automate email marketing, and sell digital products — all within one platform. More importantly, there isn't a team more committed to helping creators earn a living. We're on a mission to help creators earn $1 billion using our creator marketing platform. We have always been 100% independent a...
 - [Turing: Real Estate & Property Law Expert](https://himalayas.app/companies/turing/jobs/real-estate-property-law-expert)  
   Himalayas | posted Dec 04 22:10 UTC | score 5 | fine-tune, chatgpt, agents, llm, ai
   Fit: 10 | 
