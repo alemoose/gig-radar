@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 09:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 09:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,6 +55,11 @@ Updated 2026-12-06 09:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
   > Clera Labs is recruiting software engineers for a remote AI training project with Sovrano AI. You’ll turn real engineering problems into coding tasks, test how AI agents handle them, and explain where their solutions go wrong. Think of it as reviewing a pull request: catch the missed edge case, the regression, or the test that passes without proving the fix. What you’ll do Write realistic coding and debugging tasks using problems you’ve encountered in your own work, without sharing proprietary code or data. Build tests and reference solutions, then review agent output for correctness and ex...
+- [AireSpring: Account Executive, Enterprise and Direct Sales Development - US (Remote)](https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610)  
+  Remote OK | posted Dec 05 09:20 UTC | score 3 | **$80,000** | automation, agents, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > sales Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and communications to serve businesses around the world. Spectrotel is redefining managed network services by moving beyond reactive and proactive support toward predictive, prescriptive network management. Its technology-enabled solutions bring together automation, AI-powered intelligence, and human expertise to help reduce downtime, minimize service degradation, and strengthen communications p...
 - [EverAI: Junior Performance Marketer (Remote - Ukraine)](https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561)  
   Remote OK | posted Dec 04 09:20 UTC | score 8 | **$37,000 to $47,000/yr** | chatbot, chatgpt, claude, llm, ai, problem: data collection
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -80,11 +85,6 @@ Updated 2026-12-06 09:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability.About the role We’re...
-- [Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and no...](https://news.ycombinator.com/item?id=50742971)  
-  HN Who is hiring | posted Dec 03 09:15 UTC | score 4 | javascript, python
-  Fit: 13 | explicit hiring intent
-  Check: budget unknown
-  > Odoo | Software Developer (Python / JavaScript) | Grand-Rosière (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, €10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week from home. - Company car + fuel card, up to 35 days off, meal vouchers, hospital insurance, free lunch every day. - You build the product itself (open source business apps used by millions), not client projects. No customer deadlines. - 12 training days a year. After 2 years you can move to an Od...
 - [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
   Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
   Fit: 12 | 
