@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -115,11 +115,6 @@ Updated 2026-12-06 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor / freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD/hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https://clera-labs.c...
-- [Reddit: Senior Data Scientist, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 05 18:32 UTC | score 3 | **$190,800** | full-stack, python, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly Reddit has a flexible first workforce. At Reddit we continue to grow our team...
 - [Turing: Registered Nurse](https://himalayas.app/companies/turing/jobs/registered-nurse)  
   Himalayas | posted Dec 04 22:34 UTC | score 3 | fine-tune, agents, ai
   Fit: 11 | explicit hiring intent
@@ -165,16 +160,16 @@ Updated 2026-12-06 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown
   > Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) | Starts around mid-2027 if our research proposal is funded Mokarran Industries is a small defense research and development company in Charleston, South Carolina. We're lining up a part-time developer for a research project of several months, starting around mid-2027 if it's funded. You'd review and write simulation and reinforcement-learning code in Python (numpy, Gymnasium, Stable-Baselines3). Much of the code is written with an AI coding tool, so you'd check AI-written code closely,...
+- [Reddit: Senior Data Scientist, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 05 18:32 UTC | score 3 | **$190,800** | full-stack, python, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly Reddit has a flexible first workforce. At Reddit we continue to grow our team...
 - [Wrike: Lead HRBP Sales and Marketing](https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 06:02 UTC | score 3 | **$40** | full-stack, saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: US - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work. Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, a...
-- [Reddit: Senior Backend Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)  
-  We Work Remotely | posted Dec 03 18:33 UTC | score 3 | **$190,800** | postgres, python, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory re...
 - [enterprisedb: People Enablement Specialist- Contract](https://himalayas.app/companies/enterprisedb/jobs/people-enablement-specialist-contract)  
   Himalayas | posted Dec 04 20:23 UTC | score 7 | automation, postgresql, automate, postgres, workflow, saas
   Fit: 4 | 
