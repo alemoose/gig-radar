@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 12:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 13:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,6 +25,11 @@ Updated 2026-12-06 12:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're not just building products â we're creating entirely new categories. Our flagship product is the worldâs largest AI companionship platform, redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard â an internal AI designed...
+- [Ruvixx: LATAM - Jr Solutions Developer](https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621)  
+  Remote OK | posted Dec 05 13:00 UTC | score 8 | **$600** | automation, javascript, workflow, chatgpt, claude, gemini
+  Fit: 20 | budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
+  > programming Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performance Top Requirements: Hands-on experience building working software with AI coding tools (e.g., Claude, Cursor, ChatGPT, Gemini) Strong problem-solving, logical reasoning, and algorithmic thinking 1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineer...
 - [TransPerfect: Player Support Agent (German) - Remote](https://himalayas.app/companies/transperfect/jobs/player-support-agent-german-remote-6567284380)  
   Himalayas | posted Dec 05 22:56 UTC | score 4 | agents, problem: lead intake
   Fit: 19 | lead intake; explicit hiring intent
