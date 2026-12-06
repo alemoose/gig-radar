@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-06 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 22:44 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
-  HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
-  Fit: 29 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germany, TUM/Oxford). We're a 15-person AI sound lab building tools used by 4 million music producers. Our goal is to make music production more creative with AI rather than replacing producers. Small team, no corporate politics, just people who care about what they build. On the web side it's you and one other developer working directly with me to build our new product from scratch. I'm looking for someone who can own...
 - [Xperteez Technology: Sr. Full-Stack Software Engineer | Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241)  
   Himalayas | posted Dec 04 19:10 UTC | score 9 | **USD 50 to 100/hourly** | full-stack, javascript, typescript, workflow, node.js, python
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
@@ -20,6 +15,11 @@ Updated 2026-12-06 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent
   Check: budget unknown
   > Location: Bhilai, India Remote: Yes (can overlap with US Eastern / Europe hours) Willing to relocate: Yes Technologies: Python, PyTorch, Scikit-learn, LLMs (OpenAI API, LlamaIndex, LangChain), RAG, AI agents, Qdrant, YOLO / OpenCV, FastAPI, PostgreSQL, Docker, AWS, TypeScript/React, GitHub Actions Résumé/CV: https://amanparganiha.github.io Email: aman.parganiha.16@gmail.com M.Tech (AI/ML) student who ships ML to production. Built and deployed a real-time computer vision system that runs live on an industrial client's production line (0 missed detections, ~2.6 mm error). Built an ML ranking...
+- [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
+  HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
+  Fit: 23 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germany, TUM/Oxford). We're a 15-person AI sound lab building tools used by 4 million music producers. Our goal is to make music production more creative with AI rather than replacing producers. Small team, no corporate politics, just people who care about what they build. On the web side it's you and one other developer working directly with me to build our new product from scratch. I'm looking for someone who can own...
 - [EverAI: Security Lead (Remote - Europe)](https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606)  
   Remote OK | posted Dec 05 08:00 UTC | score 13 | **$90,000 to $150,000/yr** | automation, chatbot, chatgpt, web app, claude, prompt
   Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -45,11 +45,6 @@ Updated 2026-12-06 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
-- [Clera: Coding Expert, AI Trainer](https://himalayas.app/companies/clera/jobs/coding-expert-ai-trainer)  
-  Himalayas | posted Dec 05 22:31 UTC | score 5 | **$100** | typescript, agents, python, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
-  > Clera Labs is recruiting software engineers for a remote AI training project with Sovrano AI. You’ll turn real engineering problems into coding tasks, test how AI agents handle them, and explain where their solutions go wrong. Think of it as reviewing a pull request: catch the missed edge case, the regression, or the test that passes without proving the fix. What you’ll do Write realistic coding and debugging tasks using problems you’ve encountered in your own work, without sharing proprietary code or data. Build tests and reference solutions, then review agent output for correctness and ex...
 - [AireSpring: Account Executive, Enterprise and Direct Sales Development - US (Remote)](https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610)  
   Remote OK | posted Dec 05 09:20 UTC | score 3 | **$80,000** | automation, agents, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -130,6 +125,11 @@ Updated 2026-12-06 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections — with a primary focus on Python across backend services, data pipelines, and ML infrastructure, alongside JavaScript (including ReactJS), C/C++, Java, Rust, and Go. You will evaluate and refine AI-generated code for efficiency, scalability, and reliability, and work with cross-functional teams to enhance enterp...
+- [Clera: Coding Expert, AI Trainer](https://himalayas.app/companies/clera/jobs/coding-expert-ai-trainer)  
+  Himalayas | posted Dec 05 22:31 UTC | score 5 | **$100** | typescript, agents, python, ai
+  Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
+  > Clera Labs is recruiting software engineers for a remote AI training project with Sovrano AI. You’ll turn real engineering problems into coding tasks, test how AI agents handle them, and explain where their solutions go wrong. Think of it as reviewing a pull request: catch the missed edge case, the regression, or the test that passes without proving the fix. What you’ll do Write realistic coding and debugging tasks using problems you’ve encountered in your own work, without sharing proprietary code or data. Build tests and reference solutions, then review agent output for correctness and ex...
 - [Babel Audio: English Video Conversation Partner for AI Training](https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training)  
   Himalayas | posted Dec 04 21:29 UTC | score 5 | **USD 35 to 50/hourly** | ai, problem: data collection
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
