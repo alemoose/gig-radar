@@ -1,15 +1,25 @@
 # Gig radar
 
-Updated 2026-12-06 23:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 23:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Vouched: IT & Security Operations Manager](https://himalayas.app/companies/vouched/jobs/it-security-operations-manager)  
+  Himalayas | posted Dec 06 20:44 UTC | score 3 | **USD 6000 to 6500/monthly** | automate, saas, ai
+  Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About Vouched At Vouched we are building a powerful identity verification platform to provide worldwide access to life’s most critical services, including healthcare, financial services, rentals, and more. Companies use Vouched to verify identity while onboarding and authenticating users. We make identity verification easy with a combination of machine learning and data checks. Our customers leverage our APIs, integrations, and no-code solution to onboard customers to their systems.What we do Verify thousands of people every day across multiple countries and industries providing access to c...
 - [Xperteez Technology: Sr. Full-Stack Software Engineer | Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241)  
   Himalayas | posted Dec 04 19:10 UTC | score 9 | **USD 50 to 100/hourly** | full-stack, javascript, typescript, workflow, node.js, python
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Job DescriptionFull-Stack Software Engineer Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired as long as there is activity. We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks across front-end and back-end systems and h...
+- [Mercor: Cloud Engineer - Fully Remote | Upto $85/hr](https://himalayas.app/companies/mercor/jobs/cloud-engineer-fully-remote-upto-85-hr)  
+  Himalayas | posted Dec 06 19:44 UTC | score 5 | **USD 85 to 85/hourly** | automation, agents, claude, gemini, ai
+  Fit: 26 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: DevOps / SRE / Cloud Engineer (Coding Agent Experience) Type:Contract Compensation:$85/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex infrastructure engineering tasks. Review model-generated implementations involving cloud platforms, Kubernetes, CI/CD systems, observability, and infrastru...
 - [Location: Bhilai, India](https://news.ycombinator.com/item?id=50762690)  
   HN Who is hiring | posted Dec 04 16:07 UTC | score 10 | postgresql, typescript, langchain, agents, openai, python
   Fit: 25 | explicit hiring intent
@@ -40,6 +50,11 @@ Updated 2026-12-06 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
+- [FUSION CONSULTORIA: SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID](https://himalayas.app/companies/fusion-consultoria/jobs/senior-mobile-engineer-react-native-ios-android)  
+  Himalayas | posted Dec 06 16:37 UTC | score 7 | react native, automation, javascript, typescript, automate, react
+  Fit: 15 | explicit hiring intent
+  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
+  > SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID We are looking for a Senior Mobile Engineer to work on the development, deployment, and continuous improvement of mobile applications in an international environment, within the digital solutions segment for the agribusiness industry. The role involves the full application lifecycle, from architecture and development to publication and distribution on the Apple App Store and Google Play, with a focus on security, scalability, performance, and user experience.Opportunity Details: Work full remote, with flexible location and time zone comp...
 - [AireSpring: Account Executive, Enterprise and Direct Sales Development - US (Remote)](https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610)  
   Remote OK | posted Dec 05 09:20 UTC | score 3 | **$80,000** | automation, agents, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -75,6 +90,16 @@ Updated 2026-12-06 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability.About the role We’re...
+- [TydeCo: HCM Consultant](https://himalayas.app/companies/tydeco/jobs/hcm-consultant)  
+  Himalayas | posted Dec 06 16:16 UTC | score 3 | automation, workflow, saas
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: Canada, United States
+  > TydeCo Inc. (“Company”) is engaging an independent contractor (“Contractor”) to provide Human Capital Management (HCM), HR and Payroll (HRP) consulting, configuration, implementation, and post-go-live support services for clients in the United States and Canada. This engagement is designed for an experienced HCM professional who can advise, configure, implement, test, and stabilize cloud-based HR and payroll solutions, with a focus on Sage HCM / Criterion HCM and related HRP platforms rather than ERP financial systems. The Contractor will bring practical expertise across the HCM lifecycle,...
+- [Somnio Software: Senior Go Developer](https://himalayas.app/companies/somnio-software/jobs/senior-go-developer)  
+  Himalayas | posted Dec 06 15:57 UTC | score 8 | agents, claude, gemini, openai, prompt, vector
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
+  > Somnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team. As a Senior Go Developer, you'll build backend systems in Go that put large language models to work in production. You'll join a small team of seniors, where you'll be expected to bring real hands-on experience with LLMs, agents and evaluation, along with a solid theoretical foundation in AI. We're seeking for curious...
 - [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
   Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
   Fit: 12 | 
@@ -135,11 +160,21 @@ Updated 2026-12-06 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Canada, United States; seniority requirement needs review
   > 📌 This job is intended for participants based in the United States or Canada. ## About Babel AudioBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.## About the RoleWe're looking for individuals who can engage in authentic, natural, and emotionally rich **five-minute video conversations** with other participants. This should feel like meeting someone new and gett...
+- [Tiger Resourcing Group: Senior Software Engineer (Java)](https://himalayas.app/companies/tiger-resourcing-group/jobs/senior-software-engineer-java)  
+  Himalayas | posted Dec 06 20:45 UTC | score 3 | full-stack, typescript, react
+  Fit: 8 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > This is a remote position. Senior Software Engineer Remote | United States | Intelligent Transportation SystemsThe opportunity An intelligent transportation technology provider is seeking a senior full-stack engineer to develop software that supports safer, more efficient mobility. The position combines hands-on development, architectural input and technical mentorship, with an emphasis on dependable, scalable applications. Key responsibilities Own complex development assignments throughout the application lifecycle, from initial planning and design to testing and release. Evaluate architec...
 - [Turing: AI Assistant Raters - US Based](https://himalayas.app/companies/turing/jobs/ai-assistant-raters-us-based)  
   Himalayas | posted Dec 04 23:14 UTC | score 4 | agents, gemini, ai
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
+- [Maleda Tech: Senior Operations Manager, Marketing Technology](https://himalayas.app/companies/maleda-tech/jobs/senior-operations-manager-marketing-technology)  
+  Himalayas | posted Dec 06 15:16 UTC | score 3 | **USD 85 to 96/hourly** | automate, llm, ai
+  Fit: 6 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About the Role We are seeking a Senior Operations Manager, Marketing Technology with a strong foundation in ad tracking to support new lines of business. Working at the intersection of marketing, data and engineering, you will help marketing teams use rich first-party signals to drive efficient growth, improve measurement and open new opportunities for experimentation. This is a hands-on, technical role focused on pixel implementation, Conversions API (CAPI) setup, signal health and data governance across leading advertising platforms. Key Responsibilities Work hands-on in tag management an...
 - [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
   Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
   Fit: 6 | 
@@ -150,11 +185,6 @@ Updated 2026-12-06 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone); seniority requirement needs review
   > Senior Webflow DeveloperJob Type: Part-timeLocation: RemoteJob Summary: Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance, SEO, and advanced web animation. This is a fantastic opportunity for an expert developer passionate about building standout digital experiences and collaborating with cross-functional teams.Key Responsibilities: Own the end-to-end development of Web...
-- [Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) |...](https://news.ycombinator.com/item?id=50753951)  
-  HN Who is hiring | posted Dec 03 23:23 UTC | score 3 | python, ai
-  Fit: 6 | 
-  Check: budget unknown
-  > Mokarran Industries | Part-time Python developer (numerical and reinforcement-learning code) | REMOTE (US) | Starts around mid-2027 if our research proposal is funded Mokarran Industries is a small defense research and development company in Charleston, South Carolina. We're lining up a part-time developer for a research project of several months, starting around mid-2027 if it's funded. You'd review and write simulation and reinforcement-learning code in Python (numpy, Gymnasium, Stable-Baselines3). Much of the code is written with an AI coding tool, so you'd check AI-written code closely,...
 - [Reddit: Senior Data Scientist, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 05 18:32 UTC | score 3 | **$190,800** | full-stack, python, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
