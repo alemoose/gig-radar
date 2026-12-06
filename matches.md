@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-06 07:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-06 07:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-06 07:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown; check eligibility: United States
   > In this hourly, remote contractor role, you will work as a JavaScript Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across JavaScript AI training projects. You will review AI-generated JavaScript code and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for code correctness, reasoning quality, runtime behavior, debugging accuracy, readability, maintainability, performance, security awareness, test coverage,...
-- [Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europ...](https://news.ycombinator.com/item?id=50779805)  
-  HN Who is hiring | posted Dec 06 01:09 UTC | score 9 | full-stack, typescript, postgres, supabase, react
-  Fit: 20 | posted within 6 hours
-  Check: budget unknown; seniority requirement needs review
-  > Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiatech.com (Careers).
 - [TransPerfect: Player Support Agent (German) - Remote](https://himalayas.app/companies/transperfect/jobs/player-support-agent-german-remote-6567284380)  
   Himalayas | posted Dec 05 22:56 UTC | score 4 | agents, problem: lead intake
   Fit: 19 | lead intake; explicit hiring intent
@@ -75,6 +70,11 @@ Updated 2026-12-06 07:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent
   Check: budget unknown
   > StaysUp | AI Engineer / Founding Engineer | REMOTE (2h CET overlap) | Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a probl...
+- [Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europ...](https://news.ycombinator.com/item?id=50779805)  
+  HN Who is hiring | posted Dec 06 01:09 UTC | score 9 | full-stack, typescript, postgres, supabase, react
+  Fit: 14 | 
+  Check: budget unknown; seniority requirement needs review
+  > Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiatech.com (Careers).
 - [OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)](https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 04 18:32 UTC | score 7 | **$200,000 - $230,000** | automation, full-stack, playwright, agents, claude, llm
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
@@ -290,11 +290,6 @@ Updated 2026-12-06 07:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Backend Developer — AI Data ServicesAbout the Role What if your C# expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a Senior C# Full-Stack Engineer to build and optimize the data pipelines, annotation tooling, and evaluation systems that leading AI labs depend on every day. This is a fully remote contract role working on real production systems — not toy projects. You'll collaborate with data, research, and engineering teams at the frontier of AI development, solving hard infrastructure problems that matter. Organization: Ali...
-- [Alignerr: Principal Systems Engineer (C++) - AI Infrastructure](https://himalayas.app/companies/alignerr/jobs/principal-systems-engineer-c-ai-infrastructure)  
-  Himalayas | posted Dec 03 07:12 UTC | score 3 | full-stack, ai
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Principal Systems Engineer (C++) — AI InfrastructureAbout the Role What if your deep C++ expertise could directly shape the infrastructure powering the world's most advanced AI systems? We're looking for a seasoned C++ Systems Engineer to design and build high-performance pipelines, annotation tooling, and evaluation infrastructure used by leading AI labs at the frontier of model development. This is a fully remote, flexible contract role for engineers who thrive on complex systems problems and want their work to matter at scale. Organization: Alignerr Type: Hourly Contract Location: Remote...
 - [TalentTekPro: AI Trainer (evaluation for model and human check)](https://himalayas.app/companies/talenttekpro/jobs/ai-trainer-evaluation-for-model-and-human-check)  
   Himalayas | posted Dec 05 21:32 UTC | score 5 | **USD 20 to 65/hourly** | javascript, typescript, python, ai
   Fit: 0 | explicit hiring intent; budget stated, verify scope and currency
