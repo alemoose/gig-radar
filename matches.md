@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 16:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 16:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-07 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Job DescriptionFull-Stack Software Engineer Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired as long as there is activity. We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks across front-end and back-end systems and h...
-- [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
-  HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
-  Fit: 23 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germany, TUM/Oxford). We're a 15-person AI sound lab building tools used by 4 million music producers. Our goal is to make music production more creative with AI rather than replacing producers. Small team, no corporate politics, just people who care about what they build. On the web side it's you and one other developer working directly with me to build our new product from scratch. I'm looking for someone who can own...
 - [EverAI: Security Lead (Remote - Europe)](https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606)  
   Remote OK | posted Dec 05 08:00 UTC | score 13 | **$90,000 to $150,000/yr** | automation, chatbot, chatgpt, web app, claude, prompt
   Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -50,6 +45,11 @@ Updated 2026-12-07 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description The Ads Creative & Recommendations team makes it easier for advertisers to maximize perfo...
+- [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
+  HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
+  Fit: 17 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germany, TUM/Oxford). We're a 15-person AI sound lab building tools used by 4 million music producers. Our goal is to make music production more creative with AI rather than replacing producers. Small team, no corporate politics, just people who care about what they build. On the web side it's you and one other developer working directly with me to build our new product from scratch. I'm looking for someone who can own...
 - [Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://strait...](https://news.ycombinator.com/item?id=50791313)  
   HN Who is hiring | posted Dec 07 05:01 UTC | score 3 | **$30-40/hr** | chatgpt, claude, ai
   Fit: 16 | budget stated, verify scope and currency
@@ -65,11 +65,6 @@ Updated 2026-12-07 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
-- [FUSION CONSULTORIA: SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID](https://himalayas.app/companies/fusion-consultoria/jobs/senior-mobile-engineer-react-native-ios-android)  
-  Himalayas | posted Dec 06 16:37 UTC | score 7 | react native, automation, javascript, typescript, automate, react
-  Fit: 15 | explicit hiring intent
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID We are looking for a Senior Mobile Engineer to work on the development, deployment, and continuous improvement of mobile applications in an international environment, within the digital solutions segment for the agribusiness industry. The role involves the full application lifecycle, from architecture and development to publication and distribution on the Apple App Store and Google Play, with a focus on security, scalability, performance, and user experience.Opportunity Details: Work full remote, with flexible location and time zone comp...
 - [AireSpring: Account Executive, Enterprise and Direct Sales Development - US (Remote)](https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610)  
   Remote OK | posted Dec 05 09:20 UTC | score 3 | **$80,000** | automation, agents, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -125,6 +120,11 @@ Updated 2026-12-07 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections — with a primary focus on Python across backend services, data pipelines, and ML infrastructure, alongside JavaScript (including ReactJS), C/C++, Java, Rust, and Go. You will evaluate and refine AI-generated code for efficiency, scalability, and reliability, and work with cross-functional teams to enhance enterp...
+- [FUSION CONSULTORIA: SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID](https://himalayas.app/companies/fusion-consultoria/jobs/senior-mobile-engineer-react-native-ios-android)  
+  Himalayas | posted Dec 06 16:37 UTC | score 7 | react native, automation, javascript, typescript, automate, react
+  Fit: 9 | explicit hiring intent
+  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
+  > SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID We are looking for a Senior Mobile Engineer to work on the development, deployment, and continuous improvement of mobile applications in an international environment, within the digital solutions segment for the agribusiness industry. The role involves the full application lifecycle, from architecture and development to publication and distribution on the Apple App Store and Google Play, with a focus on security, scalability, performance, and user experience.Opportunity Details: Work full remote, with flexible location and time zone comp...
 - [Intermedia: Implementation Engineer - Contract](https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670)  
   Remote OK | posted Dec 06 12:40 UTC | score 7 | api integration, automation, javascript, python, problem: API connection
   Fit: 9 | API connection; explicit hiring intent
