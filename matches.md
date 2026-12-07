@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 15:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 15:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -170,11 +170,6 @@ Updated 2026-12-07 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
-- [Maleda Tech: Senior Operations Manager, Marketing Technology](https://himalayas.app/companies/maleda-tech/jobs/senior-operations-manager-marketing-technology)  
-  Himalayas | posted Dec 06 15:16 UTC | score 3 | **USD 85 to 96/hourly** | automate, llm, ai
-  Fit: 6 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About the Role We are seeking a Senior Operations Manager, Marketing Technology with a strong foundation in ad tracking to support new lines of business. Working at the intersection of marketing, data and engineering, you will help marketing teams use rich first-party signals to drive efficient growth, improve measurement and open new opportunities for experimentation. This is a hands-on, technical role focused on pixel implementation, Conversions API (CAPI) setup, signal health and data governance across leading advertising platforms. Key Responsibilities Work hands-on in tag management an...
 - [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
   Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
   Fit: 6 | 
@@ -230,6 +225,11 @@ Updated 2026-12-07 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Opportunity Overview Handshake is looking for experienced civil and structural engineers with plan review experience to support AI research through flexible, part-time contract work. This is not a traditional job. You’ll work from real building project materials, including drawings, specifications, and permit records, to build expert-level review tasks that test how well AI models handle professional plan review and drawing-set coordination workflows. The Handshake AI program runs year-round, with project opportunities opening periodically across different areas of expertise. This is an ong...
+- [Maleda Tech: Senior Operations Manager, Marketing Technology](https://himalayas.app/companies/maleda-tech/jobs/senior-operations-manager-marketing-technology)  
+  Himalayas | posted Dec 06 15:16 UTC | score 3 | **USD 85 to 96/hourly** | automate, llm, ai
+  Fit: 0 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About the Role We are seeking a Senior Operations Manager, Marketing Technology with a strong foundation in ad tracking to support new lines of business. Working at the intersection of marketing, data and engineering, you will help marketing teams use rich first-party signals to drive efficient growth, improve measurement and open new opportunities for experimentation. This is a hands-on, technical role focused on pixel implementation, Conversions API (CAPI) setup, signal health and data governance across leading advertising platforms. Key Responsibilities Work hands-on in tag management an...
 - [National Association of State Departments of Agriculture: Field/Phone Enumerator - Giles, Montgomery, Pulaski, and Roanoke County, Virgini](https://himalayas.app/companies/national-association-of-state-departments-of-agriculture/jobs/field-phone-enumerator-giles-montgomery-pulaski-and-roanoke-county-virgini)  
   Himalayas | posted Dec 05 23:02 UTC | score 3 | **USD 17.75 to 17.75/hourly** | problem: data collection
   Fit: 0 | data collection; explicit hiring intent; budget stated, verify scope and currency
