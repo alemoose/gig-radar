@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-07 23:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 23:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [BlogSEO: Creative Strategist (Freelance / Contractor)](https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor)  
+  Himalayas | posted Dec 07 22:14 UTC | score 3 | **USD 1500 to 5000/monthly** | agents, saas, ai
+  Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > 🚀 About BlogSEO BlogSEO is a tech startup helping small and medium businesses get the visibility their brand deserves by deploying marketing AI agents that work for them. We specialize in search engine optimization (SEO) and AI visibility, and help many kinds of businesses such as e-commerce stores, local businesses, SaaS, but also SEO agencies that want smoother operations. Our website: 🔑 Key facts: Founded in 2024 Based in Paris, France A small and agile team of 3 50,000+ articles generated Fully bootstrapped 600% Monthly Recurring Revenue growth in 2026 💙 Our values Setting the bar high:...
 - [Tines: Senior GRC Analyst](https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 7 | **$175,000** | automation, full-stack, ai agent, automate, agents, saas
   Fit: 25 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
@@ -20,6 +25,11 @@ Updated 2026-12-07 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. At Reddit, machine learning sits at the heart of how millions of people discover, connect, and engage with...
+- [B Consulting: Recruiter (Part-Time)](https://himalayas.app/companies/b-consulting/jobs/recruiter-part-time)  
+  Himalayas | posted Dec 07 14:39 UTC | score 3 | **USD 40 to 50/hourly** | chatgpt, claude, ai
+  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > B Consulting is hiring a part-time, remote Recruiter to run hiring for our accounting and HR roles. You'll own candidates from first outreach and stay their main point of contact through our interview process. You'll work closely with our recruiting lead and hiring managers, using our ATS, AI screening tools and LinkedIn to find and qualify strong candidates quickly.What you'll do Recruit for accounting and finance roles (such as Accounting Manager and Controller) and HR roles (such as HR Operations Manager, HR Generalist and HR Director). Source passive candidates through LinkedIn Recruite...
 - [Ruvixx: LATAM - Jr Solutions Developer](https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621)  
   Remote OK | posted Dec 05 13:00 UTC | score 8 | **$600** | automation, javascript, workflow, chatgpt, claude, gemini
   Fit: 20 | budget stated, verify scope and currency
@@ -30,6 +40,11 @@ Updated 2026-12-07 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | API connection; lead intake; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Toronto, , Canada Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization and our culture of Relentless Performance has enabled over 99%...
+- [REW Technology: Domain Architect - AI Compute (Nvidia ecosystem)](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-compute-nvidia-ecosystem)  
+  Himalayas | posted Dec 07 23:04 UTC | score 5 | automation, python, llm, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: Worldwide (check timezone); seniority requirement needs review
+  > About the Role As Domain Architect - AI Compute, you will be the primary technical authority for the physical and logical lifecycle of high-performance GPU compute fleets across a diverse portfolio of client environments, bridging the gap between architectural design and hands-on execution. You are a builder as much as an advisor: as comfortable configuring a cluster from the CLI as you are explaining that configuration to a C-level audience. As a global systems integrator, we don't simply operate static cloud environments. We design and deliver purpose-built, high-scale AI factories for so...
 - [Reddit: Senior Frontend Engineer, Ads Creative](https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
   We Work Remotely | posted Dec 07 06:03 UTC | score 6 | **$190,800** | api integration, javascript, typescript, claude, react, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -70,6 +85,11 @@ Updated 2026-12-07 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: DevOps / SRE / Cloud Engineer (Coding Agent Experience) Type:Contract Compensation:$85/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex infrastructure engineering tasks. Review model-generated implementations involving cloud platforms, Kubernetes, CI/CD systems, observability, and infrastru...
+- [Egen: Medical Imaging SME (Radiology)](https://himalayas.app/companies/egen-ai/jobs/medical-imaging-sme-radiology)  
+  Himalayas | posted Dec 07 10:24 UTC | score 4 | **USD 120 to 175/hourly** | embeddings, workflow, python, ai
+  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About Egen Egen is a fast-growing and entrepreneurial company with a data-first mindset. We bring together the best engineering talent working with the most advanced technology platforms, including Google Cloud and Salesforce, to help clients drive action and impact through data and insights. We are committed to being a place where the best people choose to work so they can apply their engineering and technology expertise to envision what is next for how data and platforms can change the world for the better. We are dedicated to learning, thrive on solving tough problems, and continually in...
 - [TransPerfect: Player Support Agent (German) - Remote](https://himalayas.app/companies/transperfect/jobs/player-support-agent-german-remote-6567284380)  
   Himalayas | posted Dec 05 22:56 UTC | score 4 | agents, problem: lead intake
   Fit: 13 | lead intake; explicit hiring intent
@@ -110,6 +130,11 @@ Updated 2026-12-07 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; seniority requirement needs review
   > Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiatech.com (Careers).
+- [Staff Outsource Solutions: Appointment Setter](https://himalayas.app/companies/staff-outsource-solutions/jobs/appointment-setter)  
+  Himalayas | posted Dec 07 13:10 UTC | score 3 | problem: lead intake
+  Fit: 7 | lead intake; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > This is a remote position.About the Role We are looking for a highly motivated, confident, and sales-drivenAppointment Setterto join the team immediately. We’re looking for someone with exceptional English communication skills, a natural ability to connect with people, and strong sales instincts. The ideal candidate knows how to engage prospective members, understand their needs, handle objections, and turn inquiries into booked appointments. A background or genuine interest in martial arts is a major advantage. Candidates who actively practice Brazilian Jiu-Jitsu (BJJ), Muay Thai, or MMA a...
 - [TydeCo: HCM Consultant](https://himalayas.app/companies/tydeco/jobs/hcm-consultant)  
   Himalayas | posted Dec 06 16:16 UTC | score 3 | automation, workflow, saas
   Fit: 6 | 
