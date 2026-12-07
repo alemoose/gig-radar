@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 19:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-07 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Egypt, Hungary, Morocco, Poland, Romania, Serbia, Tunisia, United States
   > TransPerfect Gaming is a global team of passionate gamers offering world-class player support, community management, testing, localization, cybersecurity, co-development and more. Valuing innovation and teamwork, we're driven by our love of gaming. Our mission is to make every game enjoyable as our teams break language barriers and develop inclusive player communities. Together, we can create immersive experiences that resonate with players worldwide. Are you a passionate gamer, determined to advance your career in the gaming industry? Are you skilled in building, raising, and supporting on...
-- [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
-  Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: Austria, Belgium, Canada, France, Germany, United States
-  > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Go, as well as in Python, JavaScript (including ReactJS), C/C++, Java, and Rust; evaluating and refining AI-generated code for efficiency, scalability, and reliability; and working with cross-functional teams to enhance enterprise-level AI-driven coding solutions.What does day-to-day look like? Work...
 - [Sigma: American English Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/american-english-data-collection-projects-sigma-ai)  
   Himalayas | posted Dec 05 21:51 UTC | score 3 | agents, ai
   Fit: 11 | explicit hiring intent
