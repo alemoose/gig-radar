@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-07 02:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 02:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Vouched: IT & Security Operations Manager](https://himalayas.app/companies/vouched/jobs/it-security-operations-manager)  
-  Himalayas | posted Dec 06 20:44 UTC | score 3 | **USD 6000 to 6500/monthly** | automate, saas, ai
-  Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About Vouched At Vouched we are building a powerful identity verification platform to provide worldwide access to life’s most critical services, including healthcare, financial services, rentals, and more. Companies use Vouched to verify identity while onboarding and authenticating users. We make identity verification easy with a combination of machine learning and data checks. Our customers leverage our APIs, integrations, and no-code solution to onboard customers to their systems.What we do Verify thousands of people every day across multiple countries and industries providing access to c...
 - [Xperteez Technology: Sr. Full-Stack Software Engineer | Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241)  
   Himalayas | posted Dec 04 19:10 UTC | score 9 | **USD 50 to 100/hourly** | full-stack, javascript, typescript, workflow, node.js, python
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
@@ -30,6 +25,11 @@ Updated 2026-12-07 02:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're not just building products â we're creating entirely new categories. Our flagship product is the worldâs largest AI companionship platform, redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard â an internal AI designed...
+- [Vouched: IT & Security Operations Manager](https://himalayas.app/companies/vouched/jobs/it-security-operations-manager)  
+  Himalayas | posted Dec 06 20:44 UTC | score 3 | **USD 6000 to 6500/monthly** | automate, saas, ai
+  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About Vouched At Vouched we are building a powerful identity verification platform to provide worldwide access to life’s most critical services, including healthcare, financial services, rentals, and more. Companies use Vouched to verify identity while onboarding and authenticating users. We make identity verification easy with a combination of machine learning and data checks. Our customers leverage our APIs, integrations, and no-code solution to onboard customers to their systems.What we do Verify thousands of people every day across multiple countries and industries providing access to c...
 - [Mercor: Cloud Engineer - Fully Remote | Upto $85/hr](https://himalayas.app/companies/mercor/jobs/cloud-engineer-fully-remote-upto-85-hr)  
   Himalayas | posted Dec 06 19:44 UTC | score 5 | **USD 85 to 85/hourly** | automation, agents, claude, gemini, ai
   Fit: 20 | budget stated, verify scope and currency
