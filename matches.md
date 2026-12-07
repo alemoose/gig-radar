@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 22:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -190,11 +190,6 @@ Updated 2026-12-07 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > sales Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and communications to serve businesses around the world. Spectrotel is redefining managed network services by moving beyond reactive and proactive support toward predictive, prescriptive network management. Its technology-enabled solutions bring together automation, AI-powered intelligence, and human expertise to help reduce downtime, minimize service degradation, and strengthen communications p...
-- [OTK Network: Storefront Specialist](https://himalayas.app/companies/otk-network/jobs/storefront-specialist)  
-  Himalayas | posted Dec 04 21:45 UTC | score 3 | **USD 22 to 30/hourly** | problem: website build
-  Fit: 0 | website build; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States
-  > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
 - [Tiger Resourcing Group: Senior Software Engineer (Java)](https://himalayas.app/companies/tiger-resourcing-group/jobs/senior-software-engineer-java)  
   Himalayas | posted Dec 06 20:45 UTC | score 3 | full-stack, typescript, react
   Fit: -4 | 
