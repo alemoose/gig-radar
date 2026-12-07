@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 14:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 14:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -220,11 +220,6 @@ Updated 2026-12-07 14:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview The Senior Full Stack Software Developer is responsible for designing, developing, deploying, and supporting enterprise-grade software solutions that support Ogletree Deakins’ legal, operational, and client service objectives. This role carries accountability for application quality, performance, security, scalability, and long-term maintainability.This position partners closely with our Business Analysts and Project Managers to translate business and legal requirements into secure, reliable, and scalable technical solutions.Responsibilities Design, develop, and maintain full-stack...
-- [Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com](https://news.ycombinator.com/item?id=50761026)  
-  HN Who is hiring | posted Dec 04 14:11 UTC | score 6 | full stack, postgres, web app, python, ai
-  Fit: 2 | 
-  Check: budget unknown; seniority requirement needs review
-  > Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com Intrinio delivers real-time and historical financial data on 40+ data feeds via APIs and WebSockets to fintechs, trading platforms, and analytics apps. We take messy exchange and market data and turn it into clean, developer-friendly infrastructure. Small team, real ownership: you'll help shape architecture, not just close tickets. You'll work across a variety of projects depending on what matters most, from our customer-facing web app and AI features to real-time data feeds, high-volume finan...
 - [Reddit: Senior Account Executive App Dev, APAC](https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585)  
   Remote OK | posted Dec 05 01:00 UTC | score 3 | google sheets, mobile app, ai
   Fit: 1 | explicit hiring intent
