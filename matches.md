@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 01:01 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 01:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-12-07 01:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're not just building products â we're creating entirely new categories. Our flagship product is the worldâs largest AI companionship platform, redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard â an internal AI desi...
-- [Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europ...](https://news.ycombinator.com/item?id=50779805)  
-  HN Who is hiring | posted Dec 06 01:09 UTC | score 9 | full-stack, typescript, postgres, supabase, react
-  Fit: 14 | 
-  Check: budget unknown; seniority requirement needs review
-  > Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiatech.com (Careers).
 - [TransPerfect: Player Support Agent (German) - Remote](https://himalayas.app/companies/transperfect/jobs/player-support-agent-german-remote-6567284380)  
   Himalayas | posted Dec 05 22:56 UTC | score 4 | agents, problem: lead intake
   Fit: 13 | lead intake; explicit hiring intent
@@ -165,6 +160,11 @@ Updated 2026-12-07 01:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | posted within 6 hours
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > This is a remote position. Senior Software Engineer Remote | United States | Intelligent Transportation SystemsThe opportunity An intelligent transportation technology provider is seeking a senior full-stack engineer to develop software that supports safer, more efficient mobility. The position combines hands-on development, architectural input and technical mentorship, with an emphasis on dependable, scalable applications. Key responsibilities Own complex development assignments throughout the application lifecycle, from initial planning and design to testing and release. Evaluate architec...
+- [Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europ...](https://news.ycombinator.com/item?id=50779805)  
+  HN Who is hiring | posted Dec 06 01:09 UTC | score 9 | full-stack, typescript, postgres, supabase, react
+  Fit: 8 | 
+  Check: budget unknown; seniority requirement needs review
+  > Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiatech.com (Careers).
 - [Turing: AI Assistant Raters - US Based](https://himalayas.app/companies/turing/jobs/ai-assistant-raters-us-based)  
   Himalayas | posted Dec 04 23:14 UTC | score 4 | agents, gemini, ai
   Fit: 8 | 
