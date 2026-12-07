@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 19:34 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-07 19:34 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About Vouched At Vouched we are building a powerful identity verification platform to provide worldwide access to life’s most critical services, including healthcare, financial services, rentals, and more. Companies use Vouched to verify identity while onboarding and authenticating users. We make identity verification easy with a combination of machine learning and data checks. Our customers leverage our APIs, integrations, and no-code solution to onboard customers to their systems.What we do Verify thousands of people every day across multiple countries and industries providing access to c...
-- [Mercor: Cloud Engineer - Fully Remote | Upto $85/hr](https://himalayas.app/companies/mercor/jobs/cloud-engineer-fully-remote-upto-85-hr)  
-  Himalayas | posted Dec 06 19:44 UTC | score 5 | **USD 85 to 85/hourly** | automation, agents, claude, gemini, ai
-  Fit: 20 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: DevOps / SRE / Cloud Engineer (Coding Agent Experience) Type:Contract Compensation:$85/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex infrastructure engineering tasks. Review model-generated implementations involving cloud platforms, Kubernetes, CI/CD systems, observability, and infrastru...
 - [Ruvixx: LATAM - Jr Solutions Developer](https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621)  
   Remote OK | posted Dec 05 13:00 UTC | score 8 | **$600** | automation, javascript, workflow, chatgpt, claude, gemini
   Fit: 20 | budget stated, verify scope and currency
@@ -70,6 +65,11 @@ Updated 2026-12-07 19:34 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > sales Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and communications to serve businesses around the world. Spectrotel is redefining managed network services by moving beyond reactive and proactive support toward predictive, prescriptive network management. Its technology-enabled solutions bring together automation, AI-powered intelligence, and human expertise to help reduce downtime, minimize service degradation, and strengthen communications p...
+- [Mercor: Cloud Engineer - Fully Remote | Upto $85/hr](https://himalayas.app/companies/mercor/jobs/cloud-engineer-fully-remote-upto-85-hr)  
+  Himalayas | posted Dec 06 19:44 UTC | score 5 | **USD 85 to 85/hourly** | automation, agents, claude, gemini, ai
+  Fit: 14 | budget stated, verify scope and currency
+  Check: check eligibility: Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: DevOps / SRE / Cloud Engineer (Coding Agent Experience) Type:Contract Compensation:$85/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex infrastructure engineering tasks. Review model-generated implementations involving cloud platforms, Kubernetes, CI/CD systems, observability, and infrastru...
 - [TransPerfect: Player Support Agent (German) - Remote](https://himalayas.app/companies/transperfect/jobs/player-support-agent-german-remote-6567284380)  
   Himalayas | posted Dec 05 22:56 UTC | score 4 | agents, problem: lead intake
   Fit: 13 | lead intake; explicit hiring intent
