@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 11:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 11:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-07 11:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're not just building products â we're creating entirely new categories. Our flagship product is the worldâs largest AI companionship platform, redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard â an internal AI designed...
-- [Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://strait...](https://news.ycombinator.com/item?id=50791313)  
-  HN Who is hiring | posted Dec 07 05:01 UTC | score 3 | **$30-40/hr** | chatgpt, claude, ai
-  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://straitly.ai We run one API that gives developers access to many AI models at lower prices. We're doing paid market research and building a group of freelancers we can send studies to. The work: try a signup flow, make a few API calls, and tell us what's good and what's bad. You'll join a group chat with other freelancers. We post tasks there and whoever is free picks them up. Paid per completed task. About one hour at a time, whenever we have a study. Not full-time. Must have: located in t...
 - [Reddit: Senior Frontend Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
   We Work Remotely | posted Dec 07 06:03 UTC | score 5 | **$190,800** | javascript, typescript, next.js, react, ai
   Fit: 21 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
@@ -65,6 +60,11 @@ Updated 2026-12-07 11:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
+- [Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://strait...](https://news.ycombinator.com/item?id=50791313)  
+  HN Who is hiring | posted Dec 07 05:01 UTC | score 3 | **$30-40/hr** | chatgpt, claude, ai
+  Fit: 16 | budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://straitly.ai We run one API that gives developers access to many AI models at lower prices. We're doing paid market research and building a group of freelancers we can send studies to. The work: try a signup flow, make a few API calls, and tell us what's good and what's bad. You'll join a group chat with other freelancers. We post tasks there and whoever is free picks them up. Paid per completed task. About one hour at a time, whenever we have a study. Not full-time. Must have: located in t...
 - [ElevenLabs: Deployment Strategist, Public Sector (Federal & SLED) - North America](https://remoteOK.com/remote-jobs/remote-deployment-strategist-public-sector-federal-sled-north-america-elevenlabs-1138648)  
   Remote OK | posted Dec 06 05:40 UTC | score 6 | **$781** | api integration, ai agent, agents, python, llm, ai
   Fit: 16 | budget stated, verify scope and currency
