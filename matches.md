@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 21:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 21:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -120,11 +120,6 @@ Updated 2026-12-07 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
   > Clera Labs is recruiting software engineers for a remote AI training project with Sovrano AI. You’ll turn real engineering problems into coding tasks, test how AI agents handle them, and explain where their solutions go wrong. Think of it as reviewing a pull request: catch the missed edge case, the regression, or the test that passes without proving the fix. What you’ll do Write realistic coding and debugging tasks using problems you’ve encountered in your own work, without sharing proprietary code or data. Build tests and reference solutions, then review agent output for correctness and ex...
-- [Babel Audio: English Video Conversation Partner for AI Training](https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training)  
-  Himalayas | posted Dec 04 21:29 UTC | score 5 | **USD 35 to 50/hourly** | ai, problem: data collection
-  Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Canada, United States; seniority requirement needs review
-  > 📌 This job is intended for participants based in the United States or Canada. ## About Babel AudioBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.## About the RoleWe're looking for individuals who can engage in authentic, natural, and emotionally rich **five-minute video conversations** with other participants. This should feel like meeting someone new and gett...
 - [Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europ...](https://news.ycombinator.com/item?id=50779805)  
   HN Who is hiring | posted Dec 06 01:09 UTC | score 9 | full-stack, typescript, postgres, supabase, react
   Fit: 8 | 
@@ -150,11 +145,6 @@ Updated 2026-12-07 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: United States
   > Overview Handshake is seeking accomplished Marketing and Sales Professionals to join our AI research community as subject-matter experts in business communication, strategy, and corporate storytelling. This program assembles leaders with deep expertise in building board-level presentations, strategic business cases, investor presentations, client proposals, and executive communications. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is...
-- [micro1: Senior Webflow Developer](https://himalayas.app/companies/micro1/jobs/senior-webflow-developer)  
-  Himalayas | posted Dec 04 21:20 UTC | score 6 | **USD 35 to 50/hourly** | automation, javascript, airtable, automate, workflow, zapier
-  Fit: 6 | budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone); seniority requirement needs review
-  > Senior Webflow DeveloperJob Type: Part-timeLocation: RemoteJob Summary: Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance, SEO, and advanced web animation. This is a fantastic opportunity for an expert developer passionate about building standout digital experiences and collaborating with cross-functional teams.Key Responsibilities: Own the end-to-end development of Web...
 - [Reddit: Senior Data Scientist - Consumer](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-consumer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 06 06:01 UTC | score 3 | **$190,800** | full-stack, python, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
