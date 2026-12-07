@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 01:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 01:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-07 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Job DescriptionFull-Stack Software Engineer Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired as long as there is activity. We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks across front-end and back-end systems and h...
-- [Mercor: Cloud Engineer - Fully Remote | Upto $85/hr](https://himalayas.app/companies/mercor/jobs/cloud-engineer-fully-remote-upto-85-hr)  
-  Himalayas | posted Dec 06 19:44 UTC | score 5 | **USD 85 to 85/hourly** | automation, agents, claude, gemini, ai
-  Fit: 26 | posted within 6 hours; budget stated, verify scope and currency
-  Check: check eligibility: Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: DevOps / SRE / Cloud Engineer (Coding Agent Experience) Type:Contract Compensation:$85/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex infrastructure engineering tasks. Review model-generated implementations involving cloud platforms, Kubernetes, CI/CD systems, observability, and infrastru...
 - [Location: Bhilai, India](https://news.ycombinator.com/item?id=50762690)  
   HN Who is hiring | posted Dec 04 16:07 UTC | score 10 | postgresql, typescript, langchain, agents, openai, python
   Fit: 25 | explicit hiring intent
@@ -35,6 +30,11 @@ Updated 2026-12-07 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're not just building products â we're creating entirely new categories. Our flagship product is the worldâs largest AI companionship platform, redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard â an internal AI designed...
+- [Mercor: Cloud Engineer - Fully Remote | Upto $85/hr](https://himalayas.app/companies/mercor/jobs/cloud-engineer-fully-remote-upto-85-hr)  
+  Himalayas | posted Dec 06 19:44 UTC | score 5 | **USD 85 to 85/hourly** | automation, agents, claude, gemini, ai
+  Fit: 20 | budget stated, verify scope and currency
+  Check: check eligibility: Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: DevOps / SRE / Cloud Engineer (Coding Agent Experience) Type:Contract Compensation:$85/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex infrastructure engineering tasks. Review model-generated implementations involving cloud platforms, Kubernetes, CI/CD systems, observability, and infrastru...
 - [Ruvixx: LATAM - Jr Solutions Developer](https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621)  
   Remote OK | posted Dec 05 13:00 UTC | score 8 | **$600** | automation, javascript, workflow, chatgpt, claude, gemini
   Fit: 20 | budget stated, verify scope and currency
