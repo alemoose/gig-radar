@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 20:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -170,11 +170,6 @@ Updated 2026-12-07 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly Reddit has a flexible first workforce. At Reddit we continue to grow our team...
-- [enterprisedb: People Enablement Specialist- Contract](https://himalayas.app/companies/enterprisedb/jobs/people-enablement-specialist-contract)  
-  Himalayas | posted Dec 04 20:23 UTC | score 7 | automation, postgresql, automate, postgres, workflow, saas
-  Fit: 4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally and as the leading contributor to the vibrant and fast-growing PostgreSQL community, EDB supports major government organizations, financial services, media and information technology companies. EDB’s data-driven solutions enable customers to modernize l...
 - [Reddit: Senior Client Account Manager App Dev, APAC](https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588)  
   Remote OK | posted Dec 05 02:00 UTC | score 4 | google sheets, mobile app, workflow, ai
   Fit: 3 | explicit hiring intent
@@ -185,11 +180,6 @@ Updated 2026-12-07 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > This is a remote position. Senior Software Engineer Remote | United States | Intelligent Transportation SystemsThe opportunity An intelligent transportation technology provider is seeking a senior full-stack engineer to develop software that supports safer, more efficient mobility. The position combines hands-on development, architectural input and technical mentorship, with an emphasis on dependable, scalable applications. Key responsibilities Own complex development assignments throughout the application lifecycle, from initial planning and design to testing and release. Evaluate architec...
-- [Ogletree Deakins’ Immigration Practice Group: Temporary Full Stack Software Developer](https://himalayas.app/companies/ogletree-deakins-immigration-practice-group/jobs/temporary-full-stack-software-developer-3106201250)  
-  Himalayas | posted Dec 04 20:16 UTC | score 4 | **USD 113006 to 136635/annual** | full stack, full-stack, ai
-  Fit: 2 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview The Senior Full Stack Software Developer is responsible for designing, developing, deploying, and supporting enterprise-grade software solutions that support Ogletree Deakins’ legal, operational, and client service objectives. This role carries accountability for application quality, performance, security, scalability, and long-term maintainability.This position partners closely with our Business Analysts and Project Managers to translate business and legal requirements into secure, reliable, and scalable technical solutions.Responsibilities Design, develop, and maintain full-stack...
 - [Reddit: Senior Account Executive App Dev, APAC](https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585)  
   Remote OK | posted Dec 05 01:00 UTC | score 3 | google sheets, mobile app, ai
   Fit: 1 | explicit hiring intent
