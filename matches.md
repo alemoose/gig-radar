@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 20:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 20:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-07 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. At Reddit, machine learning sits at the heart of how millions of people discover, connect, and engage with...
-- [Vouched: IT & Security Operations Manager](https://himalayas.app/companies/vouched/jobs/it-security-operations-manager)  
-  Himalayas | posted Dec 06 20:44 UTC | score 3 | **USD 6000 to 6500/monthly** | automate, saas, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About Vouched At Vouched we are building a powerful identity verification platform to provide worldwide access to life’s most critical services, including healthcare, financial services, rentals, and more. Companies use Vouched to verify identity while onboarding and authenticating users. We make identity verification easy with a combination of machine learning and data checks. Our customers leverage our APIs, integrations, and no-code solution to onboard customers to their systems.What we do Verify thousands of people every day across multiple countries and industries providing access to c...
 - [Ruvixx: LATAM - Jr Solutions Developer](https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621)  
   Remote OK | posted Dec 05 13:00 UTC | score 8 | **$600** | automation, javascript, workflow, chatgpt, claude, gemini
   Fit: 20 | budget stated, verify scope and currency
@@ -60,6 +55,11 @@ Updated 2026-12-07 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
+- [Vouched: IT & Security Operations Manager](https://himalayas.app/companies/vouched/jobs/it-security-operations-manager)  
+  Himalayas | posted Dec 06 20:44 UTC | score 3 | **USD 6000 to 6500/monthly** | automate, saas, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About Vouched At Vouched we are building a powerful identity verification platform to provide worldwide access to life’s most critical services, including healthcare, financial services, rentals, and more. Companies use Vouched to verify identity while onboarding and authenticating users. We make identity verification easy with a combination of machine learning and data checks. Our customers leverage our APIs, integrations, and no-code solution to onboard customers to their systems.What we do Verify thousands of people every day across multiple countries and industries providing access to c...
 - [AireSpring: Account Executive, Enterprise and Direct Sales Development - US (Remote)](https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610)  
   Remote OK | posted Dec 05 09:20 UTC | score 3 | **$80,000** | automation, agents, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
