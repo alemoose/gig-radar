@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 05:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 05:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,6 +55,11 @@ Updated 2026-12-07 05:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
+- [ElevenLabs: Deployment Strategist, Public Sector (Federal & SLED) - North America](https://remoteOK.com/remote-jobs/remote-deployment-strategist-public-sector-federal-sled-north-america-elevenlabs-1138648)  
+  Remote OK | posted Dec 06 05:40 UTC | score 6 | **$781** | api integration, ai agent, agents, python, llm, ai
+  Fit: 16 | budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
+  > other About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAge...
 - [FUSION CONSULTORIA: SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID](https://himalayas.app/companies/fusion-consultoria/jobs/senior-mobile-engineer-react-native-ios-android)  
   Himalayas | posted Dec 06 16:37 UTC | score 7 | react native, automation, javascript, typescript, automate, react
   Fit: 15 | explicit hiring intent
