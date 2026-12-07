@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 16:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 16:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-07 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Job DescriptionFull-Stack Software Engineer Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired as long as there is activity. We are looking for highly skilled Full-Stack Software Engineers to contribute to an AI training project involving software development, technical problem-solving, debugging, system architecture, and code evaluation. The work involves creating, solving, reviewing, and validating challenging software-engineering tasks across front-end and back-end systems and h...
-- [Location: Bhilai, India](https://news.ycombinator.com/item?id=50762690)  
-  HN Who is hiring | posted Dec 04 16:07 UTC | score 10 | postgresql, typescript, langchain, agents, openai, python
-  Fit: 25 | explicit hiring intent
-  Check: budget unknown
-  > Location: Bhilai, India Remote: Yes (can overlap with US Eastern / Europe hours) Willing to relocate: Yes Technologies: Python, PyTorch, Scikit-learn, LLMs (OpenAI API, LlamaIndex, LangChain), RAG, AI agents, Qdrant, YOLO / OpenCV, FastAPI, PostgreSQL, Docker, AWS, TypeScript/React, GitHub Actions Résumé/CV: https://amanparganiha.github.io Email: aman.parganiha.16@gmail.com M.Tech (AI/ML) student who ships ML to production. Built and deployed a real-time computer vision system that runs live on an industrial client's production line (0 missed detections, ~2.6 mm error). Built an ML ranking...
 - [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
   HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
   Fit: 23 | explicit hiring intent
