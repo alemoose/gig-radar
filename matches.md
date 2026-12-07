@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 03:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -155,11 +155,6 @@ Updated 2026-12-07 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Canada, United States; seniority requirement needs review
   > 📌 This job is intended for participants based in the United States or Canada. ## About Babel AudioBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.## About the RoleWe're looking for individuals who can engage in authentic, natural, and emotionally rich **five-minute video conversations** with other participants. This should feel like meeting someone new and gett...
-- [Tiger Resourcing Group: Senior Software Engineer (Java)](https://himalayas.app/companies/tiger-resourcing-group/jobs/senior-software-engineer-java)  
-  Himalayas | posted Dec 06 20:45 UTC | score 3 | full-stack, typescript, react
-  Fit: 8 | posted within 6 hours
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > This is a remote position. Senior Software Engineer Remote | United States | Intelligent Transportation SystemsThe opportunity An intelligent transportation technology provider is seeking a senior full-stack engineer to develop software that supports safer, more efficient mobility. The position combines hands-on development, architectural input and technical mentorship, with an emphasis on dependable, scalable applications. Key responsibilities Own complex development assignments throughout the application lifecycle, from initial planning and design to testing and release. Evaluate architec...
 - [Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europ...](https://news.ycombinator.com/item?id=50779805)  
   HN Who is hiring | posted Dec 06 01:09 UTC | score 9 | full-stack, typescript, postgres, supabase, react
   Fit: 8 | 
@@ -210,6 +205,11 @@ Updated 2026-12-07 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > sales Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Location: This role is based in Singapore. We're looking for a sharp, positive, and motivated self-starter to join our founding App D...
+- [Tiger Resourcing Group: Senior Software Engineer (Java)](https://himalayas.app/companies/tiger-resourcing-group/jobs/senior-software-engineer-java)  
+  Himalayas | posted Dec 06 20:45 UTC | score 3 | full-stack, typescript, react
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > This is a remote position. Senior Software Engineer Remote | United States | Intelligent Transportation SystemsThe opportunity An intelligent transportation technology provider is seeking a senior full-stack engineer to develop software that supports safer, more efficient mobility. The position combines hands-on development, architectural input and technical mentorship, with an emphasis on dependable, scalable applications. Key responsibilities Own complex development assignments throughout the application lifecycle, from initial planning and design to testing and release. Evaluate architec...
 - [Ogletree Deakins’ Immigration Practice Group: Temporary Full Stack Software Developer](https://himalayas.app/companies/ogletree-deakins-immigration-practice-group/jobs/temporary-full-stack-software-developer-3106201250)  
   Himalayas | posted Dec 04 20:16 UTC | score 4 | **USD 113006 to 136635/annual** | full stack, full-stack, ai
   Fit: 2 | budget stated, verify scope and currency
