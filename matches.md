@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -175,11 +175,6 @@ Updated 2026-12-07 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > sales Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Location: This role is based in Singapore. We're looking for a sharp, positive, and motivated self-starter to join our founding App D...
-- [Tiger Resourcing Group: Senior Software Engineer (Java)](https://himalayas.app/companies/tiger-resourcing-group/jobs/senior-software-engineer-java)  
-  Himalayas | posted Dec 06 20:45 UTC | score 3 | full-stack, typescript, react
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > This is a remote position. Senior Software Engineer Remote | United States | Intelligent Transportation SystemsThe opportunity An intelligent transportation technology provider is seeking a senior full-stack engineer to develop software that supports safer, more efficient mobility. The position combines hands-on development, architectural input and technical mentorship, with an emphasis on dependable, scalable applications. Key responsibilities Own complex development assignments throughout the application lifecycle, from initial planning and design to testing and release. Evaluate architec...
 - [Reddit: Senior Account Executive App Dev, APAC](https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585)  
   Remote OK | posted Dec 05 01:00 UTC | score 3 | google sheets, mobile app, ai
   Fit: 1 | explicit hiring intent
@@ -210,6 +205,11 @@ Updated 2026-12-07 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | website build; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States
   > Summary: Starforge Systems is looking for an e-commerce copywriter and content manager to keep our product listings accurate and informative across our storefronts. Job Details: Employment type: Independent contractor, paid hourly Schedule: 18–24 hours per week to startRate: Based on experienceResponsibilities: Create and maintain product listings across our website and retail channels. Includes writing original product descriptions, tagging/classification, media asset management, and the maintenance of accurate tech spec information Write SEO titles, meta descriptions and page copy for pro...
+- [Tiger Resourcing Group: Senior Software Engineer (Java)](https://himalayas.app/companies/tiger-resourcing-group/jobs/senior-software-engineer-java)  
+  Himalayas | posted Dec 06 20:45 UTC | score 3 | full-stack, typescript, react
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > This is a remote position. Senior Software Engineer Remote | United States | Intelligent Transportation SystemsThe opportunity An intelligent transportation technology provider is seeking a senior full-stack engineer to develop software that supports safer, more efficient mobility. The position combines hands-on development, architectural input and technical mentorship, with an emphasis on dependable, scalable applications. Key responsibilities Own complex development assignments throughout the application lifecycle, from initial planning and design to testing and release. Evaluate architec...
 - [TalentTekPro: AI Trainer (evaluation for model and human check)](https://himalayas.app/companies/talenttekpro/jobs/ai-trainer-evaluation-for-model-and-human-check)  
   Himalayas | posted Dec 05 21:32 UTC | score 5 | **USD 20 to 65/hourly** | javascript, typescript, python, ai
   Fit: -6 | explicit hiring intent; budget stated, verify scope and currency
