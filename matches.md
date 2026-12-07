@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 23:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -110,11 +110,6 @@ Updated 2026-12-07 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; seniority requirement needs review
   > Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiatech.com (Careers).
-- [Turing: AI Assistant Raters - US Based](https://himalayas.app/companies/turing/jobs/ai-assistant-raters-us-based)  
-  Himalayas | posted Dec 04 23:14 UTC | score 4 | agents, gemini, ai
-  Fit: 8 | 
-  Check: budget unknown; check eligibility: United States
-  > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
 - [TydeCo: HCM Consultant](https://himalayas.app/companies/tydeco/jobs/hcm-consultant)  
   Himalayas | posted Dec 06 16:16 UTC | score 3 | automation, workflow, saas
   Fit: 6 | 
