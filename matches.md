@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 12:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 12:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -145,6 +145,11 @@ Updated 2026-12-07 12:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections — with a primary focus on Python across backend services, data pipelines, and ML infrastructure, alongside JavaScript (including ReactJS), C/C++, Java, Rust, and Go. You will evaluate and refine AI-generated code for efficiency, scalability, and reliability, and work with cross-functional teams to enhance enterp...
+- [Intermedia: Implementation Engineer - Contract](https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670)  
+  Remote OK | posted Dec 06 12:40 UTC | score 7 | api integration, automation, javascript, python, problem: API connection
+  Fit: 9 | API connection; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > programming Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER? Then Intermedia is the place for you. Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we p...
 - [Reddit: Senior Manager, Growth Marketing Strategy & Analytics](https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630)  
   Remote OK | posted Dec 06 00:00 UTC | score 5 | **$304,000** | automation, ai, problem: lead intake
   Fit: 9 | lead intake; explicit hiring intent; budget stated, verify scope and currency
