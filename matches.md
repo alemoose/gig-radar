@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-07 16:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-07 16:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-07 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Hybrid @ Bellevue or Remote @ Florida About the role OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and sellers use every day. That changes what quality means and how it gets done. We're hiring an Engineering Manager, Quality, reporting to the SVP of Engineering, to lead that shift. Your mission: let engineering move faster without breaking things. You'll turn QA from a gate at the end of the pipeline into a platform that's built into how we ship. You'll own OfferUp's quality strat...
-- [TydeCo: HCM Consultant](https://himalayas.app/companies/tydeco/jobs/hcm-consultant)  
-  Himalayas | posted Dec 06 16:16 UTC | score 3 | automation, workflow, saas
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: Canada, United States
-  > TydeCo Inc. (“Company”) is engaging an independent contractor (“Contractor”) to provide Human Capital Management (HCM), HR and Payroll (HRP) consulting, configuration, implementation, and post-go-live support services for clients in the United States and Canada. This engagement is designed for an experienced HCM professional who can advise, configure, implement, test, and stabilize cloud-based HR and payroll solutions, with a focus on Sage HCM / Criterion HCM and related HRP platforms rather than ERP financial systems. The Contractor will bring practical expertise across the HCM lifecycle,...
 - [Turing: Go (Golang) Developer – AI Training & Code Evaluation](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation)  
   Himalayas | posted Dec 04 18:57 UTC | score 6 | full-stack, javascript, agents, python, ai
   Fit: 12 | 
@@ -160,6 +155,11 @@ Updated 2026-12-07 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > Role Overview We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.Project Snapshot 16-week project (with potential chances of extension) Commitment up to 40 hours/week Fully remote | Paid in USD (Capped AHT) Potential Start date - As soon as possible Requirements Location: must be currently...
+- [TydeCo: HCM Consultant](https://himalayas.app/companies/tydeco/jobs/hcm-consultant)  
+  Himalayas | posted Dec 06 16:16 UTC | score 3 | automation, workflow, saas
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: Canada, United States
+  > TydeCo Inc. (“Company”) is engaging an independent contractor (“Contractor”) to provide Human Capital Management (HCM), HR and Payroll (HRP) consulting, configuration, implementation, and post-go-live support services for clients in the United States and Canada. This engagement is designed for an experienced HCM professional who can advise, configure, implement, test, and stabilize cloud-based HR and payroll solutions, with a focus on Sage HCM / Criterion HCM and related HRP platforms rather than ERP financial systems. The Contractor will bring practical expertise across the HCM lifecycle,...
 - [Somnio Software: Senior Go Developer](https://himalayas.app/companies/somnio-software/jobs/senior-go-developer)  
   Himalayas | posted Dec 06 15:57 UTC | score 8 | agents, claude, gemini, openai, prompt, vector
   Fit: 6 | 
