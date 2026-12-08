@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 22:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -110,11 +110,6 @@ Updated 2026-12-08 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | lead intake; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > marketing Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Weâre looking for a Senior Manager of Growth Marketing Strategy & Analytics to lead the analytics, measurement, performance rep...
-- [Clera: Coding Expert, AI Trainer](https://himalayas.app/companies/clera/jobs/coding-expert-ai-trainer)  
-  Himalayas | posted Dec 05 22:31 UTC | score 5 | **$100** | typescript, agents, python, ai
-  Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
-  > Clera Labs is recruiting software engineers for a remote AI training project with Sovrano AI. You’ll turn real engineering problems into coding tasks, test how AI agents handle them, and explain where their solutions go wrong. Think of it as reviewing a pull request: catch the missed edge case, the regression, or the test that passes without proving the fix. What you’ll do Write realistic coding and debugging tasks using problems you’ve encountered in your own work, without sharing proprietary code or data. Build tests and reference solutions, then review agent output for correctness and ex...
 - [ECP: Lead Software Engineer, Clinical](https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 08 09:40 UTC | score 6 | full-stack, typescript, react, node, saas, ai
   Fit: 8 | 
