@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 22:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 22:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-08 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | workflow repair; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remo...
-- [BlogSEO: Creative Strategist (Freelance / Contractor)](https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor)  
-  Himalayas | posted Dec 07 22:14 UTC | score 3 | **USD 1500 to 5000/monthly** | agents, saas, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > 🚀 About BlogSEO BlogSEO is a tech startup helping small and medium businesses get the visibility their brand deserves by deploying marketing AI agents that work for them. We specialize in search engine optimization (SEO) and AI visibility, and help many kinds of businesses such as e-commerce stores, local businesses, SaaS, but also SEO agencies that want smoother operations. Our website: 🔑 Key facts: Founded in 2024 Based in Paris, France A small and agile team of 3 50,000+ articles generated Fully bootstrapped 600% Monthly Recurring Revenue growth in 2026 💙 Our values Setting the bar high:...
 - [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
   HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
   Fit: 17 | explicit hiring intent
@@ -35,6 +30,11 @@ Updated 2026-12-08 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > other About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAge...
+- [BlogSEO: Creative Strategist (Freelance / Contractor)](https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor)  
+  Himalayas | posted Dec 07 22:14 UTC | score 3 | **USD 1500 to 5000/monthly** | agents, saas, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > 🚀 About BlogSEO BlogSEO is a tech startup helping small and medium businesses get the visibility their brand deserves by deploying marketing AI agents that work for them. We specialize in search engine optimization (SEO) and AI visibility, and help many kinds of businesses such as e-commerce stores, local businesses, SaaS, but also SEO agencies that want smoother operations. Our website: 🔑 Key facts: Founded in 2024 Based in Paris, France A small and agile team of 3 50,000+ articles generated Fully bootstrapped 600% Monthly Recurring Revenue growth in 2026 💙 Our values Setting the bar high:...
 - [B Consulting: Recruiter (Part-Time)](https://himalayas.app/companies/b-consulting/jobs/recruiter-part-time)  
   Himalayas | posted Dec 07 14:39 UTC | score 3 | **USD 40 to 50/hourly** | chatgpt, claude, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
