@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 09:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
