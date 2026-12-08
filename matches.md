@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 18:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -165,6 +165,11 @@ Updated 2026-12-08 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: United States
   > Overview Handshake is seeking accomplished Marketing and Sales Professionals to join our AI research community as subject-matter experts in business communication, strategy, and corporate storytelling. This program assembles leaders with deep expertise in building board-level presentations, strategic business cases, investor presentations, client proposals, and executive communications. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is...
+- [ECP: Customer Success Manager, Strategic Accounts](https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724)  
+  Remote OK | posted Dec 07 18:00 UTC | score 5 | workflow, chatgpt, claude, saas, ai
+  Fit: 5 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > customer support ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,500 communities around the world. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. ECP is one of the industry's largest and fastest-growing senior living software companies. Our mission is to build world-class software that improves the quality of life for seniors and improves clinical, business, complia...
 - [Reddit: Senior Data Scientist - Consumer](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-consumer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 06 06:01 UTC | score 3 | **$190,800** | full-stack, python, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
