@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 05:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 05:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-12-08 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | API connection; lead intake; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Toronto, , Canada Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization and our culture of Relentless Performance has enabled over 99%...
-- [REW Technology: Domain Architect - AI Compute (Nvidia ecosystem)](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-compute-nvidia-ecosystem)  
-  Himalayas | posted Dec 07 23:04 UTC | score 5 | automation, python, llm, ai
-  Fit: 17 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: Worldwide (check timezone); seniority requirement needs review
-  > About the Role As Domain Architect - AI Compute, you will be the primary technical authority for the physical and logical lifecycle of high-performance GPU compute fleets across a diverse portfolio of client environments, bridging the gap between architectural design and hands-on execution. You are a builder as much as an advisor: as comfortable configuring a cluster from the CLI as you are explaining that configuration to a C-level audience. As a global systems integrator, we don't simply operate static cloud environments. We design and deliver purpose-built, high-scale AI factories for so...
 - [Reddit: Senior Frontend Engineer, Ads Creative](https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
   We Work Remotely | posted Dec 07 06:03 UTC | score 6 | **$190,800** | api integration, javascript, typescript, claude, react, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -60,11 +55,6 @@ Updated 2026-12-08 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germany, TUM/Oxford). We're a 15-person AI sound lab building tools used by 4 million music producers. Our goal is to make music production more creative with AI rather than replacing producers. Small team, no corporate politics, just people who care about what they build. On the web side it's you and one other developer working directly with me to build our new product from scratch. I'm looking for someone who can own...
-- [Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://strait...](https://news.ycombinator.com/item?id=50791313)  
-  HN Who is hiring | posted Dec 07 05:01 UTC | score 3 | **$30-40/hr** | chatgpt, claude, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://straitly.ai We run one API that gives developers access to many AI models at lower prices. We're doing paid market research and building a group of freelancers we can send studies to. The work: try a signup flow, make a few API calls, and tell us what's good and what's bad. You'll join a group chat with other freelancers. We post tasks there and whoever is free picks them up. Paid per completed task. About one hour at a time, whenever we have a study. Not full-time. Must have: located in t...
 - [ElevenLabs: Deployment Strategist, Public Sector (Federal & SLED) - North America](https://remoteOK.com/remote-jobs/remote-deployment-strategist-public-sector-federal-sled-north-america-elevenlabs-1138648)  
   Remote OK | posted Dec 06 05:40 UTC | score 6 | **$781** | api integration, ai agent, agents, python, llm, ai
   Fit: 16 | budget stated, verify scope and currency
@@ -115,6 +105,11 @@ Updated 2026-12-08 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | posted within 6 hours
   Check: budget unknown; seniority requirement needs review
   > Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE
+- [REW Technology: Domain Architect - AI Compute (Nvidia ecosystem)](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-compute-nvidia-ecosystem)  
+  Himalayas | posted Dec 07 23:04 UTC | score 5 | automation, python, llm, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; check eligibility: Worldwide (check timezone); seniority requirement needs review
+  > About the Role As Domain Architect - AI Compute, you will be the primary technical authority for the physical and logical lifecycle of high-performance GPU compute fleets across a diverse portfolio of client environments, bridging the gap between architectural design and hands-on execution. You are a builder as much as an advisor: as comfortable configuring a cluster from the CLI as you are explaining that configuration to a C-level audience. As a global systems integrator, we don't simply operate static cloud environments. We design and deliver purpose-built, high-scale AI factories for so...
 - [Sigma: American English Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/american-english-data-collection-projects-sigma-ai)  
   Himalayas | posted Dec 05 21:51 UTC | score 3 | agents, ai
   Fit: 11 | explicit hiring intent
@@ -125,6 +120,11 @@ Updated 2026-12-08 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > 🌟 JoinSigma.AI– Shaping the Future of Artificial Intelligence 🌍 🔹 What is Sigma? Sigma is a leading global technology company specializing in data collection and annotation for Artificial Intelligence. With over 30 years of experience, offices in Spain, the US, and the UK, and operations in more than 700 languages, we support top multinational clients in developing cutting-edge AI solutions.👍 Soft Skills We Value Are you a proactive professional who thrives on challenges, values collaboration, and approaches every task with empathy, integrity, and a passion for learning?If so, we’d love to...
+- [Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://strait...](https://news.ycombinator.com/item?id=50791313)  
+  HN Who is hiring | posted Dec 07 05:01 UTC | score 3 | **$30-40/hr** | chatgpt, claude, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://straitly.ai We run one API that gives developers access to many AI models at lower prices. We're doing paid market research and building a group of freelancers we can send studies to. The work: try a signup flow, make a few API calls, and tell us what's good and what's bad. You'll join a group chat with other freelancers. We post tasks there and whoever is free picks them up. Paid per completed task. About one hour at a time, whenever we have a study. Not full-time. Must have: located in t...
 - [FUSION CONSULTORIA: SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID](https://himalayas.app/companies/fusion-consultoria/jobs/senior-mobile-engineer-react-native-ios-android)  
   Himalayas | posted Dec 06 16:37 UTC | score 7 | react native, automation, javascript, typescript, automate, react
   Fit: 9 | explicit hiring intent
