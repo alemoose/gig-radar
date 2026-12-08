@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 14:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 14:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-08 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > 🚀 About BlogSEO BlogSEO is a tech startup helping small and medium businesses get the visibility their brand deserves by deploying marketing AI agents that work for them. We specialize in search engine optimization (SEO) and AI visibility, and help many kinds of businesses such as e-commerce stores, local businesses, SaaS, but also SEO agencies that want smoother operations. Our website: 🔑 Key facts: Founded in 2024 Based in Paris, France A small and agile team of 3 50,000+ articles generated Fully bootstrapped 600% Monthly Recurring Revenue growth in 2026 💙 Our values Setting the bar high:...
-- [B Consulting: Recruiter (Part-Time)](https://himalayas.app/companies/b-consulting/jobs/recruiter-part-time)  
-  Himalayas | posted Dec 07 14:39 UTC | score 3 | **USD 40 to 50/hourly** | chatgpt, claude, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > B Consulting is hiring a part-time, remote Recruiter to run hiring for our accounting and HR roles. You'll own candidates from first outreach and stay their main point of contact through our interview process. You'll work closely with our recruiting lead and hiring managers, using our ATS, AI screening tools and LinkedIn to find and qualify strong candidates quickly.What you'll do Recruit for accounting and finance roles (such as Accounting Manager and Controller) and HR roles (such as HR Operations Manager, HR Generalist and HR Director). Source passive candidates through LinkedIn Recruite...
 - [Tines: Senior GRC Analyst](https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 7 | **$175,000** | automation, full-stack, ai agent, automate, agents, saas
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -55,6 +50,11 @@ Updated 2026-12-08 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. At Reddit, machine learning sits at the heart of how millions of people discover, connect, and engage with...
+- [B Consulting: Recruiter (Part-Time)](https://himalayas.app/companies/b-consulting/jobs/recruiter-part-time)  
+  Himalayas | posted Dec 07 14:39 UTC | score 3 | **USD 40 to 50/hourly** | chatgpt, claude, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > B Consulting is hiring a part-time, remote Recruiter to run hiring for our accounting and HR roles. You'll own candidates from first outreach and stay their main point of contact through our interview process. You'll work closely with our recruiting lead and hiring managers, using our ATS, AI screening tools and LinkedIn to find and qualify strong candidates quickly.What you'll do Recruit for accounting and finance roles (such as Accounting Manager and Controller) and HR roles (such as HR Operations Manager, HR Generalist and HR Director). Source passive candidates through LinkedIn Recruite...
 - [ÅURA: Senior Integration Engineer](https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684)  
   Remote OK | posted Dec 07 00:40 UTC | score 8 | **$174,000 - $205,000** | automation, claude, saas, n8n, ai, problem: API connection
   Fit: 15 | API connection; explicit hiring intent; budget stated, verify scope and currency
