@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 13:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 13:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,11 @@ Updated 2026-12-08 13:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their idea...
-- [Miratech: Software Development Engineer in Test](https://weworkremotely.com/remote-jobs/miratech-software-development-engineer-in-test?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 05 13:20 UTC | score 14 | automation, full-stack, javascript, playwright, typescript, automate
-  Fit: 19 | API connection; lead intake; explicit hiring intent
+- [Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres,...](https://news.ycombinator.com/item?id=50807781)  
+  HN Who is hiring | posted Dec 08 13:12 UTC | score 8 | react native, postgres, supabase, claude, ai
+  Fit: 18 | posted within 6 hours
   Check: budget unknown; seniority requirement needs review
-  > Headquarters: Toronto, , Canada Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization and our culture of Relentless Performance has enabled over 99%...
+  > Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and...
 - [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
   HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
   Fit: 17 | explicit hiring intent
