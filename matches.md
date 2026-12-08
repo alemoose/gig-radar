@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 07:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 08:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-08 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | API connection; app build; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team mem...
-- [EverAI: Security Lead (Remote - Europe)](https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606)  
-  Remote OK | posted Dec 05 08:00 UTC | score 13 | **$90,000 to $150,000/yr** | automation, chatbot, chatgpt, web app, claude, prompt
-  Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > devops Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're not just building products â we're creating entirely new categories. Our flagship product is the worldâs largest AI companionship platform, redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard â an internal AI designed...
 - [BlogSEO: Creative Strategist (Freelance / Contractor)](https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor)  
   Himalayas | posted Dec 07 22:14 UTC | score 3 | **USD 1500 to 5000/monthly** | agents, saas, ai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
@@ -155,6 +150,11 @@ Updated 2026-12-08 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > This is a remote position.About the Role We are looking for a highly motivated, confident, and sales-drivenAppointment Setterto join the team immediately. We’re looking for someone with exceptional English communication skills, a natural ability to connect with people, and strong sales instincts. The ideal candidate knows how to engage prospective members, understand their needs, handle objections, and turn inquiries into booked appointments. A background or genuine interest in martial arts is a major advantage. Candidates who actively practice Brazilian Jiu-Jitsu (BJJ), Muay Thai, or MMA a...
+- [Impruvon: Head of Product](https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706)  
+  Remote OK | posted Dec 07 08:00 UTC | score 4 | **$183,000 to $225,000/yr** | workflow, claude, saas, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > product About Impruvon Impruvon builds software and connected hardware that makes medication management safer for vulnerable populations in group homes, supported living, assisted living, behavioral health, and long-term care. In these settings, a large share of medication administration is handled by non-clinical staff working from paper, spreadsheets, and memory. Our platform combines eMAR+ software, Smart Medboxes, emergency kits, and gamified self-medication tools into one connected system that prevents errors before they happen rather than documenting them after. We support providers,...
 - [Coders Collective (doc.) - Remote (US/EU) - Contract](https://news.ycombinator.com/item?id=50802703)  
   HN Who is hiring | posted Dec 08 00:32 UTC | score 5 | automation, typescript, python, react, ai
   Fit: 6 | 
