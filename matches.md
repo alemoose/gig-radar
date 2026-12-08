@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -155,11 +155,6 @@ Updated 2026-12-08 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
   > Somnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team. As a Senior Go Developer, you'll build backend systems in Go that put large language models to work in production. You'll join a small team of seniors, where you'll be expected to bring real hands-on experience with LLMs, agents and evaluation, along with a solid theoretical foundation in AI. We're seeking for curious...
-- [Handshake: Marketing and Sales Professional](https://himalayas.app/companies/handshake/jobs/marketing-and-sales-professional)  
-  Himalayas | posted Dec 05 20:59 UTC | score 3 | agents, llm, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: United States
-  > Overview Handshake is seeking accomplished Marketing and Sales Professionals to join our AI research community as subject-matter experts in business communication, strategy, and corporate storytelling. This program assembles leaders with deep expertise in building board-level presentations, strategic business cases, investor presentations, client proposals, and executive communications. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is...
 - [ECP: Customer Success Manager, Strategic Accounts](https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724)  
   Remote OK | posted Dec 07 18:00 UTC | score 5 | workflow, chatgpt, claude, saas, ai
   Fit: 5 | explicit hiring intent
