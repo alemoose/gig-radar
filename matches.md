@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 19:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 19:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-08 19:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > 🚀 About BlogSEO BlogSEO is a tech startup helping small and medium businesses get the visibility their brand deserves by deploying marketing AI agents that work for them. We specialize in search engine optimization (SEO) and AI visibility, and help many kinds of businesses such as e-commerce stores, local businesses, SaaS, but also SEO agencies that want smoother operations. Our website: 🔑 Key facts: Founded in 2024 Based in Paris, France A small and agile team of 3 50,000+ articles generated Fully bootstrapped 600% Monthly Recurring Revenue growth in 2026 💙 Our values Setting the bar high:...
-- [Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres,...](https://news.ycombinator.com/item?id=50807781)  
-  HN Who is hiring | posted Dec 08 13:12 UTC | score 8 | react native, postgres, supabase, claude, ai
-  Fit: 18 | posted within 6 hours
-  Check: budget unknown; seniority requirement needs review
-  > Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and...
 - [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
   HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
   Fit: 17 | explicit hiring intent
@@ -70,6 +65,11 @@ Updated 2026-12-08 19:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Egypt, Hungary, Morocco, Poland, Romania, Serbia, Tunisia, United States
   > TransPerfect Gaming is a global team of passionate gamers offering world-class player support, community management, testing, localization, cybersecurity, co-development and more. Valuing innovation and teamwork, we're driven by our love of gaming. Our mission is to make every game enjoyable as our teams break language barriers and develop inclusive player communities. Together, we can create immersive experiences that resonate with players worldwide. Are you a passionate gamer, determined to advance your career in the gaming industry? Are you skilled in building, raising, and supporting on...
+- [Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres,...](https://news.ycombinator.com/item?id=50807781)  
+  HN Who is hiring | posted Dec 08 13:12 UTC | score 8 | react native, postgres, supabase, claude, ai
+  Fit: 12 | 
+  Check: budget unknown; seniority requirement needs review
+  > Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and...
 - [REW Technology: Domain Architect - AI Compute (Nvidia ecosystem)](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-compute-nvidia-ecosystem)  
   Himalayas | posted Dec 07 23:04 UTC | score 5 | automation, python, llm, ai
   Fit: 11 | explicit hiring intent
