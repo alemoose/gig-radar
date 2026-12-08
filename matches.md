@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-08 01:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 01:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [AI Integration Engineer](https://news.ycombinator.com/item?id=50802916)  
+  HN Who is hiring | posted Dec 08 00:58 UTC | score 13 | ai integration, automation, typescript, anthropic, automate, openai
+  Fit: 31 | data collection; posted within 6 hours; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
 - [BlogSEO: Creative Strategist (Freelance / Contractor)](https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor)  
   Himalayas | posted Dec 07 22:14 UTC | score 3 | **USD 1500 to 5000/monthly** | agents, saas, ai
   Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
