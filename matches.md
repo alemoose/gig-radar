@@ -1,20 +1,20 @@
 # Gig radar
 
-Updated 2026-12-08 06:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 07:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [AI Integration Engineer](https://news.ycombinator.com/item?id=50802916)  
-  HN Who is hiring | posted Dec 08 00:58 UTC | score 13 | ai integration, automation, typescript, anthropic, automate, openai
-  Fit: 31 | data collection; posted within 6 hours; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
 - [Reddit: Senior Machine Learning Engineer, Ads ML Efficiency](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 08 06:03 UTC | score 8 | **$216,700** | automation, full-stack, workflow, python, ai, problem: workflow repair
   Fit: 27 | workflow repair; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remo...
+- [AI Integration Engineer](https://news.ycombinator.com/item?id=50802916)  
+  HN Who is hiring | posted Dec 08 00:58 UTC | score 13 | ai integration, automation, typescript, anthropic, automate, openai
+  Fit: 25 | data collection; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
 - [ÅURA: Staff Integration Engineer](https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685)  
   Remote OK | posted Dec 07 01:00 UTC | score 12 | **$200,000 - $235,000** | automation, agents, claude, saas, n8n, ai
   Fit: 23 | API connection; app build; explicit hiring intent; budget stated, verify scope and currency
