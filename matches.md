@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 23:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 23:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,11 @@ Updated 2026-12-08 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | data collection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
+- [Tenengroup Ltd.: Social Media Content Creator (AI & Video Freelance Position)](https://himalayas.app/companies/tenengroup-ltd/jobs/social-media-content-creator-ai-video-freelance-position)  
+  Himalayas | posted Dec 08 22:32 UTC | score 3 | workflow, ai
+  Fit: 23 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
 - [ÅURA: Staff Integration Engineer](https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685)  
   Remote OK | posted Dec 07 01:00 UTC | score 12 | **$200,000 - $235,000** | automation, agents, claude, saas, n8n, ai
   Fit: 23 | API connection; app build; explicit hiring intent; budget stated, verify scope and currency
@@ -20,6 +25,21 @@ Updated 2026-12-08 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | workflow repair; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remo...
+- [New Reach Education: Sales Development Rep](https://himalayas.app/companies/new-reach-education/jobs/sales-development-rep)  
+  Himalayas | posted Dec 08 00:16 UTC | score 3 | **USD 650 to 1100/weekly** | problem: API connection
+  Fit: 21 | API connection; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Company: New Reach / Subto Title: Sales Development Representative Location: Remote Type: Full-Time Independent Contractor Weekly Base = $650 + Commissions Paid for Scheduled Meetings/New Enrollments. OTE is $130k (base + variable) About Us New Reach is a company based in Tempe, Arizona staffed with eLearning and marketing experts dedicated to advancing and improving the information-age through financial literacy. We are building a new, emboldened class of entrepreneurs, and our mission is simple: Unlock financial freedom through practical and actionable education. So how do we do it? New R...
+- [Turing: Medical Experts - Medical Doctor USA](https://himalayas.app/companies/turing/jobs/medical-experts-medical-doctor-usa)  
+  Himalayas | posted Dec 08 21:11 UTC | score 3 | agents, llm, ai
+  Fit: 18 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States
+  > About Turing: Based in San Francisco, California, Turing is the world’s leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research with high-quality data, advanced training pipelines, plus top AI researchers who specialize in coding, reasoning, STEM, multilinguality, multimodality, and agents; and second, by applying that expertise to help enterprises transform AI from proof of concept into proprietary intelligence with systems that perform relia...
+- [Mercor: AI Safety Specialist - Fully Remote | Upto $62/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-62-hr-1159019884)  
+  Himalayas | posted Dec 08 05:03 UTC | score 4 | **USD 48 to 62/hourly** | agents, prompt, ai
+  Fit: 18 | budget stated, verify scope and currency
+  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Norwegian Type:Contract Compensation:$48–$62/hour Location:RemoteRole Responsibilities Red team conversational AI models and agents. Focus on jailbreaks, prompt injections, misuse cases, and bias exploitation. Generate high-quality human data. Annotate failures, classify vulnerabilities, and flag systemic risks. App...
 - [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
   HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
   Fit: 17 | explicit hiring intent
@@ -30,6 +50,11 @@ Updated 2026-12-08 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > other About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAge...
+- [Wintermeyer Ventures: Senior Coding Expert, AI Trainer](https://himalayas.app/companies/wintermeyer-ventures/jobs/senior-coding-expert-ai-trainer)  
+  Himalayas | posted Dec 08 05:35 UTC | score 5 | **USD 100 to 100/hourly** | typescript, agents, python, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
+  > About the Role Use your hands-on software engineering experience to evaluate AI coding agents. You will create realistic engineering tasks, assess proposed solutions, and document where they succeed or fall short.What You'll Do Turn problems from your engineering work into realistic tasks with clear briefs and the files needed to solve them. Run tasks through AI coding agents and review their output as you would a teammate's pull request. Compare solutions from two agents and explain which is stronger and why. Write tests and grading rubrics that define a correct solution. Document specific...
 - [BlogSEO: Creative Strategist (Freelance / Contractor)](https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor)  
   Himalayas | posted Dec 07 22:14 UTC | score 3 | **USD 1500 to 5000/monthly** | agents, saas, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -55,16 +80,31 @@ Updated 2026-12-08 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: DevOps / SRE / Cloud Engineer (Coding Agent Experience) Type:Contract Compensation:$85/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex infrastructure engineering tasks. Review model-generated implementations involving cloud platforms, Kubernetes, CI/CD systems, observability, and infrastru...
+- [Cornell University: Senior IT Business Analyst (CEMI AI)](https://himalayas.app/companies/cornell-university/jobs/senior-it-business-analyst-cemi-ai)  
+  Himalayas | posted Dec 08 16:24 UTC | score 4 | **USD 99475 to 121581/annual** | automation, n8n, ai
+  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Senior IT Business Analyst (CEMI AI) (Remote) [2 Year Term] No Visa Sponsorship is available for this position. This is a 2 year term appointment which may be ended or extended based on organizational needs, funding availability, and performance. This position is eligible for remote work within the United States. However, while the position is remote, periodic travel to Cornell University's Ithaca, New York campus will be required for meetings, team collaboration, training, and other departmental or university business needs. The university reserves the right to modify, suspend, or terminat...
 - [Tines: Senior GRC Analyst](https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 7 | **$175,000** | automation, full-stack, ai agent, automate, agents, saas
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their idea...
+- [Mercor: AI Safety Specialist - Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083)  
+  Himalayas | posted Dec 08 20:53 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
+  Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type:Contract Compensation:$70–$84/hour Location:RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sensit...
 - [Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres,...](https://news.ycombinator.com/item?id=50807781)  
   HN Who is hiring | posted Dec 08 13:12 UTC | score 8 | react native, postgres, supabase, claude, ai
   Fit: 12 | 
   Check: budget unknown; seniority requirement needs review
   > Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and...
+- [REW Technology: Domain Architect - AI Networking](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-networking)  
+  Himalayas | posted Dec 08 00:09 UTC | score 5 | automation, python, node, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; check eligibility: Worldwide (check timezone); seniority requirement needs review
+  > About the Role As Domain Architect - AI Networking, you will be the primary technical authority for the physical and logical lifecycle of high-performance interconnect fabrics across a diverse portfolio of client environments, bridging the gap between architectural design and hands-on execution. You are a builder as much as an advisor: as comfortable configuring adaptive routing on a leaf- spine fabric from the CLI as you are explaining that configuration to a C-level audience. As a global systems integrator, we don't simply operate static cloud environments. We design and deliver purpose-b...
 - [Reddit: Senior Frontend Engineer, Ads Creative](https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
   We Work Remotely | posted Dec 07 06:03 UTC | score 6 | **$190,800** | api integration, javascript, typescript, claude, react, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
