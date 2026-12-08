@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 19:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 19:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -82,11 +82,6 @@ Updated 2026-12-08 19:15 UTC. Projects first, ranked by fit and freshness.
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description The Ads Creative & Recommendations team makes it easier for advertisers to maximize perfo...
 - [Sigma: American English Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/american-english-data-collection-projects-sigma-ai)  
   Himalayas | posted Dec 05 21:51 UTC | score 3 | agents, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > 🌟 JoinSigma.AI– Shaping the Future of Artificial Intelligence 🌍 🔹 What is Sigma? Sigma is a leading global technology company specializing in data collection and annotation for Artificial Intelligence. With over 30 years of experience, offices in Spain, the US, and the UK, and operations in more than 700 languages, we support top multinational clients in developing cutting-edge AI solutions.👍 Soft Skills We Value Are you a proactive professional who thrives on challenges, values collaboration, and approaches every task with empathy, integrity, and a passion for learning?If so, we’d love to...
-- [Sigma: Kannada Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/kannada-data-collection-projects-sigma-ai)  
-  Himalayas | posted Dec 05 19:18 UTC | score 3 | agents, ai
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > 🌟 JoinSigma.AI– Shaping the Future of Artificial Intelligence 🌍 🔹 What is Sigma? Sigma is a leading global technology company specializing in data collection and annotation for Artificial Intelligence. With over 30 years of experience, offices in Spain, the US, and the UK, and operations in more than 700 languages, we support top multinational clients in developing cutting-edge AI solutions.👍 Soft Skills We Value Are you a proactive professional who thrives on challenges, values collaboration, and approaches every task with empathy, integrity, and a passion for learning?If so, we’d love to...
