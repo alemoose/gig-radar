@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 09:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 09:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,6 +70,11 @@ Updated 2026-12-08 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About Vouched At Vouched we are building a powerful identity verification platform to provide worldwide access to life’s most critical services, including healthcare, financial services, rentals, and more. Companies use Vouched to verify identity while onboarding and authenticating users. We make identity verification easy with a combination of machine learning and data checks. Our customers leverage our APIs, integrations, and no-code solution to onboard customers to their systems.What we do Verify thousands of people every day across multiple countries and industries providing access to c...
+- [ECP: Lead Software Engineer, Clinical](https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 08 09:40 UTC | score 6 | full-stack, typescript, react, node, saas, ai
+  Fit: 14 | posted within 6 hours
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: Chicago, Illinois, United States About ECP ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. Senior living is deeply under-penetrated with software and ECP is one of the largest and fastest-growing software companies in the industry. We recently raised a growth round of equity to reinvest in...
 - [Mercor: Cloud Engineer - Fully Remote | Upto $85/hr](https://himalayas.app/companies/mercor/jobs/cloud-engineer-fully-remote-upto-85-hr)  
   Himalayas | posted Dec 06 19:44 UTC | score 5 | **USD 85 to 85/hourly** | automation, agents, claude, gemini, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -195,11 +200,6 @@ Updated 2026-12-08 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States
   > The National Association of State Departments of Agriculture (NASDA)is looking to hire a detail-oriented part-time Field Enumerator to perform tasks that support our organization. Are you looking for a job with flexible hours? Would you like to work for an agriculture nonprofit that cares about its community and employees? If so, please read on! This field enumerator position earns a competitive wage of $17.75/hour, plus mileage with opportunities for a promotion based on hours worked and performance ratings. We also offer exceptional perks, including a flexible schedule, the opportunity to...
-- [AireSpring: Managed Enterprise Account Executive - US (Remote)](https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611)  
-  Remote OK | posted Dec 05 09:40 UTC | score 3 | **$1** | automation, agents, ai
-  Fit: 0 | budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > sales Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and communications to serve businesses around the world. Spectrotel is redefining managed network services by moving beyond reactive and proactive support toward predictive, prescriptive network management. Its technology-enabled solutions bring together automation, AI-powered intelligence, and human expertise to help reduce downtime, minimize service degradation, and strengthen communications p...
 - [Tiger Resourcing Group: Senior Software Engineer (Java)](https://himalayas.app/companies/tiger-resourcing-group/jobs/senior-software-engineer-java)  
   Himalayas | posted Dec 06 20:45 UTC | score 3 | full-stack, typescript, react
   Fit: -4 | 
