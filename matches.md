@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 12:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 13:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-08 12:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > B Consulting is hiring a part-time, remote Recruiter to run hiring for our accounting and HR roles. You'll own candidates from first outreach and stay their main point of contact through our interview process. You'll work closely with our recruiting lead and hiring managers, using our ATS, AI screening tools and LinkedIn to find and qualify strong candidates quickly.What you'll do Recruit for accounting and finance roles (such as Accounting Manager and Controller) and HR roles (such as HR Operations Manager, HR Generalist and HR Director). Source passive candidates through LinkedIn Recruite...
-- [Ruvixx: LATAM - Jr Solutions Developer](https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621)  
-  Remote OK | posted Dec 05 13:00 UTC | score 8 | **$600** | automation, javascript, workflow, chatgpt, claude, gemini
-  Fit: 20 | budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
-  > programming Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performance Top Requirements: Hands-on experience building working software with AI coding tools (e.g., Claude, Cursor, ChatGPT, Gemini) Strong problem-solving, logical reasoning, and algorithmic thinking 1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineer...
 - [Tines: Senior GRC Analyst](https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 7 | **$175,000** | automation, full-stack, ai agent, automate, agents, saas
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
