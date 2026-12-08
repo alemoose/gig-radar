@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 22:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-08 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their idea...
-- [TransPerfect: Player Support Agent (German) - Remote](https://himalayas.app/companies/transperfect/jobs/player-support-agent-german-remote-6567284380)  
-  Himalayas | posted Dec 05 22:56 UTC | score 4 | agents, problem: lead intake
-  Fit: 13 | lead intake; explicit hiring intent
-  Check: budget unknown; check eligibility: Egypt, Hungary, Morocco, Poland, Romania, Serbia, Tunisia, United States
-  > TransPerfect Gaming is a global team of passionate gamers offering world-class player support, community management, testing, localization, cybersecurity, co-development and more. Valuing innovation and teamwork, we're driven by our love of gaming. Our mission is to make every game enjoyable as our teams break language barriers and develop inclusive player communities. Together, we can create immersive experiences that resonate with players worldwide. Are you a passionate gamer, determined to advance your career in the gaming industry? Are you skilled in building, raising, and supporting on...
 - [Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres,...](https://news.ycombinator.com/item?id=50807781)  
   HN Who is hiring | posted Dec 08 13:12 UTC | score 8 | react native, postgres, supabase, claude, ai
   Fit: 12 | 
