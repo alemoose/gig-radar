@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 13:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 13:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -135,11 +135,6 @@ Updated 2026-12-08 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; seniority requirement needs review
   > Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiatech.com (Careers).
-- [Staff Outsource Solutions: Appointment Setter](https://himalayas.app/companies/staff-outsource-solutions/jobs/appointment-setter)  
-  Himalayas | posted Dec 07 13:10 UTC | score 3 | problem: lead intake
-  Fit: 7 | lead intake; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > This is a remote position.About the Role We are looking for a highly motivated, confident, and sales-drivenAppointment Setterto join the team immediately. We’re looking for someone with exceptional English communication skills, a natural ability to connect with people, and strong sales instincts. The ideal candidate knows how to engage prospective members, understand their needs, handle objections, and turn inquiries into booked appointments. A background or genuine interest in martial arts is a major advantage. Candidates who actively practice Brazilian Jiu-Jitsu (BJJ), Muay Thai, or MMA a...
 - [Egen: Medical Imaging SME (Radiology)](https://himalayas.app/companies/egen-ai/jobs/medical-imaging-sme-radiology)  
   Himalayas | posted Dec 07 10:24 UTC | score 4 | **USD 120 to 175/hourly** | embeddings, workflow, python, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -185,6 +180,11 @@ Updated 2026-12-08 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly Reddit has a flexible first workforce. At Reddit we continue to grow our team...
+- [Staff Outsource Solutions: Appointment Setter](https://himalayas.app/companies/staff-outsource-solutions/jobs/appointment-setter)  
+  Himalayas | posted Dec 07 13:10 UTC | score 3 | problem: lead intake
+  Fit: 1 | lead intake; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > This is a remote position.About the Role We are looking for a highly motivated, confident, and sales-drivenAppointment Setterto join the team immediately. We’re looking for someone with exceptional English communication skills, a natural ability to connect with people, and strong sales instincts. The ideal candidate knows how to engage prospective members, understand their needs, handle objections, and turn inquiries into booked appointments. A background or genuine interest in martial arts is a major advantage. Candidates who actively practice Brazilian Jiu-Jitsu (BJJ), Muay Thai, or MMA a...
 - [Maleda Tech: Senior Operations Manager, Marketing Technology](https://himalayas.app/companies/maleda-tech/jobs/senior-operations-manager-marketing-technology)  
   Himalayas | posted Dec 06 15:16 UTC | score 3 | **USD 85 to 96/hourly** | automate, llm, ai
   Fit: 0 | budget stated, verify scope and currency
