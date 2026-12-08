@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 01:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 02:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -185,11 +185,6 @@ Updated 2026-12-08 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly Reddit has a flexible first workforce. At Reddit we continue to grow our team...
-- [Reddit: Senior Client Account Manager App Dev, APAC](https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588)  
-  Remote OK | posted Dec 05 02:00 UTC | score 4 | google sheets, mobile app, workflow, ai
-  Fit: 3 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > sales Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Location: This role is based in Singapore. We're looking for a sharp, positive, and motivated self-starter to join our founding App D...
 - [Maleda Tech: Senior Operations Manager, Marketing Technology](https://himalayas.app/companies/maleda-tech/jobs/senior-operations-manager-marketing-technology)  
   Himalayas | posted Dec 06 15:16 UTC | score 3 | **USD 85 to 96/hourly** | automate, llm, ai
   Fit: 0 | budget stated, verify scope and currency
