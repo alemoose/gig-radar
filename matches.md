@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 06:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 06:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,11 +95,6 @@ Updated 2026-12-08 06:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Egypt, Hungary, Morocco, Poland, Romania, Serbia, Tunisia, United States
   > TransPerfect Gaming is a global team of passionate gamers offering world-class player support, community management, testing, localization, cybersecurity, co-development and more. Valuing innovation and teamwork, we're driven by our love of gaming. Our mission is to make every game enjoyable as our teams break language barriers and develop inclusive player communities. Together, we can create immersive experiences that resonate with players worldwide. Are you a passionate gamer, determined to advance your career in the gaming industry? Are you skilled in building, raising, and supporting on...
-- [Coders Collective (doc.) - Remote (US/EU) - Contract](https://news.ycombinator.com/item?id=50802703)  
-  HN Who is hiring | posted Dec 08 00:32 UTC | score 5 | automation, typescript, python, react, ai
-  Fit: 12 | posted within 6 hours
-  Check: budget unknown; seniority requirement needs review
-  > Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE
 - [REW Technology: Domain Architect - AI Compute (Nvidia ecosystem)](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-compute-nvidia-ecosystem)  
   Himalayas | posted Dec 07 23:04 UTC | score 5 | automation, python, llm, ai
   Fit: 11 | explicit hiring intent
@@ -160,6 +155,11 @@ Updated 2026-12-08 06:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > This is a remote position.About the Role We are looking for a highly motivated, confident, and sales-drivenAppointment Setterto join the team immediately. We’re looking for someone with exceptional English communication skills, a natural ability to connect with people, and strong sales instincts. The ideal candidate knows how to engage prospective members, understand their needs, handle objections, and turn inquiries into booked appointments. A background or genuine interest in martial arts is a major advantage. Candidates who actively practice Brazilian Jiu-Jitsu (BJJ), Muay Thai, or MMA a...
+- [Coders Collective (doc.) - Remote (US/EU) - Contract](https://news.ycombinator.com/item?id=50802703)  
+  HN Who is hiring | posted Dec 08 00:32 UTC | score 5 | automation, typescript, python, react, ai
+  Fit: 6 | 
+  Check: budget unknown; seniority requirement needs review
+  > Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE
 - [TydeCo: HCM Consultant](https://himalayas.app/companies/tydeco/jobs/hcm-consultant)  
   Himalayas | posted Dec 06 16:16 UTC | score 3 | automation, workflow, saas
   Fit: 6 | 
