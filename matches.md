@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 10:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-08 10:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-08 10:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: DevOps / SRE / Cloud Engineer (Coding Agent Experience) Type:Contract Compensation:$85/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex infrastructure engineering tasks. Review model-generated implementations involving cloud platforms, Kubernetes, CI/CD systems, observability, and infrastru...
-- [Egen: Medical Imaging SME (Radiology)](https://himalayas.app/companies/egen-ai/jobs/medical-imaging-sme-radiology)  
-  Himalayas | posted Dec 07 10:24 UTC | score 4 | **USD 120 to 175/hourly** | embeddings, workflow, python, ai
-  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About Egen Egen is a fast-growing and entrepreneurial company with a data-first mindset. We bring together the best engineering talent working with the most advanced technology platforms, including Google Cloud and Salesforce, to help clients drive action and impact through data and insights. We are committed to being a place where the best people choose to work so they can apply their engineering and technology expertise to envision what is next for how data and platforms can change the world for the better. We are dedicated to learning, thrive on solving tough problems, and continually in...
 - [TransPerfect: Player Support Agent (German) - Remote](https://himalayas.app/companies/transperfect/jobs/player-support-agent-german-remote-6567284380)  
   Himalayas | posted Dec 05 22:56 UTC | score 4 | agents, problem: lead intake
   Fit: 13 | lead intake; explicit hiring intent
@@ -150,6 +145,11 @@ Updated 2026-12-08 10:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > This is a remote position.About the Role We are looking for a highly motivated, confident, and sales-drivenAppointment Setterto join the team immediately. We’re looking for someone with exceptional English communication skills, a natural ability to connect with people, and strong sales instincts. The ideal candidate knows how to engage prospective members, understand their needs, handle objections, and turn inquiries into booked appointments. A background or genuine interest in martial arts is a major advantage. Candidates who actively practice Brazilian Jiu-Jitsu (BJJ), Muay Thai, or MMA a...
+- [Egen: Medical Imaging SME (Radiology)](https://himalayas.app/companies/egen-ai/jobs/medical-imaging-sme-radiology)  
+  Himalayas | posted Dec 07 10:24 UTC | score 4 | **USD 120 to 175/hourly** | embeddings, workflow, python, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About Egen Egen is a fast-growing and entrepreneurial company with a data-first mindset. We bring together the best engineering talent working with the most advanced technology platforms, including Google Cloud and Salesforce, to help clients drive action and impact through data and insights. We are committed to being a place where the best people choose to work so they can apply their engineering and technology expertise to envision what is next for how data and platforms can change the world for the better. We are dedicated to learning, thrive on solving tough problems, and continually in...
 - [Impruvon: Head of Product](https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706)  
   Remote OK | posted Dec 07 08:00 UTC | score 4 | **$183,000 to $225,000/yr** | workflow, claude, saas, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
