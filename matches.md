@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 22:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-09 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote-Friendly, United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.About the team We're a small team building the physical infrastructure that Anthropic's frontier AI runs on, including new kinds of hardware that we design ourselves. We build and test real hardware early, we move f...
-- [Tenengroup Ltd.: Social Media Content Creator (AI & Video Freelance Position)](https://himalayas.app/companies/tenengroup-ltd/jobs/social-media-content-creator-ai-video-freelance-position)  
-  Himalayas | posted Dec 08 22:32 UTC | score 3 | workflow, ai
-  Fit: 17 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
 - [Reddit: Senior Machine Learning Engineer, Ads ML Efficiency](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 08 06:03 UTC | score 8 | **$216,700** | automation, full-stack, workflow, python, ai, problem: workflow repair
   Fit: 15 | workflow repair; explicit hiring intent; budget stated, verify scope and currency
@@ -70,6 +65,11 @@ Updated 2026-12-09 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: URL: http://www.productiveplayhouse.com German AI Product Evaluator/ KI-Produkttester / AI Product Evaluator (Deutsch) The Project Productive Playhouse is building a talent pool of German speakers for an upcoming project testing and evaluating leading AI chatbots. The objective is to enhance response quality through direct user interaction with the various AI models. Open to freelancers based outside the U.S. This is more than one job. Apply once, and we'll keep you in mind for this project — and future ones that need your language skills.The Details We’re looking for independ...
+- [Tenengroup Ltd.: Social Media Content Creator (AI & Video Freelance Position)](https://himalayas.app/companies/tenengroup-ltd/jobs/social-media-content-creator-ai-video-freelance-position)  
+  Himalayas | posted Dec 08 22:32 UTC | score 3 | workflow, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
 - [Reddit: Senior Frontend Engineer, Ads Creative](https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
   We Work Remotely | posted Dec 07 06:03 UTC | score 6 | **$190,800** | api integration, javascript, typescript, claude, react, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
