@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 15:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 16:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -145,11 +145,6 @@ Updated 2026-12-09 15:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Canada, United States
   > TydeCo Inc. (“Company”) is engaging an independent contractor (“Contractor”) to provide Human Capital Management (HCM), HR and Payroll (HRP) consulting, configuration, implementation, and post-go-live support services for clients in the United States and Canada. This engagement is designed for an experienced HCM professional who can advise, configure, implement, test, and stabilize cloud-based HR and payroll solutions, with a focus on Sage HCM / Criterion HCM and related HRP platforms rather than ERP financial systems. The Contractor will bring practical expertise across the HCM lifecycle,...
-- [Somnio Software: Senior Go Developer](https://himalayas.app/companies/somnio-software/jobs/senior-go-developer)  
-  Himalayas | posted Dec 06 15:57 UTC | score 8 | agents, claude, gemini, openai, prompt, vector
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > Somnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team. As a Senior Go Developer, you'll build backend systems in Go that put large language models to work in production. You'll join a small team of seniors, where you'll be expected to bring real hands-on experience with LLMs, agents and evaluation, along with a solid theoretical foundation in AI. We're seeking for curious...
 - [REW Technology: Domain Architect - AI Networking](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-networking)  
   Himalayas | posted Dec 08 00:09 UTC | score 5 | automation, python, node, ai
   Fit: 5 | explicit hiring intent
