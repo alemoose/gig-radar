@@ -1,20 +1,20 @@
 # Gig radar
 
-Updated 2026-12-09 22:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 22:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Hi James,](https://news.ycombinator.com/item?id=50824515)  
-  HN Who is hiring | posted Dec 09 16:18 UTC | score 8 | full-stack, postgresql, typescript, workflow, node.js, claude
-  Fit: 28 | posted within 6 hours
-  Check: budget unknown
-  > Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions...
 - [ÅURA: Staff Integration Engineer](https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685)  
   Remote OK | posted Dec 07 01:00 UTC | score 12 | **$200,000 - $235,000** | automation, agents, claude, saas, n8n, ai
   Fit: 23 | API connection; app build; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team mem...
+- [Hi James,](https://news.ycombinator.com/item?id=50824515)  
+  HN Who is hiring | posted Dec 09 16:18 UTC | score 8 | full-stack, postgresql, typescript, workflow, node.js, claude
+  Fit: 22 | 
+  Check: budget unknown
+  > Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions...
 - [AI Integration Engineer](https://news.ycombinator.com/item?id=50802916)  
   HN Who is hiring | posted Dec 08 00:58 UTC | score 13 | ai integration, automation, typescript, anthropic, automate, openai
   Fit: 19 | data collection; explicit hiring intent
