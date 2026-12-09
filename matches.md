@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-09 04:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 04:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Tenengroup Ltd.: Social Media Content Creator (AI & Video Freelance Position)](https://himalayas.app/companies/tenengroup-ltd/jobs/social-media-content-creator-ai-video-freelance-position)  
-  Himalayas | posted Dec 08 22:32 UTC | score 3 | workflow, ai
-  Fit: 23 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
 - [ÅURA: Staff Integration Engineer](https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685)  
   Remote OK | posted Dec 07 01:00 UTC | score 12 | **$200,000 - $235,000** | automation, agents, claude, saas, n8n, ai
   Fit: 23 | API connection; app build; explicit hiring intent; budget stated, verify scope and currency
@@ -35,6 +30,11 @@ Updated 2026-12-09 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: URL: http://www.productiveplayhouse.com German AI Product Evaluator/ KI-Produkttester / AI Product Evaluator (Deutsch) The Project Productive Playhouse is building a talent pool of German speakers for an upcoming project testing and evaluating leading AI chatbots. The objective is to enhance response quality through direct user interaction with the various AI models. Open to freelancers based outside the U.S. This is more than one job. Apply once, and we'll keep you in mind for this project — and future ones that need your language skills.The Details We’re looking for independ...
+- [Tenengroup Ltd.: Social Media Content Creator (AI & Video Freelance Position)](https://himalayas.app/companies/tenengroup-ltd/jobs/social-media-content-creator-ai-video-freelance-position)  
+  Himalayas | posted Dec 08 22:32 UTC | score 3 | workflow, ai
+  Fit: 17 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
 - [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
   HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
   Fit: 17 | explicit hiring intent
