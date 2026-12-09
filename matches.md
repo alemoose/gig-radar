@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 05:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 05:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,16 +35,6 @@ Updated 2026-12-09 05:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germany, TUM/Oxford). We're a 15-person AI sound lab building tools used by 4 million music producers. Our goal is to make music production more creative with AI rather than replacing producers. Small team, no corporate politics, just people who care about what they build. On the web side it's you and one other developer working directly with me to build our new product from scratch. I'm looking for someone who can own...
-- [ElevenLabs: Deployment Strategist, Public Sector (Federal & SLED) - North America](https://remoteOK.com/remote-jobs/remote-deployment-strategist-public-sector-federal-sled-north-america-elevenlabs-1138648)  
-  Remote OK | posted Dec 06 05:40 UTC | score 6 | **$781** | api integration, ai agent, agents, python, llm, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
-  > other About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAge...
-- [Wintermeyer Ventures: Senior Coding Expert, AI Trainer](https://himalayas.app/companies/wintermeyer-ventures/jobs/senior-coding-expert-ai-trainer)  
-  Himalayas | posted Dec 08 05:35 UTC | score 5 | **USD 100 to 100/hourly** | typescript, agents, python, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
-  > About the Role Use your hands-on software engineering experience to evaluate AI coding agents. You will create realistic engineering tasks, assess proposed solutions, and document where they succeed or fall short.What You'll Do Turn problems from your engineering work into realistic tasks with clear briefs and the files needed to solve them. Run tasks through AI coding agents and review their output as you would a teammate's pull request. Compare solutions from two agents and explain which is stronger and why. Write tests and grading rubrics that define a correct solution. Document specific...
 - [New Reach Education: Sales Development Rep](https://himalayas.app/companies/new-reach-education/jobs/sales-development-rep)  
   Himalayas | posted Dec 08 00:16 UTC | score 3 | **USD 650 to 1100/weekly** | problem: API connection
   Fit: 15 | API connection; explicit hiring intent; budget stated, verify scope and currency
@@ -110,6 +100,11 @@ Updated 2026-12-09 05:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://straitly.ai We run one API that gives developers access to many AI models at lower prices. We're doing paid market research and building a group of freelancers we can send studies to. The work: try a signup flow, make a few API calls, and tell us what's good and what's bad. You'll join a group chat with other freelancers. We post tasks there and whoever is free picks them up. Paid per completed task. About one hour at a time, whenever we have a study. Not full-time. Must have: located in t...
+- [Wintermeyer Ventures: Senior Coding Expert, AI Trainer](https://himalayas.app/companies/wintermeyer-ventures/jobs/senior-coding-expert-ai-trainer)  
+  Himalayas | posted Dec 08 05:35 UTC | score 5 | **USD 100 to 100/hourly** | typescript, agents, python, ai
+  Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
+  > About the Role Use your hands-on software engineering experience to evaluate AI coding agents. You will create realistic engineering tasks, assess proposed solutions, and document where they succeed or fall short.What You'll Do Turn problems from your engineering work into realistic tasks with clear briefs and the files needed to solve them. Run tasks through AI coding agents and review their output as you would a teammate's pull request. Compare solutions from two agents and explain which is stronger and why. Write tests and grading rubrics that define a correct solution. Document specific...
 - [Reddit: Senior Machine Learning Engineer](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 5 | **$216,700** | full-stack, python, llm, rag, ai
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
