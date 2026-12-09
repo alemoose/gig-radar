@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 21:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 21:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-09 21:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their idea...
-- [Turing: Medical Experts - Medical Doctor USA](https://himalayas.app/companies/turing/jobs/medical-experts-medical-doctor-usa)  
-  Himalayas | posted Dec 08 21:11 UTC | score 3 | agents, llm, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: United States
-  > About Turing: Based in San Francisco, California, Turing is the world’s leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research with high-quality data, advanced training pipelines, plus top AI researchers who specialize in coding, reasoning, STEM, multilinguality, multimodality, and agents; and second, by applying that expertise to help enterprises transform AI from proof of concept into proprietary intelligence with systems that perform relia...
 - [Mercor: AI Safety Specialist - Fully Remote | Upto $62/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-62-hr-1159019884)  
   Himalayas | posted Dec 08 05:03 UTC | score 4 | **USD 48 to 62/hourly** | agents, prompt, ai
   Fit: 12 | budget stated, verify scope and currency
@@ -115,6 +110,11 @@ Updated 2026-12-09 21:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > product About Impruvon Impruvon builds software and connected hardware that makes medication management safer for vulnerable populations in group homes, supported living, assisted living, behavioral health, and long-term care. In these settings, a large share of medication administration is handled by non-clinical staff working from paper, spreadsheets, and memory. Our platform combines eMAR+ software, Smart Medboxes, emergency kits, and gamified self-medication tools into one connected system that prevents errors before they happen rather than documenting them after. We support providers,...
+- [Turing: Medical Experts - Medical Doctor USA](https://himalayas.app/companies/turing/jobs/medical-experts-medical-doctor-usa)  
+  Himalayas | posted Dec 08 21:11 UTC | score 3 | agents, llm, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: United States
+  > About Turing: Based in San Francisco, California, Turing is the world’s leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research with high-quality data, advanced training pipelines, plus top AI researchers who specialize in coding, reasoning, STEM, multilinguality, multimodality, and agents; and second, by applying that expertise to help enterprises transform AI from proof of concept into proprietary intelligence with systems that perform relia...
 - [Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres,...](https://news.ycombinator.com/item?id=50807781)  
   HN Who is hiring | posted Dec 08 13:12 UTC | score 8 | react native, postgres, supabase, claude, ai
   Fit: 6 | 
