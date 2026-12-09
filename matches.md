@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 09:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 09:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -130,11 +130,6 @@ Updated 2026-12-09 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | API connection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > programming Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER? Then Intermedia is the place for you. Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we p...
-- [ECP: Lead Software Engineer, Clinical](https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 08 09:40 UTC | score 6 | full-stack, typescript, react, node, saas, ai
-  Fit: 8 | 
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Chicago, Illinois, United States About ECP ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. Senior living is deeply under-penetrated with software and ECP is one of the largest and fastest-growing software companies in the industry. We recently raised a growth round of equity to reinvest in...
 - [Egen: Medical Imaging SME (Radiology)](https://himalayas.app/companies/egen-ai/jobs/medical-imaging-sme-radiology)  
   Himalayas | posted Dec 07 10:24 UTC | score 4 | **USD 120 to 175/hourly** | embeddings, workflow, python, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -175,6 +170,11 @@ Updated 2026-12-09 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > customer support ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,500 communities around the world. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. ECP is one of the industry's largest and fastest-growing senior living software companies. Our mission is to build world-class software that improves the quality of life for seniors and improves clinical, business, complia...
+- [ECP: Lead Software Engineer, Clinical](https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 08 09:40 UTC | score 6 | full-stack, typescript, react, node, saas, ai
+  Fit: 2 | 
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: Chicago, Illinois, United States About ECP ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. Senior living is deeply under-penetrated with software and ECP is one of the largest and fastest-growing software companies in the industry. We recently raised a growth round of equity to reinvest in...
 - [Staff Outsource Solutions: Appointment Setter](https://himalayas.app/companies/staff-outsource-solutions/jobs/appointment-setter)  
   Himalayas | posted Dec 07 13:10 UTC | score 3 | problem: lead intake
   Fit: 1 | lead intake; explicit hiring intent
