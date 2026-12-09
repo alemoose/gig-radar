@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 00:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 00:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-09 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | workflow repair; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remo...
-- [New Reach Education: Sales Development Rep](https://himalayas.app/companies/new-reach-education/jobs/sales-development-rep)  
-  Himalayas | posted Dec 08 00:16 UTC | score 3 | **USD 650 to 1100/weekly** | problem: API connection
-  Fit: 21 | API connection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Company: New Reach / Subto Title: Sales Development Representative Location: Remote Type: Full-Time Independent Contractor Weekly Base = $650 + Commissions Paid for Scheduled Meetings/New Enrollments. OTE is $130k (base + variable) About Us New Reach is a company based in Tempe, Arizona staffed with eLearning and marketing experts dedicated to advancing and improving the information-age through financial literacy. We are building a new, emboldened class of entrepreneurs, and our mission is simple: Unlock financial freedom through practical and actionable education. So how do we do it? New R...
 - [Turing: Medical Experts - Medical Doctor USA](https://himalayas.app/companies/turing/jobs/medical-experts-medical-doctor-usa)  
   Himalayas | posted Dec 08 21:11 UTC | score 3 | agents, llm, ai
   Fit: 18 | posted within 6 hours
@@ -40,6 +35,11 @@ Updated 2026-12-09 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Norwegian Type:Contract Compensation:$48–$62/hour Location:RemoteRole Responsibilities Red team conversational AI models and agents. Focus on jailbreaks, prompt injections, misuse cases, and bias exploitation. Generate high-quality human data. Annotate failures, classify vulnerabilities, and flag systemic risks. App...
+- [Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)](https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 09 00:20 UTC | score 3 | **$20.00** | full-stack, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: URL: http://www.productiveplayhouse.com German AI Product Evaluator/ KI-Produkttester / AI Product Evaluator (Deutsch) The Project Productive Playhouse is building a talent pool of German speakers for an upcoming project testing and evaluating leading AI chatbots. The objective is to enhance response quality through direct user interaction with the various AI models. Open to freelancers based outside the U.S. This is more than one job. Apply once, and we'll keep you in mind for this project — and future ones that need your language skills.The Details We’re looking for independ...
 - [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
   HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
   Fit: 17 | explicit hiring intent
@@ -55,6 +55,11 @@ Updated 2026-12-09 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
   > About the Role Use your hands-on software engineering experience to evaluate AI coding agents. You will create realistic engineering tasks, assess proposed solutions, and document where they succeed or fall short.What You'll Do Turn problems from your engineering work into realistic tasks with clear briefs and the files needed to solve them. Run tasks through AI coding agents and review their output as you would a teammate's pull request. Compare solutions from two agents and explain which is stronger and why. Write tests and grading rubrics that define a correct solution. Document specific...
+- [New Reach Education: Sales Development Rep](https://himalayas.app/companies/new-reach-education/jobs/sales-development-rep)  
+  Himalayas | posted Dec 08 00:16 UTC | score 3 | **USD 650 to 1100/weekly** | problem: API connection
+  Fit: 15 | API connection; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Company: New Reach / Subto Title: Sales Development Representative Location: Remote Type: Full-Time Independent Contractor Weekly Base = $650 + Commissions Paid for Scheduled Meetings/New Enrollments. OTE is $130k (base + variable) About Us New Reach is a company based in Tempe, Arizona staffed with eLearning and marketing experts dedicated to advancing and improving the information-age through financial literacy. We are building a new, emboldened class of entrepreneurs, and our mission is simple: Unlock financial freedom through practical and actionable education. So how do we do it? New R...
 - [BlogSEO: Creative Strategist (Freelance / Contractor)](https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor)  
   Himalayas | posted Dec 07 22:14 UTC | score 3 | **USD 1500 to 5000/monthly** | agents, saas, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
