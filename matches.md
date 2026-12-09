@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-09 16:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 16:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Hi James,](https://news.ycombinator.com/item?id=50824515)  
+  HN Who is hiring | posted Dec 09 16:18 UTC | score 8 | full-stack, postgresql, typescript, workflow, node.js, claude
+  Fit: 28 | posted within 6 hours
+  Check: budget unknown
+  > Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions...
 - [ÅURA: Staff Integration Engineer](https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685)  
   Remote OK | posted Dec 07 01:00 UTC | score 12 | **$200,000 - $235,000** | automation, agents, claude, saas, n8n, ai
   Fit: 23 | API connection; app build; explicit hiring intent; budget stated, verify scope and currency
@@ -65,11 +70,6 @@ Updated 2026-12-09 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: DevOps / SRE / Cloud Engineer (Coding Agent Experience) Type:Contract Compensation:$85/hour Location:RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex infrastructure engineering tasks. Review model-generated implementations involving cloud platforms, Kubernetes, CI/CD systems, observability, and infrastru...
-- [Cornell University: Senior IT Business Analyst (CEMI AI)](https://himalayas.app/companies/cornell-university/jobs/senior-it-business-analyst-cemi-ai)  
-  Himalayas | posted Dec 08 16:24 UTC | score 4 | **USD 99475 to 121581/annual** | automation, n8n, ai
-  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Senior IT Business Analyst (CEMI AI) (Remote) [2 Year Term] No Visa Sponsorship is available for this position. This is a 2 year term appointment which may be ended or extended based on organizational needs, funding availability, and performance. This position is eligible for remote work within the United States. However, while the position is remote, periodic travel to Cornell University's Ithaca, New York campus will be required for meetings, team collaboration, training, and other departmental or university business needs. The university reserves the right to modify, suspend, or terminat...
 - [Tines: Senior GRC Analyst](https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 7 | **$175,000** | automation, full-stack, ai agent, automate, agents, saas
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
@@ -120,6 +120,11 @@ Updated 2026-12-09 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
   > SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID We are looking for a Senior Mobile Engineer to work on the development, deployment, and continuous improvement of mobile applications in an international environment, within the digital solutions segment for the agribusiness industry. The role involves the full application lifecycle, from architecture and development to publication and distribution on the Apple App Store and Google Play, with a focus on security, scalability, performance, and user experience.Opportunity Details: Work full remote, with flexible location and time zone comp...
+- [Cornell University: Senior IT Business Analyst (CEMI AI)](https://himalayas.app/companies/cornell-university/jobs/senior-it-business-analyst-cemi-ai)  
+  Himalayas | posted Dec 08 16:24 UTC | score 4 | **USD 99475 to 121581/annual** | automation, n8n, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Senior IT Business Analyst (CEMI AI) (Remote) [2 Year Term] No Visa Sponsorship is available for this position. This is a 2 year term appointment which may be ended or extended based on organizational needs, funding availability, and performance. This position is eligible for remote work within the United States. However, while the position is remote, periodic travel to Cornell University's Ithaca, New York campus will be required for meetings, team collaboration, training, and other departmental or university business needs. The university reserves the right to modify, suspend, or terminat...
 - [Egen: Medical Imaging SME (Radiology)](https://himalayas.app/companies/egen-ai/jobs/medical-imaging-sme-radiology)  
   Himalayas | posted Dec 07 10:24 UTC | score 4 | **USD 120 to 175/hourly** | embeddings, workflow, python, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -140,11 +145,6 @@ Updated 2026-12-09 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; seniority requirement needs review
   > Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and...
-- [TydeCo: HCM Consultant](https://himalayas.app/companies/tydeco/jobs/hcm-consultant)  
-  Himalayas | posted Dec 06 16:16 UTC | score 3 | automation, workflow, saas
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: Canada, United States
-  > TydeCo Inc. (“Company”) is engaging an independent contractor (“Contractor”) to provide Human Capital Management (HCM), HR and Payroll (HRP) consulting, configuration, implementation, and post-go-live support services for clients in the United States and Canada. This engagement is designed for an experienced HCM professional who can advise, configure, implement, test, and stabilize cloud-based HR and payroll solutions, with a focus on Sage HCM / Criterion HCM and related HRP platforms rather than ERP financial systems. The Contractor will bring practical expertise across the HCM lifecycle,...
 - [REW Technology: Domain Architect - AI Networking](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-networking)  
   Himalayas | posted Dec 08 00:09 UTC | score 5 | automation, python, node, ai
   Fit: 5 | explicit hiring intent
