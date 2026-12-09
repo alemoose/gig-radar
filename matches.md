@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -115,11 +115,6 @@ Updated 2026-12-09 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > product About Impruvon Impruvon builds software and connected hardware that makes medication management safer for vulnerable populations in group homes, supported living, assisted living, behavioral health, and long-term care. In these settings, a large share of medication administration is handled by non-clinical staff working from paper, spreadsheets, and memory. Our platform combines eMAR+ software, Smart Medboxes, emergency kits, and gamified self-medication tools into one connected system that prevents errors before they happen rather than documenting them after. We support providers,...
-- [Mercor: AI Safety Specialist - Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083)  
-  Himalayas | posted Dec 08 20:53 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
-  Fit: 6 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type:Contract Compensation:$70–$84/hour Location:RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sensit...
 - [Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres,...](https://news.ycombinator.com/item?id=50807781)  
   HN Who is hiring | posted Dec 08 13:12 UTC | score 8 | react native, postgres, supabase, claude, ai
   Fit: 6 | 
@@ -150,13 +145,13 @@ Updated 2026-12-09 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > This is a remote position.About the Role We are looking for a highly motivated, confident, and sales-drivenAppointment Setterto join the team immediately. We’re looking for someone with exceptional English communication skills, a natural ability to connect with people, and strong sales instincts. The ideal candidate knows how to engage prospective members, understand their needs, handle objections, and turn inquiries into booked appointments. A background or genuine interest in martial arts is a major advantage. Candidates who actively practice Brazilian Jiu-Jitsu (BJJ), Muay Thai, or MMA a...
+- [Mercor: AI Safety Specialist - Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083)  
+  Himalayas | posted Dec 08 20:53 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
+  Fit: 0 | budget stated, verify scope and currency
+  Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type:Contract Compensation:$70–$84/hour Location:RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sensit...
 - [Coders Collective (doc.) - Remote (US/EU) - Contract](https://news.ycombinator.com/item?id=50802703)  
   HN Who is hiring | posted Dec 08 00:32 UTC | score 5 | automation, typescript, python, react, ai
   Fit: 0 | 
   Check: budget unknown; seniority requirement needs review
   > Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE
-- [Tiger Resourcing Group: Senior Software Engineer (Java)](https://himalayas.app/companies/tiger-resourcing-group/jobs/senior-software-engineer-java)  
-  Himalayas | posted Dec 06 20:45 UTC | score 3 | full-stack, typescript, react
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > This is a remote position. Senior Software Engineer Remote | United States | Intelligent Transportation SystemsThe opportunity An intelligent transportation technology provider is seeking a senior full-stack engineer to develop software that supports safer, more efficient mobility. The position combines hands-on development, architectural input and technical mentorship, with an emphasis on dependable, scalable applications. Key responsibilities Own complex development assignments throughout the application lifecycle, from initial planning and design to testing and release. Evaluate architec...
