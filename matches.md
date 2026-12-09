@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 03:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,11 +95,6 @@ Updated 2026-12-09 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their idea...
-- [Mercor: AI Safety Specialist - Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083)  
-  Himalayas | posted Dec 08 20:53 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
-  Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
-  Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type:Contract Compensation:$70–$84/hour Location:RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sensit...
 - [Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres,...](https://news.ycombinator.com/item?id=50807781)  
   HN Who is hiring | posted Dec 08 13:12 UTC | score 8 | react native, postgres, supabase, claude, ai
   Fit: 12 | 
@@ -150,6 +145,11 @@ Updated 2026-12-09 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > product About Impruvon Impruvon builds software and connected hardware that makes medication management safer for vulnerable populations in group homes, supported living, assisted living, behavioral health, and long-term care. In these settings, a large share of medication administration is handled by non-clinical staff working from paper, spreadsheets, and memory. Our platform combines eMAR+ software, Smart Medboxes, emergency kits, and gamified self-medication tools into one connected system that prevents errors before they happen rather than documenting them after. We support providers,...
+- [Mercor: AI Safety Specialist - Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083)  
+  Himalayas | posted Dec 08 20:53 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
+  Fit: 6 | budget stated, verify scope and currency
+  Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type:Contract Compensation:$70–$84/hour Location:RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sensit...
 - [TydeCo: HCM Consultant](https://himalayas.app/companies/tydeco/jobs/hcm-consultant)  
   Himalayas | posted Dec 06 16:16 UTC | score 3 | automation, workflow, saas
   Fit: 6 | 
