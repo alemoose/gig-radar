@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 15:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 15:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -180,11 +180,6 @@ Updated 2026-12-09 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | 
   Check: budget unknown; seniority requirement needs review
   > Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE
-- [Maleda Tech: Senior Operations Manager, Marketing Technology](https://himalayas.app/companies/maleda-tech/jobs/senior-operations-manager-marketing-technology)  
-  Himalayas | posted Dec 06 15:16 UTC | score 3 | **USD 85 to 96/hourly** | automate, llm, ai
-  Fit: 0 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About the Role We are seeking a Senior Operations Manager, Marketing Technology with a strong foundation in ad tracking to support new lines of business. Working at the intersection of marketing, data and engineering, you will help marketing teams use rich first-party signals to drive efficient growth, improve measurement and open new opportunities for experimentation. This is a hands-on, technical role focused on pixel implementation, Conversions API (CAPI) setup, signal health and data governance across leading advertising platforms. Key Responsibilities Work hands-on in tag management an...
 - [Tiger Resourcing Group: Senior Software Engineer (Java)](https://himalayas.app/companies/tiger-resourcing-group/jobs/senior-software-engineer-java)  
   Himalayas | posted Dec 06 20:45 UTC | score 3 | full-stack, typescript, react
   Fit: -4 | 
