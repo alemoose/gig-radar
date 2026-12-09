@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 16:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 16:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-09 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
-- [AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) |...](https://news.ycombinator.com/item?id=50785111)  
-  HN Who is hiring | posted Dec 06 16:31 UTC | score 11 | full stack, postgresql, typescript, postgres, next.js, react
-  Fit: 17 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germany, TUM/Oxford). We're a 15-person AI sound lab building tools used by 4 million music producers. Our goal is to make music production more creative with AI rather than replacing producers. Small team, no corporate politics, just people who care about what they build. On the web side it's you and one other developer working directly with me to build our new product from scratch. I'm looking for someone who can own...
 - [Reddit: Senior Machine Learning Engineer, Ads ML Efficiency](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 08 06:03 UTC | score 8 | **$216,700** | automation, full-stack, workflow, python, ai, problem: workflow repair
   Fit: 15 | workflow repair; explicit hiring intent; budget stated, verify scope and currency
@@ -115,11 +110,6 @@ Updated 2026-12-09 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
-- [FUSION CONSULTORIA: SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID](https://himalayas.app/companies/fusion-consultoria/jobs/senior-mobile-engineer-react-native-ios-android)  
-  Himalayas | posted Dec 06 16:37 UTC | score 7 | react native, automation, javascript, typescript, automate, react
-  Fit: 9 | explicit hiring intent
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID We are looking for a Senior Mobile Engineer to work on the development, deployment, and continuous improvement of mobile applications in an international environment, within the digital solutions segment for the agribusiness industry. The role involves the full application lifecycle, from architecture and development to publication and distribution on the Apple App Store and Google Play, with a focus on security, scalability, performance, and user experience.Opportunity Details: Work full remote, with flexible location and time zone comp...
 - [Cornell University: Senior IT Business Analyst (CEMI AI)](https://himalayas.app/companies/cornell-university/jobs/senior-it-business-analyst-cemi-ai)  
   Himalayas | posted Dec 08 16:24 UTC | score 4 | **USD 99475 to 121581/annual** | automation, n8n, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
