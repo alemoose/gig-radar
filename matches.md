@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 12:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 12:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -125,11 +125,6 @@ Updated 2026-12-09 12:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
   > SENIOR MOBILE ENGINEER | REACT NATIVE | iOS / ANDROID We are looking for a Senior Mobile Engineer to work on the development, deployment, and continuous improvement of mobile applications in an international environment, within the digital solutions segment for the agribusiness industry. The role involves the full application lifecycle, from architecture and development to publication and distribution on the Apple App Store and Google Play, with a focus on security, scalability, performance, and user experience.Opportunity Details: Work full remote, with flexible location and time zone comp...
-- [Intermedia: Implementation Engineer - Contract](https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670)  
-  Remote OK | posted Dec 06 12:40 UTC | score 7 | api integration, automation, javascript, python, problem: API connection
-  Fit: 9 | API connection; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > programming Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER? Then Intermedia is the place for you. Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we p...
 - [Egen: Medical Imaging SME (Radiology)](https://himalayas.app/companies/egen-ai/jobs/medical-imaging-sme-radiology)  
   Himalayas | posted Dec 07 10:24 UTC | score 4 | **USD 120 to 175/hourly** | embeddings, workflow, python, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
