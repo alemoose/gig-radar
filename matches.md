@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 06:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 06:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-09 06:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | data collection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
-- [Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)](https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 09 00:20 UTC | score 3 | **$20.00** | full-stack, ai
-  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: URL: http://www.productiveplayhouse.com German AI Product Evaluator/ KI-Produkttester / AI Product Evaluator (Deutsch) The Project Productive Playhouse is building a talent pool of German speakers for an upcoming project testing and evaluating leading AI chatbots. The objective is to enhance response quality through direct user interaction with the various AI models. Open to freelancers based outside the U.S. This is more than one job. Apply once, and we'll keep you in mind for this project — and future ones that need your language skills.The Details We’re looking for independ...
 - [Tenengroup Ltd.: Social Media Content Creator (AI & Video Freelance Position)](https://himalayas.app/companies/tenengroup-ltd/jobs/social-media-content-creator-ai-video-freelance-position)  
   Himalayas | posted Dec 08 22:32 UTC | score 3 | workflow, ai
   Fit: 17 | explicit hiring intent
@@ -95,6 +90,11 @@ Updated 2026-12-09 06:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Norwegian Type:Contract Compensation:$48–$62/hour Location:RemoteRole Responsibilities Red team conversational AI models and agents. Focus on jailbreaks, prompt injections, misuse cases, and bias exploitation. Generate high-quality human data. Annotate failures, classify vulnerabilities, and flag systemic risks. App...
+- [Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)](https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 09 00:20 UTC | score 3 | **$20.00** | full-stack, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: URL: http://www.productiveplayhouse.com German AI Product Evaluator/ KI-Produkttester / AI Product Evaluator (Deutsch) The Project Productive Playhouse is building a talent pool of German speakers for an upcoming project testing and evaluating leading AI chatbots. The objective is to enhance response quality through direct user interaction with the various AI models. Open to freelancers based outside the U.S. This is more than one job. Apply once, and we'll keep you in mind for this project — and future ones that need your language skills.The Details We’re looking for independ...
 - [Reddit: Senior Frontend Engineer, Ads Creative](https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs)  
   We Work Remotely | posted Dec 07 06:03 UTC | score 6 | **$190,800** | api integration, javascript, typescript, claude, react, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
