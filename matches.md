@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-08 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 00:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -135,11 +135,6 @@ Updated 2026-12-08 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | API connection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > programming Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER? Then Intermedia is the place for you. Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we p...
-- [Reddit: Senior Manager, Growth Marketing Strategy & Analytics](https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630)  
-  Remote OK | posted Dec 06 00:00 UTC | score 5 | **$304,000** | automation, ai, problem: lead intake
-  Fit: 9 | lead intake; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > marketing Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Weâre looking for a Senior Manager of Growth Marketing Strategy & Analytics to lead the analytics, measurement, performance rep...
 - [ECP: Lead Software Engineer, Clinical](https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 08 09:40 UTC | score 6 | full-stack, typescript, react, node, saas, ai
   Fit: 8 | 
@@ -190,11 +185,6 @@ Updated 2026-12-08 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: US remote-friendly or any office location - SF, LA, CHI, NY The Data Science Team at Reddit is g...
-- [Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr)](https://news.ycombinator.com/item?id=50779278)  
-  HN Who is hiring | posted Dec 05 23:48 UTC | score 3 | **$100/hr** | agents, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor / freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD/hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https://clera-labs.c...
 - [Staff Outsource Solutions: Appointment Setter](https://himalayas.app/companies/staff-outsource-solutions/jobs/appointment-setter)  
   Himalayas | posted Dec 07 13:10 UTC | score 3 | problem: lead intake
   Fit: 1 | lead intake; explicit hiring intent
