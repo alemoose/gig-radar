@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 20:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-09 20:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-09 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | API connection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team mem...
-- [Vouched: IT & Security Operations Manager](https://himalayas.app/companies/vouched/jobs/it-security-operations-manager)  
-  Himalayas | posted Dec 06 20:44 UTC | score 3 | **USD 6000 to 6500/monthly** | automate, saas, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About Vouched At Vouched we are building a powerful identity verification platform to provide worldwide access to life’s most critical services, including healthcare, financial services, rentals, and more. Companies use Vouched to verify identity while onboarding and authenticating users. We make identity verification easy with a combination of machine learning and data checks. Our customers leverage our APIs, integrations, and no-code solution to onboard customers to their systems.What we do Verify thousands of people every day across multiple countries and industries providing access to c...
 - [Tines: Senior GRC Analyst](https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 7 | **$175,000** | automation, full-stack, ai agent, automate, agents, saas
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
