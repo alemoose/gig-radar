@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 07:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 08:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -120,11 +120,6 @@ Updated 2026-12-10 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About Egen Egen is a fast-growing and entrepreneurial company with a data-first mindset. We bring together the best engineering talent working with the most advanced technology platforms, including Google Cloud and Salesforce, to help clients drive action and impact through data and insights. We are committed to being a place where the best people choose to work so they can apply their engineering and technology expertise to envision what is next for how data and platforms can change the world for the better. We are dedicated to learning, thrive on solving tough problems, and continually in...
-- [Impruvon: Head of Product](https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706)  
-  Remote OK | posted Dec 07 08:00 UTC | score 4 | **$183,000 to $225,000/yr** | workflow, claude, saas, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > product About Impruvon Impruvon builds software and connected hardware that makes medication management safer for vulnerable populations in group homes, supported living, assisted living, behavioral health, and long-term care. In these settings, a large share of medication administration is handled by non-clinical staff working from paper, spreadsheets, and memory. Our platform combines eMAR+ software, Smart Medboxes, emergency kits, and gamified self-medication tools into one connected system that prevents errors before they happen rather than documenting them after. We support providers,...
 - [Turing: Medical Experts - Medical Doctor USA](https://himalayas.app/companies/turing/jobs/medical-experts-medical-doctor-usa)  
   Himalayas | posted Dec 08 21:11 UTC | score 3 | agents, llm, ai
   Fit: 6 | 
