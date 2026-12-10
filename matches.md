@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 01:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 01:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-10 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote-Friendly, United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.About the team We're a small team building the physical infrastructure that Anthropic's frontier AI runs on, including new kinds of hardware that we design ourselves. We build and test real hardware early, we move f...
-- [Right Side Up: Freelance Copywriting Consultant](https://himalayas.app/companies/right-side-up/jobs/freelance-copywriting-consultant)  
-  Himalayas | posted Dec 09 19:38 UTC | score 4 | chatgpt, claude, stripe, ai
-  Fit: 15 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Please note, this posting is to highlight joining Right Side Up's talent collective specifically and is not representing an internal full-time role, or a current opportunity with a client. Right Side Up is a collective of premium marketing talent—with all of the marketing chops, and none of the agency fluff. We're trusted by the most respected early-stage ventures, the fastest-growing tech companies, and well-established Fortune 500 teams to do one thing better: Growth. We have over 1400+ clients including Reddit, Robinhood, Lyft, Gusto, Stripe, Rippling, Shopify, Noom, Hinge Health, Kikoff...
 - [Reddit: Senior Machine Learning Engineer, Ads ML Efficiency](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 08 06:03 UTC | score 8 | **$216,700** | automation, full-stack, workflow, python, ai, problem: workflow repair
   Fit: 15 | workflow repair; explicit hiring intent; budget stated, verify scope and currency
@@ -105,6 +100,11 @@ Updated 2026-12-10 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://straitly.ai We run one API that gives developers access to many AI models at lower prices. We're doing paid market research and building a group of freelancers we can send studies to. The work: try a signup flow, make a few API calls, and tell us what's good and what's bad. You'll join a group chat with other freelancers. We post tasks there and whoever is free picks them up. Paid per completed task. About one hour at a time, whenever we have a study. Not full-time. Must have: located in t...
+- [Right Side Up: Freelance Copywriting Consultant](https://himalayas.app/companies/right-side-up/jobs/freelance-copywriting-consultant)  
+  Himalayas | posted Dec 09 19:38 UTC | score 4 | chatgpt, claude, stripe, ai
+  Fit: 9 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Please note, this posting is to highlight joining Right Side Up's talent collective specifically and is not representing an internal full-time role, or a current opportunity with a client. Right Side Up is a collective of premium marketing talent—with all of the marketing chops, and none of the agency fluff. We're trusted by the most respected early-stage ventures, the fastest-growing tech companies, and well-established Fortune 500 teams to do one thing better: Growth. We have over 1400+ clients including Reddit, Robinhood, Lyft, Gusto, Stripe, Rippling, Shopify, Noom, Hinge Health, Kikoff...
 - [Wintermeyer Ventures: Senior Coding Expert, AI Trainer](https://himalayas.app/companies/wintermeyer-ventures/jobs/senior-coding-expert-ai-trainer)  
   Himalayas | posted Dec 08 05:35 UTC | score 5 | **USD 100 to 100/hourly** | typescript, agents, python, ai
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
