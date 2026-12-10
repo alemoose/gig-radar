@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 13:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 13:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -170,11 +170,6 @@ Updated 2026-12-10 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > programming At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing, and compliance while providing powerful analytics and insights. Beyond software, we offer expert support, training, and consulting so our clients can operate with confidence. Together, weâre making workplaces safer every day. Veriforce is seeking a Solution Data Architect to establish and lead its global data architecture c...
-- [Staff Outsource Solutions: Appointment Setter](https://himalayas.app/companies/staff-outsource-solutions/jobs/appointment-setter)  
-  Himalayas | posted Dec 07 13:10 UTC | score 3 | problem: lead intake
-  Fit: 1 | lead intake; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > This is a remote position.About the Role We are looking for a highly motivated, confident, and sales-drivenAppointment Setterto join the team immediately. We’re looking for someone with exceptional English communication skills, a natural ability to connect with people, and strong sales instincts. The ideal candidate knows how to engage prospective members, understand their needs, handle objections, and turn inquiries into booked appointments. A background or genuine interest in martial arts is a major advantage. Candidates who actively practice Brazilian Jiu-Jitsu (BJJ), Muay Thai, or MMA a...
 - [Mercor: AI Safety Specialist - Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083)  
   Himalayas | posted Dec 08 20:53 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
   Fit: 0 | budget stated, verify scope and currency
