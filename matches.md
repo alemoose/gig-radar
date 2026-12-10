@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 03:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 03:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-10 03:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > We are looking for a Senior DevOps Engineer based in the US to implement cloud infrastructure and deployment capabilities for application and workload migrations to Google Cloud Platform (GCP) for a major U.S. telecom client. You will work within a client-defined migration strategy, technical architecture, backlog and delivery process. This is a hands-on senior engineering role. You will independently execute complex migration tasks, make implementation decisions within approved designs, troubleshoot difficult issues and support other DevOps engineers through reviews and technical guidance....
-- [ADVATIX - Advanced Supply Chain and Logistics: Temporary Quality Compliance Senior Specialist- Remote](https://himalayas.app/companies/advatix-advanced-supply-chain-and-logistics/jobs/temporary-quality-compliance-senior-specialist-remote)  
-  Himalayas | posted Dec 09 21:11 UTC | score 3 | problem: data collection
-  Fit: 13 | data collection; posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Temporary Quality Compliance Senior Specialist HRforGrowth® is engaged as the exclusive talent acquisition partner to conduct this search on behalf of a client organization that is hiring for this role. HRforGrowth is not the employer for this position. HRforGrowth identifies, evaluates, and presents top-tier candidates through its global talent acquisition practice; all employment decisions — including final selection, offer terms, compensation, and conditions of employment — are made solely by the hiring organization. PRIMARY OBJECTIVE OF POSITION: This position is a Quality Compliance Se...
 - [Tines: Senior GRC Analyst](https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 7 | **$175,000** | automation, full-stack, ai agent, automate, agents, saas
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
@@ -120,6 +115,11 @@ Updated 2026-12-10 03:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to...
+- [ADVATIX - Advanced Supply Chain and Logistics: Temporary Quality Compliance Senior Specialist- Remote](https://himalayas.app/companies/advatix-advanced-supply-chain-and-logistics/jobs/temporary-quality-compliance-senior-specialist-remote)  
+  Himalayas | posted Dec 09 21:11 UTC | score 3 | problem: data collection
+  Fit: 7 | data collection; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Temporary Quality Compliance Senior Specialist HRforGrowth® is engaged as the exclusive talent acquisition partner to conduct this search on behalf of a client organization that is hiring for this role. HRforGrowth is not the employer for this position. HRforGrowth identifies, evaluates, and presents top-tier candidates through its global talent acquisition practice; all employment decisions — including final selection, offer terms, compensation, and conditions of employment — are made solely by the hiring organization. PRIMARY OBJECTIVE OF POSITION: This position is a Quality Compliance Se...
 - [Cornell University: Senior IT Business Analyst (CEMI AI)](https://himalayas.app/companies/cornell-university/jobs/senior-it-business-analyst-cemi-ai)  
   Himalayas | posted Dec 08 16:24 UTC | score 4 | **USD 99475 to 121581/annual** | automation, n8n, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
