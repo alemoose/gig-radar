@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-09 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 00:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,31 @@ Updated 2026-12-09 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | data collection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
+- [OpenDor Media: Data Analyst (Temporary-Mat Leave Coverage)](https://himalayas.app/companies/opendor-media/jobs/data-analyst-temporary-mat-leave-coverage)  
+  Himalayas | posted Dec 09 23:48 UTC | score 3 | **USD 65000 to 70000/annual** | claude, python, ai
+  Fit: 17 | posted within 6 hours; budget stated, verify scope and currency; small scope signal
+  Check: check eligibility: United States; seniority requirement needs review
+  > Description OpenDor Media is searching for a Data Analyst to cover a 6-month maternity leave, with the option to stay on long term, and keep the numbers our teams and funders rely on accurate, current and easy to use. You will answer data requests, build Looker Studio dashboards for fundraising, Unpacked for Educators, ConnectED and Amplified, and make sure the data in our BigQuery warehouse matches its sources. Every number you get right ends up in a real decision, a funder report, or a program that reaches more people. OpenDor Media is a leading global non-profit media company for the 21s...
+- [SentinelOne: Integrated Campaign Manager - 8-month Contract](https://himalayas.app/companies/sentinelone/jobs/integrated-campaign-manager-8-month-contract)  
+  Himalayas | posted Dec 09 20:44 UTC | score 3 | **USD 98400 to 135000/annual** | automation, workflow, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Our Purpose At SentinelOne, we are driven by a clear purpose: to give the advantage to those who secure our future. As AI reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever. When you join SentinelOne, your work helps protect global enterprises, critical infrastructure, and the technologies shaping tomorrow. If you are motivated by meaningful challenges and want your impact to be real, measurable, and global, you will find purpose here. About Us SentinelOne is a company at the intersection of AI and security, pioneering...
+- [HigherRing: Client Specialist - Business Operations](https://himalayas.app/companies/higherring/jobs/client-specialist-business-operations)  
+  Himalayas | posted Dec 09 20:42 UTC | score 3 | **USD 25 to 27/hourly** | claude, gemini, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About HigherRing: HigherRing is the ethical outsourcing partner for socially responsible companies. We harness business as a force for good and partner with impact organizations to lighten their load and further their purpose. We create remote, impact employment where our team members and clients are valued and supported in their efforts to advance us all toward a more sustainable world. HigherRing is a B Corp, climate-neutral, and a 1% for the Planet member. About the Role: Client Specialist - Business Operations Wage Information - $25.00-$27.00/hr ROLE Description: The Client Specialist -...
 - [Anthropic: Manufacturing Engineer](https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 09 06:01 UTC | score 6 | **$320,000** | full-stack, anthropic, claude, gpt, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote-Friendly, United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.About the team We're a small team building the physical infrastructure that Anthropic's frontier AI runs on, including new kinds of hardware that we design ourselves. We build and test real hardware early, we move f...
+- [Right Side Up: Freelance Copywriting Consultant](https://himalayas.app/companies/right-side-up/jobs/freelance-copywriting-consultant)  
+  Himalayas | posted Dec 09 19:38 UTC | score 4 | chatgpt, claude, stripe, ai
+  Fit: 15 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Please note, this posting is to highlight joining Right Side Up's talent collective specifically and is not representing an internal full-time role, or a current opportunity with a client. Right Side Up is a collective of premium marketing talent—with all of the marketing chops, and none of the agency fluff. We're trusted by the most respected early-stage ventures, the fastest-growing tech companies, and well-established Fortune 500 teams to do one thing better: Growth. We have over 1400+ clients including Reddit, Robinhood, Lyft, Gusto, Stripe, Rippling, Shopify, Noom, Hinge Health, Kikoff...
 - [Reddit: Senior Machine Learning Engineer, Ads ML Efficiency](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 08 06:03 UTC | score 8 | **$216,700** | automation, full-stack, workflow, python, ai, problem: workflow repair
   Fit: 15 | workflow repair; explicit hiring intent; budget stated, verify scope and currency
@@ -50,6 +70,16 @@ Updated 2026-12-09 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | API connection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team mem...
+- [REW Technology: Senior DevOps Engineer (GCP Migration)](https://himalayas.app/companies/rew-technology/jobs/senior-devops-engineer-gcp-migration-6898379939)  
+  Himalayas | posted Dec 09 22:45 UTC | score 3 | automation, automate, python
+  Fit: 13 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > We are looking for a Senior DevOps Engineer based in the US to implement cloud infrastructure and deployment capabilities for application and workload migrations to Google Cloud Platform (GCP) for a major U.S. telecom client. You will work within a client-defined migration strategy, technical architecture, backlog and delivery process. This is a hands-on senior engineering role. You will independently execute complex migration tasks, make implementation decisions within approved designs, troubleshoot difficult issues and support other DevOps engineers through reviews and technical guidance....
+- [ADVATIX - Advanced Supply Chain and Logistics: Temporary Quality Compliance Senior Specialist- Remote](https://himalayas.app/companies/advatix-advanced-supply-chain-and-logistics/jobs/temporary-quality-compliance-senior-specialist-remote)  
+  Himalayas | posted Dec 09 21:11 UTC | score 3 | problem: data collection
+  Fit: 13 | data collection; posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Temporary Quality Compliance Senior Specialist HRforGrowth® is engaged as the exclusive talent acquisition partner to conduct this search on behalf of a client organization that is hiring for this role. HRforGrowth is not the employer for this position. HRforGrowth identifies, evaluates, and presents top-tier candidates through its global talent acquisition practice; all employment decisions — including final selection, offer terms, compensation, and conditions of employment — are made solely by the hiring organization. PRIMARY OBJECTIVE OF POSITION: This position is a Quality Compliance Se...
 - [Tines: Senior GRC Analyst](https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 7 | **$175,000** | automation, full-stack, ai agent, automate, agents, saas
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
@@ -60,6 +90,11 @@ Updated 2026-12-09 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Norwegian Type:Contract Compensation:$48–$62/hour Location:RemoteRole Responsibilities Red team conversational AI models and agents. Focus on jailbreaks, prompt injections, misuse cases, and bias exploitation. Generate high-quality human data. Annotate failures, classify vulnerabilities, and flag systemic risks. App...
+- [Verbio: Delivery Engineer Americas - Remote](https://himalayas.app/companies/verbio/jobs/delivery-engineer-americas-remote)  
+  Himalayas | posted Dec 09 17:27 UTC | score 5 | automation, node.js, python, react, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
+  > Description Verbio develops cutting-edge technology around the widest range of Human-Machine communications through natural language. By joining our teams, you will acquire broad knowledge on our Artificial Intelligence technology and products, which include Voice Biometrics, Speech Recognition, Text-to-Speech Conversion, Cognitive NLU, Conversational sensors and Virtual Assistants and Chatbots. Our products are based on the latest Neural Networks and Machine Learning Techniques and by working on their implementation on real use cases, you will be closely participating in their configuratio...
 - [Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)](https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 09 00:20 UTC | score 3 | **$20.00** | full-stack, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -135,6 +170,11 @@ Updated 2026-12-09 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > customer support ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,500 communities around the world. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. ECP is one of the industry's largest and fastest-growing senior living software companies. Our mission is to build world-class software that improves the quality of life for seniors and improves clinical, business, complia...
+- [micro1: iPhone Video Recorder (US)](https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-us)  
+  Himalayas | posted Dec 09 23:20 UTC | score 3 | **USD 16 to 20/hourly** | problem: website repair
+  Fit: 2 | website repair; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Role Title: iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone, up to 10 videos in total. Each video must be at least 3 minutes of continuous recording. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment...
 - [ECP: Lead Software Engineer, Clinical](https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 08 09:40 UTC | score 6 | full-stack, typescript, react, node, saas, ai
   Fit: 2 | 
