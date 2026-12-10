@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 09:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 10:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-10 09:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown
   > Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions...
-- [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
-  HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
-  Fit: 20 | posted within 6 hours
-  Check: budget unknown
-  > Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 m...
 - [AI Integration Engineer](https://news.ycombinator.com/item?id=50802916)  
   HN Who is hiring | posted Dec 08 00:58 UTC | score 13 | ai integration, automation, typescript, anthropic, automate, openai
   Fit: 19 | data collection; explicit hiring intent
@@ -50,6 +45,11 @@ Updated 2026-12-10 09:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > B Consulting is hiring a part-time, remote Recruiter to run hiring for our accounting and HR roles. You'll own candidates from first outreach and stay their main point of contact through our interview process. You'll work closely with our recruiting lead and hiring managers, using our ATS, AI screening tools and LinkedIn to find and qualify strong candidates quickly.What you'll do Recruit for accounting and finance roles (such as Accounting Manager and Controller) and HR roles (such as HR Operations Manager, HR Generalist and HR Director). Source passive candidates through LinkedIn Recruite...
+- [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
+  HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
+  Fit: 14 | 
+  Check: budget unknown
+  > Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 m...
 - [Tines: Senior GRC Analyst](https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 07 18:33 UTC | score 7 | **$175,000** | automation, full-stack, ai agent, automate, agents, saas
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
