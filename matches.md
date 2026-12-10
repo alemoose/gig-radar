@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 18:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-10 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > customer support About Onit:Â We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle processes, transforming manual workflows into intelligent, automated solutions. Weâre a team of innovators using AI at the core to help legal departments become faster, smarter, and more strategic. As we continue to grow and expand the capabilities of our new AI-centric platform, weâre looking for bold thinkers and builders who are excited to shape the next chap...
-- [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
-  HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
-  Fit: 22 | posted within 6 hours
-  Check: budget unknown
-  > Hi Akademeia team! Your project is a great match for my background. I'm the founder of EaseWerk Digital, a Berlin-based software development company with extensive hands-on experience in Supabase, PostgreSQL, React, TypeScript, API integrations and AI-assisted development. I'd love to help take Boardroom from its current prototype to a secure, scalable, production-ready platform, with particular attention to tenant isolation, authentication, data integrity and automated testing. I'm interested in a long-term, part-time B2B collaboration from January 2027. Website: https://easewerk.de Email:...
 - [Location: Abuja, Nigeria (UTC+1)](https://news.ycombinator.com/item?id=50835252)  
   HN Who is hiring | posted Dec 10 08:26 UTC | score 8 | react native, postgresql, typescript, firebase, supabase, next.js
   Fit: 22 | 
@@ -30,6 +25,11 @@ Updated 2026-12-10 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | data collection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
+- [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
+  HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
+  Fit: 16 | 
+  Check: budget unknown
+  > Hi Akademeia team! Your project is a great match for my background. I'm the founder of EaseWerk Digital, a Berlin-based software development company with extensive hands-on experience in Supabase, PostgreSQL, React, TypeScript, API integrations and AI-assisted development. I'd love to help take Boardroom from its current prototype to a secure, scalable, production-ready platform, with particular attention to tenant isolation, authentication, data integrity and automated testing. I'm interested in a long-term, part-time B2B collaboration from January 2027. Website: https://easewerk.de Email:...
 - [Hi James,](https://news.ycombinator.com/item?id=50824515)  
   HN Who is hiring | posted Dec 09 16:18 UTC | score 8 | full-stack, postgresql, typescript, workflow, node.js, claude
   Fit: 16 | 
@@ -150,11 +150,6 @@ Updated 2026-12-10 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone); seniority requirement needs review
   > About the Role As Domain Architect - AI Compute, you will be the primary technical authority for the physical and logical lifecycle of high-performance GPU compute fleets across a diverse portfolio of client environments, bridging the gap between architectural design and hands-on execution. You are a builder as much as an advisor: as comfortable configuring a cluster from the CLI as you are explaining that configuration to a C-level audience. As a global systems integrator, we don't simply operate static cloud environments. We design and deliver purpose-built, high-scale AI factories for so...
-- [ECP: Customer Success Manager, Strategic Accounts](https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724)  
-  Remote OK | posted Dec 07 18:00 UTC | score 5 | workflow, chatgpt, claude, saas, ai
-  Fit: 5 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > customer support ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,500 communities around the world. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. ECP is one of the industry's largest and fastest-growing senior living software companies. Our mission is to build world-class software that improves the quality of life for seniors and improves clinical, business, complia...
 - [Collibra: Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799)  
   Remote OK | posted Dec 09 03:40 UTC | score 6 | chatgpt, agents, claude, gemini, rag, ai
   Fit: 2 | 
