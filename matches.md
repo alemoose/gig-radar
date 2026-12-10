@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 23:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 23:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -167,6 +167,6 @@ Updated 2026-12-10 23:15 UTC. Projects first, ranked by fit and freshness.
   > Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE
 - [micro1: iPhone Video Recorder (US)](https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-us)  
   Himalayas | posted Dec 09 23:20 UTC | score 3 | **USD 16 to 20/hourly** | problem: website repair
-  Fit: -4 | website repair; explicit hiring intent; budget stated, verify scope and currency
+  Fit: -10 | website repair; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Role Title: iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone, up to 10 videos in total. Each video must be at least 3 minutes of continuous recording. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment...
