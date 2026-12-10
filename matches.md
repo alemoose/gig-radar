@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 11:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 12:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,6 +15,11 @@ Updated 2026-12-10 11:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > customer support About Onit:Â We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle processes, transforming manual workflows into intelligent, automated solutions. Weâre a team of innovators using AI at the core to help legal departments become faster, smarter, and more strategic. As we continue to grow and expand the capabilities of our new AI-centric platform, weâre looking for bold thinkers and builders who are excited to shape the next chap...
+- [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
+  HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
+  Fit: 22 | posted within 6 hours
+  Check: budget unknown
+  > Hi Akademeia team! Your project is a great match for my background. I'm the founder of EaseWerk Digital, a Berlin-based software development company with extensive hands-on experience in Supabase, PostgreSQL, React, TypeScript, API integrations and AI-assisted development. I'd love to help take Boardroom from its current prototype to a secure, scalable, production-ready platform, with particular attention to tenant isolation, authentication, data integrity and automated testing. I'm interested in a long-term, part-time B2B collaboration from January 2027. Website: https://easewerk.de Email:...
 - [Hi James,](https://news.ycombinator.com/item?id=50824515)  
   HN Who is hiring | posted Dec 09 16:18 UTC | score 8 | full-stack, postgresql, typescript, workflow, node.js, claude
   Fit: 22 | 
