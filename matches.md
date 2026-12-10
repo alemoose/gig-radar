@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-10 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 20:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | RE...](https://news.ycombinator.com/item?id=50838670)  
   HN Who is hiring | posted Dec 10 14:28 UTC | score 8 | **$120k-$160k** | automation, supabase, agents, claude, openai, python
-  Fit: 32 | posted within 6 hours; budget stated, verify scope and currency
+  Fit: 26 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with...
 - [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
