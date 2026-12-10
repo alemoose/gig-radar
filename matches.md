@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 05:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 05:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -165,11 +165,6 @@ Updated 2026-12-10 05:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > customer support ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,500 communities around the world. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. ECP is one of the industry's largest and fastest-growing senior living software companies. Our mission is to build world-class software that improves the quality of life for seniors and improves clinical, business, complia...
-- [micro1: iPhone Video Recorder (US)](https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-us)  
-  Himalayas | posted Dec 09 23:20 UTC | score 3 | **USD 16 to 20/hourly** | problem: website repair
-  Fit: 2 | website repair; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Role Title: iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone, up to 10 videos in total. Each video must be at least 3 minutes of continuous recording. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment...
 - [Collibra: Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799)  
   Remote OK | posted Dec 09 03:40 UTC | score 6 | chatgpt, agents, claude, gemini, rag, ai
   Fit: 2 | 
@@ -200,3 +195,8 @@ Updated 2026-12-10 05:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | 
   Check: budget unknown; seniority requirement needs review
   > Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE
+- [micro1: iPhone Video Recorder (US)](https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-us)  
+  Himalayas | posted Dec 09 23:20 UTC | score 3 | **USD 16 to 20/hourly** | problem: website repair
+  Fit: -4 | website repair; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Role Title: iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone, up to 10 videos in total. Each video must be at least 3 minutes of continuous recording. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment...
