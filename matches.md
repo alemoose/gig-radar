@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 17:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 17:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-10 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About HigherRing: HigherRing is the ethical outsourcing partner for socially responsible companies. We harness business as a force for good and partner with impact organizations to lighten their load and further their purpose. We create remote, impact employment where our team members and clients are valued and supported in their efforts to advance us all toward a more sustainable world. HigherRing is a B Corp, climate-neutral, and a 1% for the Planet member. About the Role: Client Specialist - Business Operations Wage Information - $25.00-$27.00/hr ROLE Description: The Client Specialist -...
-- [Verbio: Delivery Engineer Americas - Remote](https://himalayas.app/companies/verbio/jobs/delivery-engineer-americas-remote)  
-  Himalayas | posted Dec 09 17:27 UTC | score 5 | automation, node.js, python, react, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > Description Verbio develops cutting-edge technology around the widest range of Human-Machine communications through natural language. By joining our teams, you will acquire broad knowledge on our Artificial Intelligence technology and products, which include Voice Biometrics, Speech Recognition, Text-to-Speech Conversion, Cognitive NLU, Conversational sensors and Virtual Assistants and Chatbots. Our products are based on the latest Neural Networks and Machine Learning Techniques and by working on their implementation on real use cases, you will be closely participating in their configuratio...
 - [Anthropic: Manufacturing Engineer](https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 09 06:01 UTC | score 6 | **$320,000** | full-stack, anthropic, claude, gpt, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -135,6 +130,11 @@ Updated 2026-12-10 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; seniority requirement needs review
   > Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and...
+- [Verbio: Delivery Engineer Americas - Remote](https://himalayas.app/companies/verbio/jobs/delivery-engineer-americas-remote)  
+  Himalayas | posted Dec 09 17:27 UTC | score 5 | automation, node.js, python, react, ai
+  Fit: 5 | explicit hiring intent
+  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
+  > Description Verbio develops cutting-edge technology around the widest range of Human-Machine communications through natural language. By joining our teams, you will acquire broad knowledge on our Artificial Intelligence technology and products, which include Voice Biometrics, Speech Recognition, Text-to-Speech Conversion, Cognitive NLU, Conversational sensors and Virtual Assistants and Chatbots. Our products are based on the latest Neural Networks and Machine Learning Techniques and by working on their implementation on real use cases, you will be closely participating in their configuratio...
 - [Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)](https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 09 00:20 UTC | score 3 | **$20.00** | full-stack, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
@@ -165,6 +165,11 @@ Updated 2026-12-10 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Chicago, Illinois, United States About ECP ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. Senior living is deeply under-penetrated with software and ECP is one of the largest and fastest-growing software companies in the industry. We recently raised a growth round of equity to reinvest in...
+- [Healthy Gamer: SEO Content Manager (Contract)](https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818)  
+  Remote OK | posted Dec 09 17:20 UTC | score 3 | chatgpt, claude, ai
+  Fit: 1 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > marketing About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance. At Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 countries since it launched in November 2019. Our movement is gaining traction, putting us in the top 0.1% of Twitch streamers and the top 1% of YouTube channels. And weâre working on e...
 - [Veriforce: Solution Data Architect](https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801)  
   Remote OK | posted Dec 09 04:20 UTC | score 3 | automation, saas, ai
   Fit: 1 | explicit hiring intent
