@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 22:10 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 22:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-10 22:10 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | API connection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Company: New Reach / Subto Title: Sales Development Representative Location: Remote Type: Full-Time Independent Contractor Weekly Base = $650 + Commissions Paid for Scheduled Meetings/New Enrollments. OTE is $130k (base + variable) About Us New Reach is a company based in Tempe, Arizona staffed with eLearning and marketing experts dedicated to advancing and improving the information-age through financial literacy. We are building a new, emboldened class of entrepreneurs, and our mission is simple: Unlock financial freedom through practical and actionable education. So how do we do it? New R...
-- [BlogSEO: Creative Strategist (Freelance / Contractor)](https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor)  
-  Himalayas | posted Dec 07 22:14 UTC | score 3 | **USD 1500 to 5000/monthly** | agents, saas, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > 🚀 About BlogSEO BlogSEO is a tech startup helping small and medium businesses get the visibility their brand deserves by deploying marketing AI agents that work for them. We specialize in search engine optimization (SEO) and AI visibility, and help many kinds of businesses such as e-commerce stores, local businesses, SaaS, but also SEO agencies that want smoother operations. Our website: 🔑 Key facts: Founded in 2024 Based in Paris, France A small and agile team of 3 50,000+ articles generated Fully bootstrapped 600% Monthly Recurring Revenue growth in 2026 💙 Our values Setting the bar high:...
 - [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
   HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
   Fit: 14 | 
