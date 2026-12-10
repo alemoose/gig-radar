@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 05:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 05:49 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-10 05:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | data collection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
-- [OpenDor Media: Data Analyst (Temporary-Mat Leave Coverage)](https://himalayas.app/companies/opendor-media/jobs/data-analyst-temporary-mat-leave-coverage)  
-  Himalayas | posted Dec 09 23:48 UTC | score 3 | **USD 65000 to 70000/annual** | claude, python, ai
-  Fit: 17 | posted within 6 hours; budget stated, verify scope and currency; small scope signal
-  Check: check eligibility: United States; seniority requirement needs review
-  > Description OpenDor Media is searching for a Data Analyst to cover a 6-month maternity leave, with the option to stay on long term, and keep the numbers our teams and funders rely on accurate, current and easy to use. You will answer data requests, build Looker Studio dashboards for fundraising, Unpacked for Educators, ConnectED and Amplified, and make sure the data in our BigQuery warehouse matches its sources. Every number you get right ends up in a real decision, a funder report, or a program that reaches more people. OpenDor Media is a leading global non-profit media company for the 21s...
 - [Anthropic: Manufacturing Engineer](https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 09 06:01 UTC | score 6 | **$320,000** | full-stack, anthropic, claude, gpt, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -65,6 +60,11 @@ Updated 2026-12-10 05:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Norwegian Type:Contract Compensation:$48–$62/hour Location:RemoteRole Responsibilities Red team conversational AI models and agents. Focus on jailbreaks, prompt injections, misuse cases, and bias exploitation. Generate high-quality human data. Annotate failures, classify vulnerabilities, and flag systemic risks. App...
+- [OpenDor Media: Data Analyst (Temporary-Mat Leave Coverage)](https://himalayas.app/companies/opendor-media/jobs/data-analyst-temporary-mat-leave-coverage)  
+  Himalayas | posted Dec 09 23:48 UTC | score 3 | **USD 65000 to 70000/annual** | claude, python, ai
+  Fit: 11 | budget stated, verify scope and currency; small scope signal
+  Check: check eligibility: United States; seniority requirement needs review
+  > Description OpenDor Media is searching for a Data Analyst to cover a 6-month maternity leave, with the option to stay on long term, and keep the numbers our teams and funders rely on accurate, current and easy to use. You will answer data requests, build Looker Studio dashboards for fundraising, Unpacked for Educators, ConnectED and Amplified, and make sure the data in our BigQuery warehouse matches its sources. Every number you get right ends up in a real decision, a funder report, or a program that reaches more people. OpenDor Media is a leading global non-profit media company for the 21s...
 - [SentinelOne: Integrated Campaign Manager - 8-month Contract](https://himalayas.app/companies/sentinelone/jobs/integrated-campaign-manager-8-month-contract)  
   Himalayas | posted Dec 09 20:44 UTC | score 3 | **USD 98400 to 135000/annual** | automation, workflow, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
