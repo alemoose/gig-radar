@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 10:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 10:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -120,11 +120,6 @@ Updated 2026-12-10 10:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Senior IT Business Analyst (CEMI AI) (Remote) [2 Year Term] No Visa Sponsorship is available for this position. This is a 2 year term appointment which may be ended or extended based on organizational needs, funding availability, and performance. This position is eligible for remote work within the United States. However, while the position is remote, periodic travel to Cornell University's Ithaca, New York campus will be required for meetings, team collaboration, training, and other departmental or university business needs. The university reserves the right to modify, suspend, or terminat...
-- [Egen: Medical Imaging SME (Radiology)](https://himalayas.app/companies/egen-ai/jobs/medical-imaging-sme-radiology)  
-  Himalayas | posted Dec 07 10:24 UTC | score 4 | **USD 120 to 175/hourly** | embeddings, workflow, python, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About Egen Egen is a fast-growing and entrepreneurial company with a data-first mindset. We bring together the best engineering talent working with the most advanced technology platforms, including Google Cloud and Salesforce, to help clients drive action and impact through data and insights. We are committed to being a place where the best people choose to work so they can apply their engineering and technology expertise to envision what is next for how data and platforms can change the world for the better. We are dedicated to learning, thrive on solving tough problems, and continually in...
 - [Turing: Medical Experts - Medical Doctor USA](https://himalayas.app/companies/turing/jobs/medical-experts-medical-doctor-usa)  
   Himalayas | posted Dec 08 21:11 UTC | score 3 | agents, llm, ai
   Fit: 6 | 
