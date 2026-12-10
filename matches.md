@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 03:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 03:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -170,6 +170,11 @@ Updated 2026-12-10 03:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | website repair; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
   > Role Title: iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone, up to 10 videos in total. Each video must be at least 3 minutes of continuous recording. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment...
+- [Collibra: Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799)  
+  Remote OK | posted Dec 09 03:40 UTC | score 6 | chatgpt, agents, claude, gemini, rag, ai
+  Fit: 2 | 
+  Check: budget unknown; seniority requirement needs review
+  > programming Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that promise. As a Staff Customer Engineer, you are the guiding force behind bringing Collibra's product and vision to customers and prospects. You are responsible for both net-new and expansion opportunities in existing accounts. Staff Customer Engineers establish knowledgeable and trusted relationships from...
 - [ECP: Lead Software Engineer, Clinical](https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 08 09:40 UTC | score 6 | full-stack, typescript, react, node, saas, ai
   Fit: 2 | 
