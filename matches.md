@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-10 08:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 08:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Location: Abuja, Nigeria (UTC+1)](https://news.ycombinator.com/item?id=50835252)  
+  HN Who is hiring | posted Dec 10 08:26 UTC | score 8 | react native, postgresql, typescript, firebase, supabase, next.js
+  Fit: 28 | posted within 6 hours
+  Check: budget unknown
+  > Location: Abuja, Nigeria (UTC+1) Remote: Yes Willing to relocate: Yes, abroad Technologies: React Native, Expo, EAS, TypeScript, React, Next.js (App Router), Tailwind, TanStack Query, Zod, Supabase, PostgreSQL, Firebase, Socket.IO, Paystack, Vitest, Sentry Résumé/CV: on request (email below) Email: paulcollins484 [at] gmail [dot] com GitHub: github.com/PCollinx Mobile & frontend engineer, open to full-time, part-time or contract. - Lead mobile at eCampusMart: React Native/Expo marketplace with Paystack wallet + withdrawals, real-time Socket.IO chat, push notifications. iOS + Android, in bet...
 - [Onit: Transformation Analyst](https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790)  
   Remote OK | posted Dec 09 00:40 UTC | score 7 | **$93,000 to $120,000/yr** | automation, chatgpt, agents, claude, prompt, saas
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
