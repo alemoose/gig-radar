@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 04:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 04:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -185,6 +185,11 @@ Updated 2026-12-10 04:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Chicago, Illinois, United States About ECP ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. Senior living is deeply under-penetrated with software and ECP is one of the largest and fastest-growing software companies in the industry. We recently raised a growth round of equity to reinvest in...
+- [Veriforce: Solution Data Architect](https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801)  
+  Remote OK | posted Dec 09 04:20 UTC | score 3 | automation, saas, ai
+  Fit: 1 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > programming At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing, and compliance while providing powerful analytics and insights. Beyond software, we offer expert support, training, and consulting so our clients can operate with confidence. Together, weâre making workplaces safer every day. Veriforce is seeking a Solution Data Architect to establish and lead its global data architecture c...
 - [Staff Outsource Solutions: Appointment Setter](https://himalayas.app/companies/staff-outsource-solutions/jobs/appointment-setter)  
   Himalayas | posted Dec 07 13:10 UTC | score 3 | problem: lead intake
   Fit: 1 | lead intake; explicit hiring intent
