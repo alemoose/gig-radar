@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 05:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 05:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2026-12-10 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description The Ads Creative & Recommendations team makes it easier for advertisers to maximize perfo...
-- [Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://strait...](https://news.ycombinator.com/item?id=50791313)  
-  HN Who is hiring | posted Dec 07 05:01 UTC | score 3 | **$30-40/hr** | chatgpt, claude, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://straitly.ai We run one API that gives developers access to many AI models at lower prices. We're doing paid market research and building a group of freelancers we can send studies to. The work: try a signup flow, make a few API calls, and tell us what's good and what's bad. You'll join a group chat with other freelancers. We post tasks there and whoever is free picks them up. Paid per completed task. About one hour at a time, whenever we have a study. Not full-time. Must have: located in t...
 - [Right Side Up: Freelance Copywriting Consultant](https://himalayas.app/companies/right-side-up/jobs/freelance-copywriting-consultant)  
   Himalayas | posted Dec 09 19:38 UTC | score 4 | chatgpt, claude, stripe, ai
   Fit: 9 | explicit hiring intent
