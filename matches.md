@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2026-12-10 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
-- [Right Side Up: Freelance Copywriting Consultant](https://himalayas.app/companies/right-side-up/jobs/freelance-copywriting-consultant)  
-  Himalayas | posted Dec 09 19:38 UTC | score 4 | chatgpt, claude, stripe, ai
-  Fit: 9 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Please note, this posting is to highlight joining Right Side Up's talent collective specifically and is not representing an internal full-time role, or a current opportunity with a client. Right Side Up is a collective of premium marketing talent—with all of the marketing chops, and none of the agency fluff. We're trusted by the most respected early-stage ventures, the fastest-growing tech companies, and well-established Fortune 500 teams to do one thing better: Growth. We have over 1400+ clients including Reddit, Robinhood, Lyft, Gusto, Stripe, Rippling, Shopify, Noom, Hinge Health, Kikoff...
 - [Wintermeyer Ventures: Senior Coding Expert, AI Trainer](https://himalayas.app/companies/wintermeyer-ventures/jobs/senior-coding-expert-ai-trainer)  
   Himalayas | posted Dec 08 05:35 UTC | score 5 | **USD 100 to 100/hourly** | typescript, agents, python, ai
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
@@ -145,6 +140,11 @@ Updated 2026-12-10 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone); seniority requirement needs review
   > About the Role As Domain Architect - AI Compute, you will be the primary technical authority for the physical and logical lifecycle of high-performance GPU compute fleets across a diverse portfolio of client environments, bridging the gap between architectural design and hands-on execution. You are a builder as much as an advisor: as comfortable configuring a cluster from the CLI as you are explaining that configuration to a C-level audience. As a global systems integrator, we don't simply operate static cloud environments. We design and deliver purpose-built, high-scale AI factories for so...
+- [Right Side Up: Freelance Copywriting Consultant](https://himalayas.app/companies/right-side-up/jobs/freelance-copywriting-consultant)  
+  Himalayas | posted Dec 09 19:38 UTC | score 4 | chatgpt, claude, stripe, ai
+  Fit: 3 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Please note, this posting is to highlight joining Right Side Up's talent collective specifically and is not representing an internal full-time role, or a current opportunity with a client. Right Side Up is a collective of premium marketing talent—with all of the marketing chops, and none of the agency fluff. We're trusted by the most respected early-stage ventures, the fastest-growing tech companies, and well-established Fortune 500 teams to do one thing better: Growth. We have over 1400+ clients including Reddit, Robinhood, Lyft, Gusto, Stripe, Rippling, Shopify, Noom, Hinge Health, Kikoff...
 - [Collibra: Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799)  
   Remote OK | posted Dec 09 03:40 UTC | score 6 | chatgpt, agents, claude, gemini, rag, ai
   Fit: 2 | 
