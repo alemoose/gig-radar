@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-10 14:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-10 14:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | RE...](https://news.ycombinator.com/item?id=50838670)  
+  HN Who is hiring | posted Dec 10 14:28 UTC | score 8 | **$120k-$160k** | automation, supabase, agents, claude, openai, python
+  Fit: 32 | posted within 6 hours; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with...
 - [Onit: Transformation Analyst](https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790)  
   Remote OK | posted Dec 09 00:40 UTC | score 7 | **$93,000 to $120,000/yr** | automation, chatgpt, agents, claude, prompt, saas
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
@@ -45,11 +50,6 @@ Updated 2026-12-10 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > 🚀 About BlogSEO BlogSEO is a tech startup helping small and medium businesses get the visibility their brand deserves by deploying marketing AI agents that work for them. We specialize in search engine optimization (SEO) and AI visibility, and help many kinds of businesses such as e-commerce stores, local businesses, SaaS, but also SEO agencies that want smoother operations. Our website: 🔑 Key facts: Founded in 2024 Based in Paris, France A small and agile team of 3 50,000+ articles generated Fully bootstrapped 600% Monthly Recurring Revenue growth in 2026 💙 Our values Setting the bar high:...
-- [B Consulting: Recruiter (Part-Time)](https://himalayas.app/companies/b-consulting/jobs/recruiter-part-time)  
-  Himalayas | posted Dec 07 14:39 UTC | score 3 | **USD 40 to 50/hourly** | chatgpt, claude, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > B Consulting is hiring a part-time, remote Recruiter to run hiring for our accounting and HR roles. You'll own candidates from first outreach and stay their main point of contact through our interview process. You'll work closely with our recruiting lead and hiring managers, using our ATS, AI screening tools and LinkedIn to find and qualify strong candidates quickly.What you'll do Recruit for accounting and finance roles (such as Accounting Manager and Controller) and HR roles (such as HR Operations Manager, HR Generalist and HR Director). Source passive candidates through LinkedIn Recruite...
 - [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
   HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
   Fit: 14 | 
