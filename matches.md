@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 05:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 05:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,11 +95,6 @@ Updated 2026-12-11 05:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
-- [Wintermeyer Ventures: Senior Coding Expert, AI Trainer](https://himalayas.app/companies/wintermeyer-ventures/jobs/senior-coding-expert-ai-trainer)  
-  Himalayas | posted Dec 08 05:35 UTC | score 5 | **USD 100 to 100/hourly** | typescript, agents, python, ai
-  Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
-  > About the Role Use your hands-on software engineering experience to evaluate AI coding agents. You will create realistic engineering tasks, assess proposed solutions, and document where they succeed or fall short.What You'll Do Turn problems from your engineering work into realistic tasks with clear briefs and the files needed to solve them. Run tasks through AI coding agents and review their output as you would a teammate's pull request. Compare solutions from two agents and explain which is stronger and why. Write tests and grading rubrics that define a correct solution. Document specific...
 - [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
   HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
   Fit: 8 | 
