@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 11:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 12:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-12-11 11:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Backend Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex engineering tasks. Review model-generated code for correctness, quality, maintainability, and performance. Identify bugs, edge cases, and failure modes in model outp...
-- [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
-  HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
-  Fit: 16 | 
-  Check: budget unknown
-  > Hi Akademeia team! Your project is a great match for my background. I'm the founder of EaseWerk Digital, a Berlin-based software development company with extensive hands-on experience in Supabase, PostgreSQL, React, TypeScript, API integrations and AI-assisted development. I'd love to help take Boardroom from its current prototype to a secure, scalable, production-ready platform, with particular attention to tenant isolation, authentication, data integrity and automated testing. I'm interested in a long-term, part-time B2B collaboration from January 2027. Website: https://easewerk.de Email:...
 - [Location: Abuja, Nigeria (UTC+1)](https://news.ycombinator.com/item?id=50835252)  
   HN Who is hiring | posted Dec 10 08:26 UTC | score 8 | react native, postgresql, typescript, firebase, supabase, next.js
   Fit: 16 | 
@@ -90,6 +85,11 @@ Updated 2026-12-11 11:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States URL: https://us.macmillan.com As our Content Developer at Macmillan Learning, you'll define and execute the editorial and instructional vision for complex, multi-format print and digital educational products across our Bedford, Freeman & Worth (BFW) portfolio. You'll review and shape core text, assessments, videos, and interactive activities, and partner closely with authors, subject matter experts, freelancers, and internal product and content teams to ensure every resource is accurate, inclusive, and aligned with course goals. Reporting to the Director, Content...
+- [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
+  HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
+  Fit: 10 | 
+  Check: budget unknown
+  > Hi Akademeia team! Your project is a great match for my background. I'm the founder of EaseWerk Digital, a Berlin-based software development company with extensive hands-on experience in Supabase, PostgreSQL, React, TypeScript, API integrations and AI-assisted development. I'd love to help take Boardroom from its current prototype to a secure, scalable, production-ready platform, with particular attention to tenant isolation, authentication, data integrity and automated testing. I'm interested in a long-term, part-time B2B collaboration from January 2027. Website: https://easewerk.de Email:...
 - [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
   HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
   Fit: 8 | 
