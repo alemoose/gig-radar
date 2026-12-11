@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-10 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 00:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,16 @@ Updated 2026-12-10 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with...
+- [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
+  Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
+  Fit: 25 | workflow repair; posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Prominence is looking for an Epic Willow Inventory Analyst to support one of the nation's leading academic medical centers as it rolls out Willow Inventory across its hospitals. The implementation is already underway and is scheduled to go live in August 2027. You'll join the project team for the rest of the lifecycle, from workflow design and build through go-live and post-live stabilization. Alongside your analyst work, you'll handle light project coordination to keep the work on track.Who We Are Prominence is a healthcare and life sciences technology and consulting firm dedicated to help...
+- [Doma: IT Specialist](https://himalayas.app/companies/doma/jobs/it-specialist-5281672195)  
+  Himalayas | posted Dec 10 20:37 UTC | score 4 | **USD 27 to 32/hourly** | automation, workflow, agents, ai
+  Fit: 24 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > If you’re good at what you do, you can work anywhere. If you’re the best at what you do, come work for Doma Technology.About Us Doma Technology LLC offers solutions for lenders, real estate professionals, title agents, and homeowners that make closings vastly simpler and more efficient, reducing cost and increasing customer satisfaction.Our Values Obsessively Entrepreneurial - We encourage calculated risk-taking, and we know that some of our best learning happens by making mistakes along the way. People First - We communicate with honesty and respect to our customers, colleagues, and partne...
 - [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
   HN Who is hiring | posted Dec 10 18:20 UTC | score 4 | **$76k-98k** | typescript, node.js, agents, react
   Fit: 24 | posted within 6 hours; budget stated, verify scope and currency
@@ -25,11 +35,36 @@ Updated 2026-12-10 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 22 | 
   Check: budget unknown
   > Location: Abuja, Nigeria (UTC+1) Remote: Yes Willing to relocate: Yes, abroad Technologies: React Native, Expo, EAS, TypeScript, React, Next.js (App Router), Tailwind, TanStack Query, Zod, Supabase, PostgreSQL, Firebase, Socket.IO, Paystack, Vitest, Sentry Résumé/CV: on request (email below) Email: paulcollins484 [at] gmail [dot] com GitHub: github.com/PCollinx Mobile & frontend engineer, open to full-time, part-time or contract. - Lead mobile at eCampusMart: React Native/Expo marketplace with Paystack wallet + withdrawals, real-time Socket.IO chat, push notifications. iOS + Android, in bet...
+- [afterquery: Technical Content Writer (Contract)](https://himalayas.app/companies/afterquery/jobs/technical-content-writer-contract)  
+  Himalayas | posted Dec 10 16:57 UTC | score 3 | **USD 60 to 60/hourly** | anthropic, openai, ai
+  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About AfterQuery AfterQuery is an applied research lab curating data solutions for foundation model development. We serve every frontier AI lab with the mission of delivering the best data to power the best models. In doing so, we can make expertise that once took a lifetime to build available to anyone who needs it. Our customers are the ones building the foundation models themselves and our work sits directly in the loop of how those systems improve. This is a rare opportunity to join a company at a defining moment in AI. Forbes reported that we could be YC's fastest unicorn, reportedly r...
 - [AI Integration Engineer](https://news.ycombinator.com/item?id=50802916)  
   HN Who is hiring | posted Dec 08 00:58 UTC | score 13 | ai integration, automation, typescript, anthropic, automate, openai
   Fit: 19 | data collection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
+- [Noctyra: Applied AI Engineer](https://himalayas.app/companies/noctyra/jobs/applied-ai-engineer)  
+  Himalayas | posted Dec 10 16:05 UTC | score 6 | automation, automate, workflow, agents, ai
+  Fit: 18 | 
+  Check: budget unknown; check eligibility: Canada, United States
+  > This role puts a model or a service to work on a task with an agreed input, an agreed output, and an acceptable error. The work covers applied artificial intelligence, workflow automation where a person remains accountable, document intelligence, knowledge systems that cite their source, agents for one bounded job, and technical proofs of concept. The system is judged on the result that was written down before the build. A person can check that result. A proof of concept answers one question, and the answer may be to stop.Responsibilities Write the task, the source material, and the accepta...
+- [Mercor: Backend Developer - Fully Remote | Upto $85/hr](https://himalayas.app/companies/mercor/jobs/backend-developer-fully-remote-upto-85-hr)  
+  Himalayas | posted Dec 10 12:03 UTC | score 4 | **USD 85 to 85/hourly** | agents, claude, gemini, ai
+  Fit: 18 | budget stated, verify scope and currency
+  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Backend Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex engineering tasks. Review model-generated code for correctness, quality, maintainability, and performance. Identify bugs, edge cases, and failure modes in model outp...
+- [Miratech: Vice-President, Revenue Operations](https://himalayas.app/companies/miratech/jobs/vice-president-revenue-operations-8592622539)  
+  Himalayas | posted Dec 10 22:47 UTC | score 5 | automation, saas, problem: lead intake
+  Fit: 17 | lead intake; posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Join Miratech as our Vise-President, Revenue Operations and lead the operating model behind our global commercial organization. The role exists to lead operations across Sales, Marketing, Alliances, and SDRs, aligning planning, processes, systems, and data to drive predictable growth and commercial efficiency in coordination with Finance and Delivery. You will partner with the CRO, Finance, Delivery, and commercial leaders to turn strategy into coordinated planning, reliable forecasts, consistent processes, and actionable insights. From lead management and strategic accounts to alliances, s...
+- [ConCntric: Contract Product & Content Marketing Lead](https://himalayas.app/companies/concntric/jobs/contract-product-content-marketing-lead)  
+  Himalayas | posted Dec 10 22:39 UTC | score 3 | **USD 100 to 120/hourly** | chatgpt, claude, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > ConCntric is the builder's operating system for preconstruction — bringing together all facets of precon (pursuit, budgeting, design alignment, risk and procurement) into one place, with the builder's playbook built in and Amplify, our agentic AI, working inside each customer's own data. ConCntric was designed from decades of running precon at a top-10 general contractor, and it shows. General contractors including Abbott, Consigli, Hathaway Dinwiddie and Pankow rely on ConCntric to plan with more certainty, pursue more work and give their teams back the hours lost to spreadsheets. Headquar...
 - [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
   HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
   Fit: 16 | 
@@ -55,16 +90,26 @@ Updated 2026-12-10 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 m...
+- [CertifyOS: Technical Support Engineer Contract](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829)  
+  Remote OK | posted Dec 10 00:00 UTC | score 7 | api integration, automation, automate, workflow, python, saas
+  Fit: 14 | 
+  Check: budget unknown
+  > customer support jira saas sys admin python technical dev testing api exec ops medical recruiter engineer digital nomad About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healt...
+- [Mercor: AI Safety Specialist - Fully Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-84-hr-3103316500)  
+  Himalayas | posted Dec 10 23:30 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
+  Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type: Contract Compensation: $70–$84/hour Location: RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sen...
+- [Rancho BioSciences: Scientific Ontologist](https://himalayas.app/companies/rancho-biosciences/jobs/scientific-ontologist)  
+  Himalayas | posted Dec 10 20:35 UTC | score 3 | **USD 50 to 75/hourly** | claude, python, ai
+  Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Belgium, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States; seniority requirement needs review
+  > About Rancho BioSciences, LLC Rancho BioSciences is a fully remote provider of biomedical data curation and data science services for pharma and biotech, spanning drug discovery through translational research. Our teams of scientists, data engineers, and software experts deliver end-to-end solutions across data curation, management, mining, and analysis to help customers accelerate R&D. We partner long-term with blue-chip clients and emerging biotechs around the world, bringing scientific rigor, quality, and a customer-first mindset to every engagement.About the role This role is for a scie...
 - [Mercor: AI Safety Specialist - Fully Remote | Upto $62/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-62-hr-1159019884)  
   Himalayas | posted Dec 08 05:03 UTC | score 4 | **USD 48 to 62/hourly** | agents, prompt, ai
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Norwegian Type:Contract Compensation:$48–$62/hour Location:RemoteRole Responsibilities Red team conversational AI models and agents. Focus on jailbreaks, prompt injections, misuse cases, and bias exploitation. Generate high-quality human data. Annotate failures, classify vulnerabilities, and flag systemic risks. App...
-- [OpenDor Media: Data Analyst (Temporary-Mat Leave Coverage)](https://himalayas.app/companies/opendor-media/jobs/data-analyst-temporary-mat-leave-coverage)  
-  Himalayas | posted Dec 09 23:48 UTC | score 3 | **USD 65000 to 70000/annual** | claude, python, ai
-  Fit: 11 | budget stated, verify scope and currency; small scope signal
-  Check: check eligibility: United States; seniority requirement needs review
-  > Description OpenDor Media is searching for a Data Analyst to cover a 6-month maternity leave, with the option to stay on long term, and keep the numbers our teams and funders rely on accurate, current and easy to use. You will answer data requests, build Looker Studio dashboards for fundraising, Unpacked for Educators, ConnectED and Amplified, and make sure the data in our BigQuery warehouse matches its sources. Every number you get right ends up in a real decision, a funder report, or a program that reaches more people. OpenDor Media is a leading global non-profit media company for the 21s...
 - [Anthropic: Manufacturing Engineer](https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 09 06:01 UTC | score 6 | **$320,000** | full-stack, anthropic, claude, gpt, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -95,6 +140,11 @@ Updated 2026-12-10 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; seniority requirement needs review
   > Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and...
+- [OpenDor Media: Data Analyst (Temporary-Mat Leave Coverage)](https://himalayas.app/companies/opendor-media/jobs/data-analyst-temporary-mat-leave-coverage)  
+  Himalayas | posted Dec 09 23:48 UTC | score 3 | **USD 65000 to 70000/annual** | claude, python, ai
+  Fit: 5 | budget stated, verify scope and currency; small scope signal
+  Check: check eligibility: United States; seniority requirement needs review
+  > Description OpenDor Media is searching for a Data Analyst to cover a 6-month maternity leave, with the option to stay on long term, and keep the numbers our teams and funders rely on accurate, current and easy to use. You will answer data requests, build Looker Studio dashboards for fundraising, Unpacked for Educators, ConnectED and Amplified, and make sure the data in our BigQuery warehouse matches its sources. Every number you get right ends up in a real decision, a funder report, or a program that reaches more people. OpenDor Media is a leading global non-profit media company for the 21s...
 - [SentinelOne: Integrated Campaign Manager - 8-month Contract](https://himalayas.app/companies/sentinelone/jobs/integrated-campaign-manager-8-month-contract)  
   Himalayas | posted Dec 09 20:44 UTC | score 3 | **USD 98400 to 135000/annual** | automation, workflow, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
