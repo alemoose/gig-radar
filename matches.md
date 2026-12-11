@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 04:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 04:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-11 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | lead intake; posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Join Miratech as our Vise-President, Revenue Operations and lead the operating model behind our global commercial organization. The role exists to lead operations across Sales, Marketing, Alliances, and SDRs, aligning planning, processes, systems, and data to drive predictable growth and commercial efficiency in coordination with Finance and Delivery. You will partner with the CRO, Finance, Delivery, and commercial leaders to turn strategy into coordinated planning, reliable forecasts, consistent processes, and actionable insights. From lead management and strategic accounts to alliances, s...
-- [ConCntric: Contract Product & Content Marketing Lead](https://himalayas.app/companies/concntric/jobs/contract-product-content-marketing-lead)  
-  Himalayas | posted Dec 10 22:39 UTC | score 3 | **USD 100 to 120/hourly** | chatgpt, claude, ai
-  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > ConCntric is the builder's operating system for preconstruction — bringing together all facets of precon (pursuit, budgeting, design alignment, risk and procurement) into one place, with the builder's playbook built in and Amplify, our agentic AI, working inside each customer's own data. ConCntric was designed from decades of running precon at a top-10 general contractor, and it shows. General contractors including Abbott, Consigli, Hathaway Dinwiddie and Pankow rely on ConCntric to plan with more certainty, pursue more work and give their teams back the hours lost to spreadsheets. Headquar...
 - [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
   Fit: 16 | posted within 6 hours; budget stated, verify scope and currency
@@ -95,6 +90,11 @@ Updated 2026-12-11 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Norwegian Type:Contract Compensation:$48–$62/hour Location:RemoteRole Responsibilities Red team conversational AI models and agents. Focus on jailbreaks, prompt injections, misuse cases, and bias exploitation. Generate high-quality human data. Annotate failures, classify vulnerabilities, and flag systemic risks. App...
+- [ConCntric: Contract Product & Content Marketing Lead](https://himalayas.app/companies/concntric/jobs/contract-product-content-marketing-lead)  
+  Himalayas | posted Dec 10 22:39 UTC | score 3 | **USD 100 to 120/hourly** | chatgpt, claude, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > ConCntric is the builder's operating system for preconstruction — bringing together all facets of precon (pursuit, budgeting, design alignment, risk and procurement) into one place, with the builder's playbook built in and Amplify, our agentic AI, working inside each customer's own data. ConCntric was designed from decades of running precon at a top-10 general contractor, and it shows. General contractors including Abbott, Consigli, Hathaway Dinwiddie and Pankow rely on ConCntric to plan with more certainty, pursue more work and give their teams back the hours lost to spreadsheets. Headquar...
 - [Anthropic: Manufacturing Engineer](https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 09 06:01 UTC | score 6 | **$320,000** | full-stack, anthropic, claude, gpt, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
