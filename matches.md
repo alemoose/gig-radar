@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 16:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 17:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-11 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > customer support About Onit:Â We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle processes, transforming manual workflows into intelligent, automated solutions. Weâre a team of innovators using AI at the core to help legal departments become faster, smarter, and more strategic. As we continue to grow and expand the capabilities of our new AI-centric platform, weâre looking for bold thinkers and builders who are excited to shape the next chap...
-- [afterquery: Technical Content Writer (Contract)](https://himalayas.app/companies/afterquery/jobs/technical-content-writer-contract)  
-  Himalayas | posted Dec 10 16:57 UTC | score 3 | **USD 60 to 60/hourly** | anthropic, openai, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About AfterQuery AfterQuery is an applied research lab curating data solutions for foundation model development. We serve every frontier AI lab with the mission of delivering the best data to power the best models. In doing so, we can make expertise that once took a lifetime to build available to anyone who needs it. Our customers are the ones building the foundation models themselves and our work sits directly in the loop of how those systems improve. This is a rare opportunity to join a company at a defining moment in AI. Forbes reported that we could be YC's fastest unicorn, reportedly r...
 - [Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | RE...](https://news.ycombinator.com/item?id=50838670)  
   HN Who is hiring | posted Dec 10 14:28 UTC | score 8 | **$120k-$160k** | automation, supabase, agents, claude, openai, python
   Fit: 20 | budget stated, verify scope and currency
@@ -45,6 +40,11 @@ Updated 2026-12-11 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown
   > Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions...
+- [afterquery: Technical Content Writer (Contract)](https://himalayas.app/companies/afterquery/jobs/technical-content-writer-contract)  
+  Himalayas | posted Dec 10 16:57 UTC | score 3 | **USD 60 to 60/hourly** | anthropic, openai, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About AfterQuery AfterQuery is an applied research lab curating data solutions for foundation model development. We serve every frontier AI lab with the mission of delivering the best data to power the best models. In doing so, we can make expertise that once took a lifetime to build available to anyone who needs it. Our customers are the ones building the foundation models themselves and our work sits directly in the loop of how those systems improve. This is a rare opportunity to join a company at a defining moment in AI. Forbes reported that we could be YC's fastest unicorn, reportedly r...
 - [CertifyOS: Technical Support Engineer Contract](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829)  
   Remote OK | posted Dec 10 00:00 UTC | score 7 | api integration, automation, automate, workflow, python, saas
   Fit: 14 | 
