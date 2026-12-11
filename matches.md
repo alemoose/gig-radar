@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-11 14:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 14:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | RE...](https://news.ycombinator.com/item?id=50838670)  
-  HN Who is hiring | posted Dec 10 14:28 UTC | score 8 | **$120k-$160k** | automation, supabase, agents, claude, openai, python
-  Fit: 26 | budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with...
 - [Onit: Transformation Analyst](https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790)  
   Remote OK | posted Dec 09 00:40 UTC | score 7 | **$93,000 to $120,000/yr** | automation, chatgpt, agents, claude, prompt, saas
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
@@ -20,6 +15,11 @@ Updated 2026-12-11 14:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About AfterQuery AfterQuery is an applied research lab curating data solutions for foundation model development. We serve every frontier AI lab with the mission of delivering the best data to power the best models. In doing so, we can make expertise that once took a lifetime to build available to anyone who needs it. Our customers are the ones building the foundation models themselves and our work sits directly in the loop of how those systems improve. This is a rare opportunity to join a company at a defining moment in AI. Forbes reported that we could be YC's fastest unicorn, reportedly r...
+- [Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | RE...](https://news.ycombinator.com/item?id=50838670)  
+  HN Who is hiring | posted Dec 10 14:28 UTC | score 8 | **$120k-$160k** | automation, supabase, agents, claude, openai, python
+  Fit: 20 | budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with...
 - [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
   Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
   Fit: 19 | workflow repair; explicit hiring intent
