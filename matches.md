@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-11 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with...
-- [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
-  Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
-  Fit: 19 | workflow repair; explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Prominence is looking for an Epic Willow Inventory Analyst to support one of the nation's leading academic medical centers as it rolls out Willow Inventory across its hospitals. The implementation is already underway and is scheduled to go live in August 2027. You'll join the project team for the rest of the lifecycle, from workflow design and build through go-live and post-live stabilization. Alongside your analyst work, you'll handle light project coordination to keep the work on track.Who We Are Prominence is a healthcare and life sciences technology and consulting firm dedicated to help...
 - [Doma: IT Specialist](https://himalayas.app/companies/doma/jobs/it-specialist-5281672195)  
   Himalayas | posted Dec 10 20:37 UTC | score 4 | **USD 27 to 32/hourly** | automation, workflow, agents, ai
   Fit: 18 | budget stated, verify scope and currency
@@ -50,6 +45,11 @@ Updated 2026-12-11 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > customer support jira saas sys admin python technical dev testing api exec ops medical recruiter engineer digital nomad About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healt...
+- [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
+  Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
+  Fit: 13 | workflow repair; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Prominence is looking for an Epic Willow Inventory Analyst to support one of the nation's leading academic medical centers as it rolls out Willow Inventory across its hospitals. The implementation is already underway and is scheduled to go live in August 2027. You'll join the project team for the rest of the lifecycle, from workflow design and build through go-live and post-live stabilization. Alongside your analyst work, you'll handle light project coordination to keep the work on track.Who We Are Prominence is a healthcare and life sciences technology and consulting firm dedicated to help...
 - [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
   HN Who is hiring | posted Dec 10 18:20 UTC | score 4 | **$76k-98k** | typescript, node.js, agents, react
   Fit: 12 | budget stated, verify scope and currency
