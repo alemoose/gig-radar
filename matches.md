@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 00:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 00:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -165,11 +165,6 @@ Updated 2026-12-11 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: URL: http://www.productiveplayhouse.com German AI Product Evaluator/ KI-Produkttester / AI Product Evaluator (Deutsch) The Project Productive Playhouse is building a talent pool of German speakers for an upcoming project testing and evaluating leading AI chatbots. The objective is to enhance response quality through direct user interaction with the various AI models. Open to freelancers based outside the U.S. This is more than one job. Apply once, and we'll keep you in mind for this project — and future ones that need your language skills.The Details We’re looking for independ...
-- [REW Technology: Domain Architect - AI Networking](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-networking)  
-  Himalayas | posted Dec 08 00:09 UTC | score 5 | automation, python, node, ai
-  Fit: 5 | explicit hiring intent
-  Check: budget unknown; check eligibility: Worldwide (check timezone); seniority requirement needs review
-  > About the Role As Domain Architect - AI Networking, you will be the primary technical authority for the physical and logical lifecycle of high-performance interconnect fabrics across a diverse portfolio of client environments, bridging the gap between architectural design and hands-on execution. You are a builder as much as an advisor: as comfortable configuring adaptive routing on a leaf- spine fabric from the CLI as you are explaining that configuration to a C-level audience. As a global systems integrator, we don't simply operate static cloud environments. We design and deliver purpose-b...
 - [Right Side Up: Freelance Copywriting Consultant](https://himalayas.app/companies/right-side-up/jobs/freelance-copywriting-consultant)  
   Himalayas | posted Dec 09 19:38 UTC | score 4 | chatgpt, claude, stripe, ai
   Fit: 3 | explicit hiring intent
