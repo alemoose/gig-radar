@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 20:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 20:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-11 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with...
-- [Doma: IT Specialist](https://himalayas.app/companies/doma/jobs/it-specialist-5281672195)  
-  Himalayas | posted Dec 10 20:37 UTC | score 4 | **USD 27 to 32/hourly** | automation, workflow, agents, ai
-  Fit: 18 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > If you’re good at what you do, you can work anywhere. If you’re the best at what you do, come work for Doma Technology.About Us Doma Technology LLC offers solutions for lenders, real estate professionals, title agents, and homeowners that make closings vastly simpler and more efficient, reducing cost and increasing customer satisfaction.Our Values Obsessively Entrepreneurial - We encourage calculated risk-taking, and we know that some of our best learning happens by making mistakes along the way. People First - We communicate with honesty and respect to our customers, colleagues, and partne...
 - [Location: Abuja, Nigeria (UTC+1)](https://news.ycombinator.com/item?id=50835252)  
   HN Who is hiring | posted Dec 10 08:26 UTC | score 8 | react native, postgresql, typescript, firebase, supabase, next.js
   Fit: 16 | 
@@ -55,6 +50,11 @@ Updated 2026-12-11 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | workflow repair; explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Prominence is looking for an Epic Willow Inventory Analyst to support one of the nation's leading academic medical centers as it rolls out Willow Inventory across its hospitals. The implementation is already underway and is scheduled to go live in August 2027. You'll join the project team for the rest of the lifecycle, from workflow design and build through go-live and post-live stabilization. Alongside your analyst work, you'll handle light project coordination to keep the work on track.Who We Are Prominence is a healthcare and life sciences technology and consulting firm dedicated to help...
+- [Doma: IT Specialist](https://himalayas.app/companies/doma/jobs/it-specialist-5281672195)  
+  Himalayas | posted Dec 10 20:37 UTC | score 4 | **USD 27 to 32/hourly** | automation, workflow, agents, ai
+  Fit: 12 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > If you’re good at what you do, you can work anywhere. If you’re the best at what you do, come work for Doma Technology.About Us Doma Technology LLC offers solutions for lenders, real estate professionals, title agents, and homeowners that make closings vastly simpler and more efficient, reducing cost and increasing customer satisfaction.Our Values Obsessively Entrepreneurial - We encourage calculated risk-taking, and we know that some of our best learning happens by making mistakes along the way. People First - We communicate with honesty and respect to our customers, colleagues, and partne...
 - [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
   HN Who is hiring | posted Dec 10 18:20 UTC | score 4 | **$76k-98k** | typescript, node.js, agents, react
   Fit: 12 | budget stated, verify scope and currency
@@ -110,11 +110,6 @@ Updated 2026-12-11 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type: Contract Compensation: $70–$84/hour Location: RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sen...
-- [Rancho BioSciences: Scientific Ontologist](https://himalayas.app/companies/rancho-biosciences/jobs/scientific-ontologist)  
-  Himalayas | posted Dec 10 20:35 UTC | score 3 | **USD 50 to 75/hourly** | claude, python, ai
-  Fit: 6 | budget stated, verify scope and currency
-  Check: check eligibility: Belgium, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States; seniority requirement needs review
-  > About Rancho BioSciences, LLC Rancho BioSciences is a fully remote provider of biomedical data curation and data science services for pharma and biotech, spanning drug discovery through translational research. Our teams of scientists, data engineers, and software experts deliver end-to-end solutions across data curation, management, mining, and analysis to help customers accelerate R&D. We partner long-term with blue-chip clients and emerging biotechs around the world, bringing scientific rigor, quality, and a customer-first mindset to every engagement.About the role This role is for a scie...
 - [Turing: Medical Experts - Medical Doctor USA](https://himalayas.app/companies/turing/jobs/medical-experts-medical-doctor-usa)  
   Himalayas | posted Dec 08 21:11 UTC | score 3 | agents, llm, ai
   Fit: 6 | 
@@ -175,6 +170,11 @@ Updated 2026-12-11 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > programming At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing, and compliance while providing powerful analytics and insights. Beyond software, we offer expert support, training, and consulting so our clients can operate with confidence. Together, weâre making workplaces safer every day. Veriforce is seeking a Solution Data Architect to establish and lead its global data architecture c...
+- [Rancho BioSciences: Scientific Ontologist](https://himalayas.app/companies/rancho-biosciences/jobs/scientific-ontologist)  
+  Himalayas | posted Dec 10 20:35 UTC | score 3 | **USD 50 to 75/hourly** | claude, python, ai
+  Fit: 0 | budget stated, verify scope and currency
+  Check: check eligibility: Belgium, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States; seniority requirement needs review
+  > About Rancho BioSciences, LLC Rancho BioSciences is a fully remote provider of biomedical data curation and data science services for pharma and biotech, spanning drug discovery through translational research. Our teams of scientists, data engineers, and software experts deliver end-to-end solutions across data curation, management, mining, and analysis to help customers accelerate R&D. We partner long-term with blue-chip clients and emerging biotechs around the world, bringing scientific rigor, quality, and a customer-first mindset to every engagement.About the role This role is for a scie...
 - [Mercor: AI Safety Specialist - Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083)  
   Himalayas | posted Dec 08 20:53 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
   Fit: 0 | budget stated, verify scope and currency
