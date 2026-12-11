@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 22:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,21 +75,11 @@ Updated 2026-12-11 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Join Miratech as our Vise-President, Revenue Operations and lead the operating model behind our global commercial organization. The role exists to lead operations across Sales, Marketing, Alliances, and SDRs, aligning planning, processes, systems, and data to drive predictable growth and commercial efficiency in coordination with Finance and Delivery. You will partner with the CRO, Finance, Delivery, and commercial leaders to turn strategy into coordinated planning, reliable forecasts, consistent processes, and actionable insights. From lead management and strategic accounts to alliances, s...
-- [ConCntric: Contract Product & Content Marketing Lead](https://himalayas.app/companies/concntric/jobs/contract-product-content-marketing-lead)  
-  Himalayas | posted Dec 10 22:39 UTC | score 3 | **USD 100 to 120/hourly** | chatgpt, claude, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > ConCntric is the builder's operating system for preconstruction — bringing together all facets of precon (pursuit, budgeting, design alignment, risk and procurement) into one place, with the builder's playbook built in and Amplify, our agentic AI, working inside each customer's own data. ConCntric was designed from decades of running precon at a top-10 general contractor, and it shows. General contractors including Abbott, Consigli, Hathaway Dinwiddie and Pankow rely on ConCntric to plan with more certainty, pursue more work and give their teams back the hours lost to spreadsheets. Headquar...
 - [Anthropic: Manufacturing Engineer](https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 09 06:01 UTC | score 6 | **$320,000** | full-stack, anthropic, claude, gpt, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote-Friendly, United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.About the team We're a small team building the physical infrastructure that Anthropic's frontier AI runs on, including new kinds of hardware that we design ourselves. We build and test real hardware early, we move f...
-- [Tenengroup Ltd.: Social Media Content Creator (AI & Video Freelance Position)](https://himalayas.app/companies/tenengroup-ltd/jobs/social-media-content-creator-ai-video-freelance-position)  
-  Himalayas | posted Dec 08 22:32 UTC | score 3 | workflow, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
 - [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -110,6 +100,11 @@ Updated 2026-12-11 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type: Contract Compensation: $70–$84/hour Location: RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sen...
+- [ConCntric: Contract Product & Content Marketing Lead](https://himalayas.app/companies/concntric/jobs/contract-product-content-marketing-lead)  
+  Himalayas | posted Dec 10 22:39 UTC | score 3 | **USD 100 to 120/hourly** | chatgpt, claude, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > ConCntric is the builder's operating system for preconstruction — bringing together all facets of precon (pursuit, budgeting, design alignment, risk and procurement) into one place, with the builder's playbook built in and Amplify, our agentic AI, working inside each customer's own data. ConCntric was designed from decades of running precon at a top-10 general contractor, and it shows. General contractors including Abbott, Consigli, Hathaway Dinwiddie and Pankow rely on ConCntric to plan with more certainty, pursue more work and give their teams back the hours lost to spreadsheets. Headquar...
 - [OpenDor Media: Data Analyst (Temporary-Mat Leave Coverage)](https://himalayas.app/companies/opendor-media/jobs/data-analyst-temporary-mat-leave-coverage)  
   Himalayas | posted Dec 09 23:48 UTC | score 3 | **USD 65000 to 70000/annual** | claude, python, ai
   Fit: 5 | budget stated, verify scope and currency; small scope signal
