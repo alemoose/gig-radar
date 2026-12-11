@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 09:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 09:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -155,11 +155,6 @@ Updated 2026-12-11 09:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; seniority requirement needs review
   > programming Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that promise. As a Staff Customer Engineer, you are the guiding force behind bringing Collibra's product and vision to customers and prospects. You are responsible for both net-new and expansion opportunities in existing accounts. Staff Customer Engineers establish knowledgeable and trusted relationships from...
-- [ECP: Lead Software Engineer, Clinical](https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 08 09:40 UTC | score 6 | full-stack, typescript, react, node, saas, ai
-  Fit: 2 | 
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Chicago, Illinois, United States About ECP ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products. Senior living is deeply under-penetrated with software and ECP is one of the largest and fastest-growing software companies in the industry. We recently raised a growth round of equity to reinvest in...
 - [REW Technology: Senior DevOps Engineer (GCP Migration)](https://himalayas.app/companies/rew-technology/jobs/senior-devops-engineer-gcp-migration-6898379939)  
   Himalayas | posted Dec 09 22:45 UTC | score 3 | automation, automate, python
   Fit: 1 | explicit hiring intent
