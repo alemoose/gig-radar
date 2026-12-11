@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 01:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 01:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,6 +60,11 @@ Updated 2026-12-11 01:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > ConCntric is the builder's operating system for preconstruction — bringing together all facets of precon (pursuit, budgeting, design alignment, risk and procurement) into one place, with the builder's playbook built in and Amplify, our agentic AI, working inside each customer's own data. ConCntric was designed from decades of running precon at a top-10 general contractor, and it shows. General contractors including Abbott, Consigli, Hathaway Dinwiddie and Pankow rely on ConCntric to plan with more certainty, pursue more work and give their teams back the hours lost to spreadsheets. Headquar...
+- [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
+  Fit: 16 | posted within 6 hours; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States URL: https://us.macmillan.com As our Content Developer at Macmillan Learning, you'll define and execute the editorial and instructional vision for complex, multi-format print and digital educational products across our Bedford, Freeman & Worth (BFW) portfolio. You'll review and shape core text, assessments, videos, and interactive activities, and partner closely with authors, subject matter experts, freelancers, and internal product and content teams to ensure every resource is accurate, inclusive, and aligned with course goals. Reporting to the Director, Content...
 - [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
   HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
   Fit: 16 | 
