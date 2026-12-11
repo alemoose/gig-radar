@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 00:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 00:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-11 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 24 | posted within 6 hours; budget stated, verify scope and currency
   Check: check eligibility: United States
   > If you’re good at what you do, you can work anywhere. If you’re the best at what you do, come work for Doma Technology.About Us Doma Technology LLC offers solutions for lenders, real estate professionals, title agents, and homeowners that make closings vastly simpler and more efficient, reducing cost and increasing customer satisfaction.Our Values Obsessively Entrepreneurial - We encourage calculated risk-taking, and we know that some of our best learning happens by making mistakes along the way. People First - We communicate with honesty and respect to our customers, colleagues, and partne...
-- [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
-  HN Who is hiring | posted Dec 10 18:20 UTC | score 4 | **$76k-98k** | typescript, node.js, agents, react
-  Fit: 24 | posted within 6 hours; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-time | $76k-98k / $22-27/h / $38-54/h Taskdesk is an open-source (MIT) app that runs software agents on your own server from start to finish, with web, desktop and phone apps so people stay in control: https://github.com/taskdeskdev/taskdesk Stack: TypeScript, Node.js, React, Electron, Swift, Kotlin, Linux. Small team, quick decisions, all work in public. Employees, not contractors: wherever you live you get a local employment contrac...
 - [Onit: Transformation Analyst](https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790)  
   Remote OK | posted Dec 09 00:40 UTC | score 7 | **$93,000 to $120,000/yr** | automation, chatgpt, agents, claude, prompt, saas
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
@@ -45,6 +40,11 @@ Updated 2026-12-11 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | data collection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and audi...
+- [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
+  HN Who is hiring | posted Dec 10 18:20 UTC | score 4 | **$76k-98k** | typescript, node.js, agents, react
+  Fit: 18 | budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-time | $76k-98k / $22-27/h / $38-54/h Taskdesk is an open-source (MIT) app that runs software agents on your own server from start to finish, with web, desktop and phone apps so people stay in control: https://github.com/taskdeskdev/taskdesk Stack: TypeScript, Node.js, React, Electron, Swift, Kotlin, Linux. Small team, quick decisions, all work in public. Employees, not contractors: wherever you live you get a local employment contrac...
 - [Noctyra: Applied AI Engineer](https://himalayas.app/companies/noctyra/jobs/applied-ai-engineer)  
   Himalayas | posted Dec 10 16:05 UTC | score 6 | automation, automate, workflow, agents, ai
   Fit: 18 | 
@@ -80,11 +80,6 @@ Updated 2026-12-11 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | workflow repair; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remo...
-- [New Reach Education: Sales Development Rep](https://himalayas.app/companies/new-reach-education/jobs/sales-development-rep)  
-  Himalayas | posted Dec 08 00:16 UTC | score 3 | **USD 650 to 1100/weekly** | problem: API connection
-  Fit: 15 | API connection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Company: New Reach / Subto Title: Sales Development Representative Location: Remote Type: Full-Time Independent Contractor Weekly Base = $650 + Commissions Paid for Scheduled Meetings/New Enrollments. OTE is $130k (base + variable) About Us New Reach is a company based in Tempe, Arizona staffed with eLearning and marketing experts dedicated to advancing and improving the information-age through financial literacy. We are building a new, emboldened class of entrepreneurs, and our mission is simple: Unlock financial freedom through practical and actionable education. So how do we do it? New R...
 - [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
   HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
   Fit: 14 | 
