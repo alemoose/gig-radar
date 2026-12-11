@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -175,11 +175,6 @@ Updated 2026-12-11 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: check eligibility: Belgium, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States; seniority requirement needs review
   > About Rancho BioSciences, LLC Rancho BioSciences is a fully remote provider of biomedical data curation and data science services for pharma and biotech, spanning drug discovery through translational research. Our teams of scientists, data engineers, and software experts deliver end-to-end solutions across data curation, management, mining, and analysis to help customers accelerate R&D. We partner long-term with blue-chip clients and emerging biotechs around the world, bringing scientific rigor, quality, and a customer-first mindset to every engagement.About the role This role is for a scie...
-- [Mercor: AI Safety Specialist - Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083)  
-  Himalayas | posted Dec 08 20:53 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
-  Fit: 0 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type:Contract Compensation:$70–$84/hour Location:RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sensit...
 - [micro1: iPhone Video Recorder (US)](https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-us)  
   Himalayas | posted Dec 09 23:20 UTC | score 3 | **USD 16 to 20/hourly** | problem: website repair
   Fit: -10 | website repair; explicit hiring intent; budget stated, verify scope and currency
