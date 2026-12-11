@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 19:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 20:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,6 +45,11 @@ Updated 2026-12-11 19:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > customer support jira saas sys admin python technical dev testing api exec ops medical recruiter engineer digital nomad About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healt...
+- [Location: Costa Rica (UTC-6)](https://news.ycombinator.com/item?id=50858341)  
+  HN Who is hiring | posted Dec 11 19:55 UTC | score 3 | postgresql, saas, ai
+  Fit: 13 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work. Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS platform with 400+ client tenants, tracing bugs f...
 - [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
   Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
   Fit: 13 | workflow repair; explicit hiring intent
