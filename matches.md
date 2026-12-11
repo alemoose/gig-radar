@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 05:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 05:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-11 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
   Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type: Contract Compensation: $70–$84/hour Location: RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sen...
-- [Mercor: AI Safety Specialist - Fully Remote | Upto $62/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-62-hr-1159019884)  
-  Himalayas | posted Dec 08 05:03 UTC | score 4 | **USD 48 to 62/hourly** | agents, prompt, ai
-  Fit: 12 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Norwegian Type:Contract Compensation:$48–$62/hour Location:RemoteRole Responsibilities Red team conversational AI models and agents. Focus on jailbreaks, prompt injections, misuse cases, and bias exploitation. Generate high-quality human data. Annotate failures, classify vulnerabilities, and flag systemic risks. App...
 - [Miratech: Vice-President, Revenue Operations](https://himalayas.app/companies/miratech/jobs/vice-president-revenue-operations-8592622539)  
   Himalayas | posted Dec 10 22:47 UTC | score 5 | automation, saas, problem: lead intake
   Fit: 11 | lead intake; explicit hiring intent
