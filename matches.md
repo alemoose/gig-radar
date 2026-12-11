@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 00:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -200,11 +200,6 @@ Updated 2026-12-11 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type:Contract Compensation:$70–$84/hour Location:RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sensit...
-- [Coders Collective (doc.) - Remote (US/EU) - Contract](https://news.ycombinator.com/item?id=50802703)  
-  HN Who is hiring | posted Dec 08 00:32 UTC | score 5 | automation, typescript, python, react, ai
-  Fit: 0 | 
-  Check: budget unknown; seniority requirement needs review
-  > Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE
 - [micro1: iPhone Video Recorder (US)](https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-us)  
   Himalayas | posted Dec 09 23:20 UTC | score 3 | **USD 16 to 20/hourly** | problem: website repair
   Fit: -10 | website repair; explicit hiring intent; budget stated, verify scope and currency
