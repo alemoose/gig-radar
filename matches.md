@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-11 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Instacart: Senior AI Applications Engineer, Finance](https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 11 18:33 UTC | score 16 | **$180,000** | embeddings, full-stack, typescript, anthropic, workflow, agents
+  Fit: 35 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instac...
 - [Onit: Transformation Analyst](https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790)  
   Remote OK | posted Dec 09 00:40 UTC | score 7 | **$93,000 to $120,000/yr** | automation, chatgpt, agents, claude, prompt, saas
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
