@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 06:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 07:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-11 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Backend Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex engineering tasks. Review model-generated code for correctness, quality, maintainability, and performance. Identify bugs, edge cases, and failure modes in model outp...
-- [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
-  Fit: 16 | posted within 6 hours; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States URL: https://us.macmillan.com As our Content Developer at Macmillan Learning, you'll define and execute the editorial and instructional vision for complex, multi-format print and digital educational products across our Bedford, Freeman & Worth (BFW) portfolio. You'll review and shape core text, assessments, videos, and interactive activities, and partner closely with authors, subject matter experts, freelancers, and internal product and content teams to ensure every resource is accurate, inclusive, and aligned with course goals. Reporting to the Director, Content...
 - [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
   HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
   Fit: 16 | 
@@ -90,6 +85,11 @@ Updated 2026-12-11 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > DescriptionAbout Oak & Luna & The Role Oak & Luna is a global, fashion-forward jewelry brand redefining "everyday luxury." We create iconic, customized pieces that blend aesthetics with individual identity. As we continue to push the boundaries of digital innovation, fashion and creative storytelling, we're looking for a Social Media Content Creator (AI & Video) to bring our brand to life across Instagram, TikTok and YouTube. We're looking for someone who lives and breathes social media, has a strong visual eye and a natural feel for fashion and digital culture. Someone who knows how to tur...
+- [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States URL: https://us.macmillan.com As our Content Developer at Macmillan Learning, you'll define and execute the editorial and instructional vision for complex, multi-format print and digital educational products across our Bedford, Freeman & Worth (BFW) portfolio. You'll review and shape core text, assessments, videos, and interactive activities, and partner closely with authors, subject matter experts, freelancers, and internal product and content teams to ensure every resource is accurate, inclusive, and aligned with course goals. Reporting to the Director, Content...
 - [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
   HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
   Fit: 8 | 
