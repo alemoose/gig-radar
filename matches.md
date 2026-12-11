@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 03:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 04:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-11 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | workflow repair; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Location: Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remo...
-- [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
-  HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
-  Fit: 14 | 
-  Check: budget unknown
-  > Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 m...
 - [CertifyOS: Technical Support Engineer Contract](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829)  
   Remote OK | posted Dec 10 00:00 UTC | score 7 | api integration, automation, automate, workflow, python, saas
   Fit: 14 | 
@@ -115,6 +110,11 @@ Updated 2026-12-11 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
   > About the Role Use your hands-on software engineering experience to evaluate AI coding agents. You will create realistic engineering tasks, assess proposed solutions, and document where they succeed or fall short.What You'll Do Turn problems from your engineering work into realistic tasks with clear briefs and the files needed to solve them. Run tasks through AI coding agents and review their output as you would a teammate's pull request. Compare solutions from two agents and explain which is stronger and why. Write tests and grading rubrics that define a correct solution. Document specific...
+- [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
+  HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
+  Fit: 8 | 
+  Check: budget unknown
+  > Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 m...
 - [Cornell University: Senior IT Business Analyst (CEMI AI)](https://himalayas.app/companies/cornell-university/jobs/senior-it-business-analyst-cemi-ai)  
   Himalayas | posted Dec 08 16:24 UTC | score 4 | **USD 99475 to 121581/annual** | automation, n8n, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
