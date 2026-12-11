@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 01:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-11 01:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-11 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 26 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with...
-- [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
-  Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
-  Fit: 25 | workflow repair; posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Prominence is looking for an Epic Willow Inventory Analyst to support one of the nation's leading academic medical centers as it rolls out Willow Inventory across its hospitals. The implementation is already underway and is scheduled to go live in August 2027. You'll join the project team for the rest of the lifecycle, from workflow design and build through go-live and post-live stabilization. Alongside your analyst work, you'll handle light project coordination to keep the work on track.Who We Are Prominence is a healthcare and life sciences technology and consulting firm dedicated to help...
 - [Doma: IT Specialist](https://himalayas.app/companies/doma/jobs/it-specialist-5281672195)  
   Himalayas | posted Dec 10 20:37 UTC | score 4 | **USD 27 to 32/hourly** | automation, workflow, agents, ai
   Fit: 24 | posted within 6 hours; budget stated, verify scope and currency
@@ -35,6 +30,11 @@ Updated 2026-12-11 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About AfterQuery AfterQuery is an applied research lab curating data solutions for foundation model development. We serve every frontier AI lab with the mission of delivering the best data to power the best models. In doing so, we can make expertise that once took a lifetime to build available to anyone who needs it. Our customers are the ones building the foundation models themselves and our work sits directly in the loop of how those systems improve. This is a rare opportunity to join a company at a defining moment in AI. Forbes reported that we could be YC's fastest unicorn, reportedly r...
+- [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
+  Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
+  Fit: 19 | workflow repair; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Prominence is looking for an Epic Willow Inventory Analyst to support one of the nation's leading academic medical centers as it rolls out Willow Inventory across its hospitals. The implementation is already underway and is scheduled to go live in August 2027. You'll join the project team for the rest of the lifecycle, from workflow design and build through go-live and post-live stabilization. Alongside your analyst work, you'll handle light project coordination to keep the work on track.Who We Are Prominence is a healthcare and life sciences technology and consulting firm dedicated to help...
 - [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
   HN Who is hiring | posted Dec 10 18:20 UTC | score 4 | **$76k-98k** | typescript, node.js, agents, react
   Fit: 18 | budget stated, verify scope and currency
