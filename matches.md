@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 16:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 16:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,11 +75,6 @@ Updated 2026-12-12 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | website repair; explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; check eligibility: United States; seniority requirement needs review
   > Role Title: Mandarin-Speaking iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at le...
-- [Limitless Agency: Client Success Manager for Digital Marketing and Lead Generation Agency](https://himalayas.app/companies/limitless-agency/jobs/client-success-manager-for-digital-marketing-and-lead-generation-agency)  
-  Himalayas | posted Dec 11 16:05 UTC | score 3 | **USD 5000 to 6000/monthly** | automation, claude, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Belize, Canada, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama, United States; seniority requirement needs review
-  > Senior Client Success Manager Location: Remote — United States or Canada (exceptional candidates based in Central America will also be considered) Employment Type: Full-time independent contractor (1099 for U.S. candidates) Schedule: Monday–Friday, 9 AM–5 PM ET Base Pay: $5,000–$6,000 USD/month ($60,000–$72,000 USD/year) Variable Compensation: Recurring upgrade commissions + quarterly performance bonuses Projected OTE: $90,000–$96,000 USD/year (performance-based, not guaranteed) Portfolio: About 114 active clients, with team support Own client outcomes, diagnose the full funnel, and help a...
 - [Turing Enterprise Inc.: Shipping Receiving and Inventory Clerks](https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875)  
   Remote OK | posted Dec 11 16:00 UTC | score 3 | workflow, agents, ai
   Fit: 11 | explicit hiring intent
@@ -115,6 +110,11 @@ Updated 2026-12-12 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Who are we? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we've helped people make better investment decisions through transparency, education, and Foolish fun. Our Fool.com, Editorial, Front-End Marketing, and Technology teams work together to get great investing ideas in front of people searching for them, in traditional search and in AI-generated answers.What's the engagement? We're looking for a GEO and SEO strategy consultant to deliver one prioritized plan for how Fool.com is found in traditiona...
+- [Limitless Agency: Client Success Manager for Digital Marketing and Lead Generation Agency](https://himalayas.app/companies/limitless-agency/jobs/client-success-manager-for-digital-marketing-and-lead-generation-agency)  
+  Himalayas | posted Dec 11 16:05 UTC | score 3 | **USD 5000 to 6000/monthly** | automation, claude, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Belize, Canada, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama, United States; seniority requirement needs review
+  > Senior Client Success Manager Location: Remote — United States or Canada (exceptional candidates based in Central America will also be considered) Employment Type: Full-time independent contractor (1099 for U.S. candidates) Schedule: Monday–Friday, 9 AM–5 PM ET Base Pay: $5,000–$6,000 USD/month ($60,000–$72,000 USD/year) Variable Compensation: Recurring upgrade commissions + quarterly performance bonuses Projected OTE: $90,000–$96,000 USD/year (performance-based, not guaranteed) Portfolio: About 114 active clients, with team support Own client outcomes, diagnose the full funnel, and help a...
 - [Elation Health: Director, Customer Services](https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858)  
   Remote OK | posted Dec 11 00:20 UTC | score 3 | **$190,000-220,000** | automation, saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
