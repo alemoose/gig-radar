@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 15:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 16:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,6 +20,11 @@ Updated 2026-12-12 15:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with...
+- [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
+  HN Who is hiring | posted Dec 10 18:20 UTC | score 4 | **$76k-98k** | typescript, node.js, agents, react
+  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-time | $76k-98k / $22-27/h / $38-54/h Taskdesk is an open-source (MIT) app that runs software agents on your own server from start to finish, with web, desktop and phone apps so people stay in control: https://github.com/taskdeskdev/taskdesk Stack: TypeScript, Node.js, React, Electron, Swift, Kotlin, Linux. Small team, quick decisions, all work in public. Employees, not contractors: wherever you live you get a local employment contrac...
 - [Location: Abuja, Nigeria (UTC+1)](https://news.ycombinator.com/item?id=50835252)  
   HN Who is hiring | posted Dec 10 08:26 UTC | score 8 | react native, postgresql, typescript, firebase, supabase, next.js
   Fit: 16 | 
@@ -50,11 +55,6 @@ Updated 2026-12-12 15:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > If you’re good at what you do, you can work anywhere. If you’re the best at what you do, come work for Doma Technology.About Us Doma Technology LLC offers solutions for lenders, real estate professionals, title agents, and homeowners that make closings vastly simpler and more efficient, reducing cost and increasing customer satisfaction.Our Values Obsessively Entrepreneurial - We encourage calculated risk-taking, and we know that some of our best learning happens by making mistakes along the way. People First - We communicate with honesty and respect to our customers, colleagues, and partne...
-- [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
-  HN Who is hiring | posted Dec 10 18:20 UTC | score 4 | **$76k-98k** | typescript, node.js, agents, react
-  Fit: 12 | budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-time | $76k-98k / $22-27/h / $38-54/h Taskdesk is an open-source (MIT) app that runs software agents on your own server from start to finish, with web, desktop and phone apps so people stay in control: https://github.com/taskdeskdev/taskdesk Stack: TypeScript, Node.js, React, Electron, Swift, Kotlin, Linux. Small team, quick decisions, all work in public. Employees, not contractors: wherever you live you get a local employment contrac...
 - [Noctyra: Applied AI Engineer](https://himalayas.app/companies/noctyra/jobs/applied-ai-engineer)  
   Himalayas | posted Dec 10 16:05 UTC | score 6 | automation, automate, workflow, agents, ai
   Fit: 12 | 
@@ -80,6 +80,11 @@ Updated 2026-12-12 15:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Belize, Canada, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama, United States; seniority requirement needs review
   > Senior Client Success Manager Location: Remote — United States or Canada (exceptional candidates based in Central America will also be considered) Employment Type: Full-time independent contractor (1099 for U.S. candidates) Schedule: Monday–Friday, 9 AM–5 PM ET Base Pay: $5,000–$6,000 USD/month ($60,000–$72,000 USD/year) Variable Compensation: Recurring upgrade commissions + quarterly performance bonuses Projected OTE: $90,000–$96,000 USD/year (performance-based, not guaranteed) Portfolio: About 114 active clients, with team support Own client outcomes, diagnose the full funnel, and help a...
+- [Turing Enterprise Inc.: Shipping Receiving and Inventory Clerks](https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875)  
+  Remote OK | posted Dec 11 16:00 UTC | score 3 | workflow, agents, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown
+  > design education coordinator testing web dev exec ops full time digital nomad Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or production logistics in manufacturing environments. Role Overview: In this role, you will contribute to projects that help evaluate and enhance AI systems using your supply chain and production coordination expertise. No prior AI experience is required. These projects will help you exp...
 - [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
   HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
   Fit: 10 | 
