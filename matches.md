@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 03:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 03:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -165,11 +165,6 @@ Updated 2026-12-12 03:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Please note, this posting is to highlight joining Right Side Up's talent collective specifically and is not representing an internal full-time role, or a current opportunity with a client. Right Side Up is a collective of premium marketing talent—with all of the marketing chops, and none of the agency fluff. We're trusted by the most respected early-stage ventures, the fastest-growing tech companies, and well-established Fortune 500 teams to do one thing better: Growth. We have over 1400+ clients including Reddit, Robinhood, Lyft, Gusto, Stripe, Rippling, Shopify, Noom, Hinge Health, Kikoff...
-- [Collibra: Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799)  
-  Remote OK | posted Dec 09 03:40 UTC | score 6 | chatgpt, agents, claude, gemini, rag, ai
-  Fit: 2 | 
-  Check: budget unknown; seniority requirement needs review
-  > programming Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that promise. As a Staff Customer Engineer, you are the guiding force behind bringing Collibra's product and vision to customers and prospects. You are responsible for both net-new and expansion opportunities in existing accounts. Staff Customer Engineers establish knowledgeable and trusted relationships from...
 - [REW Technology: Senior DevOps Engineer (GCP Migration)](https://himalayas.app/companies/rew-technology/jobs/senior-devops-engineer-gcp-migration-6898379939)  
   Himalayas | posted Dec 09 22:45 UTC | score 3 | automation, automate, python
   Fit: 1 | explicit hiring intent
