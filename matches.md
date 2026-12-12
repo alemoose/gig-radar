@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 17:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 17:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,6 +90,11 @@ Updated 2026-12-12 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS plat...
+- [AppZen: Enterprise Account Executive - US](https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877)  
+  Remote OK | posted Dec 11 17:20 UTC | score 4 | **$130,000 to $150,000/yr** | automation, automate, saas, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > sales AppZen is the leader in autonomous spend-to-pay software. Its patented artificial intelligence accurately and efficiently processes information from thousands of data sources so that organizations can better understand enterprise spend at scale to make smarter business decisions. It seamlessly integrates with existing accounts payable, expense, and card workflows to read, understand, and make real-time decisions based on your unique spend profile, leading to faster processing times and fewer instances of fraud or wasteful spend. Global enterprises, including one-third of the Fortune 5...
 - [The Motley Fool: GEO and SEO Strategy Consultant](https://himalayas.app/companies/the-motley-fool/jobs/geo-and-seo-strategy-consultant)  
   Himalayas | posted Dec 11 07:57 UTC | score 4 | **USD 85 to 105/hourly** | automation, agents, prompt, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -140,11 +145,6 @@ Updated 2026-12-12 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About HigherRing: HigherRing is the ethical outsourcing partner for socially responsible companies. We harness business as a force for good and partner with impact organizations to lighten their load and further their purpose. We create remote, impact employment where our team members and clients are valued and supported in their efforts to advance us all toward a more sustainable world. HigherRing is a B Corp, climate-neutral, and a 1% for the Planet member. About the Role: Client Specialist - Business Operations Wage Information - $25.00-$27.00/hr ROLE Description: The Client Specialist -...
-- [Verbio: Delivery Engineer Americas - Remote](https://himalayas.app/companies/verbio/jobs/delivery-engineer-americas-remote)  
-  Himalayas | posted Dec 09 17:27 UTC | score 5 | automation, node.js, python, react, ai
-  Fit: 5 | explicit hiring intent
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > Description Verbio develops cutting-edge technology around the widest range of Human-Machine communications through natural language. By joining our teams, you will acquire broad knowledge on our Artificial Intelligence technology and products, which include Voice Biometrics, Speech Recognition, Text-to-Speech Conversion, Cognitive NLU, Conversational sensors and Virtual Assistants and Chatbots. Our products are based on the latest Neural Networks and Machine Learning Techniques and by working on their implementation on real use cases, you will be closely participating in their configuratio...
 - [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
   Fit: 4 | budget stated, verify scope and currency
@@ -165,11 +165,6 @@ Updated 2026-12-12 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | data collection; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Temporary Quality Compliance Senior Specialist HRforGrowth® is engaged as the exclusive talent acquisition partner to conduct this search on behalf of a client organization that is hiring for this role. HRforGrowth is not the employer for this position. HRforGrowth identifies, evaluates, and presents top-tier candidates through its global talent acquisition practice; all employment decisions — including final selection, offer terms, compensation, and conditions of employment — are made solely by the hiring organization. PRIMARY OBJECTIVE OF POSITION: This position is a Quality Compliance Se...
-- [Healthy Gamer: SEO Content Manager (Contract)](https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818)  
-  Remote OK | posted Dec 09 17:20 UTC | score 3 | chatgpt, claude, ai
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > marketing About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance. At Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 countries since it launched in November 2019. Our movement is gaining traction, putting us in the top 0.1% of Twitch streamers and the top 1% of YouTube channels. And weâre working on e...
 - [Mercor: AI Safety Specialist - Fully Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-84-hr-3103316500)  
   Himalayas | posted Dec 10 23:30 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
   Fit: 0 | budget stated, verify scope and currency
