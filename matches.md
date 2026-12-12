@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 07:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 08:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-12-12 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > customer support jira saas sys admin python technical dev testing api exec ops medical recruiter engineer digital nomad About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healt...
-- [The Motley Fool: GEO and SEO Strategy Consultant](https://himalayas.app/companies/the-motley-fool/jobs/geo-and-seo-strategy-consultant)  
-  Himalayas | posted Dec 11 07:57 UTC | score 4 | **USD 85 to 105/hourly** | automation, agents, prompt, ai
-  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Who are we? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we've helped people make better investment decisions through transparency, education, and Foolish fun. Our Fool.com, Editorial, Front-End Marketing, and Technology teams work together to get great investing ideas in front of people searching for them, in traditional search and in AI-generated answers.What's the engagement? We're looking for a GEO and SEO strategy consultant to deliver one prioritized plan for how Fool.com is found in traditiona...
 - [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
   Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
   Fit: 13 | workflow repair; explicit hiring intent
@@ -110,6 +105,11 @@ Updated 2026-12-12 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS plat...
+- [The Motley Fool: GEO and SEO Strategy Consultant](https://himalayas.app/companies/the-motley-fool/jobs/geo-and-seo-strategy-consultant)  
+  Himalayas | posted Dec 11 07:57 UTC | score 4 | **USD 85 to 105/hourly** | automation, agents, prompt, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Who are we? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we've helped people make better investment decisions through transparency, education, and Foolish fun. Our Fool.com, Editorial, Front-End Marketing, and Technology teams work together to get great investing ideas in front of people searching for them, in traditional search and in AI-generated answers.What's the engagement? We're looking for a GEO and SEO strategy consultant to deliver one prioritized plan for how Fool.com is found in traditiona...
 - [Elation Health: Director, Customer Services](https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858)  
   Remote OK | posted Dec 11 00:20 UTC | score 3 | **$190,000-220,000** | automation, saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
