@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 13:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 13:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -145,11 +145,6 @@ Updated 2026-12-12 13:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
   > Description Verbio develops cutting-edge technology around the widest range of Human-Machine communications through natural language. By joining our teams, you will acquire broad knowledge on our Artificial Intelligence technology and products, which include Voice Biometrics, Speech Recognition, Text-to-Speech Conversion, Cognitive NLU, Conversational sensors and Virtual Assistants and Chatbots. Our products are based on the latest Neural Networks and Machine Learning Techniques and by working on their implementation on real use cases, you will be closely participating in their configuratio...
-- [Lifted (an Upwork Company): #142710 - Workday Extend and Orchestrate Integration Developer](https://himalayas.app/companies/lifted-an-upwork-company/jobs/142710-workday-extend-and-orchestrate-integration-developer)  
-  Himalayas | posted Dec 11 13:27 UTC | score 4 | automation, javascript, ai agent, ai
-  Fit: 4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > This contractor will bring hands-on experience across traditional Workday integration development, Extend, newer technologies such as Workday Orchestrate, and emerging capabilities in AI agent development and MCP tools. This combination of skills will help accelerate adoption of new technologies while continuing to support and enhance the existing integration landscape. This is a highly technical, hands-on development role: the contractor will actively design, build, test, troubleshoot and deploy Workday integrations, not simply provide guidance or oversight. Enterprise experience strongly...
 - [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
   Fit: 4 | budget stated, verify scope and currency
@@ -185,6 +180,11 @@ Updated 2026-12-12 13:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: check eligibility: Belgium, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States; seniority requirement needs review
   > About Rancho BioSciences, LLC Rancho BioSciences is a fully remote provider of biomedical data curation and data science services for pharma and biotech, spanning drug discovery through translational research. Our teams of scientists, data engineers, and software experts deliver end-to-end solutions across data curation, management, mining, and analysis to help customers accelerate R&D. We partner long-term with blue-chip clients and emerging biotechs around the world, bringing scientific rigor, quality, and a customer-first mindset to every engagement.About the role This role is for a scie...
+- [Lifted (an Upwork Company): #142710 - Workday Extend and Orchestrate Integration Developer](https://himalayas.app/companies/lifted-an-upwork-company/jobs/142710-workday-extend-and-orchestrate-integration-developer)  
+  Himalayas | posted Dec 11 13:27 UTC | score 4 | automation, javascript, ai agent, ai
+  Fit: -2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > This contractor will bring hands-on experience across traditional Workday integration development, Extend, newer technologies such as Workday Orchestrate, and emerging capabilities in AI agent development and MCP tools. This combination of skills will help accelerate adoption of new technologies while continuing to support and enhance the existing integration landscape. This is a highly technical, hands-on development role: the contractor will actively design, build, test, troubleshoot and deploy Workday integrations, not simply provide guidance or oversight. Enterprise experience strongly...
 - [micro1: iPhone Video Recorder (US)](https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-us)  
   Himalayas | posted Dec 09 23:20 UTC | score 3 | **USD 16 to 20/hourly** | problem: website repair
   Fit: -10 | website repair; explicit hiring intent; budget stated, verify scope and currency
