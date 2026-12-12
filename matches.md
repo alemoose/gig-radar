@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 06:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 06:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,11 +95,6 @@ Updated 2026-12-12 06:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Belize, Canada, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama, United States; seniority requirement needs review
   > Senior Client Success Manager Location: Remote — United States or Canada (exceptional candidates based in Central America will also be considered) Employment Type: Full-time independent contractor (1099 for U.S. candidates) Schedule: Monday–Friday, 9 AM–5 PM ET Base Pay: $5,000–$6,000 USD/month ($60,000–$72,000 USD/year) Variable Compensation: Recurring upgrade commissions + quarterly performance bonuses Projected OTE: $90,000–$96,000 USD/year (performance-based, not guaranteed) Portfolio: About 114 active clients, with team support Own client outcomes, diagnose the full funnel, and help a...
-- [Anthropic: Manufacturing Engineer](https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 09 06:01 UTC | score 6 | **$320,000** | full-stack, anthropic, claude, gpt, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote-Friendly, United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.About the team We're a small team building the physical infrastructure that Anthropic's frontier AI runs on, including new kinds of hardware that we design ourselves. We build and test real hardware early, we move f...
 - [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
   HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
   Fit: 10 | 
