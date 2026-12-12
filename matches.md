@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 21:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 21:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -150,11 +150,6 @@ Updated 2026-12-12 21:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > We are looking for a Senior DevOps Engineer based in the US to implement cloud infrastructure and deployment capabilities for application and workload migrations to Google Cloud Platform (GCP) for a major U.S. telecom client. You will work within a client-defined migration strategy, technical architecture, backlog and delivery process. This is a hands-on senior engineering role. You will independently execute complex migration tasks, make implementation decisions within approved designs, troubleshoot difficult issues and support other DevOps engineers through reviews and technical guidance....
-- [ADVATIX - Advanced Supply Chain and Logistics: Temporary Quality Compliance Senior Specialist- Remote](https://himalayas.app/companies/advatix-advanced-supply-chain-and-logistics/jobs/temporary-quality-compliance-senior-specialist-remote)  
-  Himalayas | posted Dec 09 21:11 UTC | score 3 | problem: data collection
-  Fit: 1 | data collection; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Temporary Quality Compliance Senior Specialist HRforGrowth® is engaged as the exclusive talent acquisition partner to conduct this search on behalf of a client organization that is hiring for this role. HRforGrowth is not the employer for this position. HRforGrowth identifies, evaluates, and presents top-tier candidates through its global talent acquisition practice; all employment decisions — including final selection, offer terms, compensation, and conditions of employment — are made solely by the hiring organization. PRIMARY OBJECTIVE OF POSITION: This position is a Quality Compliance Se...
 - [Mercor: AI Safety Specialist - Fully Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-84-hr-3103316500)  
   Himalayas | posted Dec 10 23:30 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
   Fit: 0 | budget stated, verify scope and currency
