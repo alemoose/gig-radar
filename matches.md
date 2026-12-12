@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 01:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 02:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-12-12 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | 
   Check: budget unknown
   > customer support jira saas sys admin python technical dev testing api exec ops medical recruiter engineer digital nomad About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healt...
-- [Location: Costa Rica (UTC-6)](https://news.ycombinator.com/item?id=50858341)  
-  HN Who is hiring | posted Dec 11 19:55 UTC | score 3 | postgresql, saas, ai
-  Fit: 13 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS plat...
 - [The Motley Fool: GEO and SEO Strategy Consultant](https://himalayas.app/companies/the-motley-fool/jobs/geo-and-seo-strategy-consultant)  
   Himalayas | posted Dec 11 07:57 UTC | score 4 | **USD 85 to 105/hourly** | automation, agents, prompt, ai
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
@@ -110,6 +105,11 @@ Updated 2026-12-12 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown
   > Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 m...
+- [Location: Costa Rica (UTC-6)](https://news.ycombinator.com/item?id=50858341)  
+  HN Who is hiring | posted Dec 11 19:55 UTC | score 3 | postgresql, saas, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS plat...
 - [Elation Health: Director, Customer Services](https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858)  
   Remote OK | posted Dec 11 00:20 UTC | score 3 | **$190,000-220,000** | automation, saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
