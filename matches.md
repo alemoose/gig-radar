@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 12:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 12:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-12 12:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown
   > Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions...
-- [EVB: Business Professional - Enterprise AI Agent Testing](https://himalayas.app/companies/evb/jobs/business-professional-enterprise-ai-agent-testing)  
-  Himalayas | posted Dec 11 12:30 UTC | score 5 | **USD 25 to 45/hourly** | ai agent, agents, claude, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Role Title: Business Professional - Enterprise AI Agent Testing Role Type: Contractor Location: U.S based Opportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work i...
 - [afterquery: Technical Content Writer (Contract)](https://himalayas.app/companies/afterquery/jobs/technical-content-writer-contract)  
   Himalayas | posted Dec 10 16:57 UTC | score 3 | **USD 60 to 60/hourly** | anthropic, openai, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -90,6 +85,11 @@ Updated 2026-12-12 12:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown
   > Hi Akademeia team! Your project is a great match for my background. I'm the founder of EaseWerk Digital, a Berlin-based software development company with extensive hands-on experience in Supabase, PostgreSQL, React, TypeScript, API integrations and AI-assisted development. I'd love to help take Boardroom from its current prototype to a secure, scalable, production-ready platform, with particular attention to tenant isolation, authentication, data integrity and automated testing. I'm interested in a long-term, part-time B2B collaboration from January 2027. Website: https://easewerk.de Email:...
+- [EVB: Business Professional - Enterprise AI Agent Testing](https://himalayas.app/companies/evb/jobs/business-professional-enterprise-ai-agent-testing)  
+  Himalayas | posted Dec 11 12:30 UTC | score 5 | **USD 25 to 45/hourly** | ai agent, agents, claude, ai
+  Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Role Title: Business Professional - Enterprise AI Agent Testing Role Type: Contractor Location: U.S based Opportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work i...
 - [EVB: Independent Consultant/Entrepreneur, Sales, Marketing & Business Strategy (Domai](https://himalayas.app/companies/evb/jobs/independent-consultant-entrepreneur-sales-marketing-business-strategy-domai)  
   Himalayas | posted Dec 11 06:53 UTC | score 4 | automation, workflow, saas, ai
   Fit: 8 | 
