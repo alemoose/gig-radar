@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 22:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -145,11 +145,6 @@ Updated 2026-12-12 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS plat...
-- [REW Technology: Senior DevOps Engineer (GCP Migration)](https://himalayas.app/companies/rew-technology/jobs/senior-devops-engineer-gcp-migration-6898379939)  
-  Himalayas | posted Dec 09 22:45 UTC | score 3 | automation, automate, python
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > We are looking for a Senior DevOps Engineer based in the US to implement cloud infrastructure and deployment capabilities for application and workload migrations to Google Cloud Platform (GCP) for a major U.S. telecom client. You will work within a client-defined migration strategy, technical architecture, backlog and delivery process. This is a hands-on senior engineering role. You will independently execute complex migration tasks, make implementation decisions within approved designs, troubleshoot difficult issues and support other DevOps engineers through reviews and technical guidance....
 - [Mercor: AI Safety Specialist - Fully Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-84-hr-3103316500)  
   Himalayas | posted Dec 10 23:30 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
   Fit: 0 | budget stated, verify scope and currency
