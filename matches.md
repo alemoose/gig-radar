@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-11 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 00:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,21 @@ Updated 2026-12-11 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown
   > Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions...
+- [EVB: Business Professional - Enterprise AI Agent Testing](https://himalayas.app/companies/evb/jobs/business-professional-enterprise-ai-agent-testing)  
+  Himalayas | posted Dec 11 12:30 UTC | score 5 | **USD 25 to 45/hourly** | ai agent, agents, claude, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Role Title: Business Professional - Enterprise AI Agent Testing Role Type: Contractor Location: U.S based Opportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work i...
 - [afterquery: Technical Content Writer (Contract)](https://himalayas.app/companies/afterquery/jobs/technical-content-writer-contract)  
   Himalayas | posted Dec 10 16:57 UTC | score 3 | **USD 60 to 60/hourly** | anthropic, openai, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About AfterQuery AfterQuery is an applied research lab curating data solutions for foundation model development. We serve every frontier AI lab with the mission of delivering the best data to power the best models. In doing so, we can make expertise that once took a lifetime to build available to anyone who needs it. Our customers are the ones building the foundation models themselves and our work sits directly in the loop of how those systems improve. This is a rare opportunity to join a company at a defining moment in AI. Forbes reported that we could be YC's fastest unicorn, reportedly r...
+- [EVB: Independent Consultant/Entrepreneur, Sales, Marketing & Business Strategy (Domai](https://himalayas.app/companies/evb/jobs/independent-consultant-entrepreneur-sales-marketing-business-strategy-domai)  
+  Himalayas | posted Dec 11 06:53 UTC | score 4 | automation, workflow, saas, ai
+  Fit: 14 | 
+  Check: budget unknown; check eligibility: Canada, United States
+  > Role Title: Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert) Role Type: Contractor Location: Remote (US & Canada) Engaging Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert)s to contribute domain expertise to a customer's project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Scope of Work Leverage your sales, marketing, and b...
 - [CertifyOS: Technical Support Engineer Contract](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829)  
   Remote OK | posted Dec 10 00:00 UTC | score 7 | api integration, automation, automate, workflow, python, saas
   Fit: 14 | 
@@ -45,6 +55,11 @@ Updated 2026-12-11 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS plat...
+- [The Motley Fool: GEO and SEO Strategy Consultant](https://himalayas.app/companies/the-motley-fool/jobs/geo-and-seo-strategy-consultant)  
+  Himalayas | posted Dec 11 07:57 UTC | score 4 | **USD 85 to 105/hourly** | automation, agents, prompt, ai
+  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Who are we? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we've helped people make better investment decisions through transparency, education, and Foolish fun. Our Fool.com, Editorial, Front-End Marketing, and Technology teams work together to get great investing ideas in front of people searching for them, in traditional search and in AI-generated answers.What's the engagement? We're looking for a GEO and SEO strategy consultant to deliver one prioritized plan for how Fool.com is found in traditiona...
 - [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
   Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
   Fit: 13 | workflow repair; explicit hiring intent
@@ -70,6 +85,21 @@ Updated 2026-12-11 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Backend Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex engineering tasks. Review model-generated code for correctness, quality, maintainability, and performance. Identify bugs, edge cases, and failure modes in model outp...
+- [micro1: Korean-Speaking Paid Video Recording Opportunity (US)](https://himalayas.app/companies/micro1/jobs/korean-speaking-paid-video-recording-opportunity-us)  
+  Himalayas | posted Dec 11 16:27 UTC | score 3 | **$8 to $264** | problem: website repair
+  Fit: 11 | website repair; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; check eligibility: United States; seniority requirement needs review
+  > Role Title: Korean-Speaking iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at leas...
+- [micro1: Mandarin-Speaking Paid Video Recording Opportunity (US)](https://himalayas.app/companies/micro1/jobs/mandarin-speaking-paid-video-recording-opportunity-us)  
+  Himalayas | posted Dec 11 16:27 UTC | score 3 | **$8 to $264** | problem: website repair
+  Fit: 11 | website repair; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; check eligibility: United States; seniority requirement needs review
+  > Role Title: Mandarin-Speaking iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at le...
+- [Limitless Agency: Client Success Manager for Digital Marketing and Lead Generation Agency](https://himalayas.app/companies/limitless-agency/jobs/client-success-manager-for-digital-marketing-and-lead-generation-agency)  
+  Himalayas | posted Dec 11 16:05 UTC | score 3 | **USD 5000 to 6000/monthly** | automation, claude, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Belize, Canada, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama, United States; seniority requirement needs review
+  > Senior Client Success Manager Location: Remote — United States or Canada (exceptional candidates based in Central America will also be considered) Employment Type: Full-time independent contractor (1099 for U.S. candidates) Schedule: Monday–Friday, 9 AM–5 PM ET Base Pay: $5,000–$6,000 USD/month ($60,000–$72,000 USD/year) Variable Compensation: Recurring upgrade commissions + quarterly performance bonuses Projected OTE: $90,000–$96,000 USD/year (performance-based, not guaranteed) Portfolio: About 114 active clients, with team support Own client outcomes, diagnose the full funnel, and help a...
 - [Anthropic: Manufacturing Engineer](https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 09 06:01 UTC | score 6 | **$320,000** | full-stack, anthropic, claude, gpt, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -125,6 +155,11 @@ Updated 2026-12-11 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: URL: http://www.productiveplayhouse.com German AI Product Evaluator/ KI-Produkttester / AI Product Evaluator (Deutsch) The Project Productive Playhouse is building a talent pool of German speakers for an upcoming project testing and evaluating leading AI chatbots. The objective is to enhance response quality through direct user interaction with the various AI models. Open to freelancers based outside the U.S. This is more than one job. Apply once, and we'll keep you in mind for this project — and future ones that need your language skills.The Details We’re looking for independ...
+- [Lifted (an Upwork Company): #142710 - Workday Extend and Orchestrate Integration Developer](https://himalayas.app/companies/lifted-an-upwork-company/jobs/142710-workday-extend-and-orchestrate-integration-developer)  
+  Himalayas | posted Dec 11 13:27 UTC | score 4 | automation, javascript, ai agent, ai
+  Fit: 4 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > This contractor will bring hands-on experience across traditional Workday integration development, Extend, newer technologies such as Workday Orchestrate, and emerging capabilities in AI agent development and MCP tools. This combination of skills will help accelerate adoption of new technologies while continuing to support and enhance the existing integration landscape. This is a highly technical, hands-on development role: the contractor will actively design, build, test, troubleshoot and deploy Workday integrations, not simply provide guidance or oversight. Enterprise experience strongly...
 - [Right Side Up: Freelance Copywriting Consultant](https://himalayas.app/companies/right-side-up/jobs/freelance-copywriting-consultant)  
   Himalayas | posted Dec 09 19:38 UTC | score 4 | chatgpt, claude, stripe, ai
   Fit: 3 | explicit hiring intent
