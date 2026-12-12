@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 00:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 00:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -120,6 +120,11 @@ Updated 2026-12-12 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown
   > Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 m...
+- [Elation Health: Director, Customer Services](https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858)  
+  Remote OK | posted Dec 11 00:20 UTC | score 3 | **$190,000-220,000** | automation, saas, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > customer support Our team is committed to enhancing physician and patient quality of life through Elation Health, a SaaS cloud-based clinical platform. Since inception, weâve been focused on exceptional customer experience that delights our customers and enables physicians to deliver phenomenal care to patients. The Director, Customer Services is the accountable executive for Elationâs Onboarding and Professional Services functions and the delivery teams behind them, responsible for delivering on our customer commitments and outcomes. This leader reports to the VP, Customer Operations a...
 - [Miratech: Vice-President, Revenue Operations](https://himalayas.app/companies/miratech/jobs/vice-president-revenue-operations-8592622539)  
   Himalayas | posted Dec 10 22:47 UTC | score 5 | automation, saas, problem: lead intake
   Fit: 5 | lead intake; explicit hiring intent
@@ -150,11 +155,6 @@ Updated 2026-12-12 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
   > Description Verbio develops cutting-edge technology around the widest range of Human-Machine communications through natural language. By joining our teams, you will acquire broad knowledge on our Artificial Intelligence technology and products, which include Voice Biometrics, Speech Recognition, Text-to-Speech Conversion, Cognitive NLU, Conversational sensors and Virtual Assistants and Chatbots. Our products are based on the latest Neural Networks and Machine Learning Techniques and by working on their implementation on real use cases, you will be closely participating in their configuratio...
-- [Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)](https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 09 00:20 UTC | score 3 | **$20.00** | full-stack, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: URL: http://www.productiveplayhouse.com German AI Product Evaluator/ KI-Produkttester / AI Product Evaluator (Deutsch) The Project Productive Playhouse is building a talent pool of German speakers for an upcoming project testing and evaluating leading AI chatbots. The objective is to enhance response quality through direct user interaction with the various AI models. Open to freelancers based outside the U.S. This is more than one job. Apply once, and we'll keep you in mind for this project — and future ones that need your language skills.The Details We’re looking for independ...
 - [Lifted (an Upwork Company): #142710 - Workday Extend and Orchestrate Integration Developer](https://himalayas.app/companies/lifted-an-upwork-company/jobs/142710-workday-extend-and-orchestrate-integration-developer)  
   Himalayas | posted Dec 11 13:27 UTC | score 4 | automation, javascript, ai agent, ai
   Fit: 4 | 
