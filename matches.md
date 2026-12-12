@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-12 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) |...](https://news.ycombinator.com/item?id=50862074)  
   HN Who is hiring | posted Dec 12 02:45 UTC | score 9 | full-stack, playwright, typescript, agents, react, ai
-  Fit: 35 | posted within 6 hours; explicit hiring intent
+  Fit: 29 | explicit hiring intent
   Check: budget unknown
   > Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, and we use AI coding...
 - [Instacart: Senior AI Applications Engineer, Finance](https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
