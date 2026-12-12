@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 04:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 04:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -180,11 +180,6 @@ Updated 2026-12-12 04:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > marketing About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance. At Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 countries since it launched in November 2019. Our movement is gaining traction, putting us in the top 0.1% of Twitch streamers and the top 1% of YouTube channels. And weâre working on e...
-- [Veriforce: Solution Data Architect](https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801)  
-  Remote OK | posted Dec 09 04:20 UTC | score 3 | automation, saas, ai
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > programming At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing, and compliance while providing powerful analytics and insights. Beyond software, we offer expert support, training, and consulting so our clients can operate with confidence. Together, weâre making workplaces safer every day. Veriforce is seeking a Solution Data Architect to establish and lead its global data architecture c...
 - [Mercor: AI Safety Specialist - Fully Remote | Upto $84/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-84-hr-3103316500)  
   Himalayas | posted Dec 10 23:30 UTC | score 3 | **USD 70 to 84/hourly** | prompt, ai
   Fit: 0 | budget stated, verify scope and currency
