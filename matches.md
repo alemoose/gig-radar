@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 16:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 16:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-12 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown
   > Location: Abuja, Nigeria (UTC+1) Remote: Yes Willing to relocate: Yes, abroad Technologies: React Native, Expo, EAS, TypeScript, React, Next.js (App Router), Tailwind, TanStack Query, Zod, Supabase, PostgreSQL, Firebase, Socket.IO, Paystack, Vitest, Sentry Résumé/CV: on request (email below) Email: paulcollins484 [at] gmail [dot] com GitHub: github.com/PCollinx Mobile & frontend engineer, open to full-time, part-time or contract. - Lead mobile at eCampusMart: React Native/Expo marketplace with Paystack wallet + withdrawals, real-time Socket.IO chat, push notifications. iOS + Android, in bet...
-- [Hi James,](https://news.ycombinator.com/item?id=50824515)  
-  HN Who is hiring | posted Dec 09 16:18 UTC | score 8 | full-stack, postgresql, typescript, workflow, node.js, claude
-  Fit: 16 | 
-  Check: budget unknown
-  > Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions...
 - [afterquery: Technical Content Writer (Contract)](https://himalayas.app/companies/afterquery/jobs/technical-content-writer-contract)  
   Himalayas | posted Dec 10 16:57 UTC | score 3 | **USD 60 to 60/hourly** | anthropic, openai, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -65,16 +60,6 @@ Updated 2026-12-12 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Backend Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex engineering tasks. Review model-generated code for correctness, quality, maintainability, and performance. Identify bugs, edge cases, and failure modes in model outp...
-- [micro1: Korean-Speaking Paid Video Recording Opportunity (US)](https://himalayas.app/companies/micro1/jobs/korean-speaking-paid-video-recording-opportunity-us)  
-  Himalayas | posted Dec 11 16:27 UTC | score 3 | **$8 to $264** | problem: website repair
-  Fit: 11 | website repair; explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; check eligibility: United States; seniority requirement needs review
-  > Role Title: Korean-Speaking iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at leas...
-- [micro1: Mandarin-Speaking Paid Video Recording Opportunity (US)](https://himalayas.app/companies/micro1/jobs/mandarin-speaking-paid-video-recording-opportunity-us)  
-  Himalayas | posted Dec 11 16:27 UTC | score 3 | **$8 to $264** | problem: website repair
-  Fit: 11 | website repair; explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; check eligibility: United States; seniority requirement needs review
-  > Role Title: Mandarin-Speaking iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at le...
 - [Turing Enterprise Inc.: Shipping Receiving and Inventory Clerks](https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875)  
   Remote OK | posted Dec 11 16:00 UTC | score 3 | workflow, agents, ai
   Fit: 11 | explicit hiring intent
@@ -110,6 +95,16 @@ Updated 2026-12-12 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Who are we? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we've helped people make better investment decisions through transparency, education, and Foolish fun. Our Fool.com, Editorial, Front-End Marketing, and Technology teams work together to get great investing ideas in front of people searching for them, in traditional search and in AI-generated answers.What's the engagement? We're looking for a GEO and SEO strategy consultant to deliver one prioritized plan for how Fool.com is found in traditiona...
+- [micro1: Korean-Speaking Paid Video Recording Opportunity (US)](https://himalayas.app/companies/micro1/jobs/korean-speaking-paid-video-recording-opportunity-us)  
+  Himalayas | posted Dec 11 16:27 UTC | score 3 | **$8 to $264** | problem: website repair
+  Fit: 5 | website repair; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; check eligibility: United States; seniority requirement needs review
+  > Role Title: Korean-Speaking iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at leas...
+- [micro1: Mandarin-Speaking Paid Video Recording Opportunity (US)](https://himalayas.app/companies/micro1/jobs/mandarin-speaking-paid-video-recording-opportunity-us)  
+  Himalayas | posted Dec 11 16:27 UTC | score 3 | **$8 to $264** | problem: website repair
+  Fit: 5 | website repair; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; check eligibility: United States; seniority requirement needs review
+  > Role Title: Mandarin-Speaking iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at le...
 - [Limitless Agency: Client Success Manager for Digital Marketing and Lead Generation Agency](https://himalayas.app/companies/limitless-agency/jobs/client-success-manager-for-digital-marketing-and-lead-generation-agency)  
   Himalayas | posted Dec 11 16:05 UTC | score 3 | **USD 5000 to 6000/monthly** | automation, claude, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
