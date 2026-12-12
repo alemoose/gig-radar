@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 23:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 23:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -160,8 +160,3 @@ Updated 2026-12-12 23:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > This contractor will bring hands-on experience across traditional Workday integration development, Extend, newer technologies such as Workday Orchestrate, and emerging capabilities in AI agent development and MCP tools. This combination of skills will help accelerate adoption of new technologies while continuing to support and enhance the existing integration landscape. This is a highly technical, hands-on development role: the contractor will actively design, build, test, troubleshoot and deploy Workday integrations, not simply provide guidance or oversight. Enterprise experience strongly...
-- [micro1: iPhone Video Recorder (US)](https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-us)  
-  Himalayas | posted Dec 09 23:20 UTC | score 3 | **USD 16 to 20/hourly** | problem: website repair
-  Fit: -10 | website repair; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Role Title: iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone, up to 10 videos in total. Each video must be at least 3 minutes of continuous recording. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment...
