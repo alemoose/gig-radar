@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -155,11 +155,6 @@ Updated 2026-12-12 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States URL: https://us.macmillan.com As our Content Developer at Macmillan Learning, you'll define and execute the editorial and instructional vision for complex, multi-format print and digital educational products across our Bedford, Freeman & Worth (BFW) portfolio. You'll review and shape core text, assessments, videos, and interactive activities, and partner closely with authors, subject matter experts, freelancers, and internal product and content teams to ensure every resource is accurate, inclusive, and aligned with course goals. Reporting to the Director, Content...
-- [Right Side Up: Freelance Copywriting Consultant](https://himalayas.app/companies/right-side-up/jobs/freelance-copywriting-consultant)  
-  Himalayas | posted Dec 09 19:38 UTC | score 4 | chatgpt, claude, stripe, ai
-  Fit: 3 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Please note, this posting is to highlight joining Right Side Up's talent collective specifically and is not representing an internal full-time role, or a current opportunity with a client. Right Side Up is a collective of premium marketing talent—with all of the marketing chops, and none of the agency fluff. We're trusted by the most respected early-stage ventures, the fastest-growing tech companies, and well-established Fortune 500 teams to do one thing better: Growth. We have over 1400+ clients including Reddit, Robinhood, Lyft, Gusto, Stripe, Rippling, Shopify, Noom, Hinge Health, Kikoff...
 - [REW Technology: Senior DevOps Engineer (GCP Migration)](https://himalayas.app/companies/rew-technology/jobs/senior-devops-engineer-gcp-migration-6898379939)  
   Himalayas | posted Dec 09 22:45 UTC | score 3 | automation, automate, python
   Fit: 1 | explicit hiring intent
