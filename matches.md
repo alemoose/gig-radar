@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 06:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-12 07:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-12 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About AfterQuery AfterQuery is an applied research lab curating data solutions for foundation model development. We serve every frontier AI lab with the mission of delivering the best data to power the best models. In doing so, we can make expertise that once took a lifetime to build available to anyone who needs it. Our customers are the ones building the foundation models themselves and our work sits directly in the loop of how those systems improve. This is a rare opportunity to join a company at a defining moment in AI. Forbes reported that we could be YC's fastest unicorn, reportedly r...
-- [EVB: Independent Consultant/Entrepreneur, Sales, Marketing & Business Strategy (Domai](https://himalayas.app/companies/evb/jobs/independent-consultant-entrepreneur-sales-marketing-business-strategy-domai)  
-  Himalayas | posted Dec 11 06:53 UTC | score 4 | automation, workflow, saas, ai
-  Fit: 14 | 
-  Check: budget unknown; check eligibility: Canada, United States
-  > Role Title: Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert) Role Type: Contractor Location: Remote (US & Canada) Engaging Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert)s to contribute domain expertise to a customer's project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Scope of Work Leverage your sales, marketing, and b...
 - [CertifyOS: Technical Support Engineer Contract](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829)  
   Remote OK | posted Dec 10 00:00 UTC | score 7 | api integration, automation, automate, workflow, python, saas
   Fit: 14 | 
@@ -100,6 +95,11 @@ Updated 2026-12-12 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown
   > Hi Akademeia team! Your project is a great match for my background. I'm the founder of EaseWerk Digital, a Berlin-based software development company with extensive hands-on experience in Supabase, PostgreSQL, React, TypeScript, API integrations and AI-assisted development. I'd love to help take Boardroom from its current prototype to a secure, scalable, production-ready platform, with particular attention to tenant isolation, authentication, data integrity and automated testing. I'm interested in a long-term, part-time B2B collaboration from January 2027. Website: https://easewerk.de Email:...
+- [EVB: Independent Consultant/Entrepreneur, Sales, Marketing & Business Strategy (Domai](https://himalayas.app/companies/evb/jobs/independent-consultant-entrepreneur-sales-marketing-business-strategy-domai)  
+  Himalayas | posted Dec 11 06:53 UTC | score 4 | automation, workflow, saas, ai
+  Fit: 8 | 
+  Check: budget unknown; check eligibility: Canada, United States
+  > Role Title: Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert) Role Type: Contractor Location: Remote (US & Canada) Engaging Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert)s to contribute domain expertise to a customer's project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Scope of Work Leverage your sales, marketing, and b...
 - [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
   HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
   Fit: 8 | 
