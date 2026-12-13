@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-13 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown
   > APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, a...
-- [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
-  Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
-  Fit: 13 | workflow repair; explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Prominence is looking for an Epic Willow Inventory Analyst to support one of the nation's leading academic medical centers as it rolls out Willow Inventory across its hospitals. The implementation is already underway and is scheduled to go live in August 2027. You'll join the project team for the rest of the lifecycle, from workflow design and build through go-live and post-live stabilization. Alongside your analyst work, you'll handle light project coordination to keep the work on track.Who We Are Prominence is a healthcare and life sciences technology and consulting firm dedicated to help...
 - [Doma: IT Specialist](https://himalayas.app/companies/doma/jobs/it-specialist-5281672195)  
   Himalayas | posted Dec 10 20:37 UTC | score 4 | **USD 27 to 32/hourly** | automation, workflow, agents, ai
   Fit: 12 | budget stated, verify scope and currency
