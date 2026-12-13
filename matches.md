@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 22:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2026-12-13 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Join Miratech as our Vise-President, Revenue Operations and lead the operating model behind our global commercial organization. The role exists to lead operations across Sales, Marketing, Alliances, and SDRs, aligning planning, processes, systems, and data to drive predictable growth and commercial efficiency in coordination with Finance and Delivery. You will partner with the CRO, Finance, Delivery, and commercial leaders to turn strategy into coordinated planning, reliable forecasts, consistent processes, and actionable insights. From lead management and strategic accounts to alliances, s...
-- [ConCntric: Contract Product & Content Marketing Lead](https://himalayas.app/companies/concntric/jobs/contract-product-content-marketing-lead)  
-  Himalayas | posted Dec 10 22:39 UTC | score 3 | **USD 100 to 120/hourly** | chatgpt, claude, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > ConCntric is the builder's operating system for preconstruction — bringing together all facets of precon (pursuit, budgeting, design alignment, risk and procurement) into one place, with the builder's playbook built in and Amplify, our agentic AI, working inside each customer's own data. ConCntric was designed from decades of running precon at a top-10 general contractor, and it shows. General contractors including Abbott, Consigli, Hathaway Dinwiddie and Pankow rely on ConCntric to plan with more certainty, pursue more work and give their teams back the hours lost to spreadsheets. Headquar...
 - [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
   Fit: 4 | budget stated, verify scope and currency
