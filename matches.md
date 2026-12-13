@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 16:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 16:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-13 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Remote - Ontario, Canada Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Reddit has a flexible workforce! If you happen to live close to one of our physical office locations our...
-- [The Language Doctors: Technical Lead – AI Document Workflows (OCR, LLMs, AWS GovCloud)](https://himalayas.app/companies/the-language-doctors/jobs/technical-lead-ai-document-workflows-ocr-llms-aws-govcloud)  
-  Himalayas | posted Dec 12 16:14 UTC | score 6 | typescript, workflow, prompt, python, ai
-  Fit: 13 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > We are looking for an experienced Technical Lead to own the architecture of a new AI document-processing and translation platform, lead the engineering team, and write production code. Vision-language models and OCR read documents in dozens of languages, including Korean and Japanese, many of them handwritten or poorly scanned. AI output is checked against deterministic rules, translation memories, and glossaries. Low-confidence work goes to human reviewers, and a qualified linguist approves every document before delivery. The platform runs in a FedRAMP-authorized AWS GovCloud environment....
 - [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
   Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
   Fit: 13 | workflow repair; explicit hiring intent
@@ -45,11 +40,6 @@ Updated 2026-12-13 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > If you’re good at what you do, you can work anywhere. If you’re the best at what you do, come work for Doma Technology.About Us Doma Technology LLC offers solutions for lenders, real estate professionals, title agents, and homeowners that make closings vastly simpler and more efficient, reducing cost and increasing customer satisfaction.Our Values Obsessively Entrepreneurial - We encourage calculated risk-taking, and we know that some of our best learning happens by making mistakes along the way. People First - We communicate with honesty and respect to our customers, colleagues, and partne...
-- [Noctyra: Applied AI Engineer](https://himalayas.app/companies/noctyra/jobs/applied-ai-engineer)  
-  Himalayas | posted Dec 10 16:05 UTC | score 6 | automation, automate, workflow, agents, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: Canada, United States
-  > This role puts a model or a service to work on a task with an agreed input, an agreed output, and an acceptable error. The work covers applied artificial intelligence, workflow automation where a person remains accountable, document intelligence, knowledge systems that cite their source, agents for one bounded job, and technical proofs of concept. The system is judged on the result that was written down before the build. A person can check that result. A proof of concept answers one question, and the answer may be to stop.Responsibilities Write the task, the source material, and the accepta...
 - [Turing Enterprise Inc.: Shipping Receiving and Inventory Clerks](https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875)  
   Remote OK | posted Dec 11 16:00 UTC | score 3 | workflow, agents, ai
   Fit: 11 | explicit hiring intent
@@ -65,6 +55,11 @@ Updated 2026-12-13 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: Canada, United States
   > Role Title: Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert) Role Type: Contractor Location: Remote (US & Canada) Engaging Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert)s to contribute domain expertise to a customer's project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Scope of Work Leverage your sales, marketing, and b...
+- [The Language Doctors: Technical Lead – AI Document Workflows (OCR, LLMs, AWS GovCloud)](https://himalayas.app/companies/the-language-doctors/jobs/technical-lead-ai-document-workflows-ocr-llms-aws-govcloud)  
+  Himalayas | posted Dec 12 16:14 UTC | score 6 | typescript, workflow, prompt, python, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > We are looking for an experienced Technical Lead to own the architecture of a new AI document-processing and translation platform, lead the engineering team, and write production code. Vision-language models and OCR read documents in dozens of languages, including Korean and Japanese, many of them handwritten or poorly scanned. AI output is checked against deterministic rules, translation memories, and glossaries. Low-confidence work goes to human reviewers, and a qualified linguist approves every document before delivery. The platform runs in a FedRAMP-authorized AWS GovCloud environment....
 - [AlphaSense: Sr. Talent Acquisition Partner](https://himalayas.app/companies/alphasense/jobs/sr-talent-acquisition-partner)  
   Himalayas | posted Dec 12 15:43 UTC | score 4 | **USD 50 to 70/hourly** | automate, workflow, claude, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
