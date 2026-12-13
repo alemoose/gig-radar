@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 11:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 12:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,11 +70,6 @@ Updated 2026-12-13 11:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown
   > design education coordinator testing web dev exec ops full time digital nomad Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or production logistics in manufacturing environments. Role Overview: In this role, you will contribute to projects that help evaluate and enhance AI systems using your supply chain and production coordination expertise. No prior AI experience is required. These projects will help you exp...
-- [Hi Akademeia team! Your project is a great match for my background.](https://news.ycombinator.com/item?id=50836936)  
-  HN Who is hiring | posted Dec 10 11:51 UTC | score 5 | postgresql, typescript, supabase, react, ai
-  Fit: 10 | 
-  Check: budget unknown
-  > Hi Akademeia team! Your project is a great match for my background. I'm the founder of EaseWerk Digital, a Berlin-based software development company with extensive hands-on experience in Supabase, PostgreSQL, React, TypeScript, API integrations and AI-assisted development. I'd love to help take Boardroom from its current prototype to a secure, scalable, production-ready platform, with particular attention to tenant isolation, authentication, data integrity and automated testing. I'm interested in a long-term, part-time B2B collaboration from January 2027. Website: https://easewerk.de Email:...
 - [EVB: Business Professional - Enterprise AI Agent Testing](https://himalayas.app/companies/evb/jobs/business-professional-enterprise-ai-agent-testing)  
   Himalayas | posted Dec 11 12:30 UTC | score 5 | **USD 25 to 45/hourly** | ai agent, agents, claude, ai
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
