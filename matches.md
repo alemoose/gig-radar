@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 03:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 04:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2026-12-13 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: Canada, United States
   > Role Title: Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert) Role Type: Contractor Location: Remote (US & Canada) Engaging Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert)s to contribute domain expertise to a customer's project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Scope of Work Leverage your sales, marketing, and b...
-- [Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)  
-  HN Who is hiring | posted Dec 10 03:51 UTC | score 4 | react native, typescript, gemini, openai
-  Fit: 8 | 
-  Check: budget unknown
-  > Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 m...
 - [AppZen: Enterprise Account Executive - US](https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877)  
   Remote OK | posted Dec 11 17:20 UTC | score 4 | **$130,000 to $150,000/yr** | automation, automate, saas, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
