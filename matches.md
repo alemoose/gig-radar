@@ -1,10 +1,20 @@
 # Gig radar
 
-Updated 2026-12-13 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Reddit: Senior Software Engineer, AI & Science Platform](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ai-science-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 13 18:31 UTC | score 12 | **$190,800** | full-stack, typescript, workflow, agents, python, react
+  Fit: 35 | app build; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Reddit has a flexible workforce! If you happen to live close to one of our physical office locations our d...
+- [Reddit: Senior Software Engineer, Agentic Ads Experience](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 13 18:31 UTC | score 10 | **$190,800** | automation, full-stack, javascript, workflow, agents, prompt
+  Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description Reddit's Ads business is at an inflection point, and generative AI is reshaping how adver...
 - [Instacart: Senior AI Applications Engineer, Finance](https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 18:33 UTC | score 16 | **$180,000** | embeddings, full-stack, typescript, anthropic, workflow, agents
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
@@ -15,11 +25,6 @@ Updated 2026-12-13 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown
   > APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, a...
-- [Reddit: Senior Software Engineer, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 12 18:32 UTC | score 6 | automation, full stack, full-stack, postgres, python, ai
-  Fit: 13 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Remote - Ontario, Canada Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Reddit has a flexible workforce! If you happen to live close to one of our physical office locations our...
 - [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
   Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
   Fit: 13 | workflow repair; explicit hiring intent
@@ -45,6 +50,11 @@ Updated 2026-12-13 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: Canada, United States
   > Role Title: Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert) Role Type: Contractor Location: Remote (US & Canada) Engaging Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert)s to contribute domain expertise to a customer's project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Scope of Work Leverage your sales, marketing, and b...
+- [Reddit: Senior Software Engineer, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 12 18:32 UTC | score 6 | automation, full stack, full-stack, postgres, python, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: Remote - Ontario, Canada Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Reddit has a flexible workforce! If you happen to live close to one of our physical office locations our...
 - [The Language Doctors: Technical Lead – AI Document Workflows (OCR, LLMs, AWS GovCloud)](https://himalayas.app/companies/the-language-doctors/jobs/technical-lead-ai-document-workflows-ocr-llms-aws-govcloud)  
   Himalayas | posted Dec 12 16:14 UTC | score 6 | typescript, workflow, prompt, python, ai
   Fit: 7 | explicit hiring intent
