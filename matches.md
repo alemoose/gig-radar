@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 18:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 18:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-13 18:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown
   > APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, a...
-- [Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-tim...](https://news.ycombinator.com/item?id=50841946)  
-  HN Who is hiring | posted Dec 10 18:20 UTC | score 4 | **$76k-98k** | typescript, node.js, agents, react
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-time | $76k-98k / $22-27/h / $38-54/h Taskdesk is an open-source (MIT) app that runs software agents on your own server from start to finish, with web, desktop and phone apps so people stay in control: https://github.com/taskdeskdev/taskdesk Stack: TypeScript, Node.js, React, Electron, Swift, Kotlin, Linux. Small team, quick decisions, all work in public. Employees, not contractors: wherever you live you get a local employment contrac...
 - [Reddit: Senior Software Engineer, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 12 18:32 UTC | score 6 | automation, full stack, full-stack, postgres, python, ai
   Fit: 13 | explicit hiring intent
