@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 12:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 12:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-13 12:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: Canada, United States
   > This role puts a model or a service to work on a task with an agreed input, an agreed output, and an acceptable error. The work covers applied artificial intelligence, workflow automation where a person remains accountable, document intelligence, knowledge systems that cite their source, agents for one bounded job, and technical proofs of concept. The system is judged on the result that was written down before the build. A person can check that result. A proof of concept answers one question, and the answer may be to stop.Responsibilities Write the task, the source material, and the accepta...
-- [Mercor: Backend Developer - Fully Remote | Upto $85/hr](https://himalayas.app/companies/mercor/jobs/backend-developer-fully-remote-upto-85-hr)  
-  Himalayas | posted Dec 10 12:03 UTC | score 4 | **USD 85 to 85/hourly** | agents, claude, gemini, ai
-  Fit: 12 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Backend Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex engineering tasks. Review model-generated code for correctness, quality, maintainability, and performance. Identify bugs, edge cases, and failure modes in model outp...
 - [Turing Enterprise Inc.: Shipping Receiving and Inventory Clerks](https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875)  
   Remote OK | posted Dec 11 16:00 UTC | score 3 | workflow, agents, ai
   Fit: 11 | explicit hiring intent
