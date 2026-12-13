@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 00:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 00:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,6 +40,16 @@ Updated 2026-12-13 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About AfterQuery AfterQuery is an applied research lab curating data solutions for foundation model development. We serve every frontier AI lab with the mission of delivering the best data to power the best models. In doing so, we can make expertise that once took a lifetime to build available to anyone who needs it. Our customers are the ones building the foundation models themselves and our work sits directly in the loop of how those systems improve. This is a rare opportunity to join a company at a defining moment in AI. Forbes reported that we could be YC's fastest unicorn, reportedly r...
+- [The Language Doctors: Technical Lead – AI Document Workflows (OCR, LLMs, AWS GovCloud)](https://himalayas.app/companies/the-language-doctors/jobs/technical-lead-ai-document-workflows-ocr-llms-aws-govcloud)  
+  Himalayas | posted Dec 12 16:14 UTC | score 6 | typescript, workflow, prompt, python, ai
+  Fit: 13 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > We are looking for an experienced Technical Lead to own the architecture of a new AI document-processing and translation platform, lead the engineering team, and write production code. Vision-language models and OCR read documents in dozens of languages, including Korean and Japanese, many of them handwritten or poorly scanned. AI output is checked against deterministic rules, translation memories, and glossaries. Low-confidence work goes to human reviewers, and a qualified linguist approves every document before delivery. The platform runs in a FedRAMP-authorized AWS GovCloud environment....
+- [AlphaSense: Sr. Talent Acquisition Partner](https://himalayas.app/companies/alphasense/jobs/sr-talent-acquisition-partner)  
+  Himalayas | posted Dec 12 15:43 UTC | score 4 | **USD 50 to 70/hourly** | automate, workflow, claude, ai
+  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, a...
 - [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
   Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
   Fit: 13 | workflow repair; explicit hiring intent
@@ -75,6 +85,11 @@ Updated 2026-12-13 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Role Title: Business Professional - Enterprise AI Agent Testing Role Type: Contractor Location: U.S based Opportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work i...
+- [Astrica: ServiceNow Technical Consultant -CMDB*](https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb)  
+  Himalayas | posted Dec 12 19:27 UTC | score 3 | automation, javascript, workflow
+  Fit: 8 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Astrica ServiceNow Technical Consultants bring their understanding of system and software architecture to implement solutions on the ServiceNow platform for our customers. They lead and prescribe clients to best practice and collaborate with team members to achieve project goals. Their ServiceNow skills are kept on the bleeding-edge, they innovate IP on the platform, and serve as technical subject matter experts to clients and teammates. What you’ll do: Dazzle clients! Participate in all technical aspects of delivering complex customer solutions on the ServiceNow platform, advising clients...
 - [EVB: Independent Consultant/Entrepreneur, Sales, Marketing & Business Strategy (Domai](https://himalayas.app/companies/evb/jobs/independent-consultant-entrepreneur-sales-marketing-business-strategy-domai)  
   Himalayas | posted Dec 11 06:53 UTC | score 4 | automation, workflow, saas, ai
   Fit: 8 | 
