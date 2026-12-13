@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 15:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 15:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-13 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > We are looking for an experienced Technical Lead to own the architecture of a new AI document-processing and translation platform, lead the engineering team, and write production code. Vision-language models and OCR read documents in dozens of languages, including Korean and Japanese, many of them handwritten or poorly scanned. AI output is checked against deterministic rules, translation memories, and glossaries. Low-confidence work goes to human reviewers, and a qualified linguist approves every document before delivery. The platform runs in a FedRAMP-authorized AWS GovCloud environment....
-- [AlphaSense: Sr. Talent Acquisition Partner](https://himalayas.app/companies/alphasense/jobs/sr-talent-acquisition-partner)  
-  Himalayas | posted Dec 12 15:43 UTC | score 4 | **USD 50 to 70/hourly** | automate, workflow, claude, ai
-  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, a...
 - [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
   Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
   Fit: 13 | workflow repair; explicit hiring intent
@@ -70,6 +65,11 @@ Updated 2026-12-13 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: Canada, United States
   > Role Title: Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert) Role Type: Contractor Location: Remote (US & Canada) Engaging Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert)s to contribute domain expertise to a customer's project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Scope of Work Leverage your sales, marketing, and b...
+- [AlphaSense: Sr. Talent Acquisition Partner](https://himalayas.app/companies/alphasense/jobs/sr-talent-acquisition-partner)  
+  Himalayas | posted Dec 12 15:43 UTC | score 4 | **USD 50 to 70/hourly** | automate, workflow, claude, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, a...
 - [AppZen: Enterprise Account Executive - US](https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877)  
   Remote OK | posted Dec 11 17:20 UTC | score 4 | **$130,000 to $150,000/yr** | automation, automate, saas, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
