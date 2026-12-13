@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 22:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-13 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > customer support Our team is committed to enhancing physician and patient quality of life through Elation Health, a SaaS cloud-based clinical platform. Since inception, weâve been focused on exceptional customer experience that delights our customers and enables physicians to deliver phenomenal care to patients. The Director, Customer Services is the accountable executive for Elationâs Onboarding and Professional Services functions and the delivery teams behind them, responsible for delivering on our customer commitments and outcomes. This leader reports to the VP, Customer Operations a...
-- [Miratech: Vice-President, Revenue Operations](https://himalayas.app/companies/miratech/jobs/vice-president-revenue-operations-8592622539)  
-  Himalayas | posted Dec 10 22:47 UTC | score 5 | automation, saas, problem: lead intake
-  Fit: 5 | lead intake; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Join Miratech as our Vise-President, Revenue Operations and lead the operating model behind our global commercial organization. The role exists to lead operations across Sales, Marketing, Alliances, and SDRs, aligning planning, processes, systems, and data to drive predictable growth and commercial efficiency in coordination with Finance and Delivery. You will partner with the CRO, Finance, Delivery, and commercial leaders to turn strategy into coordinated planning, reliable forecasts, consistent processes, and actionable insights. From lead management and strategic accounts to alliances, s...
 - [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
   Fit: 4 | budget stated, verify scope and currency
