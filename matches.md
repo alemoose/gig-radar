@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 01:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 01:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-13 01:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Role Title: Business Professional - Enterprise AI Agent Testing Role Type: Contractor Location: U.S based Opportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work i...
-- [Astrica: ServiceNow Technical Consultant -CMDB*](https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb)  
-  Himalayas | posted Dec 12 19:27 UTC | score 3 | automation, javascript, workflow
-  Fit: 8 | posted within 6 hours
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Astrica ServiceNow Technical Consultants bring their understanding of system and software architecture to implement solutions on the ServiceNow platform for our customers. They lead and prescribe clients to best practice and collaborate with team members to achieve project goals. Their ServiceNow skills are kept on the bleeding-edge, they innovate IP on the platform, and serve as technical subject matter experts to clients and teammates. What you’ll do: Dazzle clients! Participate in all technical aspects of delivering complex customer solutions on the ServiceNow platform, advising clients...
 - [EVB: Independent Consultant/Entrepreneur, Sales, Marketing & Business Strategy (Domai](https://himalayas.app/companies/evb/jobs/independent-consultant-entrepreneur-sales-marketing-business-strategy-domai)  
   Himalayas | posted Dec 11 06:53 UTC | score 4 | automation, workflow, saas, ai
   Fit: 8 | 
@@ -145,6 +140,11 @@ Updated 2026-12-13 01:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States URL: https://us.macmillan.com As our Content Developer at Macmillan Learning, you'll define and execute the editorial and instructional vision for complex, multi-format print and digital educational products across our Bedford, Freeman & Worth (BFW) portfolio. You'll review and shape core text, assessments, videos, and interactive activities, and partner closely with authors, subject matter experts, freelancers, and internal product and content teams to ensure every resource is accurate, inclusive, and aligned with course goals. Reporting to the Director, Content...
+- [Astrica: ServiceNow Technical Consultant -CMDB*](https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb)  
+  Himalayas | posted Dec 12 19:27 UTC | score 3 | automation, javascript, workflow
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Astrica ServiceNow Technical Consultants bring their understanding of system and software architecture to implement solutions on the ServiceNow platform for our customers. They lead and prescribe clients to best practice and collaborate with team members to achieve project goals. Their ServiceNow skills are kept on the bleeding-edge, they innovate IP on the platform, and serve as technical subject matter experts to clients and teammates. What you’ll do: Dazzle clients! Participate in all technical aspects of delivering complex customer solutions on the ServiceNow platform, advising clients...
 - [Location: Costa Rica (UTC-6)](https://news.ycombinator.com/item?id=50858341)  
   HN Who is hiring | posted Dec 11 19:55 UTC | score 3 | postgresql, saas, ai
   Fit: 1 | explicit hiring intent
