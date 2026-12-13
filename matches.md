@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 20:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 20:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-13 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown
   > APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, a...
-- [Doma: IT Specialist](https://himalayas.app/companies/doma/jobs/it-specialist-5281672195)  
-  Himalayas | posted Dec 10 20:37 UTC | score 4 | **USD 27 to 32/hourly** | automation, workflow, agents, ai
-  Fit: 12 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > If you’re good at what you do, you can work anywhere. If you’re the best at what you do, come work for Doma Technology.About Us Doma Technology LLC offers solutions for lenders, real estate professionals, title agents, and homeowners that make closings vastly simpler and more efficient, reducing cost and increasing customer satisfaction.Our Values Obsessively Entrepreneurial - We encourage calculated risk-taking, and we know that some of our best learning happens by making mistakes along the way. People First - We communicate with honesty and respect to our customers, colleagues, and partne...
 - [Turing Enterprise Inc.: Shipping Receiving and Inventory Clerks](https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875)  
   Remote OK | posted Dec 11 16:00 UTC | score 3 | workflow, agents, ai
   Fit: 11 | explicit hiring intent
@@ -115,11 +110,6 @@ Updated 2026-12-13 20:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States; seniority requirement needs review
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Red Teamer Type: Contract Compensation: $70–$84/hour Location: RemoteRole Responsibilities Design adversarial prompts to stress-test frontier AI models. Identify jailbreaks, unsafe behaviors, hallucinations, and policy failures. Evaluate model robustness across misinformation, cyber, biosecurity, fraud, political content, and other sen...
-- [Rancho BioSciences: Scientific Ontologist](https://himalayas.app/companies/rancho-biosciences/jobs/scientific-ontologist)  
-  Himalayas | posted Dec 10 20:35 UTC | score 3 | **USD 50 to 75/hourly** | claude, python, ai
-  Fit: 0 | budget stated, verify scope and currency
-  Check: check eligibility: Belgium, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States; seniority requirement needs review
-  > About Rancho BioSciences, LLC Rancho BioSciences is a fully remote provider of biomedical data curation and data science services for pharma and biotech, spanning drug discovery through translational research. Our teams of scientists, data engineers, and software experts deliver end-to-end solutions across data curation, management, mining, and analysis to help customers accelerate R&D. We partner long-term with blue-chip clients and emerging biotechs around the world, bringing scientific rigor, quality, and a customer-first mindset to every engagement.About the role This role is for a scie...
 - [Lifted (an Upwork Company): #142710 - Workday Extend and Orchestrate Integration Developer](https://himalayas.app/companies/lifted-an-upwork-company/jobs/142710-workday-extend-and-orchestrate-integration-developer)  
   Himalayas | posted Dec 11 13:27 UTC | score 4 | automation, javascript, ai agent, ai
   Fit: -2 | 
