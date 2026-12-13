@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-13 19:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 19:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -110,11 +110,6 @@ Updated 2026-12-13 19:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States URL: https://us.macmillan.com As our Content Developer at Macmillan Learning, you'll define and execute the editorial and instructional vision for complex, multi-format print and digital educational products across our Bedford, Freeman & Worth (BFW) portfolio. You'll review and shape core text, assessments, videos, and interactive activities, and partner closely with authors, subject matter experts, freelancers, and internal product and content teams to ensure every resource is accurate, inclusive, and aligned with course goals. Reporting to the Director, Content...
-- [Astrica: ServiceNow Technical Consultant -CMDB*](https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb)  
-  Himalayas | posted Dec 12 19:27 UTC | score 3 | automation, javascript, workflow
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Astrica ServiceNow Technical Consultants bring their understanding of system and software architecture to implement solutions on the ServiceNow platform for our customers. They lead and prescribe clients to best practice and collaborate with team members to achieve project goals. Their ServiceNow skills are kept on the bleeding-edge, they innovate IP on the platform, and serve as technical subject matter experts to clients and teammates. What you’ll do: Dazzle clients! Participate in all technical aspects of delivering complex customer solutions on the ServiceNow platform, advising clients...
 - [Location: Costa Rica (UTC-6)](https://news.ycombinator.com/item?id=50858341)  
   HN Who is hiring | posted Dec 11 19:55 UTC | score 3 | postgresql, saas, ai
   Fit: 1 | explicit hiring intent
@@ -135,3 +130,8 @@ Updated 2026-12-13 19:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -2 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > This contractor will bring hands-on experience across traditional Workday integration development, Extend, newer technologies such as Workday Orchestrate, and emerging capabilities in AI agent development and MCP tools. This combination of skills will help accelerate adoption of new technologies while continuing to support and enhance the existing integration landscape. This is a highly technical, hands-on development role: the contractor will actively design, build, test, troubleshoot and deploy Workday integrations, not simply provide guidance or oversight. Enterprise experience strongly...
+- [Astrica: ServiceNow Technical Consultant -CMDB*](https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb)  
+  Himalayas | posted Dec 12 19:27 UTC | score 3 | automation, javascript, workflow
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Astrica ServiceNow Technical Consultants bring their understanding of system and software architecture to implement solutions on the ServiceNow platform for our customers. They lead and prescribe clients to best practice and collaborate with team members to achieve project goals. Their ServiceNow skills are kept on the bleeding-edge, they innovate IP on the platform, and serve as technical subject matter experts to clients and teammates. What you’ll do: Dazzle clients! Participate in all technical aspects of delivering complex customer solutions on the ServiceNow platform, advising clients...
