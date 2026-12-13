@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-12 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-13 00:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-12 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About AfterQuery AfterQuery is an applied research lab curating data solutions for foundation model development. We serve every frontier AI lab with the mission of delivering the best data to power the best models. In doing so, we can make expertise that once took a lifetime to build available to anyone who needs it. Our customers are the ones building the foundation models themselves and our work sits directly in the loop of how those systems improve. This is a rare opportunity to join a company at a defining moment in AI. Forbes reported that we could be YC's fastest unicorn, reportedly r...
-- [CertifyOS: Technical Support Engineer Contract](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829)  
-  Remote OK | posted Dec 10 00:00 UTC | score 7 | api integration, automation, automate, workflow, python, saas
-  Fit: 14 | 
-  Check: budget unknown
-  > customer support jira saas sys admin python technical dev testing api exec ops medical recruiter engineer digital nomad About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healt...
 - [Prominence Advisors: Epic Willow Inventory Analyst](https://himalayas.app/companies/prominence-advisors/jobs/epic-willow-inventory-analyst)  
   Himalayas | posted Dec 10 19:35 UTC | score 4 | workflow, problem: workflow repair
   Fit: 13 | workflow repair; explicit hiring intent
@@ -130,11 +125,6 @@ Updated 2026-12-12 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > ConCntric is the builder's operating system for preconstruction — bringing together all facets of precon (pursuit, budgeting, design alignment, risk and procurement) into one place, with the builder's playbook built in and Amplify, our agentic AI, working inside each customer's own data. ConCntric was designed from decades of running precon at a top-10 general contractor, and it shows. General contractors including Abbott, Consigli, Hathaway Dinwiddie and Pankow rely on ConCntric to plan with more certainty, pursue more work and give their teams back the hours lost to spreadsheets. Headquar...
-- [OpenDor Media: Data Analyst (Temporary-Mat Leave Coverage)](https://himalayas.app/companies/opendor-media/jobs/data-analyst-temporary-mat-leave-coverage)  
-  Himalayas | posted Dec 09 23:48 UTC | score 3 | **USD 65000 to 70000/annual** | claude, python, ai
-  Fit: 5 | budget stated, verify scope and currency; small scope signal
-  Check: check eligibility: United States; seniority requirement needs review
-  > Description OpenDor Media is searching for a Data Analyst to cover a 6-month maternity leave, with the option to stay on long term, and keep the numbers our teams and funders rely on accurate, current and easy to use. You will answer data requests, build Looker Studio dashboards for fundraising, Unpacked for Educators, ConnectED and Amplified, and make sure the data in our BigQuery warehouse matches its sources. Every number you get right ends up in a real decision, a funder report, or a program that reaches more people. OpenDor Media is a leading global non-profit media company for the 21s...
 - [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
   Fit: 4 | budget stated, verify scope and currency
