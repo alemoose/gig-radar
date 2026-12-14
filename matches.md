@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 06:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 07:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-14 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Role Title: Business Professional - Enterprise AI Agent Testing Role Type: Contractor Location: U.S based Opportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work i...
-- [EVB: Independent Consultant/Entrepreneur, Sales, Marketing & Business Strategy (Domai](https://himalayas.app/companies/evb/jobs/independent-consultant-entrepreneur-sales-marketing-business-strategy-domai)  
-  Himalayas | posted Dec 11 06:53 UTC | score 4 | automation, workflow, saas, ai
-  Fit: 8 | 
-  Check: budget unknown; check eligibility: Canada, United States
-  > Role Title: Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert) Role Type: Contractor Location: Remote (US & Canada) Engaging Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert)s to contribute domain expertise to a customer's project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Scope of Work Leverage your sales, marketing, and b...
 - [Reddit: Senior Software Engineer, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 12 18:32 UTC | score 6 | automation, full stack, full-stack, postgres, python, ai
   Fit: 7 | explicit hiring intent
