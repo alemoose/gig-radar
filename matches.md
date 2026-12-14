@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 05:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 05:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-14 05:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | posted within 6 hours; explicit hiring intent
   Check: budget unknown
   > Location: Ludhiana, Punjab, India Remote: Yes (remote only, flexible timezone) Willing to relocate: No Technologies: C++, Python, Dart, TypeScript, JavaScript, C, SQL, Objective-C, FFI, Git, Docker, CMake, LLVM/Clang, QEMU, Linux, Flutter, React.js, Node.js, MongoDB Résumé/CV: https://drive.google.com/file/d/11mOaTltuKRq8GAkKPv3Ww2EHAfn... Email: gurleen72542@gmail.com Third-year B.Tech CS student at GNDEC (graduating May 2028, CGPA 8.98) and LFX Summer 2026 mentee at RISC-V International. Co-author of an accepted SC26 paper on posit arithmetic in sparse CG solvers, working with John Gustaf...
-- [Prowess Consulting: Project Manager (part-time)](https://himalayas.app/companies/prowess-consulting/jobs/project-manager-part-time)  
-  Himalayas | posted Dec 13 23:39 UTC | score 3 | **USD 55 to 60/hourly** | automate, agents, ai
-  Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > WHO WE ARE Prowess Consulting is a technology consultancy that helps some of the world’s largest technology enterprises define, manage, benchmark, and market their solutions and services. We invest the time to deeply understand our clients’ technologies, customers, and business objectives so we can help them develop the strategies and stories they need to succeed in the market.WHO YOU ARE Prowess is looking for a detail-oriented, efficient problem solver with experience managing engineering and content development projects to successful completion, ideally in a fast-paced consulting or mark...
 - [Reddit: Senior Software Engineer, Agentic Ads Experience](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 13 18:31 UTC | score 10 | **$190,800** | automation, full-stack, javascript, workflow, agents, prompt
   Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
@@ -30,6 +25,11 @@ Updated 2026-12-14 05:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instac...
+- [Prowess Consulting: Project Manager (part-time)](https://himalayas.app/companies/prowess-consulting/jobs/project-manager-part-time)  
+  Himalayas | posted Dec 13 23:39 UTC | score 3 | **USD 55 to 60/hourly** | automate, agents, ai
+  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > WHO WE ARE Prowess Consulting is a technology consultancy that helps some of the world’s largest technology enterprises define, manage, benchmark, and market their solutions and services. We invest the time to deeply understand our clients’ technologies, customers, and business objectives so we can help them develop the strategies and stories they need to succeed in the market.WHO YOU ARE Prowess is looking for a detail-oriented, efficient problem solver with experience managing engineering and content development projects to successful completion, ideally in a fast-paced consulting or mark...
 - [APPLICATIONS CLOSED](https://news.ycombinator.com/item?id=50862074)  
   HN Who is hiring | posted Dec 12 02:45 UTC | score 6 | full-stack, playwright, typescript, agents, react, ai
   Fit: 17 | explicit hiring intent
