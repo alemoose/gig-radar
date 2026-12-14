@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 17:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 17:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-14 17:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, a...
-- [AppZen: Enterprise Account Executive - US](https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877)  
-  Remote OK | posted Dec 11 17:20 UTC | score 4 | **$130,000 to $150,000/yr** | automation, automate, saas, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > sales AppZen is the leader in autonomous spend-to-pay software. Its patented artificial intelligence accurately and efficiently processes information from thousands of data sources so that organizations can better understand enterprise spend at scale to make smarter business decisions. It seamlessly integrates with existing accounts payable, expense, and card workflows to read, understand, and make real-time decisions based on your unique spend profile, leading to faster processing times and fewer instances of fraud or wasteful spend. Global enterprises, including one-third of the Fortune 5...
 - [Location: Costa Rica (UTC-6)](https://news.ycombinator.com/item?id=50858341)  
   HN Who is hiring | posted Dec 11 19:55 UTC | score 3 | postgresql, saas, ai
   Fit: 1 | explicit hiring intent
