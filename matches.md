@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 00:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 01:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2026-12-14 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Belize, Canada, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama, United States; seniority requirement needs review
   > Senior Client Success Manager Location: Remote — United States or Canada (exceptional candidates based in Central America will also be considered) Employment Type: Full-time independent contractor (1099 for U.S. candidates) Schedule: Monday–Friday, 9 AM–5 PM ET Base Pay: $5,000–$6,000 USD/month ($60,000–$72,000 USD/year) Variable Compensation: Recurring upgrade commissions + quarterly performance bonuses Projected OTE: $90,000–$96,000 USD/year (performance-based, not guaranteed) Portfolio: About 114 active clients, with team support Own client outcomes, diagnose the full funnel, and help a...
-- [Macmillan: Content Developer](https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 11 01:00 UTC | score 5 | **$70,000 to $85,500** | full-stack, workflow, chatgpt, claude, ai
-  Fit: 4 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States URL: https://us.macmillan.com As our Content Developer at Macmillan Learning, you'll define and execute the editorial and instructional vision for complex, multi-format print and digital educational products across our Bedford, Freeman & Worth (BFW) portfolio. You'll review and shape core text, assessments, videos, and interactive activities, and partner closely with authors, subject matter experts, freelancers, and internal product and content teams to ensure every resource is accurate, inclusive, and aligned with course goals. Reporting to the Director, Content...
 - [Babel Audio: Mandarin Chinese Conversation Partner (AI Training) - 普通话小组对话录制(用于AI训练)](https://himalayas.app/companies/babel-audio/jobs/mandarin-chinese-conversation-partner-ai-training-ai)  
   Himalayas | posted Dec 13 16:51 UTC | score 3 | **USD 12.25 to 17.5/hourly** | react, ai
   Fit: 1 | budget stated, verify scope and currency
