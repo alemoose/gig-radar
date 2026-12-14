@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 16:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 16:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,16 +60,6 @@ Updated 2026-12-14 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > sales AppZen is the leader in autonomous spend-to-pay software. Its patented artificial intelligence accurately and efficiently processes information from thousands of data sources so that organizations can better understand enterprise spend at scale to make smarter business decisions. It seamlessly integrates with existing accounts payable, expense, and card workflows to read, understand, and make real-time decisions based on your unique spend profile, leading to faster processing times and fewer instances of fraud or wasteful spend. Global enterprises, including one-third of the Fortune 5...
-- [micro1: Korean-Speaking Paid Video Recording Opportunity (US)](https://himalayas.app/companies/micro1/jobs/korean-speaking-paid-video-recording-opportunity-us)  
-  Himalayas | posted Dec 11 16:27 UTC | score 3 | **$8 to $264** | problem: website repair
-  Fit: 5 | website repair; explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; check eligibility: United States; seniority requirement needs review
-  > Role Title: Korean-Speaking iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at leas...
-- [micro1: Mandarin-Speaking Paid Video Recording Opportunity (US)](https://himalayas.app/companies/micro1/jobs/mandarin-speaking-paid-video-recording-opportunity-us)  
-  Himalayas | posted Dec 11 16:27 UTC | score 3 | **$8 to $264** | problem: website repair
-  Fit: 5 | website repair; explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; check eligibility: United States; seniority requirement needs review
-  > Role Title: Mandarin-Speaking iPhone Video Recorder (US) Role Type: Contractor Location: United States, Remote As an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone. This is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays. If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at le...
 - [Babel Audio: Mandarin Chinese Conversation Partner (AI Training) - 普通话小组对话录制(用于AI训练)](https://himalayas.app/companies/babel-audio/jobs/mandarin-chinese-conversation-partner-ai-training-ai)  
   Himalayas | posted Dec 13 16:51 UTC | score 3 | **USD 12.25 to 17.5/hourly** | react, ai
   Fit: 1 | budget stated, verify scope and currency
