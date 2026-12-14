@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 15:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 16:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-14 15:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown
   > APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, a...
-- [Turing Enterprise Inc.: Shipping Receiving and Inventory Clerks](https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875)  
-  Remote OK | posted Dec 11 16:00 UTC | score 3 | workflow, agents, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown
-  > design education coordinator testing web dev exec ops full time digital nomad Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or production logistics in manufacturing environments. Role Overview: In this role, you will contribute to projects that help evaluate and enhance AI systems using your supply chain and production coordination expertise. No prior AI experience is required. These projects will help you exp...
 - [Mercor: Customer Support Specialist - Fully Remote](https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884)  
   Himalayas | posted Dec 13 17:59 UTC | score 5 | **USD 40000 to 50000/annual** | next.js, react, node, saas, ai
   Fit: 10 | budget stated, verify scope and currency
