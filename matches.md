@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 07:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 08:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,11 +70,6 @@ Updated 2026-12-14 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > sales AppZen is the leader in autonomous spend-to-pay software. Its patented artificial intelligence accurately and efficiently processes information from thousands of data sources so that organizations can better understand enterprise spend at scale to make smarter business decisions. It seamlessly integrates with existing accounts payable, expense, and card workflows to read, understand, and make real-time decisions based on your unique spend profile, leading to faster processing times and fewer instances of fraud or wasteful spend. Global enterprises, including one-third of the Fortune 5...
-- [The Motley Fool: GEO and SEO Strategy Consultant](https://himalayas.app/companies/the-motley-fool/jobs/geo-and-seo-strategy-consultant)  
-  Himalayas | posted Dec 11 07:57 UTC | score 4 | **USD 85 to 105/hourly** | automation, agents, prompt, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Who are we? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we've helped people make better investment decisions through transparency, education, and Foolish fun. Our Fool.com, Editorial, Front-End Marketing, and Technology teams work together to get great investing ideas in front of people searching for them, in traditional search and in AI-generated answers.What's the engagement? We're looking for a GEO and SEO strategy consultant to deliver one prioritized plan for how Fool.com is found in traditiona...
 - [micro1: Korean-Speaking Paid Video Recording Opportunity (US)](https://himalayas.app/companies/micro1/jobs/korean-speaking-paid-video-recording-opportunity-us)  
   Himalayas | posted Dec 11 16:27 UTC | score 3 | **$8 to $264** | problem: website repair
   Fit: 5 | website repair; explicit hiring intent; budget stated, verify scope and currency
