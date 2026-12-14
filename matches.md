@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 00:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 00:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,6 +15,11 @@ Updated 2026-12-14 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description Reddit's Ads business is at an inflection point, and generative AI is reshaping how adver...
+- [Prowess Consulting: Project Manager (part-time)](https://himalayas.app/companies/prowess-consulting/jobs/project-manager-part-time)  
+  Himalayas | posted Dec 13 23:39 UTC | score 3 | **USD 55 to 60/hourly** | automate, agents, ai
+  Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > WHO WE ARE Prowess Consulting is a technology consultancy that helps some of the world’s largest technology enterprises define, manage, benchmark, and market their solutions and services. We invest the time to deeply understand our clients’ technologies, customers, and business objectives so we can help them develop the strategies and stories they need to succeed in the market.WHO YOU ARE Prowess is looking for a detail-oriented, efficient problem solver with experience managing engineering and content development projects to successful completion, ideally in a fast-paced consulting or mark...
 - [Instacart: Senior AI Applications Engineer, Finance](https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 18:33 UTC | score 16 | **$180,000** | embeddings, full-stack, typescript, anthropic, workflow, agents
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
@@ -30,6 +35,11 @@ Updated 2026-12-14 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown
   > design education coordinator testing web dev exec ops full time digital nomad Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or production logistics in manufacturing environments. Role Overview: In this role, you will contribute to projects that help evaluate and enhance AI systems using your supply chain and production coordination expertise. No prior AI experience is required. These projects will help you exp...
+- [Mercor: Customer Support Specialist - Fully Remote](https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884)  
+  Himalayas | posted Dec 13 17:59 UTC | score 5 | **USD 40000 to 50000/annual** | next.js, react, node, saas, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam; seniority requirement needs review
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Customer Success Engineer (LatAm) Type: Contract Compensation: $40,000–$50,000 Location: RemoteRole Responsibilities Respond to support requests from Mercor’s talent pool who have questions or issues applying for roles on our platform. Triage and investigate talent-reported issues by examining telemetry data, inspecting network requests, writing...
 - [EVB: Business Professional - Enterprise AI Agent Testing](https://himalayas.app/companies/evb/jobs/business-professional-enterprise-ai-agent-testing)  
   Himalayas | posted Dec 11 12:30 UTC | score 5 | **USD 25 to 45/hourly** | ai agent, agents, claude, ai
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
@@ -90,6 +100,16 @@ Updated 2026-12-14 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States URL: https://us.macmillan.com As our Content Developer at Macmillan Learning, you'll define and execute the editorial and instructional vision for complex, multi-format print and digital educational products across our Bedford, Freeman & Worth (BFW) portfolio. You'll review and shape core text, assessments, videos, and interactive activities, and partner closely with authors, subject matter experts, freelancers, and internal product and content teams to ensure every resource is accurate, inclusive, and aligned with course goals. Reporting to the Director, Content...
+- [Babel Audio: Mandarin Chinese Conversation Partner (AI Training) - 普通话小组对话录制(用于AI训练)](https://himalayas.app/companies/babel-audio/jobs/mandarin-chinese-conversation-partner-ai-training-ai)  
+  Himalayas | posted Dec 13 16:51 UTC | score 3 | **USD 12.25 to 17.5/hourly** | react, ai
+  Fit: 1 | budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Singapore, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands
+  > ## 关于Babel Audio Babel Audio与多家领先的科技公司合作，采集高质量的语音数据，用于训练新一代AI。我们和全球数千名参与者一起，记录真实自然的对话，让AI更好地理解人、与人交流。 ## 项目介绍 你将参加简短的普通话小组通话，和其他说普通话的人一起聊天，通话会录音。聊什么由小组从我们提供的日常话题中选定。 例如，可以聊聊： - 美食 - 旅行 - 音乐 - 电影 不用照稿念，不分角色，也不用演。大家在家里聊，要的是有来有往、自然生动的对话：听别人说，给出回应，适时加入，接着彼此的想法往下聊，就像朋友之间聊天。 小组通话需要所有人同时在线，所以通话时间由你和其他参与者一起商定。 整个项目完全远程进行，属于自由职业性质。 ## 报酬 - 按音频时长计酬，每小时音频17.50美元，适用于居住在美国、加拿大、新加坡和欧盟国家（西班牙、意大利、葡萄牙和波兰除外）的参与者 - 按音频时长计酬，每小时音频12.25美元，适用于居住在日本、韩国、西班牙、意大利、葡萄牙和波兰的参与者（其他国家的费率可能更低） - 视表现而定，可能另有奖励 ## 任务内容 - 和其他说普通话的参与者进行简短的小组通话，通话会录音 - 围绕小组选定的话题自然地交流 - 积极倾听，及时回应，并接着别人的话往下聊 - 确保每次通话全程音质清晰 ## 申请条件 - 母语为普通话，或能说流利的标准...
+- [Babel Audio: Spanish Conversation Partner (AI Training) - Grabación de conversaciones grupale](https://himalayas.app/companies/babel-audio/jobs/spanish-conversation-partner-ai-training-grabacion-de-conversaciones-grupale)  
+  Himalayas | posted Dec 13 16:06 UTC | score 3 | **USD 7 to 17.5/hourly** | react, ai
+  Fit: 1 | budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United States
+  > ## Sobre Babel Audio Babel Audio colabora con empresas tecnológicas líderes para recopilar datos de voz de alta calidad con los que se entrena la próxima generación de IA. Junto con miles de participantes de todo el mundo, grabamos conversaciones reales entre personas para que la IA comprenda mejor a la gente y se comunique mejor con ella. ## Sobre el proyecto En este proyecto participarás en conversaciones breves en grupo, en español, con otras personas hispanohablantes. Las conversaciones se graban y el grupo elige un tema cotidiano de nuestra lista. Por ejemplo, podrías hablar de: - Comi...
 - [Location: Costa Rica (UTC-6)](https://news.ycombinator.com/item?id=50858341)  
   HN Who is hiring | posted Dec 11 19:55 UTC | score 3 | postgresql, saas, ai
   Fit: 1 | explicit hiring intent
