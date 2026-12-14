@@ -1,25 +1,25 @@
 # Gig radar
 
-Updated 2026-12-14 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 00:39 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Reddit: Senior Software Engineer, AI & Science Platform](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ai-science-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 13 18:31 UTC | score 12 | **$190,800** | full-stack, typescript, workflow, agents, python, react
-  Fit: 35 | app build; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Fit: 29 | app build; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Reddit has a flexible workforce! If you happen to live close to one of our physical office locations our d...
-- [Reddit: Senior Software Engineer, Agentic Ads Experience](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 13 18:31 UTC | score 10 | **$190,800** | automation, full-stack, javascript, workflow, agents, prompt
-  Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description Reddit's Ads business is at an inflection point, and generative AI is reshaping how adver...
 - [Prowess Consulting: Project Manager (part-time)](https://himalayas.app/companies/prowess-consulting/jobs/project-manager-part-time)  
   Himalayas | posted Dec 13 23:39 UTC | score 3 | **USD 55 to 60/hourly** | automate, agents, ai
   Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > WHO WE ARE Prowess Consulting is a technology consultancy that helps some of the world’s largest technology enterprises define, manage, benchmark, and market their solutions and services. We invest the time to deeply understand our clients’ technologies, customers, and business objectives so we can help them develop the strategies and stories they need to succeed in the market.WHO YOU ARE Prowess is looking for a detail-oriented, efficient problem solver with experience managing engineering and content development projects to successful completion, ideally in a fast-paced consulting or mark...
+- [Reddit: Senior Software Engineer, Agentic Ads Experience](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 13 18:31 UTC | score 10 | **$190,800** | automation, full-stack, javascript, workflow, agents, prompt
+  Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description Reddit's Ads business is at an inflection point, and generative AI is reshaping how adver...
 - [Instacart: Senior AI Applications Engineer, Finance](https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 11 18:33 UTC | score 16 | **$180,000** | embeddings, full-stack, typescript, anthropic, workflow, agents
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
