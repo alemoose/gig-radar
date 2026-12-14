@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 20:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 23:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-14 20:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent
   Check: budget unknown
   > Location: Ludhiana, Punjab, India Remote: Yes (remote only, flexible timezone) Willing to relocate: No Technologies: C++, Python, Dart, TypeScript, JavaScript, C, SQL, Objective-C, FFI, Git, Docker, CMake, LLVM/Clang, QEMU, Linux, Flutter, React.js, Node.js, MongoDB Résumé/CV: https://drive.google.com/file/d/11mOaTltuKRq8GAkKPv3Ww2EHAfn... Email: gurleen72542@gmail.com Third-year B.Tech CS student at GNDEC (graduating May 2028, CGPA 8.98) and LFX Summer 2026 mentee at RISC-V International. Co-author of an accepted SC26 paper on posit arithmetic in sparse CG solvers, working with John Gustaf...
-- [Prowess Consulting: Project Manager (part-time)](https://himalayas.app/companies/prowess-consulting/jobs/project-manager-part-time)  
-  Himalayas | posted Dec 13 23:39 UTC | score 3 | **USD 55 to 60/hourly** | automate, agents, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > WHO WE ARE Prowess Consulting is a technology consultancy that helps some of the world’s largest technology enterprises define, manage, benchmark, and market their solutions and services. We invest the time to deeply understand our clients’ technologies, customers, and business objectives so we can help them develop the strategies and stories they need to succeed in the market.WHO YOU ARE Prowess is looking for a detail-oriented, efficient problem solver with experience managing engineering and content development projects to successful completion, ideally in a fast-paced consulting or mark...
 - [Reddit: Senior Software Engineer, Agentic Ads Experience](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 13 18:31 UTC | score 10 | **$190,800** | automation, full-stack, javascript, workflow, agents, prompt
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -30,6 +25,11 @@ Updated 2026-12-14 20:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown
   > APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, a...
+- [Prowess Consulting: Project Manager (part-time)](https://himalayas.app/companies/prowess-consulting/jobs/project-manager-part-time)  
+  Himalayas | posted Dec 13 23:39 UTC | score 3 | **USD 55 to 60/hourly** | automate, agents, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > WHO WE ARE Prowess Consulting is a technology consultancy that helps some of the world’s largest technology enterprises define, manage, benchmark, and market their solutions and services. We invest the time to deeply understand our clients’ technologies, customers, and business objectives so we can help them develop the strategies and stories they need to succeed in the market.WHO YOU ARE Prowess is looking for a detail-oriented, efficient problem solver with experience managing engineering and content development projects to successful completion, ideally in a fast-paced consulting or mark...
 - [Reddit: Senior Software Engineer, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 12 18:32 UTC | score 6 | automation, full stack, full-stack, postgres, python, ai
   Fit: 7 | explicit hiring intent
