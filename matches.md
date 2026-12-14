@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 20:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-14 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam; seniority requirement needs review
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Customer Success Engineer (LatAm) Type: Contract Compensation: $40,000–$50,000 Location: RemoteRole Responsibilities Respond to support requests from Mercor’s talent pool who have questions or issues applying for roles on our platform. Triage and investigate talent-reported issues by examining telemetry data, inspecting network requests, writing...
-- [Location: Costa Rica (UTC-6)](https://news.ycombinator.com/item?id=50858341)  
-  HN Who is hiring | posted Dec 11 19:55 UTC | score 3 | postgresql, saas, ai
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS plat...
 - [Astrica: ServiceNow Technical Consultant -CMDB*](https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb)  
   Himalayas | posted Dec 12 19:27 UTC | score 3 | automation, javascript, workflow
   Fit: -4 | 

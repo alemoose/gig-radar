@@ -319,38 +319,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "hn:50858341",
-      "source": "HN Who is hiring",
-      "title": "Location: Costa Rica (UTC-6)",
-      "url": "https://news.ycombinator.com/item?id=50858341",
-      "posted": "2026-12-11T19:55:50+00:00",
-      "body": "Location: Costa Rica (UTC-6)\nRemote: Yes\nWilling to relocate: No\nTechnologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux\nRésumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/\nEmail: eddy.valverde [at] outlook [dot] com\nTechnical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer\ncases on a multi-tenant Azure SaaS platform with 400+ client tenants, tracing bugs from HAR traces through logs and SQL and cutting MTTR from 8 hours to 4. I also built\nAI-assisted troubleshooting workflows in OpenCode.\nLooking for application or production support (L2-L3), cloud support, SRE or DBA roles. I'm not authorized to work in the US, so I work as a contractor or through an\nemployer of record. Not looking for Kubernetes- or Terraform-heavy platform work.",
-      "budget": null,
-      "score": 3,
-      "matched": [
-        "postgresql",
-        "saas",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 1,
-      "reasons": [
-        "explicit hiring intent"
-      ],
-      "flags": [
-        "budget unknown",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "",
-      "employment_type": "",
-      "currency": "",
-      "apply_url": "",
-      "expires": null,
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb",
       "source": "Himalayas",
       "title": "Astrica: ServiceNow Technical Consultant -CMDB*",
