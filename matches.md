@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-14 13:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-14 13:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,11 +95,6 @@ Updated 2026-12-14 13:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS plat...
-- [Lifted (an Upwork Company): #142710 - Workday Extend and Orchestrate Integration Developer](https://himalayas.app/companies/lifted-an-upwork-company/jobs/142710-workday-extend-and-orchestrate-integration-developer)  
-  Himalayas | posted Dec 11 13:27 UTC | score 4 | automation, javascript, ai agent, ai
-  Fit: -2 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > This contractor will bring hands-on experience across traditional Workday integration development, Extend, newer technologies such as Workday Orchestrate, and emerging capabilities in AI agent development and MCP tools. This combination of skills will help accelerate adoption of new technologies while continuing to support and enhance the existing integration landscape. This is a highly technical, hands-on development role: the contractor will actively design, build, test, troubleshoot and deploy Workday integrations, not simply provide guidance or oversight. Enterprise experience strongly...
 - [Astrica: ServiceNow Technical Consultant -CMDB*](https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb)  
   Himalayas | posted Dec 12 19:27 UTC | score 3 | automation, javascript, workflow
   Fit: -4 | 
