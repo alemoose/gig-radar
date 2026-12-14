@@ -226,40 +226,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884",
-      "source": "Himalayas",
-      "title": "Mercor: Customer Support Specialist - Fully Remote",
-      "url": "https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884",
-      "posted": "2026-12-13T17:59:50+00:00",
-      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Customer Success Engineer (LatAm)\n Type: Contract\n Compensation: $40,000–$50,000\n Location: RemoteRole Responsibilities \nRespond to support requests from Mercor’s talent pool who have questions or issues applying for roles on our platform. \nTriage and investigate talent-reported issues by examining telemetry data, inspecting network requests, writing queries against our database, and troubleshooting common browser issues. \nConsolidate insights and make recommendations about product areas needing improvement. \nBuild talent-facing documentation to address common questions in our support queue. \nMaintain enthusiasm and positivity while writing replies in near-perfect English. QualificationsMust-Have \nAbility to debug web applications, likely from a Degree in Computer Science, Software Engineering, or a related technical field OR experience building modern web applications (React, Node, Flask, Next.js, etc.) OR 2-5 years of experience supporting customers on such web applications. \nExperience doing SaaS-based product work. \nExperience using a support platform like Zendesk, Intercom, Help Scout, Freshdesk, or Crisp. Application Process (Takes 20–30 mins to complete) \nUpload resume \nAI interview based on your resume \nSubmit form Resources & Support \nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
-      "budget": "USD 40000 to 50000/annual",
-      "score": 5,
-      "matched": [
-        "next.js",
-        "react",
-        "node",
-        "saas",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 10,
-      "reasons": [
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884?utm_source=api",
-      "expires": "2027-02-11T17:59:50+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1",
       "source": "We Work Remotely",
       "title": "Reddit: Senior Software Engineer, Ads",
@@ -360,6 +326,40 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/alphasense/jobs/sr-talent-acquisition-partner?utm_source=api",
       "expires": "2027-02-10T15:43:11+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884",
+      "source": "Himalayas",
+      "title": "Mercor: Customer Support Specialist - Fully Remote",
+      "url": "https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884",
+      "posted": "2026-12-13T17:59:50+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Customer Success Engineer (LatAm)\n Type: Contract\n Compensation: $40,000–$50,000\n Location: RemoteRole Responsibilities \nRespond to support requests from Mercor’s talent pool who have questions or issues applying for roles on our platform. \nTriage and investigate talent-reported issues by examining telemetry data, inspecting network requests, writing queries against our database, and troubleshooting common browser issues. \nConsolidate insights and make recommendations about product areas needing improvement. \nBuild talent-facing documentation to address common questions in our support queue. \nMaintain enthusiasm and positivity while writing replies in near-perfect English. QualificationsMust-Have \nAbility to debug web applications, likely from a Degree in Computer Science, Software Engineering, or a related technical field OR experience building modern web applications (React, Node, Flask, Next.js, etc.) OR 2-5 years of experience supporting customers on such web applications. \nExperience doing SaaS-based product work. \nExperience using a support platform like Zendesk, Intercom, Help Scout, Freshdesk, or Crisp. Application Process (Takes 20–30 mins to complete) \nUpload resume \nAI interview based on your resume \nSubmit form Resources & Support \nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
+      "budget": "USD 40000 to 50000/annual",
+      "score": 5,
+      "matched": [
+        "next.js",
+        "react",
+        "node",
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 4,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884?utm_source=api",
+      "expires": "2027-02-11T17:59:50+00:00",
       "imported": false,
       "date_basis": "posted"
     },
