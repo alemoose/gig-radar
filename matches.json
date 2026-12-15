@@ -147,40 +147,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "hn:50862074",
-      "source": "HN Who is hiring",
-      "title": "APPLICATIONS CLOSED",
-      "url": "https://news.ycombinator.com/item?id=50862074",
-      "posted": "2026-12-12T02:45:56+00:00",
-      "body": "APPLICATIONS CLOSED\nStradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com\nStradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows.\nYou'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, and we use AI coding agents every day.\nWe're looking for someone who loves the fundamentals of coding, is excited about what AI adds, and drives work forward on their own.\nTo apply, email recruiting@stradem.com with \"HN\" in the subject and all five of these: a link to code you're proud of, a few lines on something you built and how you tested it, a recording of up to five minutes of you working with a coding agent, your time zone and CET overlap, and your resume or LinkedIn profile. We only consider complete applications.",
-      "budget": null,
-      "score": 6,
-      "matched": [
-        "full-stack",
-        "playwright",
-        "typescript",
-        "agents",
-        "react",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 17,
-      "reasons": [
-        "explicit hiring intent"
-      ],
-      "flags": [
-        "budget unknown"
-      ],
-      "aliases": [],
-      "location": "",
-      "employment_type": "",
-      "currency": "",
-      "apply_url": "",
-      "expires": null,
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "hn:50883901",
       "source": "HN Who is hiring",
       "title": "Location: Ludhiana, Punjab, India",
