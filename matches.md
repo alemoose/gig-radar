@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-15 08:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-15 10:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,6 +35,11 @@ Updated 2026-12-15 08:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > We are looking for a contract Braze Messaging Specialist to work with us on a part-time, contract basis roughly 20 hours per week. This is a fully remote role, but candidates must reside in the United States for consideration. The majority of the work will take place on weekdays between 10 am and 3 pm Eastern Standard Time. Who are We? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we’ve been helping people make better investment decisions through transparency, education, and Foolish fun. We’re a fast-...
+- [Unisys: Senior Software Engineer (.NET/Java) - Federal Civilian](https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 15 10:20 UTC | score 4 | **$115,000 - $130,000** | full-stack, postgresql, prompt, ai
+  Fit: 14 | posted within 6 hours; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
 - [Valnet Tech Sites: MakeUseOf - Features Writer](https://himalayas.app/companies/valnet-tech-sites/jobs/makeuseof-features-writer-6941055531)  
   Himalayas | posted Dec 14 07:47 UTC | score 3 | automation, agents, ai
   Fit: 11 | explicit hiring intent

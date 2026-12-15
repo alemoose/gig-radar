@@ -212,6 +212,40 @@
       "date_basis": "posted"
     },
     {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian",
+      "source": "We Work Remotely",
+      "title": "Unisys: Senior Software Engineer (.NET/Java) - Federal Civilian",
+      "url": "https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "2026-12-15T10:20:22+00:00",
+      "body": "Headquarters: Remote, PA, United States of America\nWhat success looks like in this role: \nWhat success looks like in this role\nUnisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model.\nThis position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration against client-defined criticality-tier SLAs, corrective and preventive maintenance, security patching, minor defect fixes, and release management — sustaining the baseline while the portfolio is progressively modernized.\nSenior engineering anchor — complex fixes, architecture-significant changes, and mentoring.\nKey Responsibilities\nLead complex defect resolution and architecture-significant code changes\nSet engineering standards and lead code reviews\nDrive adoption of AI-assisted engineering across the team\nMentor Level I/II engineers\nYou will be successful in this role if you have:Required Qualifications\n8+ years software engineering (.NET and/or Java)\nDepth in secure coding and performance engineering\nWorking experience in the portfolio's core environment: Windows and Linux platforms, .NET Framework 4.x / modern .NET and/or Java, and SQL Server or Oracle databases\nHands-on experience with AI-assisted engineering tools (e.g., AI code assistants, automated test generation, AI-aided code comprehension) — this program runs an AI-first software delivery model\nPreferred Qualifications\nPostgreSQL exposure\nLegacy technology remediation exposure (ColdFusion, Visual Basic 6, RHEL 7 upgrades, .NET Framework modernization)\nSecurity & Eligibility Requirements\nU.S. citizenship or U.S. lawful permanent residency (green card) is required for this position due to federal contract requirements.\nMust be able to obtain and maintain a federal agency Public Trust suitability determination prior to facility, system, or sensitive-information access.\nEmployment is contingent upon contract award, task-order funding, successful completion of a background investigation, and, where applicable, drug screening.\nSalary range: $115,000 - $130,000 + bonus\nAbout Unisys\nUnisys is a global technology solutions company that powers breakthroughs for the world's leading organizations. We specialize in delivering secure, cutting-edge digital platforms, cloud and infrastructure services, enterprise computing, and business process solutions. With a legacy of innovation and a forward-thinking mindset, Unisys helps clients across industries — from government to financial services — transform their operations and achieve mission-critical outcomes. Join us and be part of a team that's redefining what's possible through technology.\nUnisys offers a competitive total rewards package, including medical, dental and vision coverage, 401(k) with company match, paid time off and holidays, paid parental leave, life and disability coverage, tuition assistance and professional development support, and an employee assistance program. Specific benefits are confirmed at time of offer.\nEqual Opportunity\nUnisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, blood type, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law. Local employment practices and rights may vary by jurisdiction and are subject to applicable local laws. This commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com.\n#LI-AC1\nThis role may require access to export-controlled commodities and technology.  Therefore, to conform to U.S. export control regulations, applicant should be eligible for any required authorizations from the U.S. Government.\nUnisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law.\nThis commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com or alternatively Toll Free: 888-560-1782 (Prompt 4).  US job seekers can find more information about Unisys’  EEO commitment here.\nTo apply: https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "budget": "$115,000 - $130,000",
+      "score": 4,
+      "matched": [
+        "full-stack",
+        "postgresql",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 14,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "dollar currency unverified",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "",
+      "employment_type": "",
+      "currency": "",
+      "apply_url": "",
+      "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/valnet-tech-sites/jobs/makeuseof-features-writer-6941055531",
       "source": "Himalayas",
       "title": "Valnet Tech Sites: MakeUseOf - Features Writer",
