@@ -413,41 +413,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/the-language-doctors/jobs/technical-lead-ai-document-workflows-ocr-llms-aws-govcloud",
-      "source": "Himalayas",
-      "title": "The Language Doctors: Technical Lead – AI Document Workflows (OCR, LLMs, AWS GovCloud)",
-      "url": "https://himalayas.app/companies/the-language-doctors/jobs/technical-lead-ai-document-workflows-ocr-llms-aws-govcloud",
-      "posted": "2026-12-12T16:14:06+00:00",
-      "body": "We are looking for an experienced Technical Lead to own the architecture of a new AI document-processing and translation platform, lead the engineering team, and write production code.\nVision-language models and OCR read documents in dozens of languages, including Korean and Japanese, many of them handwritten or poorly scanned. AI output is checked against deterministic rules, translation memories, and glossaries. Low-confidence work goes to human reviewers, and a qualified linguist approves every document before delivery. The platform runs in a FedRAMP-authorized AWS GovCloud environment.\nThe Technical Lead has decision-making authority on technical matters and is accountable for supporting those decisions with measured results.\nResponsibilities \nOwn the architecture end-to-end: document intake, AI-assisted OCR, structured outputs, translation using translation-memory and glossary context, deterministic validation, confidence-based routing to human review, review tooling, and output generation. \nKeep the platform model agnostic, so models and vendors can be replaced. \nOwn the validation layer: discrete, testable checks on every model output (numbers, identifiers, required fields, reference data, and glossary terms). Checks flag problems for review and leave the model output unchanged. \nOwn the evaluation harness, evaluation sets, and metrics. Every change to a model, prompt, routing rule, or check ships with measured results. \nLead the engineers: write clear specifications, review every code change, and accept work only when it passes tests and evaluation. \nKeep source code, infrastructure, and AWS accounts owned by the company, and keep production systems and protected data inside the authorized environment. \nDesign and run systems under the control of the authorized environment, including HIPAA and NIST SP 800-171, with our security and compliance specialist. \nWork with the product owner on priorities and estimates, and present architecture and results to clients and leadership. \nYour First 90 Days \nLearn our current transcription, translation, and editing workflow and the findings of the feasibility study; propose what to build, buy, or reuse. \nDeliver a written architecture and design review covering data flow, validation, integrations, security, failure modes, and cost. \nPut the evaluation harness and release practice in place. \nRun a proof of concept on synthetic documents in at least one European and one Asian language, measuring OCR accuracy, critical translation errors, and post-editing effort. \nDefine the technical interview and a paid practical assignment for engineering candidates. \nRequired Qualifications \n8+ years of software engineering, including 2+ years as technical lead on a system that shipped and ran in production. \nBuilt and operated systems with a large language model or vision-language model in the critical path: structured outputs, deterministic validation of model output, evaluation harnesses, and handling model errors in production. \nAI-assisted OCR or document understanding on scanned, photographed, or handwritten documents, with measured results. \nIntegrating AI components with external systems of record, reference data, or workflow tools. \nAWS experience covering IAM, networking, serverless or container compute, storage, logging, and infrastructure as code. \nBuilding and operating systems in a regulated environment. \nLeading distributed teams across time zones, with code review and acceptance testing. \nPython, plus TypeScript or Go. \nAbility to explain technical decisions and results clearly to clients and non-technical leadership. \nStrongly Preferred \nHands-on AWS GovCloud experience; Amazon Bedrock. \nQualifying or switching models with an evaluation harness, across vendors and open-weight models. \nOCR or document understanding for Korean, Japanese, or other CJK scripts, including vertical text and mixed scripts. \nHIPAA, NIST SP 800-171 and FedRAMP controls in production systems. \nHuman-review tooling, and using reviewer corrections as evaluation data. \nTranslation or localization (translation memories, TMX, TBX, and machine translation post-editing), healthcare documentation, or another domain with certified output. \nOriginally posted on Himalayas",
-      "budget": null,
-      "score": 6,
-      "matched": [
-        "typescript",
-        "workflow",
-        "prompt",
-        "python",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 7,
-      "reasons": [
-        "explicit hiring intent"
-      ],
-      "flags": [
-        "budget unknown",
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "",
-      "apply_url": "https://himalayas.app/companies/the-language-doctors/jobs/technical-lead-ai-document-workflows-ocr-llms-aws-govcloud?utm_source=api",
-      "expires": "2027-02-10T16:14:05+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884",
       "source": "Himalayas",
       "title": "Mercor: Customer Support Specialist - Fully Remote",
