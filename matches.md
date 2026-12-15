@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-15 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-15 19:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,11 +75,6 @@ Updated 2026-12-15 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent; budget stated, verify scope and currency
   Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: Worldwide (check timezone)
   > Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems. You will use your scientific expertise and programming skills to create challenging technical tasks, evaluate model-generated code and analyses, identify failures, and establish objective standards for correct solutions. This role is intended for can...
-- [Astrica: ServiceNow Technical Consultant -CMDB*](https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb)  
-  Himalayas | posted Dec 12 19:27 UTC | score 3 | automation, javascript, workflow
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Astrica ServiceNow Technical Consultants bring their understanding of system and software architecture to implement solutions on the ServiceNow platform for our customers. They lead and prescribe clients to best practice and collaborate with team members to achieve project goals. Their ServiceNow skills are kept on the bleeding-edge, they innovate IP on the platform, and serve as technical subject matter experts to clients and teammates. What you’ll do: Dazzle clients! Participate in all technical aspects of delivering complex customer solutions on the ServiceNow platform, advising clients...
 - [Babel Audio: Mandarin Chinese Conversation Partner (AI Training) - 普通话小组对话录制(用于AI训练)](https://himalayas.app/companies/babel-audio/jobs/mandarin-chinese-conversation-partner-ai-training-ai)  
   Himalayas | posted Dec 13 16:51 UTC | score 3 | **USD 12.25 to 17.5/hourly** | react, ai
   Fit: -5 | budget stated, verify scope and currency
