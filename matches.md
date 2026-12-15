@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-15 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-15 01:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-15 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | app build; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Reddit has a flexible workforce! If you happen to live close to one of our physical office locations our d...
-- [Location: Ludhiana, Punjab, India](https://news.ycombinator.com/item?id=50883901)  
-  HN Who is hiring | posted Dec 14 01:35 UTC | score 5 | javascript, typescript, node.js, python, react
-  Fit: 21 | explicit hiring intent
-  Check: budget unknown
-  > Location: Ludhiana, Punjab, India Remote: Yes (remote only, flexible timezone) Willing to relocate: No Technologies: C++, Python, Dart, TypeScript, JavaScript, C, SQL, Objective-C, FFI, Git, Docker, CMake, LLVM/Clang, QEMU, Linux, Flutter, React.js, Node.js, MongoDB Résumé/CV: https://drive.google.com/file/d/11mOaTltuKRq8GAkKPv3Ww2EHAfn... Email: gurleen72542@gmail.com Third-year B.Tech CS student at GNDEC (graduating May 2028, CGPA 8.98) and LFX Summer 2026 mentee at RISC-V International. Co-author of an accepted SC26 paper on posit arithmetic in sparse CG solvers, working with John Gustaf...
 - [ELITEBRAIN: Software Developer - REMOTE](https://himalayas.app/companies/elitebrain/jobs/software-developer-remote)  
   Himalayas | posted Dec 14 12:03 UTC | score 5 | **USD 65 to 120/hourly** | javascript, typescript, claude, python, ai
   Fit: 20 | budget stated, verify scope and currency
@@ -35,6 +30,11 @@ Updated 2026-12-15 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown
   > APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, a...
+- [Location: Ludhiana, Punjab, India](https://news.ycombinator.com/item?id=50883901)  
+  HN Who is hiring | posted Dec 14 01:35 UTC | score 5 | javascript, typescript, node.js, python, react
+  Fit: 15 | explicit hiring intent
+  Check: budget unknown
+  > Location: Ludhiana, Punjab, India Remote: Yes (remote only, flexible timezone) Willing to relocate: No Technologies: C++, Python, Dart, TypeScript, JavaScript, C, SQL, Objective-C, FFI, Git, Docker, CMake, LLVM/Clang, QEMU, Linux, Flutter, React.js, Node.js, MongoDB Résumé/CV: https://drive.google.com/file/d/11mOaTltuKRq8GAkKPv3Ww2EHAfn... Email: gurleen72542@gmail.com Third-year B.Tech CS student at GNDEC (graduating May 2028, CGPA 8.98) and LFX Summer 2026 mentee at RISC-V International. Co-author of an accepted SC26 paper on posit arithmetic in sparse CG solvers, working with John Gustaf...
 - [Prowess Consulting: Project Manager (part-time)](https://himalayas.app/companies/prowess-consulting/jobs/project-manager-part-time)  
   Himalayas | posted Dec 13 23:39 UTC | score 3 | **USD 55 to 60/hourly** | automate, agents, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency

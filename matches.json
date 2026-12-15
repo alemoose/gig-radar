@@ -42,39 +42,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "hn:50883901",
-      "source": "HN Who is hiring",
-      "title": "Location: Ludhiana, Punjab, India",
-      "url": "https://news.ycombinator.com/item?id=50883901",
-      "posted": "2026-12-14T01:35:22+00:00",
-      "body": "Location: Ludhiana, Punjab, India\nRemote: Yes (remote only, flexible timezone)\nWilling to relocate: No\nTechnologies: C++, Python, Dart, TypeScript, JavaScript, C, SQL, Objective-C, FFI, Git, Docker, CMake, LLVM/Clang, QEMU, Linux, Flutter, React.js, Node.js, MongoDB\nRésumé/CV: https://drive.google.com/file/d/11mOaTltuKRq8GAkKPv3Ww2EHAfn...\nEmail: gurleen72542@gmail.com\nThird-year B.Tech CS student at GNDEC (graduating May 2028, CGPA 8.98) and LFX Summer 2026 mentee at RISC-V International. Co-author of an accepted SC26 paper on posit arithmetic in sparse CG solvers, working with John Gustafson (posit arithmetic inventor), Dr. Theodore Omtzigt (Stillwater Supercomputing), Prof. James Quinlan (University of Maine), Joshua Gyllinsky, and Kurt Keville (MIT).\nMerged work in Google's Dart SDK (FFI pipeline, Objective-C bindings, VM Service RPC), Invertase/Melos, Apache APISIX, and OWASP BLT. 30+ PRs merged into Stillwater Supercomputing's MTL5 C++ numerical library, wiring accumulator-aware Krylov solvers (CG, GMRES, BiCGSTAB) through posit32+quire exact accumulation.\nLooking for: remote internship or part-time research/engineering role in HPC, numerical computing, compilers, language runtimes, or open source tooling. Available immediately.",
-      "budget": null,
-      "score": 5,
-      "matched": [
-        "javascript",
-        "typescript",
-        "node.js",
-        "python",
-        "react"
-      ],
-      "queue": "contract",
-      "priority": 21,
-      "reasons": [
-        "explicit hiring intent"
-      ],
-      "flags": [
-        "budget unknown"
-      ],
-      "aliases": [],
-      "location": "",
-      "employment_type": "",
-      "currency": "",
-      "apply_url": "",
-      "expires": null,
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/elitebrain/jobs/software-developer-remote",
       "source": "Himalayas",
       "title": "ELITEBRAIN: Software Developer - REMOTE",
@@ -198,6 +165,39 @@
       ],
       "queue": "contract",
       "priority": 17,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown"
+      ],
+      "aliases": [],
+      "location": "",
+      "employment_type": "",
+      "currency": "",
+      "apply_url": "",
+      "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "hn:50883901",
+      "source": "HN Who is hiring",
+      "title": "Location: Ludhiana, Punjab, India",
+      "url": "https://news.ycombinator.com/item?id=50883901",
+      "posted": "2026-12-14T01:35:22+00:00",
+      "body": "Location: Ludhiana, Punjab, India\nRemote: Yes (remote only, flexible timezone)\nWilling to relocate: No\nTechnologies: C++, Python, Dart, TypeScript, JavaScript, C, SQL, Objective-C, FFI, Git, Docker, CMake, LLVM/Clang, QEMU, Linux, Flutter, React.js, Node.js, MongoDB\nRésumé/CV: https://drive.google.com/file/d/11mOaTltuKRq8GAkKPv3Ww2EHAfn...\nEmail: gurleen72542@gmail.com\nThird-year B.Tech CS student at GNDEC (graduating May 2028, CGPA 8.98) and LFX Summer 2026 mentee at RISC-V International. Co-author of an accepted SC26 paper on posit arithmetic in sparse CG solvers, working with John Gustafson (posit arithmetic inventor), Dr. Theodore Omtzigt (Stillwater Supercomputing), Prof. James Quinlan (University of Maine), Joshua Gyllinsky, and Kurt Keville (MIT).\nMerged work in Google's Dart SDK (FFI pipeline, Objective-C bindings, VM Service RPC), Invertase/Melos, Apache APISIX, and OWASP BLT. 30+ PRs merged into Stillwater Supercomputing's MTL5 C++ numerical library, wiring accumulator-aware Krylov solvers (CG, GMRES, BiCGSTAB) through posit32+quire exact accumulation.\nLooking for: remote internship or part-time research/engineering role in HPC, numerical computing, compilers, language runtimes, or open source tooling. Available immediately.",
+      "budget": null,
+      "score": 5,
+      "matched": [
+        "javascript",
+        "typescript",
+        "node.js",
+        "python",
+        "react"
+      ],
+      "queue": "contract",
+      "priority": 15,
       "reasons": [
         "explicit hiring intent"
       ],
