@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-15 03:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-15 08:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-15 03:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description Reddit's Ads business is at an inflection point, and generative AI is reshaping how adver...
-- [Valnet Tech Sites: MakeUseOf - Features Writer](https://himalayas.app/companies/valnet-tech-sites/jobs/makeuseof-features-writer-6941055531)  
-  Himalayas | posted Dec 14 07:47 UTC | score 3 | automation, agents, ai
-  Fit: 17 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > This position will operate on a remote, contractual basis.About MakeUseOf MakeUseOf is one of the largest online technology publications on the web today. We equip millions of readers—from everyday consumers to seasoned tech enthusiasts—with practical guides, explainers, product recommendations, and deep feature analysis to help them make the most of their technology.About the Role MakeUseOf is looking for Freelance Features Writers across our core tech verticals. While we cover everything from desktop operating systems to smart home tech, we are actively looking for specialized writers who...
 - [Location: Ludhiana, Punjab, India](https://news.ycombinator.com/item?id=50883901)  
   HN Who is hiring | posted Dec 14 01:35 UTC | score 5 | javascript, typescript, node.js, python, react
   Fit: 15 | explicit hiring intent
@@ -40,6 +35,11 @@ Updated 2026-12-15 03:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > We are looking for a contract Braze Messaging Specialist to work with us on a part-time, contract basis roughly 20 hours per week. This is a fully remote role, but candidates must reside in the United States for consideration. The majority of the work will take place on weekdays between 10 am and 3 pm Eastern Standard Time. Who are We? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we’ve been helping people make better investment decisions through transparency, education, and Foolish fun. We’re a fast-...
+- [Valnet Tech Sites: MakeUseOf - Features Writer](https://himalayas.app/companies/valnet-tech-sites/jobs/makeuseof-features-writer-6941055531)  
+  Himalayas | posted Dec 14 07:47 UTC | score 3 | automation, agents, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > This position will operate on a remote, contractual basis.About MakeUseOf MakeUseOf is one of the largest online technology publications on the web today. We equip millions of readers—from everyday consumers to seasoned tech enthusiasts—with practical guides, explainers, product recommendations, and deep feature analysis to help them make the most of their technology.About the Role MakeUseOf is looking for Freelance Features Writers across our core tech verticals. While we cover everything from desktop operating systems to smart home tech, we are actively looking for specialized writers who...
 - [micro1: AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering)  
   Himalayas | posted Dec 14 13:00 UTC | score 3 | **$60** | python, ai
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
