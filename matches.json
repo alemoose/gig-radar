@@ -75,6 +75,39 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/elitebrain/jobs/software-developer-remote",
+      "source": "Himalayas",
+      "title": "ELITEBRAIN: Software Developer - REMOTE",
+      "url": "https://himalayas.app/companies/elitebrain/jobs/software-developer-remote",
+      "posted": "2026-12-14T12:03:53+00:00",
+      "body": "Our client is seeking skilled Software Developers to contribute to an innovative artificial intelligence research project focused on training, evaluating, and improving next-generation AI systems.\nIn this role, you will apply your coding expertise, analytical capabilities, and practical software development experience to help improve how AI models learn, reason, and perform across real-world professional and technical workflows.\nThis opportunity is ideal for technology professionals with a strong programming background and hands-on experience using Claude, Google Workspace, Microsoft Office, and Claude Cowork.\nPrior AI training experience is not required.\nKey Responsibilities\nApply software development expertise to artificial intelligence research, training, and evaluation tasks.\nEvaluate AI-generated responses, documents, and digital artifacts for accuracy, quality, functionality, and usability.\nUtilize Claude with Google Workspace, including Google Docs, Sheets, and Slides.\nLeverage Claude with Microsoft Office, including Word, Excel, and PowerPoint, across practical professional workflows.\nUtilize Claude Cowork to complete research-related assignments and demonstrate real-world use cases.\nIdentify technical errors, inconsistencies, and opportunities for improvement in AI-generated outputs.\nProvide clear, structured, and actionable feedback to support AI model improvements.\nDocument technical observations, analytical reasoning, and recommendations.\nParticipate in research activities and assignments based on evolving project requirements.\nCompleted bachelor's degree or higher in Computer Science, Software Engineering, Information Technology, or a related coding field.\nHands-on software development experience using programming languages such as Python, Java, Rust, Go, C++, JavaScript, or TypeScript.\nRelevant practical experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork.\nAn active, paid Microsoft 365 subscription, including Word, Excel, and PowerPoint. Free trial subscriptions are not accepted.\nStrong analytical, problem-solving, and communication skills.\nAbility to work independently and adapt to changing research requirements.\nPreferred Qualifications\nAt least one year of hands-on software development experience.\nKnowledge of algorithms, data structures, and software engineering best practices.\nExperience in troubleshooting, debugging, and resolving software-related issues.\nFamiliarity with AI-powered productivity tools and workflows.\nAbility to evaluate AI-generated content and provide detailed, actionable feedback.\nStrong attention to detail and technical documentation skills.\nCompetitive compensation ranging from $65 to $120 USD per hour.\nFully remote, contract-based opportunity.\nAn opportunity to contribute to innovative artificial intelligence research.\nExposure to advanced AI technologies and real-world applications.\nThe opportunity to apply your technical expertise to the development of next-generation AI systems.\nOur client is currently developing an innovative artificial intelligence research project focused on advancing the capabilities, accuracy, reasoning, and practical applications of next-generation AI systems.\nThrough the integration of human expertise, software development, and AI-powered productivity tools, this initiative aims to improve how artificial intelligence models understand complex tasks, generate reliable outputs, and perform within real-world professional environments.\nOur client is seeking talented Software Developers to contribute their technical knowledge, analytical skills, and practical experience to the evaluation, training, and continuous improvement of advanced AI systems.\nThis is an exciting opportunity for technology professionals to participate in innovative AI research while working remotely and contributing to the future of artificial intelligence.\nOriginally posted on Himalayas",
+      "budget": "USD 65 to 120/hourly",
+      "score": 5,
+      "matched": [
+        "javascript",
+        "typescript",
+        "claude",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 20,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/elitebrain/jobs/software-developer-remote?utm_source=api",
+      "expires": "2027-02-12T12:03:53+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience",
       "source": "We Work Remotely",
       "title": "Reddit: Senior Software Engineer, Agentic Ads Experience",
@@ -111,6 +144,38 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/valnet-tech-sites/jobs/makeuseof-features-writer-6941055531",
+      "source": "Himalayas",
+      "title": "Valnet Tech Sites: MakeUseOf - Features Writer",
+      "url": "https://himalayas.app/companies/valnet-tech-sites/jobs/makeuseof-features-writer-6941055531",
+      "posted": "2026-12-14T07:47:44+00:00",
+      "body": "This position will operate on a remote, contractual basis.About MakeUseOf\nMakeUseOf is one of the largest online technology publications on the web today. We equip millions of readers—from everyday consumers to seasoned tech enthusiasts—with practical guides, explainers, product recommendations, and deep feature analysis to help them make the most of their technology.About the Role\nMakeUseOf is looking for Freelance Features Writers across our core tech verticals. While we cover everything from desktop operating systems to smart home tech, we are actively looking for specialized writers who can turn complex technical subjects, hands-on builds, and practical home tech into clear, engaging features.Priority Coverage Areas:\nHome Automation & Practical DIY Tech: Smart home sensors (motion, occupancy, contact), smart hubs/protocols (Matter, Zigbee, Z-Wave), power tool ecosystems (Ryobi, Milwaukee, DeWalt), and AV/networking cabling infrastructure (Cat 6/6a, Ethernet drops, HDMI standards).\nAI & Local Language Models: Writers with dedicated hardware rigs excited to test, benchmark, and write about open-source local LLMs (Ollama, LM Studio), local AI workflows, custom agents, and practical consumer AI applications.\nHomelab & Advanced Networking: Deep knowledge of home networking infrastructure, Proxmox, NAS builds, self-hosting, network management tools, routers, radio networks, and home network security.\nPC Hardware & Linux: Hands-on experience with CPUs, GPUs, benchmarking, custom PC building, hardware testing, and the Linux ecosystem.\nMaker Projects & Hardware Hacking: Smart home automation, Raspberry Pi, ESP32 microcontrollers, DIY hardware builds, and practical workshop tech.\nCore Operating Systems & Software: Windows, macOS, Android, iOS, security/privacy tools, productivity software, and web utilities.\nResponsibilities:\nProactively pitch creative, original feature ideas while regularly claiming assigned topics from the editorial board.\nWrite clear, engaging, and structurally sound feature articles that simplify complex technical concepts.\nTest software, hardware, or workflows hands-on to provide authentic, step-by-step guidance and technical analysis.\nInput, format, and structure articles inside our in-house CMS according to style guidelines (including screenshots, formatting, and link insertion).\nWork collaboratively with section editors to refine pitches and incorporate feedback.\nApplication Requirements & Qualifications:\nTrack record writing technical guides, hardware deep-dives, or software features in English.\nAccess to the physical hardware, custom rigs, microcontrollers, homelab environments, or testing setups required for your primary coverage areas.\nStrong drive to consistently pitch fresh, relevant article ideas that match current tech trends.\nAbility to break down technical jargon into accessible, practical advice for tech enthusiasts and everyday readers alike.\nHow to Apply:\nPlease submit the following materials in your application:\nYour CV / Resume\nA Cover Letter addressing: Which specific topics/verticals above match your hands-on expertise, and what setups/gear (e.g., home networks, tool ecosystems, test rigs) do you currently use?\n2–3 published writing samples (preferably long-form tech features, explainers, homelab guides, or hardware breakdowns).\nWe will get back to you as soon as possible if we think you'd make a solid addition to the team.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "automation",
+        "agents",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 17,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/valnet-tech-sites/jobs/makeuseof-features-writer-6941055531?utm_source=api",
+      "expires": "2027-02-12T07:47:44+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -177,6 +242,138 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/prowess-consulting/jobs/project-manager-part-time?utm_source=api",
       "expires": "2027-02-11T23:39:44+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/the-motley-fool/jobs/braze-messaging-specialist",
+      "source": "Himalayas",
+      "title": "The Motley Fool: Braze Messaging Specialist",
+      "url": "https://himalayas.app/companies/the-motley-fool/jobs/braze-messaging-specialist",
+      "posted": "2026-12-13T02:44:03+00:00",
+      "body": "We are looking for a contract Braze Messaging Specialist to work with us on a part-time, contract basis roughly 20 hours per week.\nThis is a fully remote role, but candidates must reside in the United States for consideration. The majority of the work will take place on weekdays between 10 am and 3 pm Eastern Standard Time. Who are We?\nThe Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we’ve been helping people make better investment decisions through transparency, education, and Foolish fun. We’re a fast-moving, collaborative team that values high-quality work, curiosity, and initiative. We care deeply about what we do, and we’re driven by the impact our work has on real people’s financial futures.What does this team do?\nThe Premium Email and Messaging team is responsible for the \"last mile\" of our member experience. We ensure that our high-value investing research and time-sensitive market updates reach our members exactly when they need them. We manage the technical execution of our messaging strategy across email, SMS, and in-app channels to drive engagement and help our members stay informed.What Will You Do in This Role?\nIn this execution-focused role, you will be the primary engine behind our deployment in Braze. While our editorial team provides the \"what\" (the copy), you will own the \"how\"—building the campaigns, refining the audience targeting, and ensuring every message is sent flawlessly. You'll be the guardian of our send quality, making sure that when an investor opens an email from The Motley Fool, the experience is seamless and accurate.\nSuccess in this role requires a high degree of technical precision and the ability to pivot quickly. Whether you are setting up a complex A/B test or troubleshooting Liquid logic for a personalized send, your focus will be on maintaining a high standard of excellence. You will work independently to meet tight deadlines, particularly during core hours when market events move fast.Okay, but what will you actually do in this role? \nInput provided email copy into Braze and schedule sends to the appropriate audience segments. \nBuild and manage multi-channel campaigns, including SMS, Content Cards, and In-App Messages within the Braze platform. \nUtilize Claude prompts to generate email drafts and propose prompt improvements to make future drafts stronger \nAdjust and refine audience targeting within Braze to ensure the right members receive the right updates. \nEdit messaging content for technical accuracy, clarity, and formatting within the CMS and Braze. \nProvide backup coverage for other Braze team members when needed. What you’ll deliver: \nCompleted, scheduled campaigns that meet the agreed quality standard \nA/B test performance reports within 24 hours of each test’s completion \nAudience segment definitions, documented for TMF’s team to reuse \nRecommendations for improving Braze deployment workflows and Claude prompts for email drafting, delivered as a short write-up at the end of the engagement Required Experience: \nHands-on proficiency with Braze, including deep experience with campaign setup, segmentation, and scheduling. \nExperience managing multi-channel messaging flows (Email, SMS, Content Cards, etc.). \nA working knowledge of HTML and Liquid logic—or a demonstrated ability to learn these technical skills quickly. \nExceptional attention to detail; you are someone who double-checks everything to ensure accuracy. \nStrong research and troubleshooting skills to resolve deployment issues independently. \nA solid understanding of—or interest in—financial concepts and the principles of Foolish investing. \nExperience using AI tools, including Claude and Braze AI, to develop and optimize email and content workflows. \nExperience monitoring email deliverability and addressing performance issues \nAvailability and responsiveness during core hours (Monday through Friday, 10:00 AM – 3:00 PM Eastern Time). \nHourly Pay Range\n$50—$60 USD\nBy applying on this site, you acknowledge that The Motley Fool will be collecting the personal data you provide for our recruiting purposes. Please see our Applicant Privacy Notice for additional information about how we process, transfer, and store your data, including where that data is stored, and about any additional privacy rights you may have based on your jurisdiction.\nOriginally posted on Himalayas",
+      "budget": "USD 50 to 60/hourly",
+      "score": 3,
+      "matched": [
+        "claude",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 15,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/the-motley-fool/jobs/braze-messaging-specialist?utm_source=api",
+      "expires": "2027-02-11T02:44:03+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
+      "source": "Himalayas",
+      "title": "micro1: AI Trainer (ML Engineering)",
+      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
+      "posted": "2026-12-14T13:00:10+00:00",
+      "body": "Pay: $60–$120/hour equivalent, paid per accepted task\nLocation: Global, fully remote\nJob Type: Contractor\nTime Commitment: 15+ hours per week\nSchedule: Flexible\nmicro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems.\nYou will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed substantive AI-training work.What You’ll Work On\nCreate realistic machine learning engineering tasks that challenge advanced AI models.\nDevelop task instructions, reproducible environments, reference solutions, and evaluation criteria.\nEvaluate model-generated code, experiments, analyses, and technical deliverables.\nIdentify issues involving data leakage, incorrect validation, unstable training, performance, or reproducibility.\nRequired Qualifications\nPrior paid experience training, evaluating, benchmarking, or improving AI systems.\nStrong practical proficiency with Python.\nHands-on experience using PyTorch, JAX, TensorFlow, scikit-learn, XGBoost, LightGBM, or comparable ML tools.\nPublic Proof of Skill\nStrong applicants should provide evidence such as:\nGitHub repositories or public model implementations\nKaggle, DrivenData, AIcrowd, or similar competition results\nHugging Face models or datasets\nResearch publications or technical reports\nOpen-source ML contributions\nPublic benchmarks, experiments, or technical projects\nPreferred Qualifications\nExperience creating AI-training tasks, reference answers, rubrics, graders, or benchmark problems.\nExperience reviewing other AI trainers’ technical submissions.\nKaggle Expert, Master, or Grandmaster status, or strong results in another technical competition.\nPublications or open-source contributions in machine learning.\nPrior experience with long-horizon or agentic AI evaluations.\nAvailability to begin immediately.\nApplication Process\nSubmit your application, AI-training experience, and public technical evidence.\nComplete an AI interview containing technical and integrity checks.\nComplete a hiring-manager review.\nIf selected, complete project onboarding and begin your first assigned task.\nCompensation\nCompensation is output-based. Experts are paid for tasks that meet project specifications and quality requirements. Task availability and completion time may vary.\nOriginally posted on Himalayas",
+      "budget": "$60",
+      "score": 3,
+      "matched": [
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 9,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "project budget below preferred floor",
+        "low budget: lock scope in writing, 50% upfront",
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
+      "expires": "2027-01-08T16:25:17+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences",
+      "source": "Himalayas",
+      "title": "micro1: AI Trainer (Physical Sciences)",
+      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences",
+      "posted": "2026-12-14T13:00:10+00:00",
+      "body": "Pay: $60–$120/hour equivalent, paid per accepted task\nLocation: Global, fully remote\nJob Type: Contractor\nTime Commitment: 15+ hours per week\nSchedule: Flexible\nmicro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems.\nYou will use your scientific expertise and programming skills to create challenging technical tasks, evaluate model-generated code and analyses, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have completed substantive AI-training work involving physical-science content.What You’ll Work On\nCreate realistic computational physical-science tasks that challenge advanced AI models.\nDevelop task instructions, reproducible environments, reference solutions, and evaluation criteria.\nEvaluate model-generated calculations, code, simulations, models, and technical deliverables.\nIdentify invalid assumptions, numerical errors, physically impossible results, incorrect methods, or reproducibility failures.\nRequired Qualifications\nPrior paid experience training, evaluating, benchmarking, or improving AI systems on scientific or technical tasks.\nStrong practical proficiency with Python.\nDeep expertise in at least one relevant physical-science specialization.\nHands-on experience using computational methods for modeling, simulation, numerical analysis, data analysis, or reproducible research.\nRelevant specializations may include physics, astronomy and cosmology, materials science, chemistry, computational physics, computational chemistry, and scientific simulation.Public Proof of Skill\nStrong applicants should provide evidence such as:\nPeer-reviewed publications or preprints involving computational methods\nPublic simulation or analysis code\nGoogle Scholar, ORCID, arXiv, or equivalent research profiles\nOpen-source scientific software contributions\nReproducible notebooks, models, datasets, or simulations\nPublic benchmarks, experiments, or technical projects\nPreferred Qualifications\nExperience creating AI-training tasks, reference answers, rubrics, graders, or benchmark problems.\nExperience with NumPy, SciPy, SymPy, Astropy, PyTorch, JAX, or comparable scientific tools.\nExperience validating simulations or models against analytical results, observations, or experimental data.\nAvailability to begin immediately.\nApplication Process\nSubmit your application, AI-training experience, specialization, and public technical evidence.\nComplete an AI interview containing technical and integrity checks.\nComplete a hiring-manager review.\nIf selected, complete project onboarding and begin your first assigned task.\nCompensation\nCompensation is output-based. Experts are paid for tasks that meet project specifications and quality requirements. Task availability and completion time may vary.\nOriginally posted on Himalayas",
+      "budget": "$60",
+      "score": 3,
+      "matched": [
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 9,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "project budget below preferred floor",
+        "low budget: lock scope in writing, 50% upfront",
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
+      "expires": "2027-01-08T18:11:04+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/software-mind/jobs/8so-senior-ai-engineer-ai-agent-mcp-access",
+      "source": "Himalayas",
+      "title": "Software Mind: [8SO] Senior AI Engineer – AI Agent & MCP Access",
+      "url": "https://himalayas.app/companies/software-mind/jobs/8so-senior-ai-engineer-ai-agent-mcp-access",
+      "posted": "2026-12-13T06:14:41+00:00",
+      "body": "We are currently looking for an experienced Senior AI Engineer – AI Agent & MCP Access to join our team.\nJoin a short, high-impact assessment for a US-based communications services company modernizing its identity estate across on-premises, AWS, Azure and three Entra ID tenants. As part of a senior nearshore team, you will assess how up to 10 AI agents and their MCP servers authenticate and what they can reach, and design controls so agents cannot bypass identity and security controls.\nThis is a 1-2 month project with possible extension. Time Zones: US Central & MountainTimeWe're currrently hiring for all Latin AmericaExpectations - the experience you need\n90% English written and oral (at least B2 level) with excellent communication skills.\n5+ years in software or platform engineering, 2+ with LLM applications or AI agents.\nHands-on Model Context Protocol (MCP) and agent frameworks or platforms.\nStrong OAuth 2.0 / OIDC and delegated versus application permissions.\nEntra ID app registrations, service principals and managed identities.\nKnowledge of AI agent security risks (OWASP Top 10 for LLM Applications).\nWhat you will do\nBuild the inventory of current and planned AI agents and MCP servers.\nMap how each agent authenticates and what data and systems it can reach.\nReview MCP server configuration, authorization and token handling.\nAssess agent identities, delegation and least privilege in Entra ID.\nIdentify paths where agents could bypass identity and security controls.\nDefine controls and a governance framework for agents and MCP servers.\nFeed recommendations into the target architecture and roadmap.\nNice to have:\nNon-human identity governance.\nFamiliarity with NIST AI RMF.\nCertifications such as AI-102 or SC-300.\nExperience with AI-assisted analysis tools.\nWe are Software Mind, an awesome team of engineers who are ready to ramp up any top-notch company’s projects! Our aim? To always be one step ahead. Become part of a multicultural company in constant growth with an excellent work environment certified by Great Place To Work!\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 6,
+      "matched": [
+        "ai agent",
+        "agents",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 7,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "employment_type": "Temporary",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/software-mind/jobs/8so-senior-ai-engineer-ai-agent-mcp-access?utm_source=api",
+      "expires": "2027-02-11T06:14:41+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -408,6 +605,99 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/babel-audio/jobs/spanish-conversation-partner-ai-training-grabacion-de-conversaciones-grupale?utm_source=api",
       "expires": "2027-02-11T16:06:25+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/babel-audio/jobs/bengali-conversation-partner-ai-training",
+      "source": "Himalayas",
+      "title": "Babel Audio: Bengali Conversation Partner (AI Training) - এআই প্রশিক্ষণের জন্য বাংলায় গ্রুপ",
+      "url": "https://himalayas.app/companies/babel-audio/jobs/bengali-conversation-partner-ai-training",
+      "posted": "2026-12-13T12:07:50+00:00",
+      "body": "## Babel Audio সম্পর্কে\nBabel Audio শীর্ষস্থানীয় প্রযুক্তি প্রতিষ্ঠানগুলোর সঙ্গে অংশীদারিত্বে উচ্চমানের ভয়েস ডেটা সংগ্রহ করে, যা পরবর্তী প্রজন্মের এআই প্রশিক্ষণে ব্যবহৃত হয়। মানুষের বাস্তব কথোপকথন ধারণ করতে আমরা বিশ্বজুড়ে হাজারো অংশগ্রহণকারীর সঙ্গে কাজ করি, যাতে এআই মানুষকে আরও ভালোভাবে বুঝতে ও তাদের সঙ্গে যোগাযোগ করতে পারে।\n## প্রকল্প সম্পর্কে\nআপনি অন্য বাংলাভাষীদের সঙ্গে বাংলায় অল্প সময়ের গ্রুপ কথোপকথনে অংশ নেবেন, আর আমরা সেগুলো রেকর্ড করব। কোন দৈনন্দিন বিষয়ে কথা হবে, তা আমাদের তালিকা থেকে গ্রুপ নিজেই বেছে নেবে।\nযেমন, কথা হতে পারে এসব বিষয় নিয়ে:\n- খাবার - ভ্রমণ - গান - সিনেমা\nকোনো স্ক্রিপ্ট নেই, কারও নির্দিষ্ট ভূমিকা নেই, অভিনয়ও করতে হবে না। আপনারা বাড়ি থেকেই অংশ নেবেন এবং প্রাণবন্ত ও স্বাভাবিকভাবে কথা বলবেন। একে অপরের কথা শুনবেন, সাড়া দেবেন, সুযোগমতো নিজের কথা বলবেন এবং অন্যের ভাবনার সঙ্গে নিজের ভাবনা যোগ করবেন, ঠিক বন্ধুদের আড্ডার মতো।\nগ্রুপ কলে সবাইকে একই সময়ে অনলাইনে থাকতে হয়, তাই কলের সময় আপনি অন্য অংশগ্রহণকারীদের সঙ্গে মিলে ঠিক করবেন।\nআপনি পুরোপুরি রিমোটে, ফ্রিল্যান্সার হিসেবে কাজ করবেন।\n## পারিশ্রমিক\n- আপনি বাংলাদেশে থাকলে রেকর্ড করা অডিওর প্রতি ঘণ্টার জন্য ৭.০০ ডলার (USD) - যুক্তরাষ্ট্র, কানাডা বা ইউরোপীয় ইউনিয়নের কোনো দেশে থাকলে রেকর্ড করা অডিওর প্রতি ঘণ্টার জন্য ১৭.৫০ ডলার (USD); তবে স্পেন, ইতালি, পর্তুগাল ও পোল্যান্ডে থাকলে এই হার ১২.২৫ ডলার (USD) - অন্য দেশে থাকলে পারিশ্রমিকের হার আলাদা হতে পারে - অতিরিক্ত পারফরম্যান্সভিত্তিক প্রণোদনা থাকতে পারে\n## যা করতে হবে\n- অন্য বাংলাভাষীদের সঙ্গে অল্প সময়ের গ্রুপ কলে অংশ নেওয়া, যা রেকর্ড করা হয় - গ্রুপের বেছে নেওয়া বিষয়ে স্বাভাবিকভাবে কথা বলা - মন দিয়ে শোনা, সাড়া দেওয়া এবং অন্যদের কথার সূত্র ধরে নিজের কথা যোগ করা - প্রতিটি কলের শুরু থেকে শেষ পর্যন্ত আপনার অডিও যেন পরিষ্কার থাকে, তা নিশ্চিত করা\n## কারা আবেদন করতে পারবেন?\n- যাঁরা বাংলাদেশে প্রচলিত বাংলা মাতৃভাষা হিসেবে বা সাবলীলভাবে বলেন - একটি ছোট রেকর্ডিংয়ের মাধ্যমে আমরা আপনার উচ্চারণ ও সাবলীলতা যাচাই করি - যাঁরা গ্রুপে নতুন মানুষের সঙ্গে স্বচ্ছন্দে কথা বলতে পারেন - যাঁরা নির্ভরযোগ্য এবং নির্দেশনা মেনে কাজ করতে পারেন\n## প্রযুক্তিগত প্রয়োজনীয়তা\n- ল্যাপটপ বা ডেস্কটপ কম্পিউটার (মোবাইল ফোন বা ট্যাবলেট দিয়ে কাজ করা যাবে না) - প্রতিটি কলে হেডফোন ব্যবহার করতে হবে। আলাদা মাইক্রোফোন থাকলে ভালো, ল্যাপটপের নিজস্ব মাইক্রোফোনও চলবে; তবে রেকর্ডিংয়ের জন্য ব্লুটুথ হেডফোনের মাইক্রোফোন চলবে না - এমন একটি জায়গা, যেখানে কেউ আপনাকে বিরক্ত করবে না এবং আশেপাশে টিভি, গান বা অন্য কারও কথাবার্তা থাকবে না - স্থিতিশীল ইন্টারনেট সংযোগ, যাতে কল নির্বিঘ্নে চলে - কলের সময় ভিপিএন বা প্রক্সি ব্যবহার করা যাবে না\n## অতিরিক্ত তথ্য\n*কত ঘণ্টা অডিও রেকর্ড হলো, তার ওপর পারিশ্রমিক নির্ভর করে, আর এই হার কেবল এই প্রকল্পের জন্য। অন্য কোনো Babel Audio প্রকল্পে আপনার আবেদন গৃহীত হলে সেখানকার হার আলাদা হতে পারে।*\nআরও বিস্তারিত জানতে আমাদের [ব্যবহারের শর্তাবলি]( ও [গোপনীয়তা নীতি]( পড়ুন।\n## About Babel Audio\nBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.\n## About the Role\nIn this role, you will have short recorded group conversations in Bengali with other Bengali speakers. The group picks an everyday topic from our list.\nFor example, you might talk about:\n- Food - Travel - Music - Movies\nThere is no script, no roles and no acting. The focus is on a lively, natural conversation from home: listening, reacting, jumping in and building on each other's thoughts, the way friends talk.\nGroup calls need everyone online at the same time, so you arrange call times with the other participants.\nThis is a fully remote, freelance position.\n## Compensation\n- US$7.00 per hour of recorded audio if you live in Bangladesh - US$17.50 per hour of recorded audio in the United States, Canada and the EU, except Spain, Italy, Portugal and Poland, where it is US$12.25 - Rates in other countries may differ - Additional performance-based incentives may be available\n## Responsibilities\n- Join short recorded group calls with other Bengali speakers - Talk naturally about the topic your group picks - Listen actively, react, and build on what others say - Make sure your audio stays clear throughout each call\n## About You\n- Native or fluent Bengali, as spoken in Bangladesh - We check your pronunciation and fluency with a short recording - Comfortable talking with new people in a group - Reliable and able to follow guidelines\n## Technical Requirements\n- A laptop or desktop computer (phones and tablets cannot be used) - Headphones for every call. A separate microphone is recommended; the microphone of Bluetooth headphones cannot be used for recording - A place where you can talk without interruptions, with no TV, music or other people talking nearby - Stable internet connection capable of supporting smooth calls - No VPN or proxy during calls\n## Additional Information\n*Rates are determined by the number of recorded hours and apply specifically to this project. If your application is accepted for a different Babel Audio project, the compensation rate may vary.*\nFor more details, please refer to our [Terms of Use]( | [Privacy Policy](\nOriginally posted on Himalayas",
+      "budget": "USD 7 to 17.5/hourly",
+      "score": 3,
+      "matched": [
+        "react",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": -5,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "hourly budget below preferred floor",
+        "check eligibility: Albania, Andorra, Austria, Bangladesh, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands"
+      ],
+      "aliases": [],
+      "location": "Albania, Andorra, Austria, Bangladesh, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/babel-audio/jobs/bengali-conversation-partner-ai-training?utm_source=api",
+      "expires": "2027-02-11T12:07:50+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/babel-audio/jobs/thai-conversation-partner-ai-training",
+      "source": "Himalayas",
+      "title": "Babel Audio: Thai Conversation Partner (AI Training) - บันทึกเสียงการพูดคุยเป็นกลุ่มภาษาไทย เ",
+      "url": "https://himalayas.app/companies/babel-audio/jobs/thai-conversation-partner-ai-training",
+      "posted": "2026-12-13T02:55:01+00:00",
+      "body": "## เกี่ยวกับ Babel Audio\nBabel Audio ร่วมมือกับบริษัทเทคโนโลยีชั้นนำ รวบรวมข้อมูลเสียงคุณภาพสูงที่ใช้ฝึก AI รุ่นต่อไป เราทำงานร่วมกับผู้เข้าร่วมหลายพันคนทั่วโลก บันทึกการพูดคุยจริงของผู้คน เพื่อให้ AI เข้าใจและสื่อสารกับมนุษย์ได้ดีขึ้น\n## เกี่ยวกับโปรเจกต์\nในโปรเจกต์นี้ คุณจะคุยเป็นภาษาไทยกับผู้พูดภาษาไทยคนอื่น ๆ เป็นกลุ่มผ่านการโทรสั้น ๆ ซึ่งเราจะบันทึกเสียงไว้ หัวข้อเป็นเรื่องในชีวิตประจำวันที่กลุ่มเลือกเองจากรายการของเรา\nตัวอย่างหัวข้อที่อาจได้คุยกัน:\n- อาหาร - การท่องเที่ยว - ดนตรี - ภาพยนตร์\nไม่ต้องอ่านบท ไม่ต้องสวมบทบาท และไม่ต้องแสดง หัวใจสำคัญคือการคุยกันจากที่บ้านอย่างเป็นธรรมชาติและออกรส คุณฟังคนอื่น โต้ตอบ ร่วมออกความเห็น และต่อยอดความคิดของกันและกัน เหมือนเวลาคุยกับเพื่อน\nทุกคนในกลุ่มต้องออนไลน์พร้อมกันถึงจะโทรคุยกันได้ คุณจึงนัดเวลาโทรกันเองกับผู้เข้าร่วมคนอื่น ๆ\nคุณทำงานทางไกลได้เต็มรูปแบบ ในฐานะฟรีแลนซ์\n## ค่าตอบแทน\n- $7.00 USD ต่อชั่วโมงเสียงที่บันทึก สำหรับผู้ที่อาศัยอยู่ในประเทศไทย - $17.50 USD ต่อชั่วโมงเสียงที่บันทึก สำหรับผู้ที่อาศัยอยู่ในสหรัฐอเมริกา แคนาดา และประเทศในสหภาพยุโรป ยกเว้นสเปน อิตาลี โปรตุเกส และโปแลนด์ ซึ่งมีอัตรา $12.25 USD ต่อชั่วโมงเสียงที่บันทึก - ผู้ที่อาศัยอยู่ในประเทศอื่นอาจได้รับอัตราที่ต่างออกไป - อาจมีโบนัสเพิ่มเติมตามผลงาน\n## สิ่งที่คุณจะได้ทำ\n- โทรคุยเป็นกลุ่มสั้น ๆ กับผู้พูดภาษาไทยคนอื่น ๆ โดยมีการบันทึกเสียง - คุยกันอย่างเป็นธรรมชาติตามหัวข้อที่กลุ่มเลือก - ตั้งใจฟัง โต้ตอบ และต่อยอดจากสิ่งที่คนอื่นพูด - ดูแลให้เสียงที่บันทึกชัดเจนตลอดการโทรทุกครั้ง\n## คุณสมบัติผู้สมัคร\n- ใช้ภาษาไทยเป็นภาษาแม่ หรือพูดภาษาไทยได้คล่อง - เราจะตรวจการออกเสียงและความคล่องในการพูดของคุณจากการบันทึกเสียงสั้น ๆ - คุยกับคนที่เพิ่งรู้จักเป็นกลุ่มได้อย่างเป็นกันเอง - มีความรับผิดชอบ และปฏิบัติตามแนวทางที่กำหนดได้\n## ข้อกำหนดทางเทคนิค\n- โน้ตบุ๊กหรือคอมพิวเตอร์ตั้งโต๊ะ (ไม่รับโทรศัพท์มือถือหรือแท็บเล็ต) - ใช้หูฟังทุกครั้งที่โทร แนะนำให้ใช้ไมโครโฟนแยก ไมโครโฟนของหูฟัง Bluetooth ใช้บันทึกเสียงไม่ได้ - สถานที่ที่คุณพูดคุยได้โดยไม่ถูกรบกวน ไม่มีเสียงทีวี เพลง หรือเสียงคนอื่นคุยกันอยู่ใกล้ ๆ - การเชื่อมต่ออินเทอร์เน็ตที่เสถียร โทรได้ไม่สะดุด - ห้ามใช้ VPN หรือพร็อกซีระหว่างการโทร\n## ข้อมูลเพิ่มเติม\n*เราจ่ายตามจำนวนชั่วโมงเสียงที่บันทึก และอัตรานี้ใช้กับโปรเจกต์นี้เท่านั้น ถ้าคุณได้รับการตอบรับในโปรเจกต์อื่นของ Babel Audio อัตราที่นั่นอาจไม่เท่ากัน*\nดูรายละเอียดเพิ่มเติมได้ที่ [ข้อตกลงการใช้งาน]( | [นโยบายความเป็นส่วนตัว](\n## About Babel Audio\nBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.\n## About the Role\nIn this role, you will have short recorded group conversations in Thai with other Thai speakers. The group picks an everyday topic from our list.\nFor example, you might talk about:\n- Food - Travel - Music - Movies\nThere is no script, no roles and no acting. The focus is on a lively, natural conversation from home: listening, reacting, jumping in and building on each other's thoughts, the way friends talk.\nGroup calls need everyone online at the same time, so you arrange call times with the other participants.\nThis is a fully remote, freelance position.\n## Compensation\n- US$7.00 per hour of recorded audio if you live in Thailand - US$17.50 per hour of recorded audio in the United States, Canada and the EU, except Spain, Italy, Portugal and Poland, where it is US$12.25 - Rates in other countries may differ - Additional performance-based incentives may be available\n## Responsibilities\n- Join short recorded group calls with other Thai speakers - Talk naturally about the topic your group picks - Listen actively, react, and build on what others say - Make sure your audio stays clear throughout each call\n## About You\n- Native or fluent Thai - We check your pronunciation and fluency with a short recording - Comfortable talking with new people in a group - Reliable and able to follow guidelines\n## Technical Requirements\n- A laptop or desktop computer (phones and tablets cannot be used) - Headphones for every call. A separate microphone is recommended; the microphone of Bluetooth headphones cannot be used for recording - A place where you can talk without interruptions, with no TV, music or other people talking nearby - Stable internet connection capable of supporting smooth calls - No VPN or proxy during calls\n## Additional Information\n*Rates are determined by the number of recorded hours and apply specifically to this project. If your application is accepted for a different Babel Audio project, the compensation rate may vary.*\nFor more details, please refer to our [Terms of Use]( | [Privacy Policy](\nOriginally posted on Himalayas",
+      "budget": "USD 7 to 17.5/hourly",
+      "score": 3,
+      "matched": [
+        "react",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": -5,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "hourly budget below preferred floor",
+        "check eligibility: Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Thailand, Ukraine, United Kingdom, United States, Åland Islands"
+      ],
+      "aliases": [],
+      "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Thailand, Ukraine, United Kingdom, United States, Åland Islands",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/babel-audio/jobs/thai-conversation-partner-ai-training?utm_source=api",
+      "expires": "2027-02-11T02:55:00+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/babel-audio/jobs/tamil-conversation-partner-ai-training-ai",
+      "source": "Himalayas",
+      "title": "Babel Audio: Tamil Conversation Partner (AI Training) - தமிழில் குழு உரையாடல் ஒலிப்பதிவு (AI-",
+      "url": "https://himalayas.app/companies/babel-audio/jobs/tamil-conversation-partner-ai-training-ai",
+      "posted": "2026-12-13T02:06:06+00:00",
+      "body": "## Babel Audio பற்றி\nமுன்னணி தொழில்நுட்ப நிறுவனங்களுடன் கூட்டாகச் செயல்படும் Babel Audio, அடுத்த தலைமுறை AI-க்குப் பயிற்சி அளிக்கும் உயர்தரக் குரல் தரவைச் சேகரிக்கிறது. உலகெங்கும் உள்ள ஆயிரக்கணக்கான பங்கேற்பாளர்களுடன் சேர்ந்து உண்மையான மனித உரையாடல்களைப் பதிவு செய்கிறோம்; மனிதர்களை AI இன்னும் நன்றாகப் புரிந்துகொள்ளவும் அவர்களுடன் உரையாடவும் இது உதவுகிறது.\n## இந்தத் திட்டத்தைப் பற்றி\nதமிழ் பேசும் பிறருடன், சிறிது நேரம் நடக்கும் குழு அழைப்புகளில் தமிழில் உரையாடுவீர்கள். இந்த உரையாடல்களை ஒலிப்பதிவு செய்கிறோம். எதைப் பற்றிப் பேசுவது என்பதை, எங்கள் பட்டியலில் உள்ள அன்றாடத் தலைப்புகளிலிருந்து குழுவே தேர்ந்தெடுக்கும்.\nஎடுத்துக்காட்டாக, இது போன்ற தலைப்புகளில் பேசலாம்:\n- உணவு - பயணம் - இசை - திரைப்படங்கள்\nஎழுதி வைத்த வசனம் இல்லை, கதாபாத்திரம் இல்லை, நடிப்பும் இல்லை. நண்பர்களுடன் பேசுவது போல, வீட்டிலிருந்தே இயல்பாகவும் கலகலப்பாகவும் உரையாடுங்கள்: மற்றவர்கள் சொல்வதைக் கேளுங்கள், பதில் சொல்லுங்கள், உரையாடலில் நீங்களும் இணைந்துகொள்ளுங்கள், மற்றவர்கள் சொன்னதோடு உங்கள் கருத்தையும் சேர்த்துப் பேசுங்கள்.\nஎல்லோரும் ஒரே நேரத்தில் ஆன்லைனில் இருந்தால்தான் குழு அழைப்பு நடக்கும்; அதனால், அழைப்பு நேரத்தை மற்ற பங்கேற்பாளர்களுடன் கலந்துபேசி ஏற்பாடு செய்துகொள்வீர்கள்.\nஇது முழுமையாக ரிமோட் முறையில் செய்யக்கூடிய ஃப்ரீலான்ஸ் வாய்ப்பு.\n## ஊதியம்\n- இந்தியாவில் வசிப்பவர்களுக்கு, பதிவான ஒவ்வொரு மணிநேர ஒலிக்கும் US$7.00 - அமெரிக்கா, கனடா, ஐரோப்பிய ஒன்றிய நாடுகளில் (ஸ்பெயின், இத்தாலி, போர்ச்சுகல், போலந்து தவிர) வசிப்பவர்களுக்கு, பதிவான ஒவ்வொரு மணிநேர ஒலிக்கும் US$17.50; அந்த நான்கு நாடுகளில் வசிப்பவர்களுக்கு, பதிவான ஒவ்வொரு மணிநேர ஒலிக்கும் US$12.25. - மற்ற நாடுகளில் வசிப்பவர்களுக்கு ஊதிய விகிதம் வேறுபடலாம் - செயல்திறன் சார்ந்த கூடுதல் ஊக்கத்தொகை கிடைக்கலாம்\n## நீங்கள் செய்ய வேண்டியவை\n- தமிழ் பேசும் மற்றவர்களுடன், ஒலிப்பதிவு செய்யப்படும் குறுகிய நேரக் குழு அழைப்புகளில் பங்கேற்பது - உங்கள் குழு தேர்ந்தெடுக்கும் தலைப்பைப் பற்றி இயல்பாகப் பேசுவது - மற்றவர்கள் சொல்வதைக் கவனமாகக் கேட்டு, பதில் சொல்லி, அதோடு உங்கள் கருத்தையும் சேர்ப்பது - ஒவ்வொரு அழைப்பு முழுவதும் உங்கள் குரல் தெளிவாகப் பதிவாவதை உறுதிசெய்வது\n## யார் யார் விண்ணப்பிக்கலாம்?\n- இந்தியாவில் பேசப்படும் தமிழைத் தாய்மொழியாகக் கொண்டவர்கள் அல்லது சரளமாகப் பேசுபவர்கள் - ஒரு சிறு ஒலிப்பதிவின் மூலம் உங்கள் உச்சரிப்பையும் பேச்சின் சரளத்தையும் சரிபார்ப்போம் - புதியவர்களுடன் குழுவாகத் தயக்கமின்றிப் பேசக்கூடியவர்கள் - நம்பகமானவர்கள், வழிகாட்டுதல்களைப் பின்பற்றக்கூடியவர்கள்\n## தொழில்நுட்பத் தேவைகள்\n- லேப்டாப் அல்லது டெஸ்க்டாப் கணினி (மொபைல் போன், டேப்லெட் பயன்படுத்த முடியாது) - ஒவ்வொரு அழைப்பிலும் ஹெட்போன் அணிய வேண்டும். தனி மைக்ரோஃபோனைப் பயன்படுத்தப் பரிந்துரைக்கிறோம்; Bluetooth ஹெட்போனில் உள்ள மைக்கை ஒலிப்பதிவுக்குப் பயன்படுத்த முடியாது. - இடையூறு இல்லாமல் பேசக்கூடிய ஓர் இடம்; அருகில் டிவி, இசை, மற்றவர்களின் பேச்சுக்குரல் எதுவும் இருக்கக் கூடாது - அழைப்புகள் தடங்கலின்றி நடக்கும் அளவுக்கு நிலையான இணைய இணைப்பு - அழைப்புகளின்போது VPN அல்லது ப்ராக்ஸி பயன்படுத்தக் கூடாது\n## கூடுதல் தகவல்\n*ஊதியம், பதிவான ஒலியின் மணிநேரங்களைப் பொறுத்தது; இந்த விகிதங்கள் இந்தத் திட்டத்துக்கு மட்டுமே பொருந்தும். வேறொரு Babel Audio திட்டத்துக்கு உங்கள் விண்ணப்பம் ஏற்கப்பட்டால், அங்கு ஊதிய விகிதம் வேறுபடலாம்.*\nமேலும் விவரங்களுக்கு, எங்கள் [பயன்பாட்டு விதிமுறைகள்]( | [தனியுரிமைக் கொள்கை]( ஆகியவற்றைப் பார்க்கவும்\n## About Babel Audio\nBabel Audio partners with leading technology companies to collect high-quality voice data that trains the next generation of AI. We work with thousands of participants worldwide to capture authentic human conversation, so that AI can better understand and communicate with humanity.\n## About the Role\nIn this role, you will have short recorded group conversations in Tamil with other Tamil speakers. The group picks an everyday topic from our list.\nFor example, you might talk about:\n- Food - Travel - Music - Movies\nThere is no script, no roles and no acting. The focus is on a lively, natural conversation from home: listening, reacting, jumping in and building on each other's thoughts, the way friends talk.\nGroup calls need everyone online at the same time, so you arrange call times with the other participants.\nThis is a fully remote, freelance position.\n## Compensation\n- US$7.00 per hour of recorded audio if you live in India - US$17.50 per hour of recorded audio in the United States, Canada and the EU, except Spain, Italy, Portugal and Poland, where it is US$12.25 - Rates in other countries may differ - Additional performance-based incentives may be available\n## Responsibilities\n- Join short recorded group calls with other Tamil speakers - Talk naturally about the topic your group picks - Listen actively, react, and build on what others say - Make sure your audio stays clear throughout each call\n## About You\n- Native or fluent Tamil, as spoken in India - We check your pronunciation and fluency with a short recording - Comfortable talking with new people in a group - Reliable and able to follow guidelines\n## Technical Requirements\n- A laptop or desktop computer (phones and tablets cannot be used) - Headphones for every call. A separate microphone is recommended; the microphone of Bluetooth headphones cannot be used for recording - A place where you can talk without interruptions, with no TV, music or other people talking nearby - Stable internet connection capable of supporting smooth calls - No VPN or proxy during calls\n## Additional Information\n*Rates are determined by the number of recorded hours and apply specifically to this project. If your application is accepted for a different Babel Audio project, the compensation rate may vary.*\nFor more details, please refer to our [Terms of Use]( | [Privacy Policy](\nOriginally posted on Himalayas",
+      "budget": "USD 7 to 17.5/hourly",
+      "score": 3,
+      "matched": [
+        "react",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": -5,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "hourly budget below preferred floor",
+        "check eligibility: Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, India, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United States"
+      ],
+      "aliases": [],
+      "location": "Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, India, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/babel-audio/jobs/tamil-conversation-partner-ai-training-ai?utm_source=api",
+      "expires": "2027-02-11T02:06:05+00:00",
       "imported": false,
       "date_basis": "posted"
     }
