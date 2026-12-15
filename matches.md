@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-15 13:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-15 15:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,11 +70,6 @@ Updated 2026-12-15 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > We are looking for an experienced Technical Lead to own the architecture of a new AI document-processing and translation platform, lead the engineering team, and write production code. Vision-language models and OCR read documents in dozens of languages, including Korean and Japanese, many of them handwritten or poorly scanned. AI output is checked against deterministic rules, translation memories, and glossaries. Low-confidence work goes to human reviewers, and a qualified linguist approves every document before delivery. The platform runs in a FedRAMP-authorized AWS GovCloud environment....
-- [AlphaSense: Sr. Talent Acquisition Partner](https://himalayas.app/companies/alphasense/jobs/sr-talent-acquisition-partner)  
-  Himalayas | posted Dec 12 15:43 UTC | score 4 | **USD 50 to 70/hourly** | automate, workflow, claude, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, a...
 - [Mercor: Customer Support Specialist - Fully Remote](https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884)  
   Himalayas | posted Dec 13 17:59 UTC | score 5 | **USD 40000 to 50000/annual** | next.js, react, node, saas, ai
   Fit: 4 | budget stated, verify scope and currency
