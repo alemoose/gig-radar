@@ -344,72 +344,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
-      "source": "Himalayas",
-      "title": "micro1: AI Trainer (ML Engineering)",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
-      "posted": "2026-12-14T13:00:10+00:00",
-      "body": "Pay: $60–$120/hour equivalent, paid per accepted task\nLocation: Global, fully remote\nJob Type: Contractor\nTime Commitment: 15+ hours per week\nSchedule: Flexible\nmicro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems.\nYou will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed substantive AI-training work.What You’ll Work On\nCreate realistic machine learning engineering tasks that challenge advanced AI models.\nDevelop task instructions, reproducible environments, reference solutions, and evaluation criteria.\nEvaluate model-generated code, experiments, analyses, and technical deliverables.\nIdentify issues involving data leakage, incorrect validation, unstable training, performance, or reproducibility.\nRequired Qualifications\nPrior paid experience training, evaluating, benchmarking, or improving AI systems.\nStrong practical proficiency with Python.\nHands-on experience using PyTorch, JAX, TensorFlow, scikit-learn, XGBoost, LightGBM, or comparable ML tools.\nPublic Proof of Skill\nStrong applicants should provide evidence such as:\nGitHub repositories or public model implementations\nKaggle, DrivenData, AIcrowd, or similar competition results\nHugging Face models or datasets\nResearch publications or technical reports\nOpen-source ML contributions\nPublic benchmarks, experiments, or technical projects\nPreferred Qualifications\nExperience creating AI-training tasks, reference answers, rubrics, graders, or benchmark problems.\nExperience reviewing other AI trainers’ technical submissions.\nKaggle Expert, Master, or Grandmaster status, or strong results in another technical competition.\nPublications or open-source contributions in machine learning.\nPrior experience with long-horizon or agentic AI evaluations.\nAvailability to begin immediately.\nApplication Process\nSubmit your application, AI-training experience, and public technical evidence.\nComplete an AI interview containing technical and integrity checks.\nComplete a hiring-manager review.\nIf selected, complete project onboarding and begin your first assigned task.\nCompensation\nCompensation is output-based. Experts are paid for tasks that meet project specifications and quality requirements. Task availability and completion time may vary.\nOriginally posted on Himalayas",
-      "budget": "$60",
-      "score": 3,
-      "matched": [
-        "python",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 9,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "project budget below preferred floor",
-        "low budget: lock scope in writing, 50% upfront",
-        "check eligibility: Worldwide (check timezone)"
-      ],
-      "aliases": [],
-      "location": "Worldwide (check timezone)",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
-      "expires": "2027-01-08T16:25:17+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences",
-      "source": "Himalayas",
-      "title": "micro1: AI Trainer (Physical Sciences)",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences",
-      "posted": "2026-12-14T13:00:10+00:00",
-      "body": "Pay: $60–$120/hour equivalent, paid per accepted task\nLocation: Global, fully remote\nJob Type: Contractor\nTime Commitment: 15+ hours per week\nSchedule: Flexible\nmicro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems.\nYou will use your scientific expertise and programming skills to create challenging technical tasks, evaluate model-generated code and analyses, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have completed substantive AI-training work involving physical-science content.What You’ll Work On\nCreate realistic computational physical-science tasks that challenge advanced AI models.\nDevelop task instructions, reproducible environments, reference solutions, and evaluation criteria.\nEvaluate model-generated calculations, code, simulations, models, and technical deliverables.\nIdentify invalid assumptions, numerical errors, physically impossible results, incorrect methods, or reproducibility failures.\nRequired Qualifications\nPrior paid experience training, evaluating, benchmarking, or improving AI systems on scientific or technical tasks.\nStrong practical proficiency with Python.\nDeep expertise in at least one relevant physical-science specialization.\nHands-on experience using computational methods for modeling, simulation, numerical analysis, data analysis, or reproducible research.\nRelevant specializations may include physics, astronomy and cosmology, materials science, chemistry, computational physics, computational chemistry, and scientific simulation.Public Proof of Skill\nStrong applicants should provide evidence such as:\nPeer-reviewed publications or preprints involving computational methods\nPublic simulation or analysis code\nGoogle Scholar, ORCID, arXiv, or equivalent research profiles\nOpen-source scientific software contributions\nReproducible notebooks, models, datasets, or simulations\nPublic benchmarks, experiments, or technical projects\nPreferred Qualifications\nExperience creating AI-training tasks, reference answers, rubrics, graders, or benchmark problems.\nExperience with NumPy, SciPy, SymPy, Astropy, PyTorch, JAX, or comparable scientific tools.\nExperience validating simulations or models against analytical results, observations, or experimental data.\nAvailability to begin immediately.\nApplication Process\nSubmit your application, AI-training experience, specialization, and public technical evidence.\nComplete an AI interview containing technical and integrity checks.\nComplete a hiring-manager review.\nIf selected, complete project onboarding and begin your first assigned task.\nCompensation\nCompensation is output-based. Experts are paid for tasks that meet project specifications and quality requirements. Task availability and completion time may vary.\nOriginally posted on Himalayas",
-      "budget": "$60",
-      "score": 3,
-      "matched": [
-        "python",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 9,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "project budget below preferred floor",
-        "low budget: lock scope in writing, 50% upfront",
-        "check eligibility: Worldwide (check timezone)"
-      ],
-      "aliases": [],
-      "location": "Worldwide (check timezone)",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
-      "expires": "2027-01-08T18:11:04+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/software-mind/jobs/8so-senior-ai-engineer-ai-agent-mcp-access",
       "source": "Himalayas",
       "title": "Software Mind: [8SO] Senior AI Engineer – AI Agent & MCP Access",
@@ -578,6 +512,72 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884?utm_source=api",
       "expires": "2027-02-11T17:59:50+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
+      "source": "Himalayas",
+      "title": "micro1: AI Trainer (ML Engineering)",
+      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
+      "posted": "2026-12-14T13:00:10+00:00",
+      "body": "Pay: $60–$120/hour equivalent, paid per accepted task\nLocation: Global, fully remote\nJob Type: Contractor\nTime Commitment: 15+ hours per week\nSchedule: Flexible\nmicro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems.\nYou will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed substantive AI-training work.What You’ll Work On\nCreate realistic machine learning engineering tasks that challenge advanced AI models.\nDevelop task instructions, reproducible environments, reference solutions, and evaluation criteria.\nEvaluate model-generated code, experiments, analyses, and technical deliverables.\nIdentify issues involving data leakage, incorrect validation, unstable training, performance, or reproducibility.\nRequired Qualifications\nPrior paid experience training, evaluating, benchmarking, or improving AI systems.\nStrong practical proficiency with Python.\nHands-on experience using PyTorch, JAX, TensorFlow, scikit-learn, XGBoost, LightGBM, or comparable ML tools.\nPublic Proof of Skill\nStrong applicants should provide evidence such as:\nGitHub repositories or public model implementations\nKaggle, DrivenData, AIcrowd, or similar competition results\nHugging Face models or datasets\nResearch publications or technical reports\nOpen-source ML contributions\nPublic benchmarks, experiments, or technical projects\nPreferred Qualifications\nExperience creating AI-training tasks, reference answers, rubrics, graders, or benchmark problems.\nExperience reviewing other AI trainers’ technical submissions.\nKaggle Expert, Master, or Grandmaster status, or strong results in another technical competition.\nPublications or open-source contributions in machine learning.\nPrior experience with long-horizon or agentic AI evaluations.\nAvailability to begin immediately.\nApplication Process\nSubmit your application, AI-training experience, and public technical evidence.\nComplete an AI interview containing technical and integrity checks.\nComplete a hiring-manager review.\nIf selected, complete project onboarding and begin your first assigned task.\nCompensation\nCompensation is output-based. Experts are paid for tasks that meet project specifications and quality requirements. Task availability and completion time may vary.\nOriginally posted on Himalayas",
+      "budget": "$60",
+      "score": 3,
+      "matched": [
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 3,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "project budget below preferred floor",
+        "low budget: lock scope in writing, 50% upfront",
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
+      "expires": "2027-01-08T16:25:17+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences",
+      "source": "Himalayas",
+      "title": "micro1: AI Trainer (Physical Sciences)",
+      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences",
+      "posted": "2026-12-14T13:00:10+00:00",
+      "body": "Pay: $60–$120/hour equivalent, paid per accepted task\nLocation: Global, fully remote\nJob Type: Contractor\nTime Commitment: 15+ hours per week\nSchedule: Flexible\nmicro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems.\nYou will use your scientific expertise and programming skills to create challenging technical tasks, evaluate model-generated code and analyses, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have completed substantive AI-training work involving physical-science content.What You’ll Work On\nCreate realistic computational physical-science tasks that challenge advanced AI models.\nDevelop task instructions, reproducible environments, reference solutions, and evaluation criteria.\nEvaluate model-generated calculations, code, simulations, models, and technical deliverables.\nIdentify invalid assumptions, numerical errors, physically impossible results, incorrect methods, or reproducibility failures.\nRequired Qualifications\nPrior paid experience training, evaluating, benchmarking, or improving AI systems on scientific or technical tasks.\nStrong practical proficiency with Python.\nDeep expertise in at least one relevant physical-science specialization.\nHands-on experience using computational methods for modeling, simulation, numerical analysis, data analysis, or reproducible research.\nRelevant specializations may include physics, astronomy and cosmology, materials science, chemistry, computational physics, computational chemistry, and scientific simulation.Public Proof of Skill\nStrong applicants should provide evidence such as:\nPeer-reviewed publications or preprints involving computational methods\nPublic simulation or analysis code\nGoogle Scholar, ORCID, arXiv, or equivalent research profiles\nOpen-source scientific software contributions\nReproducible notebooks, models, datasets, or simulations\nPublic benchmarks, experiments, or technical projects\nPreferred Qualifications\nExperience creating AI-training tasks, reference answers, rubrics, graders, or benchmark problems.\nExperience with NumPy, SciPy, SymPy, Astropy, PyTorch, JAX, or comparable scientific tools.\nExperience validating simulations or models against analytical results, observations, or experimental data.\nAvailability to begin immediately.\nApplication Process\nSubmit your application, AI-training experience, specialization, and public technical evidence.\nComplete an AI interview containing technical and integrity checks.\nComplete a hiring-manager review.\nIf selected, complete project onboarding and begin your first assigned task.\nCompensation\nCompensation is output-based. Experts are paid for tasks that meet project specifications and quality requirements. Task availability and completion time may vary.\nOriginally posted on Himalayas",
+      "budget": "$60",
+      "score": 3,
+      "matched": [
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 3,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "project budget below preferred floor",
+        "low budget: lock scope in writing, 50% upfront",
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
+      "expires": "2027-01-08T18:11:04+00:00",
       "imported": false,
       "date_basis": "posted"
     },

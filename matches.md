@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-15 12:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-15 13:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,16 +55,6 @@ Updated 2026-12-15 12:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > This position will operate on a remote, contractual basis.About MakeUseOf MakeUseOf is one of the largest online technology publications on the web today. We equip millions of readers—from everyday consumers to seasoned tech enthusiasts—with practical guides, explainers, product recommendations, and deep feature analysis to help them make the most of their technology.About the Role MakeUseOf is looking for Freelance Features Writers across our core tech verticals. While we cover everything from desktop operating systems to smart home tech, we are actively looking for specialized writers who...
-- [micro1: AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering)  
-  Himalayas | posted Dec 14 13:00 UTC | score 3 | **$60** | python, ai
-  Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
-  Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: Worldwide (check timezone)
-  > Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems. You will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed su...
-- [micro1: AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences)  
-  Himalayas | posted Dec 14 13:00 UTC | score 3 | **$60** | python, ai
-  Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
-  Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: Worldwide (check timezone)
-  > Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems. You will use your scientific expertise and programming skills to create challenging technical tasks, evaluate model-generated code and analyses, identify failures, and establish objective standards for correct solutions. This role is intended for can...
 - [Software Mind: (8SO) Senior AI Engineer – AI Agent & MCP Access](https://himalayas.app/companies/software-mind/jobs/8so-senior-ai-engineer-ai-agent-mcp-access)  
   Himalayas | posted Dec 13 06:14 UTC | score 6 | ai agent, agents, llm, ai
   Fit: 7 | explicit hiring intent
@@ -90,6 +80,16 @@ Updated 2026-12-15 12:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam; seniority requirement needs review
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Customer Success Engineer (LatAm) Type: Contract Compensation: $40,000–$50,000 Location: RemoteRole Responsibilities Respond to support requests from Mercor’s talent pool who have questions or issues applying for roles on our platform. Triage and investigate talent-reported issues by examining telemetry data, inspecting network requests, writing...
+- [micro1: AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering)  
+  Himalayas | posted Dec 14 13:00 UTC | score 3 | **$60** | python, ai
+  Fit: 3 | explicit hiring intent; budget stated, verify scope and currency
+  Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: Worldwide (check timezone)
+  > Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems. You will use your machine learning expertise to create challenging technical tasks, evaluate model-generated work, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have already completed su...
+- [micro1: AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences)  
+  Himalayas | posted Dec 14 13:00 UTC | score 3 | **$60** | python, ai
+  Fit: 3 | explicit hiring intent; budget stated, verify scope and currency
+  Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: Worldwide (check timezone)
+  > Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems. You will use your scientific expertise and programming skills to create challenging technical tasks, evaluate model-generated code and analyses, identify failures, and establish objective standards for correct solutions. This role is intended for can...
 - [Astrica: ServiceNow Technical Consultant -CMDB*](https://himalayas.app/companies/astrica/jobs/servicenow-technical-consultant-cmdb)  
   Himalayas | posted Dec 12 19:27 UTC | score 3 | automation, javascript, workflow
   Fit: -4 | 
