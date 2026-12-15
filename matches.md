@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-15 17:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-15 18:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-15 17:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description Reddit's Ads business is at an inflection point, and generative AI is reshaping how adver...
-- [Thomson Reuters: AI Implementation Manager](https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 15 12:20 UTC | score 5 | **$74,200** | full-stack, workflow, saas, ai
-  Fit: 16 | posted within 6 hours; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States of America, New York, New York Job Description The AI Implementation Manager owns the end-to-end implementation and adoption of Thomson Reuters’ legal AI solutions across assigned law firm and legal-industry customers. This includes technical discovery, implementation planning, pilot coordination, platform onboarding, customer enablement, adoption, and value realization. This individual-contributor role operates at the intersection of implementation consulting, project management, legal technology, and customer strategy. The AI Implementation Manager coordinates...
 - [Location: Ludhiana, Punjab, India](https://news.ycombinator.com/item?id=50883901)  
   HN Who is hiring | posted Dec 14 01:35 UTC | score 5 | javascript, typescript, node.js, python, react
   Fit: 15 | explicit hiring intent
@@ -50,6 +45,11 @@ Updated 2026-12-15 17:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > This position will operate on a remote, contractual basis.About MakeUseOf MakeUseOf is one of the largest online technology publications on the web today. We equip millions of readers—from everyday consumers to seasoned tech enthusiasts—with practical guides, explainers, product recommendations, and deep feature analysis to help them make the most of their technology.About the Role MakeUseOf is looking for Freelance Features Writers across our core tech verticals. While we cover everything from desktop operating systems to smart home tech, we are actively looking for specialized writers who...
+- [Thomson Reuters: AI Implementation Manager](https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 15 12:20 UTC | score 5 | **$74,200** | full-stack, workflow, saas, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States of America, New York, New York Job Description The AI Implementation Manager owns the end-to-end implementation and adoption of Thomson Reuters’ legal AI solutions across assigned law firm and legal-industry customers. This includes technical discovery, implementation planning, pilot coordination, platform onboarding, customer enablement, adoption, and value realization. This individual-contributor role operates at the intersection of implementation consulting, project management, legal technology, and customer strategy. The AI Implementation Manager coordinates...
 - [Unisys: Senior Software Engineer (.NET/Java) - Federal Civilian](https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 15 10:20 UTC | score 4 | **$115,000 - $130,000** | full-stack, postgresql, prompt, ai
   Fit: 8 | budget stated, verify scope and currency
