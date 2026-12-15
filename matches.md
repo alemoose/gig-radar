@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-15 11:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-15 12:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-15 11:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | posted within 6 hours
   Check: budget unknown
   > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
-- [ELITEBRAIN: Software Developer - REMOTE](https://himalayas.app/companies/elitebrain/jobs/software-developer-remote)  
-  Himalayas | posted Dec 14 12:03 UTC | score 5 | **USD 65 to 120/hourly** | javascript, typescript, claude, python, ai
-  Fit: 20 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Our client is seeking skilled Software Developers to contribute to an innovative artificial intelligence research project focused on training, evaluating, and improving next-generation AI systems. In this role, you will apply your coding expertise, analytical capabilities, and practical software development experience to help improve how AI models learn, reason, and perform across real-world professional and technical workflows. This opportunity is ideal for technology professionals with a strong programming background and hands-on experience using Claude, Google Workspace, Microsoft Office...
 - [Reddit: Senior Software Engineer, Agentic Ads Experience](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 13 18:31 UTC | score 10 | **$190,800** | automation, full-stack, javascript, workflow, agents, prompt
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -45,6 +40,11 @@ Updated 2026-12-15 11:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | posted within 6 hours; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
+- [ELITEBRAIN: Software Developer - REMOTE](https://himalayas.app/companies/elitebrain/jobs/software-developer-remote)  
+  Himalayas | posted Dec 14 12:03 UTC | score 5 | **USD 65 to 120/hourly** | javascript, typescript, claude, python, ai
+  Fit: 14 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Our client is seeking skilled Software Developers to contribute to an innovative artificial intelligence research project focused on training, evaluating, and improving next-generation AI systems. In this role, you will apply your coding expertise, analytical capabilities, and practical software development experience to help improve how AI models learn, reason, and perform across real-world professional and technical workflows. This opportunity is ideal for technology professionals with a strong programming background and hands-on experience using Claude, Google Workspace, Microsoft Office...
 - [Valnet Tech Sites: MakeUseOf - Features Writer](https://himalayas.app/companies/valnet-tech-sites/jobs/makeuseof-features-writer-6941055531)  
   Himalayas | posted Dec 14 07:47 UTC | score 3 | automation, agents, ai
   Fit: 11 | explicit hiring intent
