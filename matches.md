@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 16:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 16:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,8 +90,3 @@ Updated 2026-12-16 16:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -5 | budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Japan, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Singapore, Slovakia, Slovenia, South Korea, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands
   > ## 关于Babel Audio Babel Audio与多家领先的科技公司合作，采集高质量的语音数据，用于训练新一代AI。我们和全球数千名参与者一起，记录真实自然的对话，让AI更好地理解人、与人交流。 ## 项目介绍 你将参加简短的普通话小组通话，和其他说普通话的人一起聊天，通话会录音。聊什么由小组从我们提供的日常话题中选定。 例如，可以聊聊： - 美食 - 旅行 - 音乐 - 电影 不用照稿念，不分角色，也不用演。大家在家里聊，要的是有来有往、自然生动的对话：听别人说，给出回应，适时加入，接着彼此的想法往下聊，就像朋友之间聊天。 小组通话需要所有人同时在线，所以通话时间由你和其他参与者一起商定。 整个项目完全远程进行，属于自由职业性质。 ## 报酬 - 按音频时长计酬，每小时音频17.50美元，适用于居住在美国、加拿大、新加坡和欧盟国家（西班牙、意大利、葡萄牙和波兰除外）的参与者 - 按音频时长计酬，每小时音频12.25美元，适用于居住在日本、韩国、西班牙、意大利、葡萄牙和波兰的参与者（其他国家的费率可能更低） - 视表现而定，可能另有奖励 ## 任务内容 - 和其他说普通话的参与者进行简短的小组通话，通话会录音 - 围绕小组选定的话题自然地交流 - 积极倾听，及时回应，并接着别人的话往下聊 - 确保每次通话全程音质清晰 ## 申请条件 - 母语为普通话，或能说流利的标准...
-- [Babel Audio: Spanish Conversation Partner (AI Training) - Grabación de conversaciones grupale](https://himalayas.app/companies/babel-audio/jobs/spanish-conversation-partner-ai-training-grabacion-de-conversaciones-grupale)  
-  Himalayas | posted Dec 13 16:06 UTC | score 3 | **USD 7 to 17.5/hourly** | react, ai
-  Fit: -5 | budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United States
-  > ## Sobre Babel Audio Babel Audio colabora con empresas tecnológicas líderes para recopilar datos de voz de alta calidad con los que se entrena la próxima generación de IA. Junto con miles de participantes de todo el mundo, grabamos conversaciones reales entre personas para que la IA comprenda mejor a la gente y se comunique mejor con ella. ## Sobre el proyecto En este proyecto participarás en conversaciones breves en grupo, en español, con otras personas hispanohablantes. Las conversaciones se graban y el grupo elige un tema cotidiano de nuestra lista. Por ejemplo, podrías hablar de: - Comi...
