@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 10:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 10:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-16 10:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States of America, New York, New York Job Description The AI Implementation Manager owns the end-to-end implementation and adoption of Thomson Reuters’ legal AI solutions across assigned law firm and legal-industry customers. This includes technical discovery, implementation planning, pilot coordination, platform onboarding, customer enablement, adoption, and value realization. This individual-contributor role operates at the intersection of implementation consulting, project management, legal technology, and customer strategy. The AI Implementation Manager coordinates...
-- [Unisys: Senior Software Engineer (.NET/Java) - Federal Civilian](https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 15 10:20 UTC | score 4 | **$115,000 - $130,000** | full-stack, postgresql, prompt, ai
-  Fit: 8 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
 - [Mercor: Customer Support Specialist - Fully Remote](https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884)  
   Himalayas | posted Dec 13 17:59 UTC | score 5 | **USD 40000 to 50000/annual** | next.js, react, node, saas, ai
   Fit: 4 | budget stated, verify scope and currency
@@ -80,6 +75,11 @@ Updated 2026-12-16 10:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent; budget stated, verify scope and currency
   Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: Worldwide (check timezone)
   > Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems. You will use your scientific expertise and programming skills to create challenging technical tasks, evaluate model-generated code and analyses, identify failures, and establish objective standards for correct solutions. This role is intended for can...
+- [Unisys: Senior Software Engineer (.NET/Java) - Federal Civilian](https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 15 10:20 UTC | score 4 | **$115,000 - $130,000** | full-stack, postgresql, prompt, ai
+  Fit: 2 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
 - [agiloft: Product Owner, Integrations](https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963)  
   Remote OK | posted Dec 15 00:00 UTC | score 6 | automation, workflow, agents, saas, llm, ai
   Fit: 2 | 
