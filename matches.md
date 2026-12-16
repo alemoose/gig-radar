@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 18:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-16 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: United States of America, New York, New York Job Description The AI Implementation Manager owns the end-to-end implementation and adoption of Thomson Reuters’ legal AI solutions across assigned law firm and legal-industry customers. This includes technical discovery, implementation planning, pilot coordination, platform onboarding, customer enablement, adoption, and value realization. This individual-contributor role operates at the intersection of implementation consulting, project management, legal technology, and customer strategy. The AI Implementation Manager coordinates...
-- [Mercor: Customer Support Specialist - Fully Remote](https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884)  
-  Himalayas | posted Dec 13 17:59 UTC | score 5 | **USD 40000 to 50000/annual** | next.js, react, node, saas, ai
-  Fit: 4 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam; seniority requirement needs review
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Customer Success Engineer (LatAm) Type: Contract Compensation: $40,000–$50,000 Location: RemoteRole Responsibilities Respond to support requests from Mercor’s talent pool who have questions or issues applying for roles on our platform. Triage and investigate talent-reported issues by examining telemetry data, inspecting network requests, writing...
 - [micro1: AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering)  
   Himalayas | posted Dec 14 13:00 UTC | score 3 | **$60** | python, ai
   Fit: 3 | explicit hiring intent; budget stated, verify scope and currency
