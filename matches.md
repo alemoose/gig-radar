@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 12:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 12:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,8 +95,3 @@ Updated 2026-12-16 12:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -5 | budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United States
   > ## Sobre Babel Audio Babel Audio colabora con empresas tecnológicas líderes para recopilar datos de voz de alta calidad con los que se entrena la próxima generación de IA. Junto con miles de participantes de todo el mundo, grabamos conversaciones reales entre personas para que la IA comprenda mejor a la gente y se comunique mejor con ella. ## Sobre el proyecto En este proyecto participarás en conversaciones breves en grupo, en español, con otras personas hispanohablantes. Las conversaciones se graban y el grupo elige un tema cotidiano de nuestra lista. Por ejemplo, podrías hablar de: - Comi...
-- [Babel Audio: Bengali Conversation Partner (AI Training) - এআই প্রশিক্ষণের জন্য বাংলায় গ্রুপ](https://himalayas.app/companies/babel-audio/jobs/bengali-conversation-partner-ai-training)  
-  Himalayas | posted Dec 13 12:07 UTC | score 3 | **USD 7 to 17.5/hourly** | react, ai
-  Fit: -5 | budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Austria, Bangladesh, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands
-  > ## Babel Audio সম্পর্কে Babel Audio শীর্ষস্থানীয় প্রযুক্তি প্রতিষ্ঠানগুলোর সঙ্গে অংশীদারিত্বে উচ্চমানের ভয়েস ডেটা সংগ্রহ করে, যা পরবর্তী প্রজন্মের এআই প্রশিক্ষণে ব্যবহৃত হয়। মানুষের বাস্তব কথোপকথন ধারণ করতে আমরা বিশ্বজুড়ে হাজারো অংশগ্রহণকারীর সঙ্গে কাজ করি, যাতে এআই মানুষকে আরও ভালোভাবে বুঝতে ও তাদের সঙ্গে যোগাযোগ করতে পারে। ## প্রকল্প সম্পর্কে আপনি অন্য বাংলাভাষীদের সঙ্গে বাংলায় অল্প সময়ের গ্রুপ কথোপকথনে অংশ নেবেন, আর আমরা সেগুলো রেকর্ড করব। কোন দৈনন্দিন বিষয়ে কথা হবে, তা আমাদের তালিকা থেকে গ্রুপ নিজেই বেছে নেবে। যেমন, কথা হতে পারে এসব বিষয় নিয়ে: - খাবার - ভ্রমণ - গান - সিনেমা কোন...
