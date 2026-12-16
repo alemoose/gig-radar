@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 23:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 23:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-16 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent
   Check: budget unknown
   > Location: Ludhiana, Punjab, India Remote: Yes (remote only, flexible timezone) Willing to relocate: No Technologies: C++, Python, Dart, TypeScript, JavaScript, C, SQL, Objective-C, FFI, Git, Docker, CMake, LLVM/Clang, QEMU, Linux, Flutter, React.js, Node.js, MongoDB Résumé/CV: https://drive.google.com/file/d/11mOaTltuKRq8GAkKPv3Ww2EHAfn... Email: gurleen72542@gmail.com Third-year B.Tech CS student at GNDEC (graduating May 2028, CGPA 8.98) and LFX Summer 2026 mentee at RISC-V International. Co-author of an accepted SC26 paper on posit arithmetic in sparse CG solvers, working with John Gustaf...
-- [Prowess Consulting: Project Manager (part-time)](https://himalayas.app/companies/prowess-consulting/jobs/project-manager-part-time)  
-  Himalayas | posted Dec 13 23:39 UTC | score 3 | **USD 55 to 60/hourly** | automate, agents, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > WHO WE ARE Prowess Consulting is a technology consultancy that helps some of the world’s largest technology enterprises define, manage, benchmark, and market their solutions and services. We invest the time to deeply understand our clients’ technologies, customers, and business objectives so we can help them develop the strategies and stories they need to succeed in the market.WHO YOU ARE Prowess is looking for a detail-oriented, efficient problem solver with experience managing engineering and content development projects to successful completion, ideally in a fast-paced consulting or mark...
 - [ELITEBRAIN: Software Developer - REMOTE](https://himalayas.app/companies/elitebrain/jobs/software-developer-remote)  
   Himalayas | posted Dec 14 12:03 UTC | score 5 | **USD 65 to 120/hourly** | javascript, typescript, claude, python, ai
   Fit: 14 | budget stated, verify scope and currency
