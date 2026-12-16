@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 02:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 02:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,21 +10,16 @@ Updated 2026-12-16 02:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | app build; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Reddit has a flexible workforce! If you happen to live close to one of our physical office locations our d...
-- [The Village Market: E- Commerce Manager](https://himalayas.app/companies/the-village-market/jobs/e-commerce-manager)  
-  Himalayas | posted Dec 15 20:11 UTC | score 3 | **USD 25 to 25/hourly** | automation, workflow, ai
-  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > E-Commerce Manager (Contract) – Village Retail Atlanta, GA | 100% Remote | Independent Contractor (1099) | $25 per hourPosition overview Village Retail is seeking an independent e-commerce contractor to manage and grow our Shopify store and online sales channels. This remote contract role suits a self-directed professional with hands-on experience in Shopify, vendor relations, Klaviyo email marketing, SEO and paid advertising.Contract terms Independent contractor (1099); this is not an employee position $25 per hour, invoiced on an agreed schedule; every invoice must document the date, work...
-- [Welo Global: French (France) Multimedia Content Reviewer](https://himalayas.app/companies/welo-global/jobs/french-france-multimedia-content-reviewer)  
-  Himalayas | posted Dec 15 20:10 UTC | score 4 | automation, automate, workflow, ai
-  Fit: 20 | posted within 6 hours
-  Check: budget unknown; check eligibility: United States
-  > About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and hu...
 - [Reddit: Senior Software Engineer, Agentic Ads Experience](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 13 18:31 UTC | score 10 | **$190,800** | automation, full-stack, javascript, workflow, agents, prompt
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description Reddit's Ads business is at an inflection point, and generative AI is reshaping how adver...
+- [The Village Market: E- Commerce Manager](https://himalayas.app/companies/the-village-market/jobs/e-commerce-manager)  
+  Himalayas | posted Dec 15 20:11 UTC | score 3 | **USD 25 to 25/hourly** | automation, workflow, ai
+  Fit: 16 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > E-Commerce Manager (Contract) – Village Retail Atlanta, GA | 100% Remote | Independent Contractor (1099) | $25 per hourPosition overview Village Retail is seeking an independent e-commerce contractor to manage and grow our Shopify store and online sales channels. This remote contract role suits a self-directed professional with hands-on experience in Shopify, vendor relations, Klaviyo email marketing, SEO and paid advertising.Contract terms Independent contractor (1099); this is not an employee position $25 per hour, invoiced on an agreed schedule; every invoice must document the date, work...
 - [Location: Ludhiana, Punjab, India](https://news.ycombinator.com/item?id=50883901)  
   HN Who is hiring | posted Dec 14 01:35 UTC | score 5 | javascript, typescript, node.js, python, react
   Fit: 15 | explicit hiring intent
@@ -40,6 +35,11 @@ Updated 2026-12-16 02:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > We are looking for a contract Braze Messaging Specialist to work with us on a part-time, contract basis roughly 20 hours per week. This is a fully remote role, but candidates must reside in the United States for consideration. The majority of the work will take place on weekdays between 10 am and 3 pm Eastern Standard Time. Who are We? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we’ve been helping people make better investment decisions through transparency, education, and Foolish fun. We’re a fast-...
+- [Welo Global: French (France) Multimedia Content Reviewer](https://himalayas.app/companies/welo-global/jobs/french-france-multimedia-content-reviewer)  
+  Himalayas | posted Dec 15 20:10 UTC | score 4 | automation, automate, workflow, ai
+  Fit: 14 | 
+  Check: budget unknown; check eligibility: United States
+  > About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and hu...
 - [Unisys: Storage Engineer (Capacity & Data Protection) - Federal Civilian](https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 15 11:00 UTC | score 4 | full-stack, postgresql, prompt, ai
   Fit: 14 | 
@@ -110,8 +110,3 @@ Updated 2026-12-16 02:00 UTC. Projects first, ranked by fit and freshness.
   Fit: -5 | budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Thailand, Ukraine, United Kingdom, United States, Åland Islands
   > ## เกี่ยวกับ Babel Audio Babel Audio ร่วมมือกับบริษัทเทคโนโลยีชั้นนำ รวบรวมข้อมูลเสียงคุณภาพสูงที่ใช้ฝึก AI รุ่นต่อไป เราทำงานร่วมกับผู้เข้าร่วมหลายพันคนทั่วโลก บันทึกการพูดคุยจริงของผู้คน เพื่อให้ AI เข้าใจและสื่อสารกับมนุษย์ได้ดีขึ้น ## เกี่ยวกับโปรเจกต์ ในโปรเจกต์นี้ คุณจะคุยเป็นภาษาไทยกับผู้พูดภาษาไทยคนอื่น ๆ เป็นกลุ่มผ่านการโทรสั้น ๆ ซึ่งเราจะบันทึกเสียงไว้ หัวข้อเป็นเรื่องในชีวิตประจำวันที่กลุ่มเลือกเองจากรายการของเรา ตัวอย่างหัวข้อที่อาจได้คุยกัน: - อาหาร - การท่องเที่ยว - ดนตรี - ภาพยนตร์ ไม่ต้องอ่านบท ไม่ต้องสวมบทบาท และไม่ต้องแสดง หัวใจสำคัญคือการคุยกันจากที่บ้านอย่างเป็นธรรมชาติแ...
-- [Babel Audio: Tamil Conversation Partner (AI Training) - தமிழில் குழு உரையாடல் ஒலிப்பதிவு (AI-](https://himalayas.app/companies/babel-audio/jobs/tamil-conversation-partner-ai-training-ai)  
-  Himalayas | posted Dec 13 02:06 UTC | score 3 | **USD 7 to 17.5/hourly** | react, ai
-  Fit: -5 | budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, India, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United States
-  > ## Babel Audio பற்றி முன்னணி தொழில்நுட்ப நிறுவனங்களுடன் கூட்டாகச் செயல்படும் Babel Audio, அடுத்த தலைமுறை AI-க்குப் பயிற்சி அளிக்கும் உயர்தரக் குரல் தரவைச் சேகரிக்கிறது. உலகெங்கும் உள்ள ஆயிரக்கணக்கான பங்கேற்பாளர்களுடன் சேர்ந்து உண்மையான மனித உரையாடல்களைப் பதிவு செய்கிறோம்; மனிதர்களை AI இன்னும் நன்றாகப் புரிந்துகொள்ளவும் அவர்களுடன் உரையாடவும் இது உதவுகிறது. ## இந்தத் திட்டத்தைப் பற்றி தமிழ் பேசும் பிறருடன், சிறிது நேரம் நடக்கும் குழு அழைப்புகளில் தமிழில் உரையாடுவீர்கள். இந்த உரையாடல்களை ஒலிப்பதிவு செய்கிறோம். எதைப் பற்றிப் பேசுவது என்பதை, எங்கள் பட்டியலில் உள்ள அன்றாடத் தலைப்புகளிலிருந்து குழ...
