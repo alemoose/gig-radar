@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 00:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 00:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,16 @@ Updated 2026-12-16 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | app build; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Reddit has a flexible workforce! If you happen to live close to one of our physical office locations our d...
+- [The Village Market: E- Commerce Manager](https://himalayas.app/companies/the-village-market/jobs/e-commerce-manager)  
+  Himalayas | posted Dec 15 20:11 UTC | score 3 | **USD 25 to 25/hourly** | automation, workflow, ai
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > E-Commerce Manager (Contract) – Village Retail Atlanta, GA | 100% Remote | Independent Contractor (1099) | $25 per hourPosition overview Village Retail is seeking an independent e-commerce contractor to manage and grow our Shopify store and online sales channels. This remote contract role suits a self-directed professional with hands-on experience in Shopify, vendor relations, Klaviyo email marketing, SEO and paid advertising.Contract terms Independent contractor (1099); this is not an employee position $25 per hour, invoiced on an agreed schedule; every invoice must document the date, work...
+- [Welo Global: French (France) Multimedia Content Reviewer](https://himalayas.app/companies/welo-global/jobs/french-france-multimedia-content-reviewer)  
+  Himalayas | posted Dec 15 20:10 UTC | score 4 | automation, automate, workflow, ai
+  Fit: 20 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States
+  > About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and hu...
 - [Reddit: Senior Software Engineer, Agentic Ads Experience](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 13 18:31 UTC | score 10 | **$190,800** | automation, full-stack, javascript, workflow, agents, prompt
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
