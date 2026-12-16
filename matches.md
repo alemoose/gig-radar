@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-15 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 00:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,6 +75,11 @@ Updated 2026-12-15 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent; budget stated, verify scope and currency
   Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: Worldwide (check timezone)
   > Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems. You will use your scientific expertise and programming skills to create challenging technical tasks, evaluate model-generated code and analyses, identify failures, and establish objective standards for correct solutions. This role is intended for can...
+- [agiloft: Product Owner, Integrations](https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963)  
+  Remote OK | posted Dec 15 00:00 UTC | score 6 | automation, workflow, agents, saas, llm, ai
+  Fit: 2 | 
+  Check: budget unknown; seniority requirement needs review
+  > product As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations aro...
 - [Babel Audio: Mandarin Chinese Conversation Partner (AI Training) - 普通话小组对话录制(用于AI训练)](https://himalayas.app/companies/babel-audio/jobs/mandarin-chinese-conversation-partner-ai-training-ai)  
   Himalayas | posted Dec 13 16:51 UTC | score 3 | **USD 12.25 to 17.5/hourly** | react, ai
   Fit: -5 | budget stated, verify scope and currency
