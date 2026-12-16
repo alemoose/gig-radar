@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 06:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 06:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-16 06:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
-- [Software Mind: (8SO) Senior AI Engineer – AI Agent & MCP Access](https://himalayas.app/companies/software-mind/jobs/8so-senior-ai-engineer-ai-agent-mcp-access)  
-  Himalayas | posted Dec 13 06:14 UTC | score 6 | ai agent, agents, llm, ai
-  Fit: 7 | explicit hiring intent
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > We are currently looking for an experienced Senior AI Engineer – AI Agent & MCP Access to join our team. Join a short, high-impact assessment for a US-based communications services company modernizing its identity estate across on-premises, AWS, Azure and three Entra ID tenants. As part of a senior nearshore team, you will assess how up to 10 AI agents and their MCP servers authenticate and what they can reach, and design controls so agents cannot bypass identity and security controls. This is a 1-2 month project with possible extension. Time Zones: US Central & MountainTimeWe're currrently...
 - [Mercor: Customer Support Specialist - Fully Remote](https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884)  
   Himalayas | posted Dec 13 17:59 UTC | score 5 | **USD 40000 to 50000/annual** | next.js, react, node, saas, ai
   Fit: 4 | budget stated, verify scope and currency
