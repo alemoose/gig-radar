@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 02:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 02:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-16 02:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > WHO WE ARE Prowess Consulting is a technology consultancy that helps some of the world’s largest technology enterprises define, manage, benchmark, and market their solutions and services. We invest the time to deeply understand our clients’ technologies, customers, and business objectives so we can help them develop the strategies and stories they need to succeed in the market.WHO YOU ARE Prowess is looking for a detail-oriented, efficient problem solver with experience managing engineering and content development projects to successful completion, ideally in a fast-paced consulting or mark...
-- [The Motley Fool: Braze Messaging Specialist](https://himalayas.app/companies/the-motley-fool/jobs/braze-messaging-specialist)  
-  Himalayas | posted Dec 13 02:44 UTC | score 3 | **USD 50 to 60/hourly** | claude, prompt, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > We are looking for a contract Braze Messaging Specialist to work with us on a part-time, contract basis roughly 20 hours per week. This is a fully remote role, but candidates must reside in the United States for consideration. The majority of the work will take place on weekdays between 10 am and 3 pm Eastern Standard Time. Who are We? The Motley Fool is a purpose-driven financial services company on a mission to make the world smarter, happier, and richer. For 30 years we’ve been helping people make better investment decisions through transparency, education, and Foolish fun. We’re a fast-...
 - [Welo Global: French (France) Multimedia Content Reviewer](https://himalayas.app/companies/welo-global/jobs/french-france-multimedia-content-reviewer)  
   Himalayas | posted Dec 15 20:10 UTC | score 4 | automation, automate, workflow, ai
   Fit: 14 | 
