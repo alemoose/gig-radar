@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-16 14:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 15:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract](https://news.ycombinator.com/item?id=50916734)  
   HN Who is hiring | posted Dec 16 08:54 UTC | score 6 | full-stack, javascript, typescript, python, ai
-  Fit: 29 | posted within 6 hours; explicit hiring intent
+  Fit: 23 | explicit hiring intent
   Check: budget unknown
   > Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities. We're looking for experienced software developers to contribute to programming-focused AI projects. Work includes writing code examples, reviewing AI-generated code, creating programming challenges and test cases, and evaluating model responses. We're open to full-stack, backend, frontend,...
 - [Reddit: Senior Software Engineer, AI & Science Platform](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ai-science-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
