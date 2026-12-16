@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-16 12:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-16 12:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,16 +50,16 @@ Updated 2026-12-16 12:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > This position will operate on a remote, contractual basis.About MakeUseOf MakeUseOf is one of the largest online technology publications on the web today. We equip millions of readers—from everyday consumers to seasoned tech enthusiasts—with practical guides, explainers, product recommendations, and deep feature analysis to help them make the most of their technology.About the Role MakeUseOf is looking for Freelance Features Writers across our core tech verticals. While we cover everything from desktop operating systems to smart home tech, we are actively looking for specialized writers who...
-- [Thomson Reuters: AI Implementation Manager](https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 15 12:20 UTC | score 5 | **$74,200** | full-stack, workflow, saas, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States of America, New York, New York Job Description The AI Implementation Manager owns the end-to-end implementation and adoption of Thomson Reuters’ legal AI solutions across assigned law firm and legal-industry customers. This includes technical discovery, implementation planning, pilot coordination, platform onboarding, customer enablement, adoption, and value realization. This individual-contributor role operates at the intersection of implementation consulting, project management, legal technology, and customer strategy. The AI Implementation Manager coordinates...
 - [Unisys: Storage Engineer (Capacity & Data Protection) - Federal Civilian](https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 15 11:00 UTC | score 4 | full-stack, postgresql, prompt, ai
   Fit: 8 | 
   Check: budget unknown
   > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
+- [Thomson Reuters: AI Implementation Manager](https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 15 12:20 UTC | score 5 | **$74,200** | full-stack, workflow, saas, ai
+  Fit: 4 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States of America, New York, New York Job Description The AI Implementation Manager owns the end-to-end implementation and adoption of Thomson Reuters’ legal AI solutions across assigned law firm and legal-industry customers. This includes technical discovery, implementation planning, pilot coordination, platform onboarding, customer enablement, adoption, and value realization. This individual-contributor role operates at the intersection of implementation consulting, project management, legal technology, and customer strategy. The AI Implementation Manager coordinates...
 - [Mercor: Customer Support Specialist - Fully Remote](https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884)  
   Himalayas | posted Dec 13 17:59 UTC | score 5 | **USD 40000 to 50000/annual** | next.js, react, node, saas, ai
   Fit: 4 | budget stated, verify scope and currency
