@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 06:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 06:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,11 +75,6 @@ Updated 2026-12-17 06:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown
   > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
-- [RemoExperts: Paid MIT Research Study: Voice Interviews on AI and Public Policy (US Residents,](https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents)  
-  Himalayas | posted Dec 17 00:13 UTC | score 3 | **$10** | chatbot, ai
-  Fit: 5 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: United States; seniority requirement needs review
-  > Share your views and get paid. Researchers at MIT are looking for adults in the United States to take part in a paid research study on how people think through current issues: two topics on artificial intelligence and one on health care policy. There are no right or wrong answers. We want your honest opinions, in your own words. In each session, you will talk out loud with an AI interviewer (a chatbot) on a set topic for about 20 minutes, then complete a short survey. Your speech is transcribed automatically. It is not a scripted reading task, and no prior experience is needed. Your respons...
 - [Thomson Reuters: AI Implementation Manager](https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 15 12:20 UTC | score 5 | **$74,200** | full-stack, workflow, saas, ai
   Fit: 4 | budget stated, verify scope and currency
@@ -105,3 +100,8 @@ Updated 2026-12-17 06:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; seniority requirement needs review
   > product As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations aro...
+- [RemoExperts: Paid MIT Research Study: Voice Interviews on AI and Public Policy (US Residents,](https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents)  
+  Himalayas | posted Dec 17 00:13 UTC | score 3 | **$10** | chatbot, ai
+  Fit: -1 | explicit hiring intent; budget stated, verify scope and currency
+  Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: United States; seniority requirement needs review
+  > Share your views and get paid. Researchers at MIT are looking for adults in the United States to take part in a paid research study on how people think through current issues: two topics on artificial intelligence and one on health care policy. There are no right or wrong answers. We want your honest opinions, in your own words. In each session, you will talk out loud with an AI interviewer (a chatbot) on a set topic for about 20 minutes, then complete a short survey. Your speech is transcribed automatically. It is not a scripted reading task, and no prior experience is needed. Your respons...
