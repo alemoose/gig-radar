@@ -24,10 +24,9 @@
         "problem: workflow repair"
       ],
       "queue": "contract",
-      "priority": 31,
+      "priority": 25,
       "reasons": [
         "workflow repair",
-        "posted within 6 hours",
         "explicit hiring intent"
       ],
       "flags": [
@@ -77,6 +76,174 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+      "source": "Himalayas",
+      "title": "FlexQ: Contract Full-Stack Engineer (Electron, TypeScript)",
+      "url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+      "posted": "2026-12-16T01:14:04+00:00",
+      "body": "We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls.\nWe ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us.\nThe work is ordinary product engineering on a real desktop app: features end to end, packaging and release work for both platforms, and bringing the Windows build up to where macOS already is. A good part of it is unglamorous.\nYou have shipped Electron or another desktop shell to real users, and you can test on a real Windows machine. Four hours of overlap with UTC-6. TypeScript.\n45 to 60 USD per hour depending on experience, 20 hours a week, one to three months to start, extension possible. You invoice us monthly. Remote.\nWrite to with three lines: what you shipped, what Windows machine you can test on, when you could start. We answer everyone within three business days.\nOriginally posted on Himalayas",
+      "budget": "USD 45 to 60/hourly",
+      "score": 4,
+      "matched": [
+        "full-stack",
+        "typescript"
+      ],
+      "queue": "contract",
+      "priority": 23,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
+      "expires": "2027-01-11T07:22:01+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/beech-valley-solutions/jobs/deal-desk-expert-ai-training",
+      "source": "Himalayas",
+      "title": "Beech Valley Solutions: Deal Desk Expert - AI Training",
+      "url": "https://himalayas.app/companies/beech-valley-solutions/jobs/deal-desk-expert-ai-training",
+      "posted": "2026-12-16T19:51:59+00:00",
+      "body": "Overview\nBeech Valley is seeking experienced deal desk professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do\nWrite realistic deal desk problems based on your own work experience: pricing non-standard quotes, calculating discount and margin across ramps, bundles and multi-year terms, and routing exceptions for approval\nDefine what a correct, complete answer looks like for each problem\nBuild grading criteria that separate strong answers from weak ones\nReview AI model responses and explain where they fall short\nWhat We're Looking For\n5+ years of deal desk, pricing or commercial analyst experience, ideally at a software or SaaS company\nHands-on experience structuring non-standard deals and reviewing commercial terms\nExperience with CPQ tools and Salesforce\nClear, precise written communication\nAvailable 10 to 20 hours per week, starting immediately\nResident of the United States\nNext Steps\nQualified applicants will receive a link to a short AI interview. Most people who complete it are invited to a paid written assessment of about 10 hours, and those who pass are offered ongoing work.Why Beech Valley?\nFlexibility: Accept and reject projects to fit your life and goals\nCompensation: Get paid for every hour you work\nGrowth: Build your network and expand your skill set across exciting clients and projects\nSalary: $50 – $70 / hour\nOriginally posted on Himalayas",
+      "budget": "USD 50 to 70/hourly",
+      "score": 3,
+      "matched": [
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 17,
+      "reasons": [
+        "posted within 6 hours",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/beech-valley-solutions/jobs/deal-desk-expert-ai-training?utm_source=api",
+      "expires": "2027-02-14T19:51:58+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation",
+      "source": "Himalayas",
+      "title": "Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)",
+      "url": "https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation",
+      "posted": "2026-12-17T00:38:20+00:00",
+      "body": "Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week\nClera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution.\nYour work\nAssess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes.\nCompare agent outputs and explain which approach is technically stronger, including trade-offs and limitations.\nDevelop rigorous reference solutions, tests and evaluation criteria for realistic coding benchmarks.\nDocument findings clearly so researchers and engineers can understand where coding agents succeed or fail.\nYour experience\n10+ years of professional software engineering experience, or equivalent staff/principal-level technical depth.\nRecent hands-on individual contributor experience with production systems.\nStrong command of Python, TypeScript, Java or Go, with excellent code review, debugging and testing skills.\nClear, professional written English and strong technical reasoning.\nExperience with complex codebases, CI, Docker or AI coding agents is a plus.\nEngagement\nIndependent contractor project, fully remote; minimum 10 hours/week.\nCompensation up to $100 USD per hour depending on experience and project.\nWork is based on technical tasks and evaluation deliverables, not a permanent full-time position.\nThe selection process includes a coding assessment to be completed independently, without AI assistance. Work must not contain confidential or proprietary material from previous employers or clients.\nYou must be based in one of the following countries: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom or United States.\nUse the Apply button to be considered for this senior evaluation project.\nOriginally posted on Himalayas",
+      "budget": "$100",
+      "score": 5,
+      "matched": [
+        "typescript",
+        "agents",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 16,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "low budget: lock scope in writing, 50% upfront",
+        "check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation?utm_source=api",
+      "expires": "2027-01-04T08:00:00+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/tier-one-technologies/jobs/dae-si-cyber-threat-analyst",
+      "source": "Himalayas",
+      "title": "Tier One Technologies: DAE/SI Cyber Threat Analyst",
+      "url": "https://himalayas.app/companies/tier-one-technologies/jobs/dae-si-cyber-threat-analyst",
+      "posted": "2026-12-16T19:35:35+00:00",
+      "body": "Overview \nTier One Technologies is looking for a Detection & Automation Engineering (DAE) / Super Intelligence (SI) Cyber Threat Analyst to support CISO Operations in designing, implementing, and maintaining automated/Super Intelligence security detection, integration capabilities across enterprise security monitoring technologies for our direct US Government client. \nThis semi-remote Contract-to-Hire position can start in Falls Church, VA, Raleigh, NC or Eagan, MN. \nSELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. Responsibilities \nDetection Engineering & Automation/SI: Build automation/SI and integration workflows to improve detection and response. \nSecurity platform integration: Integrate and optimize security technologies (e.g., SIEM, EDR, SOAR, threat intelligence) into a cohesive detection architecture. \nRequirements-to-implementation: Perform requirements analysis and translate operational security needs into technical specifications and implementable solutions. \nTesting & validation: Execute testing, evaluation, and validation of detections and automation/SI workflows; drive continuous improvements based on results and operational feedback. \nSecurity data analysis: Analyze telemetry to identify anomalies, trends, and detection gaps; recommend and implement detection enhancements. \nDocumentation & sustainment: Create and maintain technical documentation, SOPs, and runbooks to support reliable operations. \nCross-functional coordination: Work closely with SOC, threat intelligence, and incident response teams to align detections to threat priorities and operational processes. \nEmerging capability evaluation: Research and assess new security and SI/ML capabilities to enhance detection effectiveness. Qualifications \nA degree from an accredited College/University in the applicable field of services is required. If an individual's degree is not in the applicable field, then 4 additional years of related experience is required. \n8+ years of experience with cyber security operations, threat hunting, and incident response. \n2+ years of experience developing and implementing Splunk SOAR automation playbooks preferred. \n1+ year of experience developing and implementing SentinelOne Hyperautomation workflows preferred. \nCritical Technical Knowledge Areas \nSecurity automation and orchestration (SOAR) Tools: SentinelOne, SentinelOne Hyperautomation, Splunk Enterprise Security, Splunk SOAR Playbook Automation \nArtificial Intelligence (AI) Security \nProgramming/scripting (Python, PowerShell, Bash) \nAPI integration and development \nSOC operations and processes \nThreat intelligence lifecycle and analysis \nIncident response methodologies \nTechnical Knowledge Areas (Beneficial) \nOperating systems (Windows/Linux/Unix) \nCloud platforms (AWS/Azure/GCP) \nDetection engineering methodologies \nNetwork protocols and architecture \nSecurity architecture and design \nFrameworks, Standards & Compliance Expectations \nNIST SP 800-53 Security Controls \nCIS Controls \nMITRE ATT&CK Framework \nImportant/beneficial \nCISA NICE Framework \nISO 27001/27002 \nFISMA \nFedRAMP \nOMB Circulars and Federal Cybersecurity Directives \nPrivacy Act \nImportant / Beneficial \nMalware analysis (Important) \nDigital forensics procedures (Important) \nRisk assessment methodologies (Important) \nMachine learning and SI for security (Important) \nCertification Requirements \nCompTIA Security+ (or equivalent baseline) \nOne of: GCIA, GCIH, or CompTIA CySA+ \nProgramming/scripting certification or demonstrated proficiency (e.g., Python, PowerShell, similar) \nCertification Preferred \nCISSP or GIAC Security Essentials (GSEC) \nComptia SecAI+ \nGMON (or similar continuous monitoring/detection-focused certification) \nExcellent oral and written communication skills. \nMust be able to obtain a Position of Public Trust Clearance. \nAll candidates must be a US Citizen or have permanent residence status (Green Card). \nCandidate must have lived in the United States for the past 5 years. \nCannot have more than 6 months travel outside the United States within the last 5 years. Military Service excluded. \nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "api integration",
+        "automation",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 15,
+      "reasons": [
+        "posted within 6 hours",
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/tier-one-technologies/jobs/dae-si-cyber-threat-analyst?utm_source=api",
+      "expires": "2027-02-14T19:35:35+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer",
+      "source": "Himalayas",
+      "title": "Herd North America: Senior Graphic Designer",
+      "url": "https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer",
+      "posted": "2026-12-16T08:30:19+00:00",
+      "body": "Senior Graphic Designer – B2B & ManufacturingPart-Time Contract | Fully Remote | Canada and United StatesWho We Are:\nAt HERD, we are dedicated to creating products that improve the lives of hardworking people in the transportation industry by enhancing vehicle productivity, fleet operations, driver experience, and safety.\nHERD employees are empowered to leverage their talents to make life better. We unapologetically challenge our people to be on a journey of ongoing self-improvement and value creation. Our Development and Value Discussions (DVD) program helps employees unleash their potential, create value for themselves and the company, and get rewarded for doing soWhat We're Looking For:\nWe are seeking a seasoned graphic designer who can balance quality, creativity and efficiency. This is a part-time, long-term contract opportunity for someone who can take a creative brief, understand the objective and deliver polished work with minimal direction. The successful candidate will be comfortable working remotely with a steady flow of projects, using established brand assets and guidelines while bringing fresh creative ideas when a project calls for them.\nThe role is open to candidates based in Canada or the United States. The position is fully remote and offers a flexible schedule, with reliable availability and turnaround times.What You'll Be Doing:\nCreate product brochures, catalogs and sales literature for HERD's products and customers.\nDevelop digital and print advertising materials.\nDesign trade show graphics and large-format displays.\nPrepare creative materials to support product launches.\nCreate dealer marketing and promotional materials.\nDevelop social media and email graphics.\nDesign website graphics and other digital assets.\nCreate branded promotional materials.\nInterpret creative briefs, understand project objectives and deliver work efficiently with minimal direction.\nWork within established brand guidelines and make effective use of existing brand assets.\nManage multiple projects, communicate proactively and meet agreed deadlines.\nUse design tools and workflow technologies, including AI where helpful, to improve efficiency while maintaining originality and quality.\nWho You Are:\nYou are an experienced designer who can work independently and take ownership of projects from brief to final delivery.\nYou balance creativity with efficiency and understand when a project needs deeper creative development versus straightforward execution.\nYou have a strong eye for design, typography, layout and visual composition.\nYou communicate clearly, respond proactively and manage your time effectively.\nYou are comfortable working remotely and coordinating deliverables across an ongoing project schedule.\nYou use AI and other tools thoughtfully to support your workflow, while ensuring the final work reflects genuine design expertise and originality.\nYour Qualifications:\n10+ years of professional graphic design experience preferred.\nExtensive experience working with manufacturing, industrial or technical product brands.\nA strong portfolio demonstrating both print and digital design capabilities.\nAdvanced proficiency in Adobe Illustrator, InDesign and Photoshop.\nExceptional typography, layout and visual composition skills.\nA thorough understanding of print production and file preparation.\nAbility to work within established brand guidelines while bringing fresh creative ideas.\nStrong attention to detail and communication skills.\nExcellent time management and the ability to work efficiently across multiple projects.\nJob Details:\nJob Type: Part-time contract\nLocation: Fully remote\nEligible Locations: Canada and the United States\nCompensation: $75 USD per hour\nHours: Guaranteed minimum of 20 hours per month, with additional hours anticipated most months\nSchedule: Flexible, with reliable availability and turnaround times\nContract: Ongoing, long-term opportunity\nOriginally posted on Himalayas",
+      "budget": "USD 75 to 75/hourly",
+      "score": 5,
+      "matched": [
+        "workflow",
+        "ai",
+        "problem: website build"
+      ],
+      "queue": "contract",
+      "priority": 15,
+      "reasons": [
+        "website build",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Canada, United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Canada, United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer?utm_source=api",
+      "expires": "2027-02-14T08:30:19+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "hn:50883901",
       "source": "HN Who is hiring",
       "title": "Location: Ludhiana, Punjab, India",
@@ -110,6 +277,41 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/creative-information-technology-inc/jobs/jira-consultant-remote",
+      "source": "Himalayas",
+      "title": "Creative Information Technology, Inc.: Jira Consultant - Remote",
+      "url": "https://himalayas.app/companies/creative-information-technology-inc/jobs/jira-consultant-remote",
+      "posted": "2026-12-16T14:21:03+00:00",
+      "body": "Jira Consultant - RemoteAbout us\nCreative Information Technology Inc (CITI) is an esteemed IT enterprise renowned for its exceptional customer service and innovation. We serve both government and commercial sectors, offering a range of solutions such as Healthcare IT, Human Services, Identity Credentialing, Cloud Computing, and Big Data Analytics. With clients in the US and abroad, we hold key contract vehicles including GSA IT Schedule 70, NIH CIO-SP3, GSA Alliant, and DHS-Eagle II.\nJoin us in driving growth and seizing new business opportunities.Role and Responsibilities\nState of Hawaii is seeking a Jira Consultant. Work schedule is Remote.\nWe are looking for a mid-level, hands-on Jira Consultant who can operate independently with minimal oversight. This person should be more than just a Jira administrator; they should be able to consult with teams, understand their business and Agile processes, recommend improvements, and translate those needs into effective Jira solutions. Our priority is to find someone with strong, practical Jira Cloud administration experience, solid Agile knowledge, excellent communication skills, and a consultative approach. Government Cloud experience, Atlassian certifications, and AI/MCP experience would be additional advantages. Experience Level: Level II (4–7 years) – Independent Contributor with strong administration and configuration experience who can independently support multiple teams and client environments.\nJira Administration - Manage Jira at project and system levels, including user permissions, configurations, and platform support.\nJira Cloud Configuration - Configure workflows, schemes, custom fields, issue types, boards, and project settings\nAgile Support - Support Scrum and Kanban teams, sprint planning, backlog management, and Agile reporting.\nJQL & Automation - Create JQL queries, automation rules, dashboards, and reports to improve team productivity.\nConfluence - Support knowledge management, documentation, and integration with Jira.\nJira Service Management - Provide working-level configuration and support for service management processes.\nConsulting & Advisory - Work with stakeholders to understand business needs and recommend Jira solutions.\nStandardization - Develop reusable workflows, templates, and shared configurations across teams.\nTraining & Documentation - Train users, document processes, and provide guidance on Jira best practices.\nTroubleshooting - Investigate issues, identify root causes, and resolve configuration or platform problems.\nRequired Qualifications\nJira Administration: 5+ years of hands-on experience administering Jira at both the project and system levels, preferably in multi-team or multi-client environments.\nAgile Methodologies: At least 3 years of experience supporting Scrum and Kanban teams and their Agile delivery processes.\nJira Cloud Expertise: Strong expertise in Jira Cloud configuration, including workflows, schemes, custom fields, boards, JQL, and automation.\nAtlassian Tools: Working knowledge of Confluence and Jira Service Management.\nEducation: Bachelor's degree in Computer Science, Information Systems, or a related field, or equivalent professional experience.\nPreferred Qualifications\nAtlassian Certifications: ACP-120 (Atlassian Certified Jira Administrator), Agile Development with Jira Cloud, Jira Service Management, or Atlassian Rovo/AI badges.\nAgile Certifications: CSM, PSM I, SAFe Agilist, SAFe Scrum Master, or PMI-ACP.\nGovernment Cloud Experience: Experience administering Jira in Atlassian Government Cloud, with knowledge of FedRAMP, NIST 800-53, and Section 508 requirements.\nAI and Automation: Experience building Atlassian Rovo agents and configuring the Atlassian Remote MCP Server for AI assistants such as Claude or Microsoft Copilot.\nStrong Communication: Ability to communicate effectively with engineers, executives, and clients; provide user training; and create clear, useful documentation.\nProblem-Solving Skills: Ability to investigate issues, identify root causes, recommend practical solutions, and follow through to resolution.\nConsultative Mindset: Takes time to understand business needs before making configuration changes and recommends solutions that support long-term platform efficiency.\nStandardization and Scalability: Promotes reusable workflows, shared schemes, and templates rather than unnecessary one-off customizations.\nPrioritization: Ability to manage competing requests across multiple teams and clients while maintaining overall platform stability and health.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "automation",
+        "agents",
+        "claude",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 14,
+      "reasons": [
+        "explicit hiring intent",
+        "small scope signal"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/creative-information-technology-inc/jobs/jira-consultant-remote?utm_source=api",
+      "expires": "2027-02-14T14:21:02+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/elitebrain/jobs/software-developer-remote",
       "source": "Himalayas",
       "title": "ELITEBRAIN: Software Developer - REMOTE",
@@ -139,6 +341,39 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/elitebrain/jobs/software-developer-remote?utm_source=api",
       "expires": "2027-02-12T12:03:53+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/kentro/jobs/remote-platform-analyst-va-esom",
+      "source": "Himalayas",
+      "title": "Kentro: Remote Platform Analyst (VA ESOM)",
+      "url": "https://himalayas.app/companies/kentro/jobs/remote-platform-analyst-va-esom",
+      "posted": "2026-12-16T09:24:25+00:00",
+      "body": "Overview\nThank you for considering IT Concepts dba Kentro, where innovation drives opportunity and collaboration leads to success. Our dynamic community of experts is fully committed to advancing our customers' missions, fostering professional growth, and making a positive impact on our communities.\nBy joining our supportive community, you will find that Kentro is dedicated to your personal and professional development. Together, we can drive meaningful change, spark innovation, and achieve extraordinary milestones.\nKentro is seeking a Platform Analyst – Workflows to support the Veterans Benefits Administration (VBA) in sustaining and improving its ServiceNow facilities management environment. You will translate operational requirements into practical ServiceNow workflows, forms and automation. Your work will help facilities teams manage requests, maintenance, inspections and corrective actions through clear, testable processes.\nYou will work with facilities stakeholders, technical specialists and service owners to turn complex operational needs into reliable, supportable outcomes. The program’s working capability scope includes Workplace Service Delivery (WSD) and Workplace Maintenance Management (WMM), subject to the client’s installed applications and approved scope.\nLocation: Remote - This position can be performed remotely within the United States and will support Eastern Time working hours.\nCompensation Range: The anticipated base salary range for this position is $94,300 –$134,700 annually and reflects Kentro’s good-faith expectations at the time of posting. Final compensation is determined based on the role’s requirements, relevant skills, experience, education, certifications, work location, applicable security clearance requirements, market conditions, internal equity, and contract requirements.\nThis Job Description reflects the primary duties of the role; however, it is not intended to be all‑inclusive. Team members may be asked to take on additional responsibilities in alignment with customer expectations, business needs, and Kentro’s culture of collaboration and adaptability.Responsibilities\nDelivery & Operational Excellence\nRequirements Translation: Translate approved user stories and acceptance criteria into supported configuration, documenting exceptions that require code or architectural review.\nWorkflow Configuration: Configure domain-specific intake, assignment, severity/priority, escalation and closure behavior without replacing accountable client decisions.\nMaintenance Scheduling: Maintain preventive/recurring maintenance schedules and controls against duplicate work generation or missed recurrence.\nInspection & Corrective Actions: Implement inspection, deficiency and corrective-action links with required evidence, responsible owners and auditable state transitions.\nCross-Functional Testing: Coordinate with business analysts on edge cases, with security on access and with QA on regression and negative testing.\nProduction Support: Support production triage and improve workflows using queue aging, failure patterns and user feedback.\nDocumentation: Document configuration, release effects and operating instructions for administrators, trainers and support staff.\nServiceNow Delivery & Collaboration\nPlatform Delivery: Configure approved maintenance-plan and case behavior, assignment rules and exception handling within the installed application scope.\nOperational Coordination: Document inspection and corrective-action gaps, verify available capabilities and obtain design approval before custom configuration.\nQualifications\nEducation & Experience\nEducation: Bachelor’s degree in computer science, engineering, mathematics, or an equivalent discipline. An additional 8 years of relevant experience (13 years total) may substitute for the degree requirement.\nExperience: At least 5 years of relevant IT experience in the analysis, design, and integration of information systems, commercial off-the-shelf (COTS) products, and custom software, including applying structured analysis and design methods, translating business needs into system requirements, and evaluating cost and risk.\nTechnical & Domain Expertise\nWorkflow Configuration: Practical configuration of service workflows, forms, business rules or approved low-code automation.\nRequirements Analysis: Ability to translate an ambiguous request into testable logic and identify missing authority, timing or exception rules.\nMaintenance Processes: Understanding of maintenance/work-order lifecycle, state transitions and audit evidence.\nChange & Testing: Controlled change, peer review and role-based test practices.\nCommunication & Operational Judgment\nStakeholder Engagement: Communicate clearly with technical and business stakeholders, document decisions and raise unresolved access, data or scope issues with the appropriate owner.\nDelivery Discipline: Demonstrate sound judgment in a complex federal operating environment, with attention to data integrity, approved change control and accountable follow-through.\nPreferred Qualifications:\nServiceNow Configuration: ServiceNow CSA or relevant implementation credential; direct ServiceNow WSD configuration. 2+ years of experience configuring ServiceNow workflows or comparable enterprise service workflows.\nMaintenance & Inspection: Experience with scheduled maintenance, inspections or corrective-action tracking in a regulated setting.\nTechnical Troubleshooting: Comfort troubleshooting JavaScript/Glide behavior without defaulting to custom code.\nDesired Qualifications: Experience validating mobile or field-user interactions where licensed and approved. Experience reducing recurring workflow defects or unnecessary handoffs using measured results.\nWork Environment & Access\nWork Arrangement: Planned remote support during client-defined core business hours, with approved site travel as needed. Work location, schedule and travel expectations will be confirmed for the assigned position.\nClient Access: Ability to complete client-required suitability or fitness screening, training and equipment/account onboarding, and to maintain approved role-based access. Public Trust is not a security clearance; position-specific requirements will be confirmed.\nClearance Requirement:\nUS Citizen or Lawful Permanent Resident (Green Card)\nWilling and able to obtain and maintain Public Trust Clearance\nMust meet updated ID requirements: \nIf you do not currently meet the ID requirements outlined, you must be willing and able to update your current forms of ID in a timely manner to complete the suitability process successfully.\nBenefitsThe Company\nWe believe in generating success collaboratively, enabling long-term mission success, and building trust for the next challenge. With you as our partner, let’s solve challenges, think innovatively, and maximize impact. As a valued member of our team, you have the unique opportunity to work in a diverse range of technology and business career paths, all while supporting our nation and delivering innovative technology solutions. We are a close community of experts that pride ourselves on creating an environment defined by teamwork, dedication, and excellence.\nWe hold three ISO certifications (27001:2013, 20000-1:2011, 9001:2015), two CMMI ML 3 ratings (DEV and SVC) and CMMC Level 2 Certification.Industry Recognition\nGrowth | Inc 5000’s Fastest Growing Private Companies, DC Metro List Fastest Growing; Washington Business Journal: Fastest Growing Companies, Top Performing Small Technology Companies in Greater D.C.\nCulture | Northern Virginia Technology Council Tech 100 Honoree; Virginia Best Place to Work; Washington Business Journal: Best Places to Work, Corporate Diversity Index Winner – Mid-Size Companies, Companies Owned by People of Color; Department of Labor’s HireVets for our work helping veterans transition; SECAF Award of Excellence finalist; Victory Military Friendly Brand; Virginia Values Veterans (V3); Cystic Fibrosis Foundation Corporate Breath AwardBenefits\nWe offer competitive benefits package including paid time off, healthcare benefits, supplemental benefits, 401k including an employer match, discount perks, rewards, and more. We invest in our employees – Every employee is eligible for education reimbursement for certifications, degrees, or professional development. Reimbursement amounts may fluctuate due to IRS limitations. We want you to grow as an expert and a leader and offer flexibility for you to take a course, complete a certification, or other professional growth and networking. We are committed to supporting your curiosity and sustaining a culture that prioritizes commitment to continuous professional development.\nWe work hard; we play hard. Kentro is committed to incorporating fun into every day. We dedicate funds for activities – virtual and in-person – e.g., we host happy hours, holiday events, fitness & wellness events, and annual celebrations. In alignment with our commitment to our communities, we also host and attend charity galas/events. We believe in appreciating your commitment and building a positive workspace for you to be creative, innovative, and happy.Commitment Equal Opportunity Employment & VEVRAA\nKentro is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state or local law.\nKentro is strongly committed to compliance with VEVRAA and other applicable federal, state, and local laws governing equal employment opportunity. We have developed comprehensive policies and procedures to ensure our hiring practices align with these requirements.\nAs part of our VEVRAA compliance efforts, Kentro has established an equal opportunity plan outlining our commitment to recruiting, hiring, and advancing protected veterans. This plan is regularly reviewed and updated to ensure its effectiveness.\nWe encourage protected veterans to self-identify during the application process. This information is strictly confidential and will only be used for reporting and compliance purposes as required by law. Providing this information is voluntary and will not impact your employment eligibility.\nOur commitment to equal employment opportunity extends beyond legal compliance. We are dedicated to fostering an inclusive workplace where all employees, including protected veterans, are treated with dignity, respect, and fairness.How to Apply\nTo apply to Kentro Positions- Please click on the job link and then click the blue “Apply” button at the top right of Job Description. Please upload your resume and complete all the application steps. You must fully submit the application for Kentro to consider you for a position. If you need alternative application methods, please email and request assistance.Accommodations\nTo perform this job successfully, an individual must be able to perform each essential duty satisfactorily. Reasonable Accommodations may be made to enable qualified individuals with disabilities to perform the essential functions. If you need to discuss reasonable accommodations, please email .\nOriginally posted on Himalayas",
+      "budget": "USD 94300 to 134700/annual",
+      "score": 3,
+      "matched": [
+        "automation",
+        "javascript",
+        "workflow"
+      ],
+      "queue": "contract",
+      "priority": 11,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/kentro/jobs/remote-platform-analyst-va-esom?utm_source=api",
+      "expires": "2027-02-14T09:24:25+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -263,6 +498,41 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents",
+      "source": "Himalayas",
+      "title": "RemoExperts: Paid MIT Research Study: Voice Interviews on AI and Public Policy (US Residents,",
+      "url": "https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents",
+      "posted": "2026-12-17T00:13:20+00:00",
+      "body": "Share your views and get paid. Researchers at MIT are looking for adults in the United States to take part in a paid research study on how people think through current issues: two topics on artificial intelligence and one on health care policy. There are no right or wrong answers. We want your honest opinions, in your own words.\nIn each session, you will talk out loud with an AI interviewer (a chatbot) on a set topic for about 20 minutes, then complete a short survey. Your speech is transcribed automatically. It is not a scripted reading task, and no prior experience is needed. Your responses are anonymous and used only for academic research.\nYour participation will include:\n* Three sessions, each on a different topic: the pace of AI development, AI in higher education, and government-provided universal healthcare. * About 25–30 minutes per session: roughly 20 minutes of conversation plus a short survey. The first session also includes a short background survey and a quick guide, so allow a few extra minutes. * One session per day: each new session is released after your previous one passes review. * Online and remote: take part from your own computer through our study website. * Future opportunities: selected participants may be invited to later phases of the study.\nYou must:\n* Be 18 years or older * Live in and currently be located in the United States * Be fluent in English * Complete Rex identity verification (Persona) * Use a laptop or desktop computer with Google Chrome (phones and tablets can't be used) * Have a working microphone or headset and a stable internet connection * Take part from a quiet place where you can stay uninterrupted for about 30 minutes * Have a Wise account that can receive payments in USD\nPlease note:\n* Answer in your own words. AI-written answers, sharing study questions, or letting someone else answer for you are not allowed. * Only one account per person may take part. * Submissions are reviewed. Rushed, off-topic or AI-written responses may not qualify for payment.\nUSD $10 per accepted session (about 25–30 minutes), plus a $2 bonus for completing all three sessions on consecutive days. Up to $32 in total.\nOriginally posted on Himalayas",
+      "budget": "$10",
+      "score": 3,
+      "matched": [
+        "chatbot",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 5,
+      "reasons": [
+        "posted within 6 hours",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "project budget below preferred floor",
+        "low budget: lock scope in writing, 50% upfront",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents?utm_source=api",
+      "expires": "2027-02-15T00:13:19+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -404,7 +674,7 @@
       "title": "agiloft: Product Owner, Integrations",
       "url": "https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
       "posted": "2026-12-15T00:00:21+00:00",
-      "body": "product\nAs the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations around the world trust Agiloftâs certified implementers to deliver connected, intelligent, and autonomous solutions across the entire contract lifecycle.\nTop analysts like Gartner, Forrester, and IDC agree, all showing Agiloft as a leader in the CLM space. Our no code platform is easily managed and administered by business users, which is why Agiloft is the contract you keep: nearly a full 100% of new customers are satisfied with their initial implementations, and some 97% of customers renew every year. Ours is a growing, vibrant, successful company that is at the forefront of a market that is becoming a must-have for all organizations.\nWe believe that the way to build the strongest, most vibrant place to work is to bring in individuals from all walks of life, and to support them in bringing their authentic selves to their day, every day. Our working philosophy is that âEX = CXâ: when employee experience is excellent, so is customer experience. We support multiple Employee Resource Groups (ERGs), and offer a working environment that supports healthy work/life balance, including floating holidays and a quarterly, no-questions-asked wellness day.Position Overview\nAs the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage.\nEmploying powerful, pragmatic artificial intelligence as a legal force multiplier and robust integration capabilities as a data liberator, organizations around the world trust Agiloft's certified implementers to deliver connected, intelligent, and autonomous solutions across the entire contract lifecycle. Top analysts â Gartner, Forrester, and IDC â recognize Agiloft as a leader in the CLM space.\nJob Responsibilities\nWhat You'll Own\nLegacy Integrations\nÂ \nOwn the backlog and lifecycle for Agiloft's legacy integrations â including the legacy Salesforce integration, External System Adapter (ESA) based syncs such as Microsoft Exchange, database and JDBC integrations, and third party connectors.\nExecute deprecation and migration plans that move customers onto modern paths (e.g., the Agiloft for Salesforce 2nd-generation managed package, Integration Hub, and the REST/v2 API), in partnership with CS, PS, Sales, and Support.\nTriage defects and escalations, make clear fix-versus-migrate calls, and keep customers and internal teams informed on supportability and timelines.\nOwn the product backlog for Agiloft's DocuSign and Adobe Sign integrations â envelope and agreement creation, signer and tag handling, user management and impersonation, authentication (JWT and Authorization Code Grant), and status sync back to contract records.\nE-Signature (DocuSign & Adobe Sign)\nTranslate enterprise customer enhancement requests into well-scoped stories and acceptance criteria, and drive spikes, design, and delivery with engineering.\nStay current on DocuSign and Adobe Sign API changes, deprecations, and compliance considerations and plan the work needed to keep the integrations secure and compliant.\nPartner with the AI product team so Agiloft's AI-driven e-signature experiences build on a reliable integration foundation.\nWorkato OEM & Integration Hub Operations\nRun the day-to-day operation of Agiloft's embedded Workato OEM platform across hundreds of managed customer workspaces â provisioning, configuration, connector versions, and release readiness.\nOwn the Agiloft Workato connector backlog (bugs, enhancements, API v2 support) and the quality of our out-of-the-box recipe library.\nMonitor task consumption, job failures, and recipe health; flag customers trending toward usage limits; and support the transition to task-based usage tiers with CS, Sales, and Finance.\nServe as the primary day-to-day contact with Workato's partner and support teams â escalating platform issues, tracking roadmap changes, and assessing their impact on Agiloft customers.\nContribute Integration Hub insights to the monthly operating review and keep internal teams aligned on what's working, what isn't, and what's next.\nBacklog, Delivery & Quality\nMaintain a groomed, prioritized backlog across all owned areas; write clear user stories with testable acceptance criteria; and participate in sprint planning, refinement, and reviews.\nPartner with QA and engineering on regression and automated integration testing so releases ship without breaking customer integrations.\nWrite and maintain release notes, enablement content, and help documentation with the docs team.\nCustomer & Cross-functional Support\nAct as the escalation point for integration questions from Support, CS, and PS; join customer calls when needed to diagnose issues and set expectations.\nTurn recurring tickets and field feedback into product fixes, documentation, or self-service improvements that reduce cost-to-serve.\nRequired Qualifications\nRequired Qualifications\n3â5 years of experience as a Product Owner, Product Manager, Technical Product Analyst, or Solutions/Integration Engineer, with at least 2 years working on integrations or API products\nHands-on understanding of REST APIs, OAuth 2.0/JWT authentication, webhooks, and common integration patterns\nExperience with iPaaS or workflow automation platforms â able to read, debug, and reason about recipes, connectors, and job logs\nProven ability to own and prioritize a backlog, write clear user stories and acceptance criteria, and work in Agile/Scrum with engineering and QA\nStrong troubleshooting skills and comfort working directly with customers and support teams on production issues\nClear, concise communicator who can explain technical trade-offs to non-technical stakeholders\nOrganized and dependable across multiple concurrent workstreams in a fast-moving, remote environment\nPreferred Qualifications\nÂ \nDirect experience with Workato, especially embedded/OEM deployments, or comparable iPaaS platforms (MuleSoft, Boomi, Tray)\nExperience with DocuSign or Adobe Acrobat Sign APIs and e-signature workflows\nExperience with Salesforce integrations, managed packages, or CRM-to-CLM data flows\nBackground in CLM, legal tech, or enterprise SaaS integrations\nExperience leading deprecation or migration programs for legacy integrations\nFamiliarity with consumption- or task-based usage models and usage monitoring\nExposure to MCP, AI agents, or LLM-enabled integration tooling\nProduct Owner certification (CSPO, PSPO) or equivalent\nWhat Makes a Strong Fit\nOperationally minded â you enjoy keeping live systems healthy and take ownership when something breaks\nTechnically curious â comfortable digging into API calls, payloads, and logs to find root cause\nDecisive prioritizer â able to balance customer escalations, maintenance, and enhancements without losing momentum\nCustomer-empathetic â you understand that integrations sit in the middle of customers' critical business processes\nA builder of repeatable processes â runbooks, documentation, and playbooks that make the next issue easier to solve\nIn Your First 6 Months\nLearn the current integration estate: legacy integrations, DocuSign and Adobe Sign, the Agiloft Workato connector, and Integration Hub â their customers, usage, and top pain points.\nTake over the e-signature and Workato connector backlogs and deliver a first set of prioritized enhancements and fixes.\nEstablish a regular operating rhythm with Workato, Support, and CS for OEM platform health, task consumption, and escalations.\nÂ \nEnsuring a diverse and inclusive workplace is our priority. We are committed to an environment of acceptance where you are free to bring your full self to work. All employment decisions at Agiloft are based on business needs, job requirements, and individual qualifications without regard to race, color, religion or belief, national or social ethnic origin, sex, age, sexual orientation, gender identity and/or expression, parental status, marital status, Veteran status, or any other status protected by the laws or regulations in the locations where we operate. If you have a need that requires accommodation during the recruiting process, please let us know by contacting Director, Talent Acquisition, Brad Toothman at brad.toothman@agiloft.com.\nÂ \nApplicants from underrepresented groups such as minorities, veterans, or individuals with disabilities encouraged to apply.\nApplications will be reviewed as submitted. There will be no application deadline for this opportunity. \nPlease mention the word **SMILINGLY** and tag RMTcyLjEzNC4yNDQuMTkz when applying to show you read the job post completely (#RMTcyLjEzNC4yNDQuMTkz). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "body": "product\nAs the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations around the world trust Agiloftâs certified implementers to deliver connected, intelligent, and autonomous solutions across the entire contract lifecycle.\nTop analysts like Gartner, Forrester, and IDC agree, all showing Agiloft as a leader in the CLM space. Our no code platform is easily managed and administered by business users, which is why Agiloft is the contract you keep: nearly a full 100% of new customers are satisfied with their initial implementations, and some 97% of customers renew every year. Ours is a growing, vibrant, successful company that is at the forefront of a market that is becoming a must-have for all organizations.\nWe believe that the way to build the strongest, most vibrant place to work is to bring in individuals from all walks of life, and to support them in bringing their authentic selves to their day, every day. Our working philosophy is that âEX = CXâ: when employee experience is excellent, so is customer experience. We support multiple Employee Resource Groups (ERGs), and offer a working environment that supports healthy work/life balance, including floating holidays and a quarterly, no-questions-asked wellness day.Position Overview\nAs the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage.\nEmploying powerful, pragmatic artificial intelligence as a legal force multiplier and robust integration capabilities as a data liberator, organizations around the world trust Agiloft's certified implementers to deliver connected, intelligent, and autonomous solutions across the entire contract lifecycle. Top analysts â Gartner, Forrester, and IDC â recognize Agiloft as a leader in the CLM space.\nJob Responsibilities\nWhat You'll Own\nLegacy Integrations\nÂ \nOwn the backlog and lifecycle for Agiloft's legacy integrations â including the legacy Salesforce integration, External System Adapter (ESA) based syncs such as Microsoft Exchange, database and JDBC integrations, and third party connectors.\nExecute deprecation and migration plans that move customers onto modern paths (e.g., the Agiloft for Salesforce 2nd-generation managed package, Integration Hub, and the REST/v2 API), in partnership with CS, PS, Sales, and Support.\nTriage defects and escalations, make clear fix-versus-migrate calls, and keep customers and internal teams informed on supportability and timelines.\nOwn the product backlog for Agiloft's DocuSign and Adobe Sign integrations â envelope and agreement creation, signer and tag handling, user management and impersonation, authentication (JWT and Authorization Code Grant), and status sync back to contract records.\nE-Signature (DocuSign & Adobe Sign)\nTranslate enterprise customer enhancement requests into well-scoped stories and acceptance criteria, and drive spikes, design, and delivery with engineering.\nStay current on DocuSign and Adobe Sign API changes, deprecations, and compliance considerations and plan the work needed to keep the integrations secure and compliant.\nPartner with the AI product team so Agiloft's AI-driven e-signature experiences build on a reliable integration foundation.\nWorkato OEM & Integration Hub Operations\nRun the day-to-day operation of Agiloft's embedded Workato OEM platform across hundreds of managed customer workspaces â provisioning, configuration, connector versions, and release readiness.\nOwn the Agiloft Workato connector backlog (bugs, enhancements, API v2 support) and the quality of our out-of-the-box recipe library.\nMonitor task consumption, job failures, and recipe health; flag customers trending toward usage limits; and support the transition to task-based usage tiers with CS, Sales, and Finance.\nServe as the primary day-to-day contact with Workato's partner and support teams â escalating platform issues, tracking roadmap changes, and assessing their impact on Agiloft customers.\nContribute Integration Hub insights to the monthly operating review and keep internal teams aligned on what's working, what isn't, and what's next.\nBacklog, Delivery & Quality\nMaintain a groomed, prioritized backlog across all owned areas; write clear user stories with testable acceptance criteria; and participate in sprint planning, refinement, and reviews.\nPartner with QA and engineering on regression and automated integration testing so releases ship without breaking customer integrations.\nWrite and maintain release notes, enablement content, and help documentation with the docs team.\nCustomer & Cross-functional Support\nAct as the escalation point for integration questions from Support, CS, and PS; join customer calls when needed to diagnose issues and set expectations.\nTurn recurring tickets and field feedback into product fixes, documentation, or self-service improvements that reduce cost-to-serve.\nRequired Qualifications\nRequired Qualifications\n3â5 years of experience as a Product Owner, Product Manager, Technical Product Analyst, or Solutions/Integration Engineer, with at least 2 years working on integrations or API products\nHands-on understanding of REST APIs, OAuth 2.0/JWT authentication, webhooks, and common integration patterns\nExperience with iPaaS or workflow automation platforms â able to read, debug, and reason about recipes, connectors, and job logs\nProven ability to own and prioritize a backlog, write clear user stories and acceptance criteria, and work in Agile/Scrum with engineering and QA\nStrong troubleshooting skills and comfort working directly with customers and support teams on production issues\nClear, concise communicator who can explain technical trade-offs to non-technical stakeholders\nOrganized and dependable across multiple concurrent workstreams in a fast-moving, remote environment\nPreferred Qualifications\nÂ \nDirect experience with Workato, especially embedded/OEM deployments, or comparable iPaaS platforms (MuleSoft, Boomi, Tray)\nExperience with DocuSign or Adobe Acrobat Sign APIs and e-signature workflows\nExperience with Salesforce integrations, managed packages, or CRM-to-CLM data flows\nBackground in CLM, legal tech, or enterprise SaaS integrations\nExperience leading deprecation or migration programs for legacy integrations\nFamiliarity with consumption- or task-based usage models and usage monitoring\nExposure to MCP, AI agents, or LLM-enabled integration tooling\nProduct Owner certification (CSPO, PSPO) or equivalent\nWhat Makes a Strong Fit\nOperationally minded â you enjoy keeping live systems healthy and take ownership when something breaks\nTechnically curious â comfortable digging into API calls, payloads, and logs to find root cause\nDecisive prioritizer â able to balance customer escalations, maintenance, and enhancements without losing momentum\nCustomer-empathetic â you understand that integrations sit in the middle of customers' critical business processes\nA builder of repeatable processes â runbooks, documentation, and playbooks that make the next issue easier to solve\nIn Your First 6 Months\nLearn the current integration estate: legacy integrations, DocuSign and Adobe Sign, the Agiloft Workato connector, and Integration Hub â their customers, usage, and top pain points.\nTake over the e-signature and Workato connector backlogs and deliver a first set of prioritized enhancements and fixes.\nEstablish a regular operating rhythm with Workato, Support, and CS for OEM platform health, task consumption, and escalations.\nÂ \nEnsuring a diverse and inclusive workplace is our priority. We are committed to an environment of acceptance where you are free to bring your full self to work. All employment decisions at Agiloft are based on business needs, job requirements, and individual qualifications without regard to race, color, religion or belief, national or social ethnic origin, sex, age, sexual orientation, gender identity and/or expression, parental status, marital status, Veteran status, or any other status protected by the laws or regulations in the locations where we operate. If you have a need that requires accommodation during the recruiting process, please let us know by contacting Director, Talent Acquisition, Brad Toothman at brad.toothman@agiloft.com.\nÂ \nApplicants from underrepresented groups such as minorities, veterans, or individuals with disabilities encouraged to apply.\nApplications will be reviewed as submitted. There will be no application deadline for this opportunity. \nPlease mention the word **SMILINGLY** and tag RNDguMjE3LjE0OC44Mw== when applying to show you read the job post completely (#RNDguMjE3LjE0OC44Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "budget": null,
       "score": 6,
       "matched": [
