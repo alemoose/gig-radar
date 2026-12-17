@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -12,7 +12,7 @@ Updated 2026-12-17 08:45 UTC. Projects first, ranked by fit and freshness.
   > Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to accelerate breakthroughs that transform industries, empower communities, and create a more sustainable future. We collaborate with organizations across the defense ecosystem, helping them navigate complex challenges and drive transformative change. To learn more about us, visit collaboration.ai. Our Products NetworkOS Netw...
 - [Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract](https://news.ycombinator.com/item?id=50916734)  
   HN Who is hiring | posted Dec 16 08:54 UTC | score 6 | full-stack, javascript, typescript, python, ai
-  Fit: 23 | explicit hiring intent
+  Fit: 17 | explicit hiring intent
   Check: budget unknown
   > Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities. We're looking for experienced software developers to contribute to programming-focused AI projects. Work includes writing code examples, reviewing AI-generated code, creating programming challenges and test cases, and evaluating model responses. We're open to full-stack, backend, frontend,...
 - [FlexQ: Contract Full-Stack Engineer (Electron, TypeScript)](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript)  
