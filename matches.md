@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 01:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 01:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,21 +30,11 @@ Updated 2026-12-17 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | posted within 6 hours; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
   > Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week Clera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution. Your work Assess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes. Compare agent outputs and explain which approach is technically stronger, including trade-offs and limitations. Deve...
-- [Tier One Technologies: DAE/SI Cyber Threat Analyst](https://himalayas.app/companies/tier-one-technologies/jobs/dae-si-cyber-threat-analyst)  
-  Himalayas | posted Dec 16 19:35 UTC | score 4 | api integration, automation, python, ai
-  Fit: 15 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Overview Tier One Technologies is looking for a Detection & Automation Engineering (DAE) / Super Intelligence (SI) Cyber Threat Analyst to support CISO Operations in designing, implementing, and maintaining automated/Super Intelligence security detection, integration capabilities across enterprise security monitoring technologies for our direct US Government client. This semi-remote Contract-to-Hire position can start in Falls Church, VA, Raleigh, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. R...
 - [Herd North America: Senior Graphic Designer](https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer)  
   Himalayas | posted Dec 16 08:30 UTC | score 5 | **USD 75 to 75/hourly** | workflow, ai, problem: website build
   Fit: 15 | website build; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Canada, United States; seniority requirement needs review
   > Senior Graphic Designer – B2B & ManufacturingPart-Time Contract | Fully Remote | Canada and United StatesWho We Are: At HERD, we are dedicated to creating products that improve the lives of hardworking people in the transportation industry by enhancing vehicle productivity, fleet operations, driver experience, and safety. HERD employees are empowered to leverage their talents to make life better. We unapologetically challenge our people to be on a journey of ongoing self-improvement and value creation. Our Development and Value Discussions (DVD) program helps employees unleash their potenti...
-- [Location: Ludhiana, Punjab, India](https://news.ycombinator.com/item?id=50883901)  
-  HN Who is hiring | posted Dec 14 01:35 UTC | score 5 | javascript, typescript, node.js, python, react
-  Fit: 15 | explicit hiring intent
-  Check: budget unknown
-  > Location: Ludhiana, Punjab, India Remote: Yes (remote only, flexible timezone) Willing to relocate: No Technologies: C++, Python, Dart, TypeScript, JavaScript, C, SQL, Objective-C, FFI, Git, Docker, CMake, LLVM/Clang, QEMU, Linux, Flutter, React.js, Node.js, MongoDB Résumé/CV: https://drive.google.com/file/d/11mOaTltuKRq8GAkKPv3Ww2EHAfn... Email: gurleen72542@gmail.com Third-year B.Tech CS student at GNDEC (graduating May 2028, CGPA 8.98) and LFX Summer 2026 mentee at RISC-V International. Co-author of an accepted SC26 paper on posit arithmetic in sparse CG solvers, working with John Gustaf...
 - [Creative Information Technology, Inc.: Jira Consultant - Remote](https://himalayas.app/companies/creative-information-technology-inc/jobs/jira-consultant-remote)  
   Himalayas | posted Dec 16 14:21 UTC | score 4 | automation, agents, claude, ai
   Fit: 14 | explicit hiring intent; small scope signal
@@ -70,6 +60,11 @@ Updated 2026-12-17 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > E-Commerce Manager (Contract) – Village Retail Atlanta, GA | 100% Remote | Independent Contractor (1099) | $25 per hourPosition overview Village Retail is seeking an independent e-commerce contractor to manage and grow our Shopify store and online sales channels. This remote contract role suits a self-directed professional with hands-on experience in Shopify, vendor relations, Klaviyo email marketing, SEO and paid advertising.Contract terms Independent contractor (1099); this is not an employee position $25 per hour, invoiced on an agreed schedule; every invoice must document the date, work...
+- [Tier One Technologies: DAE/SI Cyber Threat Analyst](https://himalayas.app/companies/tier-one-technologies/jobs/dae-si-cyber-threat-analyst)  
+  Himalayas | posted Dec 16 19:35 UTC | score 4 | api integration, automation, python, ai
+  Fit: 9 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Overview Tier One Technologies is looking for a Detection & Automation Engineering (DAE) / Super Intelligence (SI) Cyber Threat Analyst to support CISO Operations in designing, implementing, and maintaining automated/Super Intelligence security detection, integration capabilities across enterprise security monitoring technologies for our direct US Government client. This semi-remote Contract-to-Hire position can start in Falls Church, VA, Raleigh, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. R...
 - [Welo Global: French (France) Multimedia Content Reviewer](https://himalayas.app/companies/welo-global/jobs/french-france-multimedia-content-reviewer)  
   Himalayas | posted Dec 15 20:10 UTC | score 4 | automation, automate, workflow, ai
   Fit: 8 | 
