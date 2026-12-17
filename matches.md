@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 14:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 14:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,3 +90,8 @@ Updated 2026-12-17 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -1 | explicit hiring intent; budget stated, verify scope and currency
   Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: United States; seniority requirement needs review
   > Share your views and get paid. Researchers at MIT are looking for adults in the United States to take part in a paid research study on how people think through current issues: two topics on artificial intelligence and one on health care policy. There are no right or wrong answers. We want your honest opinions, in your own words. In each session, you will talk out loud with an AI interviewer (a chatbot) on a set topic for about 20 minutes, then complete a short survey. Your speech is transcribed automatically. It is not a scripted reading task, and no prior experience is needed. Your respons...
+- [Red Hat: Principal Technical Support Engineer](https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062)  
+  Remote OK | posted Dec 16 14:40 UTC | score 3 | automation, prompt, python
+  Fit: -4 | 
+  Check: budget unknown; seniority requirement needs review
+  > customer support About the Job: As an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical subject matter expert. You will lead the resolution of complex, high-severity customer issues across Kubernetes, Red Hat OpenShift and OpenStack platforms, and serve as a final escalation point for our customers. Our team operates on a follow-the-sun model, ensuring 24/7 coverage and rapid response times. While this may occasionally require shifts outside typical local busin...
