@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 01:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 01:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,16 +15,16 @@ Updated 2026-12-17 01:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | explicit hiring intent
   Check: budget unknown
   > Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities. We're looking for experienced software developers to contribute to programming-focused AI projects. Work includes writing code examples, reviewing AI-generated code, creating programming challenges and test cases, and evaluating model responses. We're open to full-stack, backend, frontend,...
-- [FlexQ: Contract Full-Stack Engineer (Electron, TypeScript)](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript)  
-  Himalayas | posted Dec 16 01:14 UTC | score 4 | **USD 45 to 60/hourly** | full-stack, typescript
-  Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls. We ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us. The work is ordin...
 - [Beech Valley Solutions: Deal Desk Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/deal-desk-expert-ai-training)  
   Himalayas | posted Dec 16 19:51 UTC | score 3 | **USD 50 to 70/hourly** | saas, ai
   Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview Beech Valley is seeking experienced deal desk professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic deal desk problems based on your own work experience: pricing non-standard quotes, calc...
+- [FlexQ: Contract Full-Stack Engineer (Electron, TypeScript)](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript)  
+  Himalayas | posted Dec 16 01:14 UTC | score 4 | **USD 45 to 60/hourly** | full-stack, typescript
+  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls. We ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us. The work is ordin...
 - [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
   Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
   Fit: 16 | posted within 6 hours; budget stated, verify scope and currency
