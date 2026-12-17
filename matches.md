@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 19:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 20:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-17 19:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls. We ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us. The work is ordin...
-- [Beech Valley Solutions: Deal Desk Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/deal-desk-expert-ai-training)  
-  Himalayas | posted Dec 16 19:51 UTC | score 3 | **USD 50 to 70/hourly** | saas, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview Beech Valley is seeking experienced deal desk professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic deal desk problems based on your own work experience: pricing non-standard quotes, calc...
 - [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
   Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -65,6 +60,11 @@ Updated 2026-12-17 19:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: Switzerland URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About the Opportunity Volga Partners is seeking knowledgeable legal professionals with specialized expertise in the legal and regulatory environment of their home market to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs), including qualified attorneys, legal counsel, and compliance professionals, with experience in corporate, commercial, and regulatory law and legal drafting in their language to review speci...
+- [Beech Valley Solutions: Deal Desk Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/deal-desk-expert-ai-training)  
+  Himalayas | posted Dec 16 19:51 UTC | score 3 | **USD 50 to 70/hourly** | saas, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Overview Beech Valley is seeking experienced deal desk professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic deal desk problems based on your own work experience: pricing non-standard quotes, calc...
 - [Kentro: Remote Platform Analyst (VA ESOM)](https://himalayas.app/companies/kentro/jobs/remote-platform-analyst-va-esom)  
   Himalayas | posted Dec 16 09:24 UTC | score 3 | **USD 94300 to 134700/annual** | automation, javascript, workflow
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
