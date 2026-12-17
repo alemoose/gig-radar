@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 12:01 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 12:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-17 12:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | explicit hiring intent; small scope signal
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Jira Consultant - RemoteAbout us Creative Information Technology Inc (CITI) is an esteemed IT enterprise renowned for its exceptional customer service and innovation. We serve both government and commercial sectors, offering a range of solutions such as Healthcare IT, Human Services, Identity Credentialing, Cloud Computing, and Big Data Analytics. With clients in the US and abroad, we hold key contract vehicles including GSA IT Schedule 70, NIH CIO-SP3, GSA Alliant, and DHS-Eagle II. Join us in driving growth and seizing new business opportunities.Role and Responsibilities State of Hawaii i...
-- [ELITEBRAIN: Software Developer - REMOTE](https://himalayas.app/companies/elitebrain/jobs/software-developer-remote)  
-  Himalayas | posted Dec 14 12:03 UTC | score 5 | **USD 65 to 120/hourly** | javascript, typescript, claude, python, ai
-  Fit: 14 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Our client is seeking skilled Software Developers to contribute to an innovative artificial intelligence research project focused on training, evaluating, and improving next-generation AI systems. In this role, you will apply your coding expertise, analytical capabilities, and practical software development experience to help improve how AI models learn, reason, and perform across real-world professional and technical workflows. This opportunity is ideal for technology professionals with a strong programming background and hands-on experience using Claude, Google Workspace, Microsoft Office...
 - [Volga Partners: Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator](https://weworkremotely.com/remote-jobs/volga-partners-japanese-language-legal-subject-matter-expert-sme-ai-evaluator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 17 08:20 UTC | score 3 | **$45** | full-stack, ai
   Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
