@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 09:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 09:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-17 09:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview Beech Valley is seeking experienced deal desk professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic deal desk problems based on your own work experience: pricing non-standard quotes, calc...
-- [Kentro: Remote Platform Analyst (VA ESOM)](https://himalayas.app/companies/kentro/jobs/remote-platform-analyst-va-esom)  
-  Himalayas | posted Dec 16 09:24 UTC | score 3 | **USD 94300 to 134700/annual** | automation, javascript, workflow
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview Thank you for considering IT Concepts dba Kentro, where innovation drives opportunity and collaboration leads to success. Our dynamic community of experts is fully committed to advancing our customers' missions, fostering professional growth, and making a positive impact on our communities. By joining our supportive community, you will find that Kentro is dedicated to your personal and professional development. Together, we can drive meaningful change, spark innovation, and achieve extraordinary milestones. Kentro is seeking a Platform Analyst – Workflows to support the Veterans Be...
 - [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
   Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -75,6 +70,11 @@ Updated 2026-12-17 09:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown
   > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
+- [Kentro: Remote Platform Analyst (VA ESOM)](https://himalayas.app/companies/kentro/jobs/remote-platform-analyst-va-esom)  
+  Himalayas | posted Dec 16 09:24 UTC | score 3 | **USD 94300 to 134700/annual** | automation, javascript, workflow
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Overview Thank you for considering IT Concepts dba Kentro, where innovation drives opportunity and collaboration leads to success. Our dynamic community of experts is fully committed to advancing our customers' missions, fostering professional growth, and making a positive impact on our communities. By joining our supportive community, you will find that Kentro is dedicated to your personal and professional development. Together, we can drive meaningful change, spark innovation, and achieve extraordinary milestones. Kentro is seeking a Platform Analyst – Workflows to support the Veterans Be...
 - [Thomson Reuters: AI Implementation Manager](https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 15 12:20 UTC | score 5 | **$74,200** | full-stack, workflow, saas, ai
   Fit: 4 | budget stated, verify scope and currency
