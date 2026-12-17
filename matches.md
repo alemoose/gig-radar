@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 08:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 08:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-17 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls. We ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us. The work is ordin...
-- [Herd North America: Senior Graphic Designer](https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer)  
-  Himalayas | posted Dec 16 08:30 UTC | score 5 | **USD 75 to 75/hourly** | workflow, ai, problem: website build
-  Fit: 15 | website build; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Canada, United States; seniority requirement needs review
-  > Senior Graphic Designer – B2B & ManufacturingPart-Time Contract | Fully Remote | Canada and United StatesWho We Are: At HERD, we are dedicated to creating products that improve the lives of hardworking people in the transportation industry by enhancing vehicle productivity, fleet operations, driver experience, and safety. HERD employees are empowered to leverage their talents to make life better. We unapologetically challenge our people to be on a journey of ongoing self-improvement and value creation. Our Development and Value Discussions (DVD) program helps employees unleash their potenti...
 - [Creative Information Technology, Inc.: Jira Consultant - Remote](https://himalayas.app/companies/creative-information-technology-inc/jobs/jira-consultant-remote)  
   Himalayas | posted Dec 16 14:21 UTC | score 4 | automation, agents, claude, ai
   Fit: 14 | explicit hiring intent; small scope signal
@@ -35,6 +30,11 @@ Updated 2026-12-17 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Our client is seeking skilled Software Developers to contribute to an innovative artificial intelligence research project focused on training, evaluating, and improving next-generation AI systems. In this role, you will apply your coding expertise, analytical capabilities, and practical software development experience to help improve how AI models learn, reason, and perform across real-world professional and technical workflows. This opportunity is ideal for technology professionals with a strong programming background and hands-on experience using Claude, Google Workspace, Microsoft Office...
+- [Volga Partners: Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator](https://weworkremotely.com/remote-jobs/volga-partners-japanese-language-legal-subject-matter-expert-sme-ai-evaluator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 17 08:20 UTC | score 3 | **$45** | full-stack, ai
+  Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: Switzerland URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About the Opportunity Volga Partners is seeking knowledgeable legal professionals with specialized expertise in the legal and regulatory environment of their home market to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs), including qualified attorneys, legal counsel, and compliance professionals, with experience in corporate, commercial, and regulatory law and legal drafting in their language to review speci...
 - [Beech Valley Solutions: Deal Desk Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/deal-desk-expert-ai-training)  
   Himalayas | posted Dec 16 19:51 UTC | score 3 | **USD 50 to 70/hourly** | saas, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -60,6 +60,11 @@ Updated 2026-12-17 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Overview Tier One Technologies is looking for a Detection & Automation Engineering (DAE) / Super Intelligence (SI) Cyber Threat Analyst to support CISO Operations in designing, implementing, and maintaining automated/Super Intelligence security detection, integration capabilities across enterprise security monitoring technologies for our direct US Government client. This semi-remote Contract-to-Hire position can start in Falls Church, VA, Raleigh, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. R...
+- [Herd North America: Senior Graphic Designer](https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer)  
+  Himalayas | posted Dec 16 08:30 UTC | score 5 | **USD 75 to 75/hourly** | workflow, ai, problem: website build
+  Fit: 9 | website build; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Canada, United States; seniority requirement needs review
+  > Senior Graphic Designer – B2B & ManufacturingPart-Time Contract | Fully Remote | Canada and United StatesWho We Are: At HERD, we are dedicated to creating products that improve the lives of hardworking people in the transportation industry by enhancing vehicle productivity, fleet operations, driver experience, and safety. HERD employees are empowered to leverage their talents to make life better. We unapologetically challenge our people to be on a journey of ongoing self-improvement and value creation. Our Development and Value Discussions (DVD) program helps employees unleash their potenti...
 - [Welo Global: French (France) Multimedia Content Reviewer](https://himalayas.app/companies/welo-global/jobs/french-france-multimedia-content-reviewer)  
   Himalayas | posted Dec 15 20:10 UTC | score 4 | automation, automate, workflow, ai
   Fit: 8 | 
