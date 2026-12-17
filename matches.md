@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 06:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 06:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-17 06:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls. We ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us. The work is ordin...
-- [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
-  Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
-  Fit: 16 | posted within 6 hours; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
-  > Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week Clera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution. Your work Assess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes. Compare agent outputs and explain which approach is technically stronger, including trade-offs and limitations. Deve...
 - [Herd North America: Senior Graphic Designer](https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer)  
   Himalayas | posted Dec 16 08:30 UTC | score 5 | **USD 75 to 75/hourly** | workflow, ai, problem: website build
   Fit: 15 | website build; explicit hiring intent; budget stated, verify scope and currency
@@ -55,6 +50,11 @@ Updated 2026-12-17 06:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > This position will operate on a remote, contractual basis.About MakeUseOf MakeUseOf is one of the largest online technology publications on the web today. We equip millions of readers—from everyday consumers to seasoned tech enthusiasts—with practical guides, explainers, product recommendations, and deep feature analysis to help them make the most of their technology.About the Role MakeUseOf is looking for Freelance Features Writers across our core tech verticals. While we cover everything from desktop operating systems to smart home tech, we are actively looking for specialized writers who...
+- [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
+  Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
+  > Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week Clera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution. Your work Assess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes. Compare agent outputs and explain which approach is technically stronger, including trade-offs and limitations. Deve...
 - [The Village Market: E- Commerce Manager](https://himalayas.app/companies/the-village-market/jobs/e-commerce-manager)  
   Himalayas | posted Dec 15 20:11 UTC | score 3 | **USD 25 to 25/hourly** | automation, workflow, ai
   Fit: 10 | budget stated, verify scope and currency
