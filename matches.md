@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 22:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-17 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | workflow repair; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to accelerate breakthroughs that transform industries, empower communities, and create a more sustainable future. We collaborate with organizations across the defense ecosystem, helping them navigate complex challenges and drive transformative change. To learn more about us, visit collaboration.ai. Our Products NetworkOS Netw...
-- [LiveKit: Senior Events Manager](https://weworkremotely.com/remote-jobs/livekit-senior-events-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 17 17:00 UTC | score 5 | full-stack, agents, openai, saas, ai
-  Fit: 17 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. About You Most senior events managers specialize. Some run white-glove dinners for CIOs; others run hackathons where the Wi-Fi password matters more than...
 - [Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract](https://news.ycombinator.com/item?id=50916734)  
   HN Who is hiring | posted Dec 16 08:54 UTC | score 6 | full-stack, javascript, typescript, python, ai
   Fit: 17 | explicit hiring intent
@@ -25,6 +20,11 @@ Updated 2026-12-17 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls. We ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us. The work is ordin...
+- [LiveKit: Senior Events Manager](https://weworkremotely.com/remote-jobs/livekit-senior-events-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 17 17:00 UTC | score 5 | full-stack, agents, openai, saas, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. About You Most senior events managers specialize. Some run white-glove dinners for CIOs; others run hackathons where the Wi-Fi password matters more than...
 - [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
   Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
   Fit: 10 | budget stated, verify scope and currency
