@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-17 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-17 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Collaboration.Ai : Senior Software Engineer](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)  
   We Work Remotely | posted Dec 16 18:35 UTC | score 14 | ai integration, postgresql, anthropic, workflow, agents, claude
-  Fit: 25 | workflow repair; explicit hiring intent
+  Fit: 19 | workflow repair; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to accelerate breakthroughs that transform industries, empower communities, and create a more sustainable future. We collaborate with organizations across the defense ecosystem, helping them navigate complex challenges and drive transformative change. To learn more about us, visit collaboration.ai. Our Products NetworkOS Netw...
 - [LiveKit: Senior Events Manager](https://weworkremotely.com/remote-jobs/livekit-senior-events-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
