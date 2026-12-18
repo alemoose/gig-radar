@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-18 11:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 11:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Guidewire: AI Business Architect -Global Performance Solutions](https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100)  
+  Remote OK | posted Dec 17 11:20 UTC | score 10 | **$132,000 - $198,000** | automation, agents, prompt, llm, rag, ai
+  Fit: 29 | API connection; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > programming Summary We are looking for an AI Business Architect who builds agents and workflows that replace manual work in the business functions they support. You will partner with business, IT and Engineering leaders to define the business outcomes a function needs, redesign how the work gets done with AI, and show the results. The ideal candidate is a builder who has deployed AI solutions that real teams use and applies a structured prioritization framework to choose what is worth building. Job Description We are looking for an AI Business Architect who builds agents and workflows that...
 - [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
   Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
   Fit: 21 | lead intake; explicit hiring intent; budget stated, verify scope and currency
