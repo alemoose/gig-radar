@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 00:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 00:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,13 +85,13 @@ Updated 2026-12-18 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
-- [RemoExperts: Paid MIT Research Study: Voice Interviews on AI and Public Policy (US Residents,](https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents)  
-  Himalayas | posted Dec 17 00:13 UTC | score 3 | **$10** | chatbot, ai
-  Fit: -1 | explicit hiring intent; budget stated, verify scope and currency
-  Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: United States; seniority requirement needs review
-  > Share your views and get paid. Researchers at MIT are looking for adults in the United States to take part in a paid research study on how people think through current issues: two topics on artificial intelligence and one on health care policy. There are no right or wrong answers. We want your honest opinions, in your own words. In each session, you will talk out loud with an AI interviewer (a chatbot) on a set topic for about 20 minutes, then complete a short survey. Your speech is transcribed automatically. It is not a scripted reading task, and no prior experience is needed. Your respons...
 - [Red Hat: Principal Technical Support Engineer](https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062)  
   Remote OK | posted Dec 16 14:40 UTC | score 3 | automation, prompt, python
   Fit: -4 | 
   Check: budget unknown; seniority requirement needs review
   > customer support About the Job: As an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical subject matter expert. You will lead the resolution of complex, high-severity customer issues across Kubernetes, Red Hat OpenShift and OpenStack platforms, and serve as a final escalation point for our customers. Our team operates on a follow-the-sun model, ensuring 24/7 coverage and rapid response times. While this may occasionally require shifts outside typical local busin...
+- [RemoExperts: Paid MIT Research Study: Voice Interviews on AI and Public Policy (US Residents,](https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents)  
+  Himalayas | posted Dec 17 00:13 UTC | score 3 | **$10** | chatbot, ai
+  Fit: -7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: United States; seniority requirement needs review
+  > Share your views and get paid. Researchers at MIT are looking for adults in the United States to take part in a paid research study on how people think through current issues: two topics on artificial intelligence and one on health care policy. There are no right or wrong answers. We want your honest opinions, in your own words. In each session, you will talk out loud with an AI interviewer (a chatbot) on a set topic for about 20 minutes, then complete a short survey. Your speech is transcribed automatically. It is not a scripted reading task, and no prior experience is needed. Your respons...
