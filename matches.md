@@ -1,20 +1,20 @@
 # Gig radar
 
-Updated 2026-12-18 11:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 11:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Springboard: Lecturer, AI for Programmers](https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers)  
-  Himalayas | posted Dec 17 11:06 UTC | score 7 | typescript, agents, prompt, python, llm, ai
-  Fit: 25 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > The Company At Springboard, we’re on a mission to bridge the world’s skills gap, offering transformative online education in data science, UI/UX design, machine learning, and coding. Our courses may be tech-enabled, but we're ultimately human-centric: each student taps into a vast community throughout their time with us, engaging with fellow students, industry-expert mentors, student advisors, and career coaches, the goal of which is to successfully transition students into their dream job. Through this hybrid approach, we’ve helped thousands of learners revamp their careers and, by extensi...
 - [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
   Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
   Fit: 21 | lead intake; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About the Role Club Athletic is a community-first fitness brand built on Squad Training: people who train together, twice a week, at a set time, with a dedicated coach. We're looking for a seasoned closer. You're relentless in pursuit, warm in conversation, and skilled at turning objections into signatures. You don't wait for deals to happen. You make them happen. As a part-time Membership Advisor, you are a dedicated closer. Our SDRs handle first outreach, and you'll step in on initial touchpoints when needed to keep leads moving. This is a high-volume sales role. You'll spend most of your...
+- [Springboard: Lecturer, AI for Programmers](https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers)  
+  Himalayas | posted Dec 17 11:06 UTC | score 7 | typescript, agents, prompt, python, llm, ai
+  Fit: 19 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > The Company At Springboard, we’re on a mission to bridge the world’s skills gap, offering transformative online education in data science, UI/UX design, machine learning, and coding. Our courses may be tech-enabled, but we're ultimately human-centric: each student taps into a vast community throughout their time with us, engaging with fellow students, industry-expert mentors, student advisors, and career coaches, the goal of which is to successfully transition students into their dream job. Through this hybrid approach, we’ve helped thousands of learners revamp their careers and, by extensi...
 - [Collaboration.Ai : Senior Software Engineer](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)  
   We Work Remotely | posted Dec 16 18:35 UTC | score 14 | ai integration, postgresql, anthropic, workflow, agents, claude
   Fit: 19 | workflow repair; explicit hiring intent
