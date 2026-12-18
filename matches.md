@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 20:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 20:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-18 20:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Deccan AI is seeking qualified native US English speakers currently residing in the United States to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to US English language conventions and cultural contexts.Project Scope Country: United States Language: English (US) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android...
-- [The Village Market: E- Commerce Manager](https://himalayas.app/companies/the-village-market/jobs/e-commerce-manager)  
-  Himalayas | posted Dec 15 20:11 UTC | score 3 | **USD 25 to 25/hourly** | automation, workflow, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > E-Commerce Manager (Contract) – Village Retail Atlanta, GA | 100% Remote | Independent Contractor (1099) | $25 per hourPosition overview Village Retail is seeking an independent e-commerce contractor to manage and grow our Shopify store and online sales channels. This remote contract role suits a self-directed professional with hands-on experience in Shopify, vendor relations, Klaviyo email marketing, SEO and paid advertising.Contract terms Independent contractor (1099); this is not an employee position $25 per hour, invoiced on an agreed schedule; every invoice must document the date, work...
 - [Netomi: SDE II Frontend (Contract)](https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086)  
   Remote OK | posted Dec 17 06:40 UTC | score 7 | automation, javascript, typescript, agents, react, saas
   Fit: 9 | explicit hiring intent
@@ -100,11 +95,6 @@ Updated 2026-12-18 20:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | explicit hiring intent; small scope signal
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Jira Consultant - RemoteAbout us Creative Information Technology Inc (CITI) is an esteemed IT enterprise renowned for its exceptional customer service and innovation. We serve both government and commercial sectors, offering a range of solutions such as Healthcare IT, Human Services, Identity Credentialing, Cloud Computing, and Big Data Analytics. With clients in the US and abroad, we hold key contract vehicles including GSA IT Schedule 70, NIH CIO-SP3, GSA Alliant, and DHS-Eagle II. Join us in driving growth and seizing new business opportunities.Role and Responsibilities State of Hawaii i...
-- [Welo Global: French (France) Multimedia Content Reviewer](https://himalayas.app/companies/welo-global/jobs/french-france-multimedia-content-reviewer)  
-  Himalayas | posted Dec 15 20:10 UTC | score 4 | automation, automate, workflow, ai
-  Fit: 8 | 
-  Check: budget unknown; check eligibility: United States
-  > About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and hu...
 - [Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor](https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor)  
   Himalayas | posted Dec 17 18:34 UTC | score 3 | automate, claude, ai
   Fit: 6 | 
