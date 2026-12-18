@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 06:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 06:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,6 +85,11 @@ Updated 2026-12-18 06:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > E-Commerce Manager (Contract) – Village Retail Atlanta, GA | 100% Remote | Independent Contractor (1099) | $25 per hourPosition overview Village Retail is seeking an independent e-commerce contractor to manage and grow our Shopify store and online sales channels. This remote contract role suits a self-directed professional with hands-on experience in Shopify, vendor relations, Klaviyo email marketing, SEO and paid advertising.Contract terms Independent contractor (1099); this is not an employee position $25 per hour, invoiced on an agreed schedule; every invoice must document the date, work...
+- [Netomi: SDE II Frontend (Contract)](https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086)  
+  Remote OK | posted Dec 17 06:40 UTC | score 7 | automation, javascript, typescript, agents, react, saas
+  Fit: 9 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > programming About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â Â Want to be part...
 - [Herd North America: Senior Graphic Designer](https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer)  
   Himalayas | posted Dec 16 08:30 UTC | score 5 | **USD 75 to 75/hourly** | workflow, ai, problem: website build
   Fit: 9 | website build; explicit hiring intent; budget stated, verify scope and currency
