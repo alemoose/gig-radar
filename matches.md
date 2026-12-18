@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 22:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 22:20 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-18 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | workflow repair; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to accelerate breakthroughs that transform industries, empower communities, and create a more sustainable future. We collaborate with organizations across the defense ecosystem, helping them navigate complex challenges and drive transformative change. To learn more about us, visit collaboration.ai. Our Products NetworkOS Netw...
-- [Deccan AI: Native Canadian English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project)  
-  Himalayas | posted Dec 17 22:19 UTC | score 4 | **USD 45 to 45/hourly** | ai agent, gemini, ai
-  Fit: 18 | budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
 - [Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract](https://news.ycombinator.com/item?id=50916734)  
   HN Who is hiring | posted Dec 16 08:54 UTC | score 6 | full-stack, javascript, typescript, python, ai
   Fit: 17 | explicit hiring intent
@@ -45,11 +40,6 @@ Updated 2026-12-18 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
-- [DeVry University: Online Visiting Professor of Manufacturing and Automation](https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-manufacturing-and-automation-3674136018)  
-  Himalayas | posted Dec 17 22:04 UTC | score 3 | **$1500-$2700** | automation, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
 - [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
   Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
@@ -60,11 +50,21 @@ Updated 2026-12-18 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Fairfield, NJ, United States Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services. Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We enc...
+- [Deccan AI: Native Canadian English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project)  
+  Himalayas | posted Dec 17 22:19 UTC | score 4 | **USD 45 to 45/hourly** | ai agent, gemini, ai
+  Fit: 12 | budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
 - [MSQ DX: Senior Scrum Master (1099 | Contractor)](https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor)  
   Himalayas | posted Dec 17 22:31 UTC | score 3 | **USD 60 to 68/hourly** | problem: data collection
   Fit: 11 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview MSQ DX is seeking a Certified Senior Scrum Master to join our growing delivery organization in a 1099 contractor capacity. This role supports multiple Agile teams across concurrent projects and plays a key leadership role in driving Agile and Lean practices at scale to ensure predictable, high-quality delivery outcomes. The Senior Scrum Master is engaged from project inception through delivery and serves as a servant leader, coach, and change agent. This role partners closely with Project Managers and senior stakeholders to improve delivery execution, team maturity, and cross-team...
+- [DeVry University: Online Visiting Professor of Manufacturing and Automation](https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-manufacturing-and-automation-3674136018)  
+  Himalayas | posted Dec 17 22:04 UTC | score 3 | **$1500-$2700** | automation, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
 - [Deccan AI: Native Canadian French Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project)  
   Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
   Fit: 10 | budget stated, verify scope and currency
