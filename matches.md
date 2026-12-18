@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 10:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 11:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -105,11 +105,6 @@ Updated 2026-12-18 10:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and hu...
-- [Unisys: Storage Engineer (Capacity & Data Protection) - Federal Civilian](https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 15 11:00 UTC | score 4 | full-stack, postgresql, prompt, ai
-  Fit: 8 | 
-  Check: budget unknown
-  > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
 - [ClickHouse: Senior Deal Desk Manager](https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074)  
   Remote OK | posted Dec 17 02:40 UTC | score 3 | **$150,000 to $200,000/yr** | automation, workflow, ai
   Fit: 5 | budget stated, verify scope and currency; small scope signal
