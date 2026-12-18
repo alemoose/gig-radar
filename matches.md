@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 00:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-18 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. About You Most senior events managers specialize. Some run white-glove dinners for CIOs; others run hackathons where the Wi-Fi password matters more than...
-- [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
-  Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
-  > Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week Clera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution. Your work Assess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes. Compare agent outputs and explain which approach is technically stronger, including trade-offs and limitations. Deve...
 - [The Village Market: E- Commerce Manager](https://himalayas.app/companies/the-village-market/jobs/e-commerce-manager)  
   Himalayas | posted Dec 15 20:11 UTC | score 3 | **USD 25 to 25/hourly** | automation, workflow, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -70,6 +65,11 @@ Updated 2026-12-18 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview Thank you for considering IT Concepts dba Kentro, where innovation drives opportunity and collaboration leads to success. Our dynamic community of experts is fully committed to advancing our customers' missions, fostering professional growth, and making a positive impact on our communities. By joining our supportive community, you will find that Kentro is dedicated to your personal and professional development. Together, we can drive meaningful change, spark innovation, and achieve extraordinary milestones. Kentro is seeking a Platform Analyst – Workflows to support the Veterans Be...
+- [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
+  Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
+  Fit: 4 | budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
+  > Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week Clera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution. Your work Assess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes. Compare agent outputs and explain which approach is technically stronger, including trade-offs and limitations. Deve...
 - [Thomson Reuters: AI Implementation Manager](https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 15 12:20 UTC | score 5 | **$74,200** | full-stack, workflow, saas, ai
   Fit: 4 | budget stated, verify scope and currency
