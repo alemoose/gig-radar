@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-12-18 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview MSQ DX is seeking a Certified Senior Scrum Master to join our growing delivery organization in a 1099 contractor capacity. This role supports multiple Agile teams across concurrent projects and plays a key leadership role in driving Agile and Lean practices at scale to ensure predictable, high-quality delivery outcomes. The Senior Scrum Master is engaged from project inception through delivery and serves as a servant leader, coach, and change agent. This role partners closely with Project Managers and senior stakeholders to improve delivery execution, team maturity, and cross-team...
-- [SCAN: Revenue Accounting Specialist - SCAN Temp](https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp)  
-  Himalayas | posted Dec 17 20:56 UTC | score 3 | **USD 44.42 to 76.51/hourly** | data extraction, automation, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Founded in 1977 as the Senior Care Action Network, SCAN began with a simple but radical idea: that older adults deserve to stay healthy and independent. That belief was championed by a group of community activists we still honor today as the “12 Angry Seniors.” Their mission continues to guide everything we do. Today, SCAN is a nonprofit health organization serving more than 500,000 people across Arizona, California, Nevada, New Mexico, Texas, and Washington, with over $8 billion in annual revenue. With nearly five decades of experience, we have built a distinctive, values-driven platform d...
 - [Deccan AI: Native Canadian French Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project)  
   Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -100,6 +95,11 @@ Updated 2026-12-18 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: United States
   > Project Title: Legal Operations and Solutions Engineering Client: Braeburn Contractor Status: Independent Contractor (1099) Remote (Eastern time) Engagement: Contract (independent contractor), up to 20 hours per week Primary Liaison: General Counsel (Engagement Sponsor) Location: Remote; Eastern timeEngagement Objective: Braeburn's Legal team already has Ironclad in place and needs an engineer to build what comes next. Working with the Legal team up to 20 hours per week, the contractor will map how Legal actually works, find the gaps in our systems, and close them with workflows, integratio...
+- [SCAN: Revenue Accounting Specialist - SCAN Temp](https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp)  
+  Himalayas | posted Dec 17 20:56 UTC | score 3 | **USD 44.42 to 76.51/hourly** | data extraction, automation, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Founded in 1977 as the Senior Care Action Network, SCAN began with a simple but radical idea: that older adults deserve to stay healthy and independent. That belief was championed by a group of community activists we still honor today as the “12 Angry Seniors.” Their mission continues to guide everything we do. Today, SCAN is a nonprofit health organization serving more than 500,000 people across Arizona, California, Nevada, New Mexico, Texas, and Washington, with over $8 billion in annual revenue. With nearly five decades of experience, we have built a distinctive, values-driven platform d...
 - [LiveKit: Senior Events Manager](https://weworkremotely.com/remote-jobs/livekit-senior-events-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 17 17:00 UTC | score 5 | full-stack, agents, openai, saas, ai
   Fit: 5 | explicit hiring intent
