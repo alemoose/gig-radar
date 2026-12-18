@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 12:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 12:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -130,11 +130,6 @@ Updated 2026-12-18 12:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
   > Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week Clera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution. Your work Assess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes. Compare agent outputs and explain which approach is technically stronger, including trade-offs and limitations. Deve...
-- [Thomson Reuters: AI Implementation Manager](https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 15 12:20 UTC | score 5 | **$74,200** | full-stack, workflow, saas, ai
-  Fit: 4 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States of America, New York, New York Job Description The AI Implementation Manager owns the end-to-end implementation and adoption of Thomson Reuters’ legal AI solutions across assigned law firm and legal-industry customers. This includes technical discovery, implementation planning, pilot coordination, platform onboarding, customer enablement, adoption, and value realization. This individual-contributor role operates at the intersection of implementation consulting, project management, legal technology, and customer strategy. The AI Implementation Manager coordinates...
 - [Tier One Technologies: DAE/SI Cyber Threat Analyst](https://himalayas.app/companies/tier-one-technologies/jobs/dae-si-cyber-threat-analyst)  
   Himalayas | posted Dec 16 19:35 UTC | score 4 | api integration, automation, python, ai
   Fit: 3 | explicit hiring intent
