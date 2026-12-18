@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 20:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -135,16 +135,16 @@ Updated 2026-12-18 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Overview Tier One Technologies is looking for a Detection & Automation Engineering (DAE) / Super Intelligence (SI) Cyber Threat Analyst to support CISO Operations in designing, implementing, and maintaining automated/Super Intelligence security detection, integration capabilities across enterprise security monitoring technologies for our direct US Government client. This semi-remote Contract-to-Hire position can start in Falls Church, VA, Raleigh, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. R...
-- [BuzzClan: Cyber Operations Lead](https://himalayas.app/companies/buzzclan/jobs/cyber-operations-lead)  
-  Himalayas | posted Dec 17 20:17 UTC | score 3 | automation, saas, ai
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Cyber Operations Lead Location: Remote in USContractRole purpose: Lead day-to-day security operations across Hines' global estate. This person detects, investigates, and contains threats, runs a mature 24x7 SOC model (in-house, managed or hybrid), and keeps operations aligned with business risk, regulatory duties, and investor expectations.Key responsibilities: SOC leadership: Run 24x7 monitoring, triage, and escalation across regions. Manage analysts and any MSSP or MDR partners against agreed SLAs. Incident response: Own the incident response playbooks, lead major incidents from detection...
 - [Volga Partners: Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator](https://weworkremotely.com/remote-jobs/volga-partners-japanese-language-legal-subject-matter-expert-sme-ai-evaluator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 17 08:20 UTC | score 3 | **$45** | full-stack, ai
   Fit: 0 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: Switzerland URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About the Opportunity Volga Partners is seeking knowledgeable legal professionals with specialized expertise in the legal and regulatory environment of their home market to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs), including qualified attorneys, legal counsel, and compliance professionals, with experience in corporate, commercial, and regulatory law and legal drafting in their language to review speci...
+- [BuzzClan: Cyber Operations Lead](https://himalayas.app/companies/buzzclan/jobs/cyber-operations-lead)  
+  Himalayas | posted Dec 17 20:17 UTC | score 3 | automation, saas, ai
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Cyber Operations Lead Location: Remote in USContractRole purpose: Lead day-to-day security operations across Hines' global estate. This person detects, investigates, and contains threats, runs a mature 24x7 SOC model (in-house, managed or hybrid), and keeps operations aligned with business risk, regulatory duties, and investor expectations.Key responsibilities: SOC leadership: Run 24x7 monitoring, triage, and escalation across regions. Manage analysts and any MSSP or MDR partners against agreed SLAs. Incident response: Own the incident response playbooks, lead major incidents from detection...
 - [Dojo Five: Staff Electrical Engineer | 1099 Independent Contractor](https://himalayas.app/companies/dojo-five/jobs/staff-electrical-engineer-1099-independent-contractor)  
   Himalayas | posted Dec 17 03:00 UTC | score 3 | automation, python, ai
   Fit: -4 | 
