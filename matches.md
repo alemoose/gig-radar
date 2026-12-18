@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 04:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 04:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-18 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 18 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
-- [MSQ DX: Senior Scrum Master (1099 | Contractor)](https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor)  
-  Himalayas | posted Dec 17 22:31 UTC | score 3 | **USD 60 to 68/hourly** | problem: data collection
-  Fit: 17 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview MSQ DX is seeking a Certified Senior Scrum Master to join our growing delivery organization in a 1099 contractor capacity. This role supports multiple Agile teams across concurrent projects and plays a key leadership role in driving Agile and Lean practices at scale to ensure predictable, high-quality delivery outcomes. The Senior Scrum Master is engaged from project inception through delivery and serves as a servant leader, coach, and change agent. This role partners closely with Project Managers and senior stakeholders to improve delivery execution, team maturity, and cross-team...
 - [Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract](https://news.ycombinator.com/item?id=50916734)  
   HN Who is hiring | posted Dec 16 08:54 UTC | score 6 | full-stack, javascript, typescript, python, ai
   Fit: 17 | explicit hiring intent
@@ -70,6 +65,11 @@ Updated 2026-12-18 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: United States
   > Project Title: Legal Operations and Solutions Engineering Client: Braeburn Contractor Status: Independent Contractor (1099) Remote (Eastern time) Engagement: Contract (independent contractor), up to 20 hours per week Primary Liaison: General Counsel (Engagement Sponsor) Location: Remote; Eastern timeEngagement Objective: Braeburn's Legal team already has Ironclad in place and needs an engineer to build what comes next. Working with the Legal team up to 20 hours per week, the contractor will map how Legal actually works, find the gaps in our systems, and close them with workflows, integratio...
+- [MSQ DX: Senior Scrum Master (1099 | Contractor)](https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor)  
+  Himalayas | posted Dec 17 22:31 UTC | score 3 | **USD 60 to 68/hourly** | problem: data collection
+  Fit: 11 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Overview MSQ DX is seeking a Certified Senior Scrum Master to join our growing delivery organization in a 1099 contractor capacity. This role supports multiple Agile teams across concurrent projects and plays a key leadership role in driving Agile and Lean practices at scale to ensure predictable, high-quality delivery outcomes. The Senior Scrum Master is engaged from project inception through delivery and serves as a servant leader, coach, and change agent. This role partners closely with Project Managers and senior stakeholders to improve delivery execution, team maturity, and cross-team...
 - [SCAN: Revenue Accounting Specialist - SCAN Temp](https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp)  
   Himalayas | posted Dec 17 20:56 UTC | score 3 | **USD 44.42 to 76.51/hourly** | data extraction, automation, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
