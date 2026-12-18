@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 02:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 02:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2026-12-18 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | website build; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Canada, United States; seniority requirement needs review
   > Senior Graphic Designer – B2B & ManufacturingPart-Time Contract | Fully Remote | Canada and United StatesWho We Are: At HERD, we are dedicated to creating products that improve the lives of hardworking people in the transportation industry by enhancing vehicle productivity, fleet operations, driver experience, and safety. HERD employees are empowered to leverage their talents to make life better. We unapologetically challenge our people to be on a journey of ongoing self-improvement and value creation. Our Development and Value Discussions (DVD) program helps employees unleash their potenti...
-- [BuzzClan: Cyber Operations Lead](https://himalayas.app/companies/buzzclan/jobs/cyber-operations-lead)  
-  Himalayas | posted Dec 17 20:17 UTC | score 3 | automation, saas, ai
-  Fit: 8 | posted within 6 hours
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Cyber Operations Lead Location: Remote in USContractRole purpose: Lead day-to-day security operations across Hines' global estate. This person detects, investigates, and contains threats, runs a mature 24x7 SOC model (in-house, managed or hybrid), and keeps operations aligned with business risk, regulatory duties, and investor expectations.Key responsibilities: SOC leadership: Run 24x7 monitoring, triage, and escalation across regions. Manage analysts and any MSSP or MDR partners against agreed SLAs. Incident response: Own the incident response playbooks, lead major incidents from detection...
 - [Creative Information Technology, Inc.: Jira Consultant - Remote](https://himalayas.app/companies/creative-information-technology-inc/jobs/jira-consultant-remote)  
   Himalayas | posted Dec 16 14:21 UTC | score 4 | automation, agents, claude, ai
   Fit: 8 | explicit hiring intent; small scope signal
@@ -140,6 +135,11 @@ Updated 2026-12-18 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Overview Tier One Technologies is looking for a Detection & Automation Engineering (DAE) / Super Intelligence (SI) Cyber Threat Analyst to support CISO Operations in designing, implementing, and maintaining automated/Super Intelligence security detection, integration capabilities across enterprise security monitoring technologies for our direct US Government client. This semi-remote Contract-to-Hire position can start in Falls Church, VA, Raleigh, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. R...
+- [BuzzClan: Cyber Operations Lead](https://himalayas.app/companies/buzzclan/jobs/cyber-operations-lead)  
+  Himalayas | posted Dec 17 20:17 UTC | score 3 | automation, saas, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Cyber Operations Lead Location: Remote in USContractRole purpose: Lead day-to-day security operations across Hines' global estate. This person detects, investigates, and contains threats, runs a mature 24x7 SOC model (in-house, managed or hybrid), and keeps operations aligned with business risk, regulatory duties, and investor expectations.Key responsibilities: SOC leadership: Run 24x7 monitoring, triage, and escalation across regions. Manage analysts and any MSSP or MDR partners against agreed SLAs. Incident response: Own the incident response playbooks, lead major incidents from detection...
 - [Dojo Five: Staff Electrical Engineer | 1099 Independent Contractor](https://himalayas.app/companies/dojo-five/jobs/staff-electrical-engineer-1099-independent-contractor)  
   Himalayas | posted Dec 17 03:00 UTC | score 3 | automation, python, ai
   Fit: 2 | 
