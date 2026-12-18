@@ -1,15 +1,55 @@
 # Gig radar
 
-Updated 2026-12-18 00:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 01:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Springboard: Lecturer, AI for Programmers](https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers)  
+  Himalayas | posted Dec 17 11:06 UTC | score 7 | typescript, agents, prompt, python, llm, ai
+  Fit: 25 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > The Company At Springboard, we’re on a mission to bridge the world’s skills gap, offering transformative online education in data science, UI/UX design, machine learning, and coding. Our courses may be tech-enabled, but we're ultimately human-centric: each student taps into a vast community throughout their time with us, engaging with fellow students, industry-expert mentors, student advisors, and career coaches, the goal of which is to successfully transition students into their dream job. Through this hybrid approach, we’ve helped thousands of learners revamp their careers and, by extensi...
+- [Deccan AI: Native Canadian English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project)  
+  Himalayas | posted Dec 17 22:19 UTC | score 4 | **USD 45 to 45/hourly** | ai agent, gemini, ai
+  Fit: 24 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
+- [DeVry University: Visiting Professor for Artificial Intelligence Online](https://himalayas.app/companies/devry-university/jobs/visiting-professor-for-artificial-intelligence-online-7526252945)  
+  Himalayas | posted Dec 18 00:01 UTC | score 3 | **$1500-$2700** | full-stack, python, ai
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
+- [DeVry University: Online Visiting Professor of Software Development](https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-software-development-3269651294)  
+  Himalayas | posted Dec 17 23:12 UTC | score 3 | **$1500-$2700** | full-stack, python, ai
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
+- [DeVry University: Online Visiting Professor of Manufacturing and Automation](https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-manufacturing-and-automation-3674136018)  
+  Himalayas | posted Dec 17 22:04 UTC | score 3 | **$1500-$2700** | automation, ai
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
+- [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
+  Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
+  Fit: 21 | lead intake; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About the Role Club Athletic is a community-first fitness brand built on Squad Training: people who train together, twice a week, at a set time, with a dedicated coach. We're looking for a seasoned closer. You're relentless in pursuit, warm in conversation, and skilled at turning objections into signatures. You don't wait for deals to happen. You make them happen. As a part-time Membership Advisor, you are a dedicated closer. Our SDRs handle first outreach, and you'll step in on initial touchpoints when needed to keep leads moving. This is a high-volume sales role. You'll spend most of your...
 - [Collaboration.Ai : Senior Software Engineer](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)  
   We Work Remotely | posted Dec 16 18:35 UTC | score 14 | ai integration, postgresql, anthropic, workflow, agents, claude
   Fit: 19 | workflow repair; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to accelerate breakthroughs that transform industries, empower communities, and create a more sustainable future. We collaborate with organizations across the defense ecosystem, helping them navigate complex challenges and drive transformative change. To learn more about us, visit collaboration.ai. Our Products NetworkOS Netw...
+- [MSQ DX: Senior Scrum Master (1099 | Contractor)](https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor)  
+  Himalayas | posted Dec 17 22:31 UTC | score 3 | **USD 60 to 68/hourly** | problem: data collection
+  Fit: 17 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Overview MSQ DX is seeking a Certified Senior Scrum Master to join our growing delivery organization in a 1099 contractor capacity. This role supports multiple Agile teams across concurrent projects and plays a key leadership role in driving Agile and Lean practices at scale to ensure predictable, high-quality delivery outcomes. The Senior Scrum Master is engaged from project inception through delivery and serves as a servant leader, coach, and change agent. This role partners closely with Project Managers and senior stakeholders to improve delivery execution, team maturity, and cross-team...
+- [SCAN: Revenue Accounting Specialist - SCAN Temp](https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp)  
+  Himalayas | posted Dec 17 20:56 UTC | score 3 | **USD 44.42 to 76.51/hourly** | data extraction, automation, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Founded in 1977 as the Senior Care Action Network, SCAN began with a simple but radical idea: that older adults deserve to stay healthy and independent. That belief was championed by a group of community activists we still honor today as the “12 Angry Seniors.” Their mission continues to guide everything we do. Today, SCAN is a nonprofit health organization serving more than 500,000 people across Arizona, California, Nevada, New Mexico, Texas, and Washington, with over $8 billion in annual revenue. With nearly five decades of experience, we have built a distinctive, values-driven platform d...
 - [Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract](https://news.ycombinator.com/item?id=50916734)  
   HN Who is hiring | posted Dec 16 08:54 UTC | score 6 | full-stack, javascript, typescript, python, ai
   Fit: 17 | explicit hiring intent
@@ -20,6 +60,21 @@ Updated 2026-12-18 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls. We ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us. The work is ordin...
+- [Deccan AI: Native Canadian French Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project)  
+  Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
+  Fit: 16 | budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Deccan AI is seeking qualified native Canadian French speakers currently residing in Canada to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian French language conventions and cultural contexts.Project Scope Country: Canada Language: French (Canadian) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or...
+- [Deccan AI: Native US English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project)  
+  Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
+  Fit: 16 | budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Deccan AI is seeking qualified native US English speakers currently residing in the United States to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to US English language conventions and cultural contexts.Project Scope Country: United States Language: English (US) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android...
+- [Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor](https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor)  
+  Himalayas | posted Dec 17 18:34 UTC | score 3 | automate, claude, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: United States
+  > Project Title: Legal Operations and Solutions Engineering Client: Braeburn Contractor Status: Independent Contractor (1099) Remote (Eastern time) Engagement: Contract (independent contractor), up to 20 hours per week Primary Liaison: General Counsel (Engagement Sponsor) Location: Remote; Eastern timeEngagement Objective: Braeburn's Legal team already has Ironclad in place and needs an engineer to build what comes next. Working with the Legal team up to 20 hours per week, the contractor will map how Legal actually works, find the gaps in our systems, and close them with workflows, integratio...
 - [LiveKit: Senior Events Manager](https://weworkremotely.com/remote-jobs/livekit-senior-events-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 17 17:00 UTC | score 5 | full-stack, agents, openai, saas, ai
   Fit: 11 | explicit hiring intent
@@ -35,6 +90,11 @@ Updated 2026-12-18 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | website build; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Canada, United States; seniority requirement needs review
   > Senior Graphic Designer – B2B & ManufacturingPart-Time Contract | Fully Remote | Canada and United StatesWho We Are: At HERD, we are dedicated to creating products that improve the lives of hardworking people in the transportation industry by enhancing vehicle productivity, fleet operations, driver experience, and safety. HERD employees are empowered to leverage their talents to make life better. We unapologetically challenge our people to be on a journey of ongoing self-improvement and value creation. Our Development and Value Discussions (DVD) program helps employees unleash their potenti...
+- [BuzzClan: Cyber Operations Lead](https://himalayas.app/companies/buzzclan/jobs/cyber-operations-lead)  
+  Himalayas | posted Dec 17 20:17 UTC | score 3 | automation, saas, ai
+  Fit: 8 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Cyber Operations Lead Location: Remote in USContractRole purpose: Lead day-to-day security operations across Hines' global estate. This person detects, investigates, and contains threats, runs a mature 24x7 SOC model (in-house, managed or hybrid), and keeps operations aligned with business risk, regulatory duties, and investor expectations.Key responsibilities: SOC leadership: Run 24x7 monitoring, triage, and escalation across regions. Manage analysts and any MSSP or MDR partners against agreed SLAs. Incident response: Own the incident response playbooks, lead major incidents from detection...
 - [Creative Information Technology, Inc.: Jira Consultant - Remote](https://himalayas.app/companies/creative-information-technology-inc/jobs/jira-consultant-remote)  
   Himalayas | posted Dec 16 14:21 UTC | score 4 | automation, agents, claude, ai
   Fit: 8 | explicit hiring intent; small scope signal
@@ -80,11 +140,21 @@ Updated 2026-12-18 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Overview Tier One Technologies is looking for a Detection & Automation Engineering (DAE) / Super Intelligence (SI) Cyber Threat Analyst to support CISO Operations in designing, implementing, and maintaining automated/Super Intelligence security detection, integration capabilities across enterprise security monitoring technologies for our direct US Government client. This semi-remote Contract-to-Hire position can start in Falls Church, VA, Raleigh, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. R...
+- [Dojo Five: Staff Electrical Engineer | 1099 Independent Contractor](https://himalayas.app/companies/dojo-five/jobs/staff-electrical-engineer-1099-independent-contractor)  
+  Himalayas | posted Dec 17 03:00 UTC | score 3 | automation, python, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Staff Electrical Engineer | 1099 Independent Contractor Dojo Five | Remote – Contiguous USAbout Dojo Five Dojo Five is an embedded engineering consultancy that helps product companies modernize, build, and ship connected devices. Our engineers work inside client teams on hardware at every scale, from a single microcontroller reading a few sensors to multi-board systems that pair application processors with MCUs, run AI inference at the edge, and juggle high-speed interfaces like MIPI and PCIe alongside cellular, Wi-Fi, and BLE radios. Across all of it, we bring a strong bias toward automati...
 - [Unisys: Senior Software Engineer (.NET/Java) - Federal Civilian](https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 15 10:20 UTC | score 4 | **$115,000 - $130,000** | full-stack, postgresql, prompt, ai
   Fit: 2 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
+- [Datavant: Profee Coding Consultant, PRN - Surgery Coder](https://himalayas.app/companies/datavant/jobs/profee-coding-consultant-prn-surgery-coder)  
+  Himalayas | posted Dec 17 18:55 UTC | score 4 | **USD 20 to 28/hourly** | ai, problem: data collection
+  Fit: -2 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s request for their medical records to powering the AI revolution in healthcare, Datavanters are building the future of how data is connected and used to improve health. By joining Datavant today, you’re stepping onto a driven and highly colla...
 - [Red Hat: Principal Technical Support Engineer](https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062)  
   Remote OK | posted Dec 16 14:40 UTC | score 3 | automation, prompt, python
   Fit: -4 | 

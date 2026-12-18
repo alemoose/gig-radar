@@ -2,6 +2,199 @@
   "schema_version": 1,
   "gigs": [
     {
+      "id": "himalayas:https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers",
+      "source": "Himalayas",
+      "title": "Springboard: Lecturer, AI for Programmers",
+      "url": "https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers",
+      "posted": "2026-12-17T11:06:04+00:00",
+      "body": "The Company\nAt Springboard, we’re on a mission to bridge the world’s skills gap, offering transformative online education in data science, UI/UX design, machine learning, and coding. Our courses may be tech-enabled, but we're ultimately human-centric: each student taps into a vast community throughout their time with us, engaging with fellow students, industry-expert mentors, student advisors, and career coaches, the goal of which is to successfully transition students into their dream job. Through this hybrid approach, we’ve helped thousands of learners revamp their careers and, by extension, their lives, with hundreds of top-notch job offers received every year and a near-perfect placement rate for our program graduates.About the Role:\nSpringboard is hiring an AI educator to teach AI for Programmers (AIP), a 7-week, cohort-based course for working software developers, launching in January 2027. As Lecturer, you'll lead weekly live lectures on working with AI coding agents and building AI-powered features, and help learners apply these techniques directly to their day-to-day engineering work.\nLearners come in with at least one year of programming experience and commit 3–5 hours a week to on-demand lessons, coding-agent demos, weekly live lectures, hands-on assignments and optional peer code review. Coursework runs on a Python starter repository in GitHub Codespaces, with guidance for Java and TypeScript. Each learner finishes with a capstone: building an AI-powered feature, or an implementation plan for one.\nTopics include working safely with AI coding agents, structured output and evaluation, search as a tool, workflows and agent orchestration, tracing and human approval, CI evaluation, and AI application security and fairness.\nThe ideal candidate is a hands-on engineer and experienced technical educator who is comfortable running live demos in front of experienced developers and connecting course concepts to real-world engineering practice.Key Responsibilities \nCourse Launch & Orientation \nCo-host the 45-minute course orientation the week of January 4, 2027, introducing yourself and the course to learners. \n Live Lecture Delivery \nDeliver six 90-minute live lectures in Weeks 1–6 that follow the course curriculum, from setting up coding agents safely through to the capstone project. \nRun live coding-agent demonstrations covering planning, codebase navigation, and writing, testing and reviewing code. \nTeach practical techniques for structured outputs, tool and search integration, agentic workflows, evaluation, tracing, permissions and AI application security. \n Learner Engagement & Peer Code Review \nAnswer learner questions and connect course concepts to real engineering work. \nFacilitate or support a 15-minute peer code review at the end of every live session. \n Demo Day & Capstone \nHost Demo Day in Week 7, where learners present their capstone projects and justify their design decisions. \n Preparation & Collaboration \nPrepare for each session (2–3 hours per week) using Springboard's ready-made decks and curriculum materials. \nJoin a weekly 30-minute prep call with the course Teaching Assistant (TA). QualificationsRequired: \nAt least 2 years of experience teaching programmers inside Fortune 1000 organizations. \nHands-on experience building software with AI coding agents and LLM APIs, including structured outputs, tool use, agentic workflows and evaluation. \nWorking knowledge of Python, Git and GitHub. \nClear, engaging delivery to experienced engineers, in both live demos and Q&A. \nAvailability to co-host the 45-minute course orientation the week of January 4, 2027. \nAvailability to teach live on Thursdays, 5:00–6:30pm ET, for 7 weeks, plus 2–3 hours of prep each week. Preferred: \nExperience teaching an AI course for programmers, or teaching AI concepts to a developer audience. \nFamiliarity with Java or TypeScript, to support learners working outside Python. \nExperience with AI application security (prompt-injection defense, permission controls), tracing and evaluation in CI. \nExperience with GitHub Codespaces and MCP servers. Time Commitment & Expectations \nDuration: 7 weeks, starting the week of January 11, 2027 (plus a 45-minute orientation the week of January 4). \nLive teaching: One 90-minute lecture per week, Thursdays, 5:00–6:30pm ET. \nPreparation: 2–3 hours per week, including a 30-minute prep call with the course TA; the remaining prep is asynchronous. \nTotal: Approximately 4–5 hours per week. \nWe are an equal opportunity employer and value diversity at our company. We welcome applications from all backgrounds, and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.California Privacy Rights Notice for Job Applicants\nUnder the California Consumer Privacy Act (“CCPA”), Springboard is required to inform California residents who are job applicants about the categories of personal information we collect about you and the purposes for which we will use this information. This notice contains disclosures required by the CCPA and applies only to personal information that is subject to the CCPA.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 7,
+      "matched": [
+        "typescript",
+        "agents",
+        "prompt",
+        "python",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 25,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Temporary",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers?utm_source=api",
+      "expires": "2027-02-15T11:06:03+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project",
+      "source": "Himalayas",
+      "title": "Deccan AI: Native Canadian English Speakers - Remote Freelance Project",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project",
+      "posted": "2026-12-17T22:19:43+00:00",
+      "body": "Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project.\nParticipants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope\nCountry: Canada\nLanguage: English (Canada)\nTotal Evaluation Tasks: 200\nEvaluation Platform: Mobile (Android or iOS)\nEvaluation Mode: Agent Gemini only\nKey Responsibilities\nExecute everyday and multi-step tasks using the AI agent on mobile applications.\nEvaluate task completion, accuracy, and response quality.\nAssess Canadian English fluency, spelling, vocabulary, and localization.\nIdentify functional issues and language inconsistencies.\nEvaluate response time and overall user experience.\nRecord mobile testing sessions and submit structured feedback.\nEligibility Criteria\nNative-level proficiency in Canadian English.\nMust currently reside in Canada.\nAccess to an Android or iOS smartphone.\nPersonal Gmail account for project access.\nComfortable recording mobile screen sessions.\nFamiliarity with Canadian applications, services, and cultural context.\nQA, mobile testing, or AI evaluation experience preferred but not mandatory.\nImportant Conditions\nEvaluations must be completed from the candidate's actual country of residence.\nVPNs and proxy services are strictly prohibited.\nInitial assessment and account-access verification are mandatory.\nSelection Process\nShortlisted applicants will be contacted for an initial assessment. Final onboarding will depend on successful assessment completion and verification of account and device access.\nOriginally posted on Himalayas",
+      "budget": "USD 45 to 45/hourly",
+      "score": 4,
+      "matched": [
+        "ai agent",
+        "gemini",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 24,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project?utm_source=api",
+      "expires": "2027-01-16T09:13:12+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/devry-university/jobs/visiting-professor-for-artificial-intelligence-online-7526252945",
+      "source": "Himalayas",
+      "title": "DeVry University: Visiting Professor for Artificial Intelligence Online",
+      "url": "https://himalayas.app/companies/devry-university/jobs/visiting-professor-for-artificial-intelligence-online-7526252945",
+      "posted": "2026-12-18T00:01:35+00:00",
+      "body": "Opportunity:\nDeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields.\nCourses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learning environment. Faculty are responsible for facilitating student learning by teaching courses and programs in accordance with DeVry University requirements. Faculty develop course syllabi and lesson plans and apply teaching techniques to best achieve course and programmatic objectives. All DeVry instructors will participate in a comprehensive faculty training program and ongoing faculty development activities to ensure the highest quality instruction. DeVry University does not guarantee any specific number of work hours or assignments, which may vary based on the University’s needs and discretion. As you explore this opportunity, we invite you to view this brief video highlighting how our faculty engage in meaningful student support.Responsibilities:\nDevelops and provides students with an approved DeVry University syllabus that follows a template established by the local campus, and which includes the terminal course objectives. Organizes, prepares, and regularly revises and updates all course materials. Uses appropriate technological options for online technologies and course-related software, including Websites, e-mail, and online discussions for preparing the course and making it accessible to students. Models effective oral and written communications that engage the students, provide clarity, and improve student learning. Sets clear expectations for the course by publishing course terminal objectives, assignment/examinations dates, and weight the distribution of various evaluation categories. Ensures that the content and level of material included on exams correspond to the course terminal objectives. Demonstrates consistency and fairness in the preparation and grading of exams and provides timely feedback to students. Embraces and integrates the responsible use of AI technologies in the classroom to enhance teaching and learning outcomes. Demonstrates the ability to recognize, evaluate, and address appropriate and inappropriate student use of AI tools in academic work. Completes other duties as assigned.Qualifications:\nTo perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\nA doctorate in Artificial Intelligence, Computer Science, Data Science, Information Systems, or a closely related field is required, with at least 18 graduate credit hours in artificial intelligence, machine learning, data science, or a related computational discipline. Applicants must upload unofficial graduate-level transcripts with their application. Degrees must be awarded by an institution accredited by an agency recognized by the U.S. Department of Education or the Council for Higher Education Accreditation, or by an international institution determined to hold equivalent accreditation. Three to five years of applied professional experience in artificial intelligence, machine learning, data science, intelligent systems, or related computational technologies. Demonstrated experience with AI-enabled software development, which may include machine learning pipelines, generative AI tools, data modeling, or full-stack application development integrating AI services. Industry-recognized certifications or professional credentials relevant to artificial intelligence, machine learning, data science, or software development. Strong subject matter expertise in AI concepts and technologies, combined with effective communication skills and the ability to explain complex technical topics to diverse learners. Knowledge of ethical, responsible, and secure AI practices, including awareness of data governance, bias mitigation, and responsible AI deployment. Faculty must have a commitment to ongoing professional development in instructional technology, digital literacy, and responsible AI practices. Additional requirements driven by state licensing, institutional policy, or accreditation standards may apply.Preferred Qualifications:\nIndustry certifications in Python programming, artificial intelligence, machine learning, or data science (e.g., PCEP or equivalent). AI practitioner or engineer certifications (e.g., CAIP, Oracle GenAI, or comparable industry-recognized credentials). Experience with AI development frameworks and tools, such as machine learning libraries, model deployment platforms, or generative AI systems. Experience applying DevSecOps practices in AI or data-driven environments, including model lifecycle management and secure AI deployment. Experience with programmatic or regional accreditation processes, including outcomes assessment and curriculum alignment. Active membership or engagement in professional technology or AI-related organizations, contributing to ongoing industry awareness and innovation. Experience integrating AI-assisted learning tools, immersive technologies, or intelligent tutoring systems into post-secondary instruction. Two to five years of teaching experience at the post-secondary level, preferably in artificial intelligence, data science, programming, or emerging technology disciplines.Pay:\nVisiting Professor pay is based on level, credit hours taught per 8-week session, and location.\nPay may vary in most states from $1500-$2700 per 8-week session.\nPay in the states of AZ, CA, IN and PA is paid at an hourly rate of either $22.00/hour or $23.50/hour.\nOriginally posted on Himalayas",
+      "budget": "$1500-$2700",
+      "score": 3,
+      "matched": [
+        "full-stack",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/devry-university/jobs/visiting-professor-for-artificial-intelligence-online-7526252945?utm_source=api",
+      "expires": "2027-02-16T00:01:35+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-software-development-3269651294",
+      "source": "Himalayas",
+      "title": "DeVry University: Online Visiting Professor of Software Development",
+      "url": "https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-software-development-3269651294",
+      "posted": "2026-12-17T23:12:18+00:00",
+      "body": "Opportunity:\nDeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields.\nCourses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learning environment. Faculty are responsible for facilitating student learning by teaching courses and programs in accordance with DeVry University requirements. Faculty develop course syllabi and lesson plans and apply teaching techniques to best achieve course and programmatic objectives. All DeVry instructors will participate in a comprehensive faculty training program and ongoing faculty development activities to ensure the highest quality instruction. DeVry University does not guarantee any specific number of work hours or assignments, which may vary based on the University’s needs and discretion. As you explore this opportunity, we invite you to view this brief video highlighting how our faculty engage in meaningful student support.Responsibilities:\nDevelops and provides students with an approved DeVry University syllabus that follows a template established by the local campus, and which includes the terminal course objectives. Organizes, prepares, and regularly revises and updates all course materials. Uses appropriate technological options for online technologies and course-related software, including Websites, e-mail, and online discussions for preparing the course and making it accessible to students. Models effective oral and written communications that engage the students, provide clarity, and improve student learning. Sets clear expectations for the course by publishing course terminal objectives, assignment/examinations dates, and weight the distribution of various evaluation categories. Ensures that the content and level of material included on exams correspond to the course terminal objectives. Demonstrates consistency and fairness in the preparation and grading of exams and provides timely feedback to students. Embraces and integrates the responsible use of AI technologies in the classroom to enhance teaching and learning outcomes. Demonstrates the ability to recognize, evaluate, and address appropriate and inappropriate student use of AI tools in academic work. Completes other duties as assigned.Qualifications:\nTo perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\nA doctorate in Computer Science, Software Engineering, Information Systems, or a closely related field is required, with at least 18 graduate credit hours in software development, programming, software engineering, or related computing disciplines.\nApplicants must upload unofficial graduate-level transcripts with their application. Degrees must be awarded by an institution accredited by an agency recognized by the U.S. Department of Education or the Council for Higher Education Accreditation, or by an international institution determined to hold equivalent accreditation.\nThree to five years of applied professional experience in software development, software engineering, application development, or related programming roles. Demonstrated experience with modern programming languages, development frameworks, and software engineering practices, including the design, development, testing, and deployment of software applications. Industry-recognized certifications or professional credentials relevant to programming, software engineering, or application development. Strong subject matter expertise in software development principles, combined with effective communication skills and the ability to explain complex programming and development concepts to diverse learners. Knowledge of secure coding practices, software lifecycle management, and quality assurance methodologies, including testing, debugging, and version control practices. Additional requirements driven by state licensing, institutional policy, or accreditation standards may apply. Faculty must have a commitment to ongoing professional development in instructional technology, digital literacy, and responsible AI practices.\nPreferred Qualifications\nIndustry certifications in programming or software development technologies (e.g., Python, Java, .NET, or equivalent industry-recognized credentials). Experience with modern software development methodologies, including Agile, Scrum, test-driven development, and iterative design. Experience with DevSecOps practices, including continuous integration, continuous delivery pipelines, automated testing, and version control platforms. Experience designing and developing full-stack applications, including front-end interfaces, back-end services, and database integration. Experience with programmatic or regional accreditation processes, including outcomes assessment, curriculum mapping, and continuous improvement initiatives. Active membership or engagement in professional software development or computing organizations to maintain current industry knowledge. Experience integrating development environments, collaborative coding platforms, and project-based software development labs into post-secondary instruction to support applied learning. Two to five years of teaching experience at the post-secondary level, preferably in programming, software engineering, application development, or related computing disciplines.Pay:\nVisiting Professor pay is based on level, credit hours taught per 8-week session, and location.\nPay may vary in most states from $1500-$2700 per 8-week session.\nPay in the states of AZ, CA, IN and PA is paid at an hourly rate of either $22.00/hour or $23.50/hour.\nOriginally posted on Himalayas",
+      "budget": "$1500-$2700",
+      "score": 3,
+      "matched": [
+        "full-stack",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-software-development-3269651294?utm_source=api",
+      "expires": "2027-02-15T23:12:17+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-manufacturing-and-automation-3674136018",
+      "source": "Himalayas",
+      "title": "DeVry University: Online Visiting Professor of Manufacturing and Automation",
+      "url": "https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-manufacturing-and-automation-3674136018",
+      "posted": "2026-12-17T22:04:28+00:00",
+      "body": "Opportunity:\nDeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields.\nCourses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learning environment. Faculty are responsible for facilitating student learning by teaching courses and programs in accordance with DeVry University requirements. Faculty develop course syllabi and lesson plans and apply teaching techniques to best achieve course and programmatic objectives. All DeVry instructors will participate in a comprehensive faculty training program and ongoing faculty development activities to ensure the highest quality instruction. DeVry University does not guarantee any specific number of work hours or assignments, which may vary based on the University’s needs and discretion. As you explore this opportunity, we invite you to view this brief video highlighting how our faculty engage in meaningful student support.Responsibilities:\nDevelops and provides students with an approved DeVry University syllabus that follows a template established by the local campus, and which includes the terminal course objectives. Organizes, prepares, and regularly revises and updates all course materials. Uses appropriate technological options for online technologies and course-related software, including Websites, e-mail, and online discussions for preparing the course and making it accessible to students. Models effective oral and written communications that engage the students, provide clarity, and improve student learning. Sets clear expectations for the course by publishing course terminal objectives, assignment/examinations dates, and weight the distribution of various evaluation categories. Ensures that the content and level of material included on exams correspond to the course terminal objectives. Demonstrates consistency and fairness in the preparation and grading of exams and provides timely feedback to students. Embraces and integrates the responsible use of AI technologies in the classroom to enhance teaching and learning outcomes. Demonstrates the ability to recognize, evaluate, and address appropriate and inappropriate student use of AI tools in academic work. Completes other duties as assigned.Qualifications:\nTo perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\nA doctorate in Manufacturing Engineering, Industrial Engineering, Engineering Technology, Automation Engineering, or a closely related field is required, with at least 18 graduate credit hours in manufacturing systems, industrial automation, robotics, production engineering, or related technical disciplines.\nApplicants must upload unofficial graduate-level transcripts with their application. Degrees must be awarded by an institution accredited by an agency recognized by the U.S. Department of Education or the Council for Higher Education Accreditation, or by an international institution determined to hold equivalent accreditation.\nThree to five years of applied professional experience in manufacturing environments, industrial automation, production engineering, robotics, or advanced manufacturing systems. Demonstrated experience with manufacturing processes and automation technologies, including production systems, programmable logic controllers, robotics, industrial control systems, or smart manufacturing environments. Two to five years of teaching experience at the post-secondary level, preferably in manufacturing technology, industrial automation, robotics, or applied engineering disciplines. Industry-recognized certifications or professional credentials relevant to manufacturing, industrial automation, robotics, or production systems. Strong subject matter expertise in manufacturing systems and automated technologies, combined with effective communication skills and the ability to explain technical concepts to diverse learners. Knowledge of industrial safety standards, quality management practices, and operational efficiency principles within manufacturing environments. Additional requirements driven by state licensing, institutional policy, or accreditation standards may apply.\nPreferred Qualifications:\nIndustry certifications related to manufacturing systems, industrial automation, robotics, or production technologies. Experience with advanced manufacturing technologies, such as robotics integration, industrial automation systems, computer numerical control (CNC), additive manufacturing, or smart factory systems. Experience applying industrial operational frameworks, including lean manufacturing, continuous improvement, production optimization, or industrial systems integration. Experience with digital manufacturing technologies, including industrial data systems, industrial internet of things (IIoT), or automated production monitoring. Experience with programmatic or regional accreditation processes, including outcomes assessment, curriculum alignment, and continuous improvement initiatives. Active membership or engagement in professional manufacturing, automation, or industrial technology organizations to maintain current industry knowledge. Experience integrating hands-on laboratory instruction, industrial simulations, automation platforms, and applied production system projects into post-secondary instruction to support experiential learning.Pay:\nVisiting Professor pay is based on level, credit hours taught per 8-week session, and location.\nPay may vary in most states from $1500-$2700 per 8-week session.\nPay in the states of AZ, CA, IN and PA is paid at an hourly rate of either $22.00/hour or $23.50/hour.\nOriginally posted on Himalayas",
+      "budget": "$1500-$2700",
+      "score": 3,
+      "matched": [
+        "automation",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-manufacturing-and-automation-3674136018?utm_source=api",
+      "expires": "2027-02-15T22:04:28+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor",
+      "source": "Himalayas",
+      "title": "The Athletic Clubs: Part-time Membership (Sales) Advisor",
+      "url": "https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor",
+      "posted": "2026-12-17T18:02:07+00:00",
+      "body": "About the Role\nClub Athletic is a community-first fitness brand built on Squad Training: people who train together, twice a week, at a set time, with a dedicated coach.\nWe're looking for a seasoned closer. You're relentless in pursuit, warm in conversation, and skilled at turning objections into signatures. You don't wait for deals to happen. You make them happen.\nAs a part-time Membership Advisor, you are a dedicated closer. Our SDRs handle first outreach, and you'll step in on initial touchpoints when needed to keep leads moving. This is a high-volume sales role. You'll spend most of your time on calls: reaching new and inactive leads, running consultations, and closing. And you don't just close members, you close members who stick.Key Metrics for Success\nTargets are set and reviewed with the Sales Manager. Commission is paid only on memberships closed, but every metric below measures success in the role.\nMemberships Closed: New Training Squad memberships you personally close each month.\nClose Rate: The share of attended consultations that convert to a membership.\nCall Activity: Daily outbound call volume and conversations held, measured against targets set with the Sales Manager.\nMember Quality: New members who stay a minimum of 3 months.\nSecondary\nShow Rate: The share of booked consultations that actually attend.\nSales Velocity: Leads closed within 7 days post call.\nPipeline Hygiene: An accurate, current CRM, with a clear next step for every lead.\nMember Experience: A professional, on-brand, helpful experience on every call.\nWhat You’ll DoOwn the full funnel\nMake a high volume of outbound and inbound calls each day, supported by text and email, to reach every lead while intent is warm and to meet the speed-to-lead SLA.\nConfirm and remind every booked consultation to reduce no-shows.\nWork leads that didn’t close and past prospects to reopen conversations.\nRun and close consultations\nUnderstand each prospect’s goals, match them to the right squad and time based on Squad Personality in the Squad Health Dashboard, and close them into a membership.\nHandle objections with confidence and care.\nFollow up with prospects who haven’t committed until closed or declined.\nReport weekly on calls made, consultations booked, attended, and closed, and flag what’s working and what isn’t.\nWhen numbers dip, work with Sales Leadership to find the cause, whether that’s lead quality, show rate, messaging, or objections, and test fixes.\nOwn the handoff.\nHand off new members cleanly to Studio Management.\nKeep every lead and follow-up in the CRM.\nRequirements\nWho You Are\nA true closer: Warm, confident, and persuasive. You ask for the sale and people trust you quickly.\nThrives on volume: Energized by a full call schedule, and you keep quality high on the 50th call of the day, not just the first.\nSelf-starter and resilient: You’re driven by targets, unfazed by a no, and you don’t need to be chased.\nConsultative: You sell by listening. You match people to what they actually need, which keeps members around.\nOrganized: You track every lead and follow-up without dropping the ball.\nCoachable and community-first: You’re open to feedback and genuinely care about the member and the community.\nBenefits\nCompensation & Benefits\nThis role pays an hourly base rate of $25-35/hr plus commission on every membership you close of $50 per member.\nEligible for 401k participation + company match up to 4%.\nOriginally posted on Himalayas",
+      "budget": "USD 25 to 35/hourly",
+      "score": 3,
+      "matched": [
+        "problem: lead intake"
+      ],
+      "queue": "contract",
+      "priority": 21,
+      "reasons": [
+        "lead intake",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor?utm_source=api",
+      "expires": "2027-02-15T18:02:06+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "wwr:https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
       "source": "We Work Remotely",
       "title": "Collaboration.Ai : Senior Software Engineer",
@@ -39,6 +232,73 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor",
+      "source": "Himalayas",
+      "title": "MSQ DX: Senior Scrum Master (1099 | Contractor)",
+      "url": "https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor",
+      "posted": "2026-12-17T22:31:58+00:00",
+      "body": "Overview\nMSQ DX is seeking a Certified Senior Scrum Master to join our growing delivery organization in a 1099 contractor capacity. This role supports multiple Agile teams across concurrent projects and plays a key leadership role in driving Agile and Lean practices at scale to ensure predictable, high-quality delivery outcomes.\nThe Senior Scrum Master is engaged from project inception through delivery and serves as a servant leader, coach, and change agent. This role partners closely with Project Managers and senior stakeholders to improve delivery execution, team maturity, and cross-team coordination in a fast-paced, client-facing environment.\nNote: This role is for a 1099 Contractor with fluctuating hours. Responsibilities \nServe as Senior Scrum Master for multiple Agile teams across concurrent projects, facilitating all core Agile ceremonies including sprint planning, daily stand-ups, backlog refinement, sprint reviews, and retrospectives \nOwn sprint capacity planning across assigned teams, actively managing sprint velocity, commitments, and delivery predictability \nTrack and maintain sprint deliverables aligned to PI Plan roadmaps, proactively identifying cross-project risks, dependencies, and delivery impacts \nPartner with Project Managers and cross-functional stakeholders to support delivery across multiple concurrent projects, ensuring alignment on priorities, timelines, and dependencies \nLead and facilitate scaled Agile events, including PI Planning, cross-team planning, delivery synchronization, dependency management, and system-level Inspect & Adapt sessions \nEnable teams to adopt Lean thinking and flow-based delivery, leveraging Kanban practices and visual management to continuously optimize throughput and reduce bottlenecks \nCoach teams, leaders, and stakeholders on Lean, Agile, Scrum, and SAFe principles, driving higher levels of team autonomy, accountability, and performance \nDrive and facilitate effective retrospectives, ensuring continuous improvement actions are identified, owned, and executed \nAct as a change agent and mentor, supporting team maturity, organizational Agile adoption, and continuous improvement across the delivery organization Skills & Requirements \nBachelor’s degree in a related field, or equivalent combination of professional experience and education \nExperience at a digital agency strongly preferred, but not required \n10+ years of experience as a Scrum Master or Agile delivery leader in complex environments \nProven experience supporting multiple Agile teams and concurrent project delivery within large, matrixed organizations \nExperience working within SAFe, the Kanban Method, or hybrid Agile frameworks \nDemonstrated experience supporting or launching Agile Release Trains (ARTs) and facilitating PI Planning at scale \nStrong hands-on experience with sprint capacity planning, velocity management, delivery forecasting, and dependency management \nExperience leading or contributing to Agile transformations at scale \nExperience transitioning teams or organizations from Waterfall to Agile is a strong plus \nScrum Master certification (CSM, SAFe SSM/SPC, or equivalent) \nExcellent facilitation, conflict resolution, and stakeholder management skills \nStrong communication, presentation, coaching, and leadership capabilities \nPay Range - Atlanta, GA\n$60—$68 USDWho We Are\nMSQ DX is a full-service experience design and technology consultancy dedicated to delivering connected, optimized digital solutions that spark conversations and fuel exponential growth. Our core values are the heart of MSQ DX and influence everything we do. We cultivate a vibrant culture for extraordinary people and uphold high standards while creating value for our clients and stakeholders.Why MSQ DX?\nAt MSQ DX, our greatest strength is our people. We believe in creating an environment where everyone can do meaningful work, grow their skills, and feel supported by a team that truly cares.\nWe offer a fantastic benefits package to our US-based employees, including health, dental, vision, life, and disability insurance, along with a 401(k) plan that includes up to a 4% company match. We also trust our employees to self-manage their personal time off and we invest in opportunities for ongoing learning, mentorship, and professional development.\nFor our Brazil team, we provide competitive compensation and access to growth and collaboration with our cross-cultural teams. Everyone at MSQ DX plays an important role in our success, and we value each person’s unique contributions to our culture.\nWe are proud to be a place where people enjoy working and feel encouraged to be their best. We hope you will explore what it is like to be part of MSQ DX.Our commitment to inclusion\nAt MSQ DX, we believe great work comes from teams with different backgrounds, experiences, and perspectives. We welcome applicants of all identities, and we encourage you to apply even if you don’t meet every requirement listed. If you need an accommodation at any point in the hiring process, just let us know.For US applicants\nMSQ DX provides equal employment opportunities to all applicants and employees and prohibits discrimination and harassment of any type with regard to race, color, religion, age, sex, national origin, disability status, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.For Brazil applicants\nMSQ DX is committed to equal opportunity and does not discriminate based on sex, gender identity, sexual orientation, race, color, ethnicity, origin, religion, age, marital status, family situation, disability, or any other characteristic protected under Brazilian law. All of our roles are open to people with disabilities (vagas abertas para PcD). Learn about how we collect and use your data during the hiring process, or request access to or deletion of your data at any time by contacting .\nOriginally posted on Himalayas",
+      "budget": "USD 60 to 68/hourly",
+      "score": 3,
+      "matched": [
+        "problem: data collection"
+      ],
+      "queue": "contract",
+      "priority": 17,
+      "reasons": [
+        "data collection",
+        "posted within 6 hours",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor?utm_source=api",
+      "expires": "2027-02-15T22:31:57+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp",
+      "source": "Himalayas",
+      "title": "SCAN: Revenue Accounting Specialist - SCAN Temp",
+      "url": "https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp",
+      "posted": "2026-12-17T20:56:38+00:00",
+      "body": "Founded in 1977 as the Senior Care Action Network, SCAN began with a simple but radical idea: that older adults deserve to stay healthy and independent. That belief was championed by a group of community activists we still honor today as the “12 Angry Seniors.” Their mission continues to guide everything we do.\nToday, SCAN is a nonprofit health organization serving more than 500,000 people across Arizona, California, Nevada, New Mexico, Texas, and Washington, with over $8 billion in annual revenue. With nearly five decades of experience, we have built a distinctive, values-driven platform dedicated to improving care for older adults.\nOur work spans Medicare Advantage, fully integrated care models, primary care, care for the most medically and socially complex populations, and next-generation care delivery models. Across all of this, we are united by a shared commitment: combining compassion with discipline, innovation with stewardship, and growth with integrity.\nAt SCAN, we believe scale should strengthen—not dilute—our mission. We are building the future of care for older adults, grounded in purpose, accountability, and respect for the people and communities we serve.The Job\nThe Revenue Accounting Specialist - SCAN Temp is responsible for complex analysis involving Centers of Medicare and Medicaid Services (CMS) Medicare revenue, MMR and PPR data reconciliation, California Department of Healthcare Services (DHCS) and Premium Billing Revenue.\nThis position will report to the Manager of Revenue Accounting in the preparation of journal entries related to the revenue streams. Also, this role will be supporting the missions and values of the Company along with the goals and the direction of the Finance & Accounting Department.You Will\nPrepares journal entries related to the three main streams of revenue: CMS, DHCS, and Premium Billing Revenue.\nPerforms complex analysis and reconciliation on a wide array of revenue data, interprets results, and makes recommendations to Accounting management in support of the decision-making process. Compiles and provides information needed for regulatory and financial audits including but not limited to annual external auditors, DMHC, DHCS, CMS 1/3 audits and internal audit. This includes but is not limited to ESRD, Hospice and Premium Billing revenue streams. Interfaces with audit partners to provide detailed analysis.\nResponsible for the data integrity of all Business Process Automation (BPA) from Revenue databases for SCAN Health Plan of CA and Village Health used for the preparation of monthly journal entries and reporting into the Oracle Fusion cloud-based general ledger Builds queries, analysis tools and models to assist Finance and Accounting leadership to analyze financial results.\nReviews month-end Risk Score accrual received from FP&A and prepare month-end entries for the Mid-Year and Final Risk Score revenue accruals.\nPrepares post-settlement reconciliation of risk score accruals.\nRecords month-end membership and resolves discrepancies and prepare month-end journal entries and month-end membership reports. Responsible for preparing monthly revenue analysis by compiling information and comparing actuals to budget & forecast, on total dollars as well as on a per member per month basis, and on a rate/volume basis.\nResponsible for Revenue recovery for special populations: ESRD (End Stage Renal Dialysis), MSP (Medicare as Secondary Payer), and Hospice. Reconciles discrepancies, as needed. Coordinates Revenue recovery efforts between departments by reporting statuses of ESRD members and revenue receipts. Prepares additional schedules for prior period adjustments to ensure accuracy of analysis, as directed.\nVerifies accuracy of Premium Billing GL Extracts (Invoicing, payment posting, retro adjustments and Accounts Receivable Aging) for Individual and Employer Group Members including Social Security, LIS and LEP payments. Responsible for analyzing the balance sheet, income statement, and cash flow statements to determine the impact of monthly revenue.\nPartners with others within Finance and Accounting, along with other departments such as FP&A, Actuarial, Enrollment and Reconciliation and Data Warehouse, to help resolve cross-departmental issues related to Revenue reconciliation and recognition.\nServes as back-up for Pharmacy Accounting- recording of Pharmacy Claims, Rebates, Part D Settlements (CDGP Processing/entries, Pass-thru costs, etc.\nWe seek Rebels who are curious about AI and its power to transform how we operate and serve our members.\nActively support the achievement of SCAN’s Vision and Goals.\nOther duties as assigned.\nYour Qualifications\nBachelor’s Degree required in Accounting, Finance or a related field.\n4+ years in Accounting, Finance, or a related field.\n2+ years in revenue accounting in healthcare / health plan and Medicare highly preferred.\nAbility to analyze large, complex financial datasets and identify variances or discrepancies.\nAbility to write and interpret SQL and Access queries for data extraction and transformation.\nAdvanced Excel skills, including pivot tables, formulas, and power queries.\nExcellent written and verbal communication skills, with the ability to work independently as well as with different departments within the organization.\nAbility to multi-task and adapt with changes in tasks and timelines.\nExperience working in a fast paced and heavy deadline-driven environment.\nStrong analytical skills with the ability to interpret complex financial and operational data.\nProficiency in reconciliation methods, variance investigation, and root-cause analysis.\nSolid understanding of financial statements, general ledger structure and accounting ERP systems.\nWorking knowledge of Oracle Fusion or other accounting ERP systems required.\nMicrosoft Office Suite (Word, Excel, PowerPoint, Access, Outlook, Teams), and SQL required at advanced level.\nWorking knowledge of Medicare revenue and CMS payment methodologies.\nSCAN TempWhat's in it for you?\nThis is a temporary opportunity for a limited period of time\nBase Pay Range: $44.42 to $76.51 per hour\nWork Mode: Mostly Remote\nMedical Benefits\nPaid Sick Time\nExcellent 401(k) Retirement Saving Plan\nRobust employee recognition program\nAn opportunity to become part of a team that makes a difference to our members and our community every day!\nWe're always looking for talented people to join our team! Qualified applicants are encouraged to apply now!\nAt SCAN we believe that it is our business to improve the state of our world. Each of us has a responsibility to drive Equality in our communities and workplaces. We are committed to creating a workforce that reflects our community through inclusive programs and initiatives such as equal pay, employee resource groups, inclusive benefits, and more.\nSCAN is proud to be an Equal Employment Opportunity and Affirmative Action workplace. Individuals seeking employment will receive consideration for employment without regard to race, color, national origin, religion, age, sex (including pregnancy, childbirth or related medical conditions), sexual orientation, gender perception or identity, age, marital status, disability, protected veteran status or any other status protected by law. A background check is required.Equal Opportunity Employer/Protected Veterans/Individuals with Disabilities\nThe contractor will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with the contractor’s legal duty to furnish information. 41 CFR 60-1.35(c)\nOriginally posted on Himalayas",
+      "budget": "USD 44.42 to 76.51/hourly",
+      "score": 3,
+      "matched": [
+        "data extraction",
+        "automation",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 17,
+      "reasons": [
+        "posted within 6 hours",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Temporary",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp?utm_source=api",
+      "expires": "2027-02-15T20:56:38+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -103,6 +363,96 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
       "expires": "2027-01-11T07:22:01+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project",
+      "source": "Himalayas",
+      "title": "Deccan AI: Native Canadian French Speakers - Remote Freelance Project",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project",
+      "posted": "2026-12-17T13:06:50+00:00",
+      "body": "Deccan AI is seeking qualified native Canadian French speakers currently residing in Canada to participate in an AI Assistant Evaluation project.\nParticipants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian French language conventions and cultural contexts.Project Scope\nCountry: Canada\nLanguage: French (Canadian)\nTotal Evaluation Tasks: 200\nEvaluation Platform: Mobile (Android or iOS)\nEvaluation Mode: Agent Gemini only\nKey Responsibilities\nExecute everyday and multi-step tasks using the AI Assistant on mobile applications.\nEvaluate task completion, accuracy, and response quality.\nAssess Canadian French fluency, grammar, vocabulary, and localization.\nIdentify language inconsistencies and functional issues.\nEvaluate response time and overall user experience.\nRecord mobile testing sessions and submit structured feedback.\nEligibility Criteria\nNative-level proficiency in Canadian French.\nMust currently reside in Canada.\nAccess to an Android or iOS smartphone.\nPersonal Gmail account for project access.\nComfortable recording mobile screen sessions.\nFamiliarity with Canadian applications, services, and cultural context.\nQA, mobile testing, or AI evaluation experience preferred but not mandatory.\nImportant Conditions\nEvaluations must be completed from the candidate's actual country of residence.\nVPNs and proxy services are strictly prohibited.\nInitial assessment and account-access verification are mandatory.\nSelection Process\nShortlisted applicants will be contacted for an initial assessment. Final onboarding will depend on successful assessment completion and verification of account and device access.\nOriginally posted on Himalayas",
+      "budget": "USD 45 to 45/hourly",
+      "score": 3,
+      "matched": [
+        "gemini",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 16,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project?utm_source=api",
+      "expires": "2027-01-16T08:06:05+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project",
+      "source": "Himalayas",
+      "title": "Deccan AI: Native US English Speakers - Remote Freelance Project",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project",
+      "posted": "2026-12-17T13:06:20+00:00",
+      "body": "Deccan AI is seeking qualified native US English speakers currently residing in the United States to participate in an AI Assistant Evaluation project.\nParticipants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to US English language conventions and cultural contexts.Project Scope\nCountry: United States\nLanguage: English (US)\nTotal Evaluation Tasks: 200\nEvaluation Platform: Mobile (Android or iOS)\nEvaluation Mode: Agent Gemini only\nKey Responsibilities\nExecute everyday and multi-step tasks using the AI Assistant on mobile applications.\nEvaluate task completion, accuracy, and response quality.\nAssess US English fluency, grammar, vocabulary, and localization.\nIdentify functional issues, inconsistencies, and performance limitations.\nEvaluate response time and overall user experience.\nRecord complete mobile testing sessions and submit structured feedback.\nEligibility Criteria\nNative-level proficiency in US English.\nMust currently reside in the United States.\nAccess to an Android or iOS smartphone.\nPersonal Gmail account for project access.\nComfortable recording mobile screen sessions.\nFamiliarity with US-based applications, services, and cultural context.\nQA, mobile testing, or AI evaluation experience preferred but not mandatory.\nImportant Conditions\nEvaluations must be completed from the candidate's actual country of residence.\nVPNs and proxy services are strictly prohibited.\nInitial assessment and account-access verification are mandatory.\nSelection Process\nShortlisted applicants will be contacted for an initial assessment. Final onboarding will depend on successful assessment completion and verification of account and device access.\nOriginally posted on Himalayas",
+      "budget": "USD 45 to 45/hourly",
+      "score": 3,
+      "matched": [
+        "gemini",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 16,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project?utm_source=api",
+      "expires": "2027-01-16T08:02:49+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor",
+      "source": "Himalayas",
+      "title": "Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor",
+      "url": "https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor",
+      "posted": "2026-12-17T18:34:32+00:00",
+      "body": "Project Title: Legal Operations and Solutions Engineering\nClient: Braeburn\nContractor Status: Independent Contractor (1099) Remote (Eastern time)\nEngagement: Contract (independent contractor), up to 20 hours per week\nPrimary Liaison: General Counsel (Engagement Sponsor)\nLocation: Remote; Eastern timeEngagement Objective:\nBraeburn's Legal team already has Ironclad in place and needs an engineer to build what comes next. Working with the Legal team up to 20 hours per week, the contractor will map how Legal actually works, find the gaps in our systems, and close them with workflows, integrations, and AI-assisted tools built on Microsoft 365, Ironclad, and Claude. This is not an implementation role.Scope of Services:\nThe contractor will be responsible for delivering the following defined services and outcomes, without direct authority over Braeburn employees: \nBuild on top of and around Ironclad. Examples: maintain and extend our AI-assisted Front Door intake; build AI-assisted intake outside Ironclad's native tools; create AI- based tools for contract triage and review; connect Ironclad to the other systems Legal relies on. \nBuild on tools Braeburn already has (Microsoft 365, including Power Automate and SharePoint; Ironclad's API and workflows; Claude). No custom servers, separate hosting, or code that requires a developer to maintain. \nTranslate the Legal team's needs into practical solutions, using AI tools to solve complex problems and automate routine tasks. Track emerging AI and legal technology options and recommend those that fit the department's needs. \nSystematize legal processes so the department can manage growing contract volume and complexity without scaling headcount linearly. \nIronclad Administration (ongoing support for the build work above) \nSimplify Ironclad intake forms and workflows (e.g., Amendments, Special Projects) \nServe as liaison with Ironclad Support on configuration changes; evaluate system updates and communicate changes to Legal and the broader organization \nDocument configuration changes and develop Ironclad user reference guides \nEvaluate new Ironclad features and their fit for the Company \nTraining & Adoption \nDevelop and deliver training for new hires and existing users on the customer- facing tools and drive adoption across the company \nProvide individual coaching, as needed \nCreate guidebooks, FAQs, and automated training content to address common system challenges \nReporting & Clause Library \nCreate a weekly tracker and dashboards (e.g., Power BI) from Ironclad analytics and contract data \nBuild a clause library that documents the Legal team's approved contract positions in one place, drafted for attorney review and approval \n Contractor Qualifications: \nDemonstrated experience building on top of a CLM after go-live (integrations, automations, or AI-assisted tools), with examples to share \nHands-on experience with APIs and integration tools (e.g., Ironclad API, Power Automate, Workato) \nAble to work independently without in-house IT support and coordinate with a managed IT provider \nHands-on CLM configuration experience, including workflows, intake forms, and templates \nHands-on experience building with AI tools (e.g., Claude) \nAbility to create dashboards backed by Power BI (or similar) from contract and system data \nStrong project management and process design skills, with the ability to manage multiple priorities in a fast-paced environment \nExcellent written and verbal communication skills, with the ability to train and support users at all levels of technical proficiency \nAnalytical, data-driven approach to problem-solving and decision-making \nAbility to build effective working relationships across Legal, IT, and business stakeholders \nRequired to apply: Respecting obligations of confidentiality, walk us through one thing you built on top of a CLM after implementation, step by step: the process you mapped, what you built and with which tools, and how it is maintained today. Links or screenshots welcome.\nIndependent Contractor Statement — This engagement is project-based and performed by an independent contractor. Services will be provided under an agreed scope of work and deliverables; the contractor retains discretion over the manner and means of performing the services, subject to applicable laws/regulations and Braeburn policies that apply to contractors.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "automate",
+        "claude",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 12,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor?utm_source=api",
+      "expires": "2027-02-15T18:34:31+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -202,6 +552,39 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer?utm_source=api",
       "expires": "2027-02-14T08:30:19+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/buzzclan/jobs/cyber-operations-lead",
+      "source": "Himalayas",
+      "title": "BuzzClan: Cyber Operations Lead",
+      "url": "https://himalayas.app/companies/buzzclan/jobs/cyber-operations-lead",
+      "posted": "2026-12-17T20:17:25+00:00",
+      "body": "Cyber Operations Lead\nLocation: Remote in USContractRole purpose:\nLead day-to-day security operations across Hines' global estate. This person detects, investigates, and contains threats, runs a mature 24x7 SOC model (in-house, managed or hybrid), and keeps operations aligned with business risk, regulatory duties, and investor expectations.Key responsibilities:\nSOC leadership: Run 24x7 monitoring, triage, and escalation across regions. Manage analysts and any MSSP or MDR partners against agreed SLAs.\nIncident response: Own the incident response playbooks, lead major incidents from detection to recovery and lessons learned, and coordinate with Legal, Privacy, Communications and executives.\nThreat detection and hunting: Tune SIEM and EDR detections, build use cases mapped to MITRE ATT&CK, and run proactive threat hunts using threat intelligence relevant to real estate and financial services.\nVulnerability and exposure management: Track remediation across cloud, endpoint, SaaS and OT/building systems (BMS, access control, IoT) with IT and property teams.\nAutomation: Use SOAR and AI-assisted triage to cut alert noise, improve mean time to detect and respond (MTTD/MTTR), and scale coverage.\nGovernance and reporting: Produce operational metrics and risk dashboards for the CISO and leadership. Support audits, SOC 1/SOC 2 requests, investor due diligence questionnaires and regulatory reporting (e.g., SEC cyber disclosure, GDPR, NIS2 where it applies).\nThird-party and resilience: Support vendor security reviews, run tabletop exercises, and align with business continuity and disaster recovery plans.\nPeople: Coach analysts, build on-call rotations and career paths, and promote a security-aware culture.\nQualifications:\n10+ years in cybersecurity, including 4+ years leading SOC or incident response teams\nHands-on with SIEM (e.g., Microsoft Sentinel, Splunk), EDR/XDR (e.g., CrowdStrike, Defender), SOAR, and cloud security (Azure, AWS, M365)\nWorking knowledge of NIST CSF, ISO 27001 and MITRE ATT&CK\nExperience managing MSSP or MDR partners and running global, multi-time-zone operations\nClear communicator who can brief executives during a live incident\nPreferred: CISSP, GCIH, GCIA or CISM; exposure to real estate, financial services or OT/smart-building security\nAll your information will be kept confidential according to EEO guidelines.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "automation",
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 8,
+      "reasons": [
+        "posted within 6 hours"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/buzzclan/jobs/cyber-operations-lead?utm_source=api",
+      "expires": "2027-02-15T20:17:24+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -500,6 +883,37 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/dojo-five/jobs/staff-electrical-engineer-1099-independent-contractor",
+      "source": "Himalayas",
+      "title": "Dojo Five: Staff Electrical Engineer | 1099 Independent Contractor",
+      "url": "https://himalayas.app/companies/dojo-five/jobs/staff-electrical-engineer-1099-independent-contractor",
+      "posted": "2026-12-17T03:00:08+00:00",
+      "body": "Staff Electrical Engineer | 1099 Independent Contractor\nDojo Five | Remote – Contiguous USAbout Dojo Five\nDojo Five is an embedded engineering consultancy that helps product companies modernize, build, and ship connected devices. Our engineers work inside client teams on hardware at every scale, from a single microcontroller reading a few sensors to multi-board systems that pair application processors with MCUs, run AI inference at the edge, and juggle high-speed interfaces like MIPI and PCIe alongside cellular, Wi-Fi, and BLE radios. Across all of it, we bring a strong bias toward automation, testability, and clean handoffs.\nLocation: Remote, contiguous United States (secure, fixed work location with reliable high-speed internet), occasional travel\nType: 1099 independent contractor (evergreen posting; we are building a candidate pool ahead of demand)What Is an Evergreen Posting?\nWe may not have an immediate opening today—but we're always building relationships with exceptional engineers for upcoming projects. When the right project kicks off, we move fast. If your background is a strong fit, our team will reach out to start the process. We encourage you to apply and stay connected.\nWe are primarily seeking 1099 independent contractors at this time.About the Role\nYou will work on client hardware in whatever role the engagement needs: owning a board from requirements to a design that passes certification and builds cleanly at the contract manufacturer, or supporting a client's own hardware team with design, reviews, bring-up, and test. You will work side by side with Dojo Five firmware engineers, so the hardware and the code that runs on it are designed, brought up, and debugged as one product.\nWe are building Modern Best Practices for electrical engineering so the role is part hands-on design and part practice building. You will contribute to Dojo Five electrical engineering best practices.What You’ll Do\nOwn or contribute to board-level design: system architecture and block diagrams, component selection, schematic capture, and BOM management with lifecycle and supply risk in mind.\nDesign power systems: linear and switching (SMPS) supplies, battery management, low-power architectures, and power and signal isolation.\nDesign analog and mixed-signal circuits: sensor front ends, amplifiers, filters, and data converters, verified in SPICE before they reach a board.\nLay out boards yourself or direct layout vendors: define stack-ups, impedance-controlled and differential routing, and RF keep-outs, and review every layout before release.\nDesign for EMC from the first schematic, run pre-compliance testing, and guide clients through FCC, CE, and UL certification.\nBring up and debug new hardware with our firmware engineers using oscilloscopes, logic analyzers, power analyzers, spectrum analyzers, and SMT rework.\nLead schematic and layout reviews of client designs, a service we sell on its own.\nWhat You Bring\n10+ years designing electronics that shipped in production volume (15+ preferred).\nTrack record as the lead EE, taking products from concept through certification and contract manufacturing.\nSchematic capture and PCB layout in Altium (including Altium 365) and/or KiCad.\nPower supply and analog circuit design with SPICE simulation.\nHardware design around MCUs and SoCs (STM32, Nordic, NXP, or similar) and their buses: I2C, SPI, UART, USB, CAN, and Ethernet.\nEMI/EMC design and mitigation, and at least one product taken through FCC or CE certification.\nClear written and spoken communication with clients, including presenting and defending design decisions\nA home lab with at least a scope, a bench supply, and a rework soldering station, so you can troubleshoot and bring up boards remotely.\nNice to have\nDFM and working knowledge of board fabrication, IPC-2221, and IPC-A-610; experience working directly with contract manufacturers.\nHigh-speed digital design: DDR3/4, MIPI CSI and DSI, PCIe, and HDMI, with stack-up design and SI/PI simulation (HyperLynx or similar) and TDR and eye-diagram measurement.\nWireless circuit design and RF layout for BLE, cellular, GPS, and Wi-Fi, plus spectrum and network analyzer work.\nRegulated product experience: UL compliance, ISO 9001/AS9100, and functional safety work under ISO 26262, ISO 13849, or medical standards.\nFirmware literacy: reading C, writing Python test scripts, and setting up hardware-in-the-loop (HIL) rigs.\nYou'll Thrive Here If You\nAre passionate about best practices and modern development approaches\nCommunicate clearly and build trust with a wide range of stakeholders\nApproach problems with curiosity, optimism, and kindness\nAre a methodical thinker who can articulate trade-offs and lead others to good decisions\nPrioritize outcomes over ego and lead through influence, not authority\nCan take a client's vision—often from non-embedded experts—and make it real\nAre proactive: you spot risks early and come prepared with solutions\nEnjoy both leading people and doing deep technical work\nOur Values\nAlways Learning · Humble Confidence · Always Deliver · Push Boundaries · Give a Sh*t · Have FunRemote Work Requirements\nWork must be performed from a secure, fixed location with reliable high-speed internet within the contiguous United States.How we hire\nConversational interviews. We talk through designs you have shipped and the trade-offs behind them. Please do these without AI tools or outside help.\nDesign review exercise. You review a schematic and layout we provide and walk us through what you would change and why. AI tools are fine here if you tell us how you used them.\nVerification. Before an offer we verify your identity and US residence.\nDojo Five provides equal employment opportunity to all applicants and does not discriminate on any basis protected by law.Equal Opportunity\nDojo Five provides equal employment opportunities to all applicants and prohibits discrimination or harassment of any type—regardless of race, color, religion, age, sex, national origin, disability, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local law.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "automation",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 2,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/dojo-five/jobs/staff-electrical-engineer-1099-independent-contractor?utm_source=api",
+      "expires": "2027-02-15T03:00:07+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "wwr:https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian",
       "source": "We Work Remotely",
       "title": "Unisys: Senior Software Engineer (.NET/Java) - Federal Civilian",
@@ -533,12 +947,46 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/datavant/jobs/profee-coding-consultant-prn-surgery-coder",
+      "source": "Himalayas",
+      "title": "Datavant: Profee Coding Consultant, PRN - Surgery Coder",
+      "url": "https://himalayas.app/companies/datavant/jobs/profee-coding-consultant-prn-surgery-coder",
+      "posted": "2026-12-17T18:55:54+00:00",
+      "body": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s request for their medical records to powering the AI revolution in healthcare, Datavanters are building the future of how data is connected and used to improve health.\nBy joining Datavant today, you’re stepping onto a driven and highly collaborative team that is passionate about creating transformative change in healthcare.What We’re Looking For:\nProfessional Fee Surgery Coder – Level 1 Trauma Academic Facility\nThis role requires experience assigning ICD-10-CM diagnosis codes and CPT procedure codes for surgical cases, a CCS or CPC credential, and availability to work morning hours. You’ll review operative reports to identify missing supply and implant charges for operating room procedures. Training is available for coders who are new to charge reconciliation.\nExperience across most of the following areas is strongly preferred: gastroenterology (GI), spine, neurology, general surgery, cardiology, cardiac catheterization, electrophysiology studies, echocardiography, moderate sedation, surgical implants, and robotic surgery. Experience with Epic, 3M, or EncoderPro is also strongly preferred.What You Will Do: \nReview medical records and assign precise codes to ensure accurate coding aligned with client needs (CPT, ICD-10-CM, ICD-10 procedures, ICD-10-CM and ICD-10 PCS, HCPCS). \nConduct data quality reviews of records to assess compliance with official coding and documentation guidelines. \nCommunicate professionally with co-workers, management, and hospital staff regarding clinical and reimbursement issues. \nDemonstrate strong written and verbal communication skills \nIdentify documentation improvement opportunities and coding issues \nUse VPN access to ensure productive and flexible task completion \nUphold Datavant and HIM Division policies, promoting a culture of compliance and operational efficiency. \nTrack continuing education credits, maintaining a high standard of professional expertise. \nAttend mandatory sponsored in-service and educational meetings, ensuring alignment with industry best practices for continual improvement. \nAdhere to the American Health Information Management Association's code of ethics, upholding professional standards and integrity. What You Need to Succeed: \nAHIMA certified credentials (RHIA, RHIT, CCS) or AAPC certified credentials (CPC, CPC-H, COC, CIC or CRC). \nExperience working in a process-driven, high-volume coding environment; Strong knowledge of CPT II codes \nDemonstrated ability to meet productivity and performance standards \nStrong written and verbal communication skills, adeptness in remote work, and exceptional time management skills. \nExperience in computerized encoding and abstracting software. \nRequired to take and pass annual Introductory HIPAA examination and other assigned testing to be given annually What We Offer: \n401k Savings Plan \nCompany-provided equipment including computer, monitor, mouse, etc \nComprehensive training led by a credentialed professional coding manager \nExceptional service-style management and mentorship (we’re in this together!) \nPay ranges for this job title may differ based on location, responsibilities, skills, experience, and other requirements of the role.\nThe estimated base pay range per hour for this role is:\n$20—$28 USD\nTo ensure the safety of patients and staff, many of our clients require post-offer health screenings and proof and/or completion of various vaccinations such as the flu shot, Tdap, COVID-19, etc. Any requests to be exempted from these requirements will be reviewed by Datavant Human Resources and determined on a case-by-case basis. Depending on the state in which you will be working, exemptions may be available on the basis of disability, medical contraindications to the vaccine or any of its components, pregnancy or pregnancy-related medical conditions, and/or religion.\nThis job is not eligible for employment sponsorship.\nDatavant is committed to a work environment free from job discrimination. We are proud to be an Equal Employment Opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national origin, disability, veteran status, or other legally protected status. To learn more about our commitment, please review our EEO Commitment Statement here. Know Your Rights, explore the resources available through the EEOC for more information regarding your legal rights and protections. In addition, Datavant does not and will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay.\nAt the end of this application, you will find a set of voluntary demographic questions. If you choose to respond, your answers will be anonymous and will help us identify areas for improvement in our recruitment process. (We can only see aggregate responses, not individual ones. In fact, we aren’t even able to see whether you’ve responded.) Responding is entirely optional and will not affect your application or hiring process in any way.\nDatavant is committed to working with and providing reasonable accommodations to individuals with physical and mental disabilities. If you need an accommodation while seeking employment, please request it here, by selecting the ‘Interview Accommodation Request’ category. You will need your requisition ID when submitting your request, you can find instructions for locating it here. Requests for reasonable accommodations will be reviewed on a case-by-case basis.\nFor more information about how we collect and use your data, please review our Privacy Policy.\nOriginally posted on Himalayas",
+      "budget": "USD 20 to 28/hourly",
+      "score": 4,
+      "matched": [
+        "ai",
+        "problem: data collection"
+      ],
+      "queue": "contract",
+      "priority": -2,
+      "reasons": [
+        "data collection",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "hourly budget below preferred floor",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Temporary",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/datavant/jobs/profee-coding-consultant-prn-surgery-coder?utm_source=api",
+      "expires": "2027-02-15T18:55:53+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "remoteok:1139062",
       "source": "Remote OK",
       "title": "Red Hat: Principal Technical Support Engineer",
       "url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
       "posted": "2026-12-16T14:40:08+00:00",
-      "body": "customer support\nAbout the Job:\nAs an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical subject matter expert. You will lead the resolution of complex, high-severity customer issues across Kubernetes, Red Hat OpenShift and OpenStack platforms, and serve as a final escalation point for our customers.\nOur team operates on a follow-the-sun model, ensuring 24/7 coverage and rapid response times. While this may occasionally require shifts outside typical local business hours, total work hours remain consistent with a standard work week. A rotational on-call schedule is a mandatory part of this role: on-call experts provide immediate support for urgent cases, including direct customer contact (call/Teams) and prompt engagement in designated war rooms. All interventions are performed in live environments and must strictly follow the Standard Network Touch Policy.\nWhat you will do:\nManage, troubleshoot and optimize containerized applications and infrastructure deployed on Kubernetes, Red Hat OpenShift and OpenStack platforms.\nServe as the Subject Matter Expert (SME) for core cloud infrastructure technologies, including advanced Linux (CentOS) system administration, Docker/containers and complex networking configurations.\nLead the investigation and resolution of complex, high-severity customer issues, quickly diagnosing problems across the entire cloud stack.\nIdentify root causes and implement effective, durable solutions for customer incidents.\nPrepare and conduct rigorous Root Cause Analysis (RCA) for critical incidents to identify systemic issues and prevent recurrence.\nDevelop, test and maintain robust automation using Python and Ansible to streamline daily operations and reduce manual effort in maintenance and deployment activities.\nProvide end-to-end Escalation, Monitoring and Emergency (EME) support as a final escalation point, ensuring service availability and meeting SLAs.\nParticipate in the rotational on-call schedule, joining customer calls and war rooms for urgent cases.\nLiaise directly with customer and internal teams to understand requirements and deliver tailored technical solutions.\nStay current with industry best practices and emerging technologies in cloud and containerization.\nWhat you will bring:\n10+ years of hands-on experience with Kubernetes, Linux, and OpenStack.\nLinux expertise: strong knowledge and proven hands-on experience with Linux administration.\nNetworking foundations: strong knowledge of core networking principles (TCP/IP, routing, load balancing, firewalls) in a cloud environment.\nContainerization & virtualization: strong knowledge of Kubernetes orchestration, OpenStack platforms and Docker/containers.\nProblem-solving mindset: sharp troubleshooting skills and an analytical approach to complex challenges.\nScripting & automation: solid Python scripting skills for task automation and system management.\nConfiguration management: hands-on experience with Ansible.\nRoot Cause Analysis: expertise in preparing and implementing RCAs.\nEscalation & monitoring: proven experience with EME (Escalation, Monitoring and Emergency) management processes.\nCommunication: excellent written and verbal communication skills and the ability to articulate complex issues clearly.\nCustomer focus: ability to handle customer pressure and manage expectations with a positive, professional attitude.\nTeamwork: a strong team player, self-motivated and able to excel in a high-pressure, dynamic support environment.\nWillingness to work in shifts: comfortable with a follow-the-sun model and a mandatory rotational on-call schedule.\nConsidered a plus: one or more of the following certifications - Red Hat Certified Specialist in Cloud Infrastructure (EX210), RHCE in Red Hat OpenStack (EX310), RHCSA, RHCE, CKA, Red Hat Certified Specialist in OpenShift Administration (EX280), Red Hat Certified Specialist in OpenShift Automation and API Management (EX380).\nAbout Red Hat\nRed Hat is the worldâs leading provider of enterprise open source software solutions, using a community-powered approach to deliver high-performing Linux, cloud, container, and Kubernetes technologies. Spread across 40+ countries, our associates work flexibly across work environments, from in-office, to office-flex, to fully remote, depending on the requirements of their role. Red Hatters are encouraged to bring their best ideas, no matter their title or tenure. We're a leader in open source because of our open and inclusive environment. We hire creative, passionate people ready to contribute their ideas, help solve complex problems, and make an impact.\nInclusion at Red Hat\nRed Hatâs culture is built on the open source principles of transparency, collaboration, and inclusion, where the best ideas can come from anywhere and anyone. When this is realized, it empowers people from different backgrounds, perspectives, and experiences to come together to share ideas, challenge the status quo, and drive innovation. Our aspiration is that everyone experiences this culture with equal opportunity and access, and that all voices are not only heard but also celebrated. We hope you will join our celebration, and we welcome and encourage applicants from all the beautiful dimensions that compose our global village.\nEqual Opportunity Policy (EEO)\nRed Hat is proud to be an equal opportunity workplace and an affirmative action employer. We review applications for employment without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, citizenship, age, veteran status, genetic information, physical or mental disability, medical condition, marital status, or any other basis prohibited by law.\nRed Hat does not seek or accept unsolicited resumes or CVs from recruitment agencies. We are not responsible for, and will not pay, any fees, commissions, or any other payment related to unsolicited resumes or CVs except as required in a written contract between Red Hat and the recruitment agency or party requesting payment of a fee.\nRed Hat supports individuals with disabilities and provides reasonable accommodations to job applicants. If you need assistance completing our online job application, email application-assistance@redhat.com. General inquiries, such as those regarding the status of a job application, will not receive a reply.\nPlease mention the word **ENJOYS** and tag RMTM1LjExOS4zOC4yMDk= when applying to show you read the job post completely (#RMTM1LjExOS4zOC4yMDk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "body": "customer support\nAbout the Job:\nAs an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical subject matter expert. You will lead the resolution of complex, high-severity customer issues across Kubernetes, Red Hat OpenShift and OpenStack platforms, and serve as a final escalation point for our customers.\nOur team operates on a follow-the-sun model, ensuring 24/7 coverage and rapid response times. While this may occasionally require shifts outside typical local business hours, total work hours remain consistent with a standard work week. A rotational on-call schedule is a mandatory part of this role: on-call experts provide immediate support for urgent cases, including direct customer contact (call/Teams) and prompt engagement in designated war rooms. All interventions are performed in live environments and must strictly follow the Standard Network Touch Policy.\nWhat you will do:\nManage, troubleshoot and optimize containerized applications and infrastructure deployed on Kubernetes, Red Hat OpenShift and OpenStack platforms.\nServe as the Subject Matter Expert (SME) for core cloud infrastructure technologies, including advanced Linux (CentOS) system administration, Docker/containers and complex networking configurations.\nLead the investigation and resolution of complex, high-severity customer issues, quickly diagnosing problems across the entire cloud stack.\nIdentify root causes and implement effective, durable solutions for customer incidents.\nPrepare and conduct rigorous Root Cause Analysis (RCA) for critical incidents to identify systemic issues and prevent recurrence.\nDevelop, test and maintain robust automation using Python and Ansible to streamline daily operations and reduce manual effort in maintenance and deployment activities.\nProvide end-to-end Escalation, Monitoring and Emergency (EME) support as a final escalation point, ensuring service availability and meeting SLAs.\nParticipate in the rotational on-call schedule, joining customer calls and war rooms for urgent cases.\nLiaise directly with customer and internal teams to understand requirements and deliver tailored technical solutions.\nStay current with industry best practices and emerging technologies in cloud and containerization.\nWhat you will bring:\n10+ years of hands-on experience with Kubernetes, Linux, and OpenStack.\nLinux expertise: strong knowledge and proven hands-on experience with Linux administration.\nNetworking foundations: strong knowledge of core networking principles (TCP/IP, routing, load balancing, firewalls) in a cloud environment.\nContainerization & virtualization: strong knowledge of Kubernetes orchestration, OpenStack platforms and Docker/containers.\nProblem-solving mindset: sharp troubleshooting skills and an analytical approach to complex challenges.\nScripting & automation: solid Python scripting skills for task automation and system management.\nConfiguration management: hands-on experience with Ansible.\nRoot Cause Analysis: expertise in preparing and implementing RCAs.\nEscalation & monitoring: proven experience with EME (Escalation, Monitoring and Emergency) management processes.\nCommunication: excellent written and verbal communication skills and the ability to articulate complex issues clearly.\nCustomer focus: ability to handle customer pressure and manage expectations with a positive, professional attitude.\nTeamwork: a strong team player, self-motivated and able to excel in a high-pressure, dynamic support environment.\nWillingness to work in shifts: comfortable with a follow-the-sun model and a mandatory rotational on-call schedule.\nConsidered a plus: one or more of the following certifications - Red Hat Certified Specialist in Cloud Infrastructure (EX210), RHCE in Red Hat OpenStack (EX310), RHCSA, RHCE, CKA, Red Hat Certified Specialist in OpenShift Administration (EX280), Red Hat Certified Specialist in OpenShift Automation and API Management (EX380).\nAbout Red Hat\nRed Hat is the worldâs leading provider of enterprise open source software solutions, using a community-powered approach to deliver high-performing Linux, cloud, container, and Kubernetes technologies. Spread across 40+ countries, our associates work flexibly across work environments, from in-office, to office-flex, to fully remote, depending on the requirements of their role. Red Hatters are encouraged to bring their best ideas, no matter their title or tenure. We're a leader in open source because of our open and inclusive environment. We hire creative, passionate people ready to contribute their ideas, help solve complex problems, and make an impact.\nInclusion at Red Hat\nRed Hatâs culture is built on the open source principles of transparency, collaboration, and inclusion, where the best ideas can come from anywhere and anyone. When this is realized, it empowers people from different backgrounds, perspectives, and experiences to come together to share ideas, challenge the status quo, and drive innovation. Our aspiration is that everyone experiences this culture with equal opportunity and access, and that all voices are not only heard but also celebrated. We hope you will join our celebration, and we welcome and encourage applicants from all the beautiful dimensions that compose our global village.\nEqual Opportunity Policy (EEO)\nRed Hat is proud to be an equal opportunity workplace and an affirmative action employer. We review applications for employment without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, citizenship, age, veteran status, genetic information, physical or mental disability, medical condition, marital status, or any other basis prohibited by law.\nRed Hat does not seek or accept unsolicited resumes or CVs from recruitment agencies. We are not responsible for, and will not pay, any fees, commissions, or any other payment related to unsolicited resumes or CVs except as required in a written contract between Red Hat and the recruitment agency or party requesting payment of a fee.\nRed Hat supports individuals with disabilities and provides reasonable accommodations to job applicants. If you need assistance completing our online job application, email application-assistance@redhat.com. General inquiries, such as those regarding the status of a job application, will not receive a reply.\nPlease mention the word **ENJOYS** and tag RMy40Mi4xNTcuNTA= when applying to show you read the job post completely (#RMy40Mi4xNTcuNTA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "budget": null,
       "score": 3,
       "matched": [
