@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 04:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 04:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-18 04:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > The Company At Springboard, we’re on a mission to bridge the world’s skills gap, offering transformative online education in data science, UI/UX design, machine learning, and coding. Our courses may be tech-enabled, but we're ultimately human-centric: each student taps into a vast community throughout their time with us, engaging with fellow students, industry-expert mentors, student advisors, and career coaches, the goal of which is to successfully transition students into their dream job. Through this hybrid approach, we’ve helped thousands of learners revamp their careers and, by extensi...
-- [Deccan AI: Native Canadian English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project)  
-  Himalayas | posted Dec 17 22:19 UTC | score 4 | **USD 45 to 45/hourly** | ai agent, gemini, ai
-  Fit: 24 | posted within 6 hours; budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
 - [DeVry University: Visiting Professor for Artificial Intelligence Online](https://himalayas.app/companies/devry-university/jobs/visiting-professor-for-artificial-intelligence-online-7526252945)  
   Himalayas | posted Dec 18 00:01 UTC | score 3 | **$1500-$2700** | full-stack, python, ai
   Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
@@ -35,6 +30,11 @@ Updated 2026-12-18 04:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | workflow repair; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to accelerate breakthroughs that transform industries, empower communities, and create a more sustainable future. We collaborate with organizations across the defense ecosystem, helping them navigate complex challenges and drive transformative change. To learn more about us, visit collaboration.ai. Our Products NetworkOS Netw...
+- [Deccan AI: Native Canadian English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project)  
+  Himalayas | posted Dec 17 22:19 UTC | score 4 | **USD 45 to 45/hourly** | ai agent, gemini, ai
+  Fit: 18 | budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
 - [MSQ DX: Senior Scrum Master (1099 | Contractor)](https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor)  
   Himalayas | posted Dec 17 22:31 UTC | score 3 | **USD 60 to 68/hourly** | problem: data collection
   Fit: 17 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
