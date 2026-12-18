@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 19:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -150,11 +150,6 @@ Updated 2026-12-18 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: Switzerland URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About the Opportunity Volga Partners is seeking knowledgeable legal professionals with specialized expertise in the legal and regulatory environment of their home market to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs), including qualified attorneys, legal counsel, and compliance professionals, with experience in corporate, commercial, and regulatory law and legal drafting in their language to review speci...
-- [Datavant: Profee Coding Consultant, PRN - Surgery Coder](https://himalayas.app/companies/datavant/jobs/profee-coding-consultant-prn-surgery-coder)  
-  Himalayas | posted Dec 17 18:55 UTC | score 4 | **USD 20 to 28/hourly** | ai, problem: data collection
-  Fit: -2 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s request for their medical records to powering the AI revolution in healthcare, Datavanters are building the future of how data is connected and used to improve health. By joining Datavant today, you’re stepping onto a driven and highly colla...
 - [Dojo Five: Staff Electrical Engineer | 1099 Independent Contractor](https://himalayas.app/companies/dojo-five/jobs/staff-electrical-engineer-1099-independent-contractor)  
   Himalayas | posted Dec 17 03:00 UTC | score 3 | automation, python, ai
   Fit: -4 | 
@@ -170,3 +165,8 @@ Updated 2026-12-18 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -7 | explicit hiring intent; budget stated, verify scope and currency
   Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: United States; seniority requirement needs review
   > Share your views and get paid. Researchers at MIT are looking for adults in the United States to take part in a paid research study on how people think through current issues: two topics on artificial intelligence and one on health care policy. There are no right or wrong answers. We want your honest opinions, in your own words. In each session, you will talk out loud with an AI interviewer (a chatbot) on a set topic for about 20 minutes, then complete a short survey. Your speech is transcribed automatically. It is not a scripted reading task, and no prior experience is needed. Your respons...
+- [Datavant: Profee Coding Consultant, PRN - Surgery Coder](https://himalayas.app/companies/datavant/jobs/profee-coding-consultant-prn-surgery-coder)  
+  Himalayas | posted Dec 17 18:55 UTC | score 4 | **USD 20 to 28/hourly** | ai, problem: data collection
+  Fit: -8 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
+  > Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s request for their medical records to powering the AI revolution in healthcare, Datavanters are building the future of how data is connected and used to improve health. By joining Datavant today, you’re stepping onto a driven and highly colla...
