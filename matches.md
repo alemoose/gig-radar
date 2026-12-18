@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 02:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 02:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -110,6 +110,11 @@ Updated 2026-12-18 02:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: Switzerland URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About the Opportunity Volga Partners is seeking knowledgeable legal professionals with specialized expertise in the legal and regulatory environment of their home market to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs), including qualified attorneys, legal counsel, and compliance professionals, with experience in corporate, commercial, and regulatory law and legal drafting in their language to review speci...
+- [ClickHouse: Senior Deal Desk Manager](https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074)  
+  Remote OK | posted Dec 17 02:40 UTC | score 3 | **$150,000 to $200,000/yr** | automation, workflow, ai
+  Fit: 5 | budget stated, verify scope and currency; small scope signal
+  Check: dollar currency unverified; seniority requirement needs review
+  > programming Deal Desk Manager (US)About the Role As a Deal Desk Manager at ClickHouse, you will be the day-to-day owner of how we structure, price, negotiate, and close complex deals for our US field teams. You will sit inside Revenue Operations and work alongside account teams, Sales leadership, Finance, Legal, Revenue Accounting, and Product to turn our usage-based model into proposals that win with customers and protect margin. You will pair deal-by-deal advisory work with building the playbooks, workflows, and automation that make good deals repeatable and keep standard deals off your d...
 - [Beech Valley Solutions: Deal Desk Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/deal-desk-expert-ai-training)  
   Himalayas | posted Dec 16 19:51 UTC | score 3 | **USD 50 to 70/hourly** | saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
