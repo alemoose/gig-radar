@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 10:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 10:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -145,11 +145,6 @@ Updated 2026-12-18 10:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Cyber Operations Lead Location: Remote in USContractRole purpose: Lead day-to-day security operations across Hines' global estate. This person detects, investigates, and contains threats, runs a mature 24x7 SOC model (in-house, managed or hybrid), and keeps operations aligned with business risk, regulatory duties, and investor expectations.Key responsibilities: SOC leadership: Run 24x7 monitoring, triage, and escalation across regions. Manage analysts and any MSSP or MDR partners against agreed SLAs. Incident response: Own the incident response playbooks, lead major incidents from detection...
-- [Unisys: Senior Software Engineer (.NET/Java) - Federal Civilian](https://weworkremotely.com/remote-jobs/unisys-senior-software-engineer-net-java-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 15 10:20 UTC | score 4 | **$115,000 - $130,000** | full-stack, postgresql, prompt, ai
-  Fit: 2 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
 - [Volga Partners: Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator](https://weworkremotely.com/remote-jobs/volga-partners-japanese-language-legal-subject-matter-expert-sme-ai-evaluator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 17 08:20 UTC | score 3 | **$45** | full-stack, ai
   Fit: 0 | budget stated, verify scope and currency
