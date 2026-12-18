@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 23:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-18 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
-- [DeVry University: Online Visiting Professor of Software Development](https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-software-development-3269651294)  
-  Himalayas | posted Dec 17 23:12 UTC | score 3 | **$1500-$2700** | full-stack, python, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
 - [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
   Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
@@ -55,6 +50,11 @@ Updated 2026-12-18 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
+- [DeVry University: Online Visiting Professor of Software Development](https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-software-development-3269651294)  
+  Himalayas | posted Dec 17 23:12 UTC | score 3 | **$1500-$2700** | full-stack, python, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
 - [DeVry University: Online Visiting Professor of Manufacturing and Automation](https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-manufacturing-and-automation-3674136018)  
   Himalayas | posted Dec 17 22:04 UTC | score 3 | **$1500-$2700** | automation, ai
   Fit: 10 | budget stated, verify scope and currency
