@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 13:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 13:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,16 +55,6 @@ Updated 2026-12-18 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
-- [Deccan AI: Native Canadian French Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project)  
-  Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > Deccan AI is seeking qualified native Canadian French speakers currently residing in Canada to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian French language conventions and cultural contexts.Project Scope Country: Canada Language: French (Canadian) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or...
-- [Deccan AI: Native US English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project)  
-  Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > Deccan AI is seeking qualified native US English speakers currently residing in the United States to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to US English language conventions and cultural contexts.Project Scope Country: United States Language: English (US) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android...
 - [Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor](https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor)  
   Himalayas | posted Dec 17 18:34 UTC | score 3 | automate, claude, ai
   Fit: 12 | 
@@ -85,6 +75,16 @@ Updated 2026-12-18 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. About You Most senior events managers specialize. Some run white-glove dinners for CIOs; others run hackathons where the Wi-Fi password matters more than...
+- [Deccan AI: Native Canadian French Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project)  
+  Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Deccan AI is seeking qualified native Canadian French speakers currently residing in Canada to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian French language conventions and cultural contexts.Project Scope Country: Canada Language: French (Canadian) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or...
+- [Deccan AI: Native US English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project)  
+  Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Deccan AI is seeking qualified native US English speakers currently residing in the United States to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to US English language conventions and cultural contexts.Project Scope Country: United States Language: English (US) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android...
 - [The Village Market: E- Commerce Manager](https://himalayas.app/companies/the-village-market/jobs/e-commerce-manager)  
   Himalayas | posted Dec 15 20:11 UTC | score 3 | **USD 25 to 25/hourly** | automation, workflow, ai
   Fit: 10 | budget stated, verify scope and currency
