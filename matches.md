@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 18:01 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 18:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-18 18:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 29 | API connection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > programming Summary We are looking for an AI Business Architect who builds agents and workflows that replace manual work in the business functions they support. You will partner with business, IT and Engineering leaders to define the business outcomes a function needs, redesign how the work gets done with AI, and show the results. The ideal candidate is a builder who has deployed AI solutions that real teams use and applies a structured prioritization framework to choose what is worth building. Job Description We are looking for an AI Business Architect who builds agents and workflows that...
-- [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
-  Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
-  Fit: 21 | lead intake; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About the Role Club Athletic is a community-first fitness brand built on Squad Training: people who train together, twice a week, at a set time, with a dedicated coach. We're looking for a seasoned closer. You're relentless in pursuit, warm in conversation, and skilled at turning objections into signatures. You don't wait for deals to happen. You make them happen. As a part-time Membership Advisor, you are a dedicated closer. Our SDRs handle first outreach, and you'll step in on initial touchpoints when needed to keep leads moving. This is a high-volume sales role. You'll spend most of your...
 - [Springboard: Lecturer, AI for Programmers](https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers)  
   Himalayas | posted Dec 17 11:06 UTC | score 7 | typescript, agents, prompt, python, llm, ai
   Fit: 19 | explicit hiring intent
@@ -55,6 +50,11 @@ Updated 2026-12-18 18:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
+- [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
+  Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
+  Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About the Role Club Athletic is a community-first fitness brand built on Squad Training: people who train together, twice a week, at a set time, with a dedicated coach. We're looking for a seasoned closer. You're relentless in pursuit, warm in conversation, and skilled at turning objections into signatures. You don't wait for deals to happen. You make them happen. As a part-time Membership Advisor, you are a dedicated closer. Our SDRs handle first outreach, and you'll step in on initial touchpoints when needed to keep leads moving. This is a high-volume sales role. You'll spend most of your...
 - [Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor](https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor)  
   Himalayas | posted Dec 17 18:34 UTC | score 3 | automate, claude, ai
   Fit: 12 | 
