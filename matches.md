@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-18 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About the Role Club Athletic is a community-first fitness brand built on Squad Training: people who train together, twice a week, at a set time, with a dedicated coach. We're looking for a seasoned closer. You're relentless in pursuit, warm in conversation, and skilled at turning objections into signatures. You don't wait for deals to happen. You make them happen. As a part-time Membership Advisor, you are a dedicated closer. Our SDRs handle first outreach, and you'll step in on initial touchpoints when needed to keep leads moving. This is a high-volume sales role. You'll spend most of your...
-- [Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor](https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor)  
-  Himalayas | posted Dec 17 18:34 UTC | score 3 | automate, claude, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: United States
-  > Project Title: Legal Operations and Solutions Engineering Client: Braeburn Contractor Status: Independent Contractor (1099) Remote (Eastern time) Engagement: Contract (independent contractor), up to 20 hours per week Primary Liaison: General Counsel (Engagement Sponsor) Location: Remote; Eastern timeEngagement Objective: Braeburn's Legal team already has Ironclad in place and needs an engineer to build what comes next. Working with the Legal team up to 20 hours per week, the contractor will map how Legal actually works, find the gaps in our systems, and close them with workflows, integratio...
 - [MSQ DX: Senior Scrum Master (1099 | Contractor)](https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor)  
   Himalayas | posted Dec 17 22:31 UTC | score 3 | **USD 60 to 68/hourly** | problem: data collection
   Fit: 11 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -105,6 +100,11 @@ Updated 2026-12-18 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and hu...
+- [Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor](https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor)  
+  Himalayas | posted Dec 17 18:34 UTC | score 3 | automate, claude, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: United States
+  > Project Title: Legal Operations and Solutions Engineering Client: Braeburn Contractor Status: Independent Contractor (1099) Remote (Eastern time) Engagement: Contract (independent contractor), up to 20 hours per week Primary Liaison: General Counsel (Engagement Sponsor) Location: Remote; Eastern timeEngagement Objective: Braeburn's Legal team already has Ironclad in place and needs an engineer to build what comes next. Working with the Legal team up to 20 hours per week, the contractor will map how Legal actually works, find the gaps in our systems, and close them with workflows, integratio...
 - [LiveKit: Senior Events Manager](https://weworkremotely.com/remote-jobs/livekit-senior-events-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 17 17:00 UTC | score 5 | full-stack, agents, openai, saas, ai
   Fit: 5 | explicit hiring intent
