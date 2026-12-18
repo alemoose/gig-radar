@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-17 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 00:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-17 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Remote, PA, United States of America What success looks like in this role: What success looks like in this role Unisys supports a large application sustainment and modernization program for a major U.S. Federal civilian agency: sustaining and modernizing a portfolio of 300+ mission applications and enterprise platforms through an AI-first software delivery model. This position supports the sustainment of approximately 190 mission applications for a major U.S. Federal civilian agency, spanning eight business portfolios. The work covers incident response and service restoration...
-- [agiloft: Product Owner, Integrations](https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963)  
-  Remote OK | posted Dec 15 00:00 UTC | score 6 | automation, workflow, agents, saas, llm, ai
-  Fit: 2 | 
-  Check: budget unknown; seniority requirement needs review
-  > product As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations aro...
 - [RemoExperts: Paid MIT Research Study: Voice Interviews on AI and Public Policy (US Residents,](https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents)  
   Himalayas | posted Dec 17 00:13 UTC | score 3 | **$10** | chatbot, ai
   Fit: -1 | explicit hiring intent; budget stated, verify scope and currency
