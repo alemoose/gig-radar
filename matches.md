@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 16:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 17:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,11 +70,6 @@ Updated 2026-12-18 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Founded in 1977 as the Senior Care Action Network, SCAN began with a simple but radical idea: that older adults deserve to stay healthy and independent. That belief was championed by a group of community activists we still honor today as the “12 Angry Seniors.” Their mission continues to guide everything we do. Today, SCAN is a nonprofit health organization serving more than 500,000 people across Arizona, California, Nevada, New Mexico, Texas, and Washington, with over $8 billion in annual revenue. With nearly five decades of experience, we have built a distinctive, values-driven platform d...
-- [LiveKit: Senior Events Manager](https://weworkremotely.com/remote-jobs/livekit-senior-events-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 17 17:00 UTC | score 5 | full-stack, agents, openai, saas, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. About You Most senior events managers specialize. Some run white-glove dinners for CIOs; others run hackathons where the Wi-Fi password matters more than...
 - [Deccan AI: Native Canadian French Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project)  
   Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -110,6 +105,16 @@ Updated 2026-12-18 16:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: United States
   > About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and hu...
+- [LiveKit: Senior Events Manager](https://weworkremotely.com/remote-jobs/livekit-senior-events-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 17 17:00 UTC | score 5 | full-stack, agents, openai, saas, ai
+  Fit: 5 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. About You Most senior events managers specialize. Some run white-glove dinners for CIOs; others run hackathons where the Wi-Fi password matters more than...
+- [garden3d: Head of Marketing & Communications](https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114)  
+  Remote OK | posted Dec 17 16:52 UTC | score 3 | **$140,000 to $250,000/yr** | workflow, stripe, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > senior marketing design full time content writing We are hiring a Head of Marketing & Communications to tell the garden3d story across the internet, from wherever in the world you happen to be. Original job posting linkðAbout garden3d We are worker owned creative collective, innovating on everything from brands and IRL communities to IoT devices and cross platform apps. We share profit, open source everything, spin out new businesses, and invest in exciting ideas through financial and/or in-kind contributions. Our client roster includes Google, Stripe, Figma, Hinge, Black Socialists in A...
 - [ClickHouse: Senior Deal Desk Manager](https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074)  
   Remote OK | posted Dec 17 02:40 UTC | score 3 | **$150,000 to $200,000/yr** | automation, workflow, ai
   Fit: 5 | budget stated, verify scope and currency; small scope signal
