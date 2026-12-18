@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-18 19:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-18 19:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,6 +55,11 @@ Updated 2026-12-18 19:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About the Role Club Athletic is a community-first fitness brand built on Squad Training: people who train together, twice a week, at a set time, with a dedicated coach. We're looking for a seasoned closer. You're relentless in pursuit, warm in conversation, and skilled at turning objections into signatures. You don't wait for deals to happen. You make them happen. As a part-time Membership Advisor, you are a dedicated closer. Our SDRs handle first outreach, and you'll step in on initial touchpoints when needed to keep leads moving. This is a high-volume sales role. You'll spend most of your...
+- [SGS: Global Key Account Manager - Textiles](https://weworkremotely.com/remote-jobs/sgs-global-key-account-manager-textiles?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 18 19:20 UTC | score 3 | **$110,000 to $120,000** | full-stack, prompt, react
+  Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Fairfield, NJ, United States Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services. Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We enc...
 - [MSQ DX: Senior Scrum Master (1099 | Contractor)](https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor)  
   Himalayas | posted Dec 17 22:31 UTC | score 3 | **USD 60 to 68/hourly** | problem: data collection
   Fit: 11 | data collection; explicit hiring intent; budget stated, verify scope and currency
