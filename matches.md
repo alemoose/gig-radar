@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 01:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 01:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-19 01:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Job title: SAP S/4HANA Technical Data and Integration SME Level: Senior / Subject Matter Expert Work type: Part-Time (On needed basis) About the company: VivSoft is an emerging technology company which specializes in using modern technologies to solve our clients' toughest mission challenges. We are focused on Cloud, Enterprise DevSecOps, Artificial Intelligence, and Digital Customer Experience to drive mission-enabling digital transformation. Our passion is building mission-focused, open, scalable solutions. We are a diverse team of strategists, engineers, designers, and creators experienc...
-- [SGS: Global Key Account Manager - Textiles](https://weworkremotely.com/remote-jobs/sgs-global-key-account-manager-textiles?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 18 19:20 UTC | score 3 | **$110,000 to $120,000** | full-stack, prompt, react
-  Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Fairfield, NJ, United States Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services. Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We enc...
 - [Deccan AI: Native Canadian English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project)  
   Himalayas | posted Dec 17 22:19 UTC | score 4 | **USD 45 to 45/hourly** | ai agent, gemini, ai
   Fit: 12 | budget stated, verify scope and currency
@@ -95,6 +90,11 @@ Updated 2026-12-19 01:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | explicit hiring intent; small scope signal
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Jira Consultant - RemoteAbout us Creative Information Technology Inc (CITI) is an esteemed IT enterprise renowned for its exceptional customer service and innovation. We serve both government and commercial sectors, offering a range of solutions such as Healthcare IT, Human Services, Identity Credentialing, Cloud Computing, and Big Data Analytics. With clients in the US and abroad, we hold key contract vehicles including GSA IT Schedule 70, NIH CIO-SP3, GSA Alliant, and DHS-Eagle II. Join us in driving growth and seizing new business opportunities.Role and Responsibilities State of Hawaii i...
+- [SGS: Global Key Account Manager - Textiles](https://weworkremotely.com/remote-jobs/sgs-global-key-account-manager-textiles?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 18 19:20 UTC | score 3 | **$110,000 to $120,000** | full-stack, prompt, react
+  Fit: 6 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Fairfield, NJ, United States Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services. Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We enc...
 - [Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor](https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor)  
   Himalayas | posted Dec 17 18:34 UTC | score 3 | automate, claude, ai
   Fit: 6 | 
