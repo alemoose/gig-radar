@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 14:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 14:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -150,11 +150,6 @@ Updated 2026-12-19 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Staff Electrical Engineer | 1099 Independent Contractor Dojo Five | Remote – Contiguous USAbout Dojo Five Dojo Five is an embedded engineering consultancy that helps product companies modernize, build, and ship connected devices. Our engineers work inside client teams on hardware at every scale, from a single microcontroller reading a few sensors to multi-board systems that pair application processors with MCUs, run AI inference at the edge, and juggle high-speed interfaces like MIPI and PCIe alongside cellular, Wi-Fi, and BLE radios. Across all of it, we bring a strong bias toward automati...
-- [Red Hat: Principal Technical Support Engineer](https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062)  
-  Remote OK | posted Dec 16 14:40 UTC | score 3 | automation, prompt, python
-  Fit: -4 | 
-  Check: budget unknown; seniority requirement needs review
-  > customer support About the Job: As an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical subject matter expert. You will lead the resolution of complex, high-severity customer issues across Kubernetes, Red Hat OpenShift and OpenStack platforms, and serve as a final escalation point for our customers. Our team operates on a follow-the-sun model, ensuring 24/7 coverage and rapid response times. While this may occasionally require shifts outside typical local busin...
 - [RemoExperts: Paid MIT Research Study: Voice Interviews on AI and Public Policy (US Residents,](https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents)  
   Himalayas | posted Dec 17 00:13 UTC | score 3 | **$10** | chatbot, ai
   Fit: -7 | explicit hiring intent; budget stated, verify scope and currency
