@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 01:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 01:04 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,11 @@ Updated 2026-12-19 01:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 29 | API connection; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > programming Summary We are looking for an AI Business Architect who builds agents and workflows that replace manual work in the business functions they support. You will partner with business, IT and Engineering leaders to define the business outcomes a function needs, redesign how the work gets done with AI, and show the results. The ideal candidate is a builder who has deployed AI solutions that real teams use and applies a structured prioritization framework to choose what is worth building. Job Description We are looking for an AI Business Architect who builds agents and workflows that...
+- [Cogstate: Consulting Pediatric Neurologist - US](https://himalayas.app/companies/cogstate/jobs/consulting-pediatric-neurologist-us)  
+  Himalayas | posted Dec 18 23:55 UTC | score 3 | problem: data collection
+  Fit: 23 | data collection; posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
 - [Springboard: Lecturer, AI for Programmers](https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers)  
   Himalayas | posted Dec 17 11:06 UTC | score 7 | typescript, agents, prompt, python, llm, ai
   Fit: 19 | explicit hiring intent
@@ -35,6 +40,11 @@ Updated 2026-12-19 01:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About the Role Club Athletic is a community-first fitness brand built on Squad Training: people who train together, twice a week, at a set time, with a dedicated coach. We're looking for a seasoned closer. You're relentless in pursuit, warm in conversation, and skilled at turning objections into signatures. You don't wait for deals to happen. You make them happen. As a part-time Membership Advisor, you are a dedicated closer. Our SDRs handle first outreach, and you'll step in on initial touchpoints when needed to keep leads moving. This is a high-volume sales role. You'll spend most of your...
+- [VivSoft Technologies: SAP S/4HANA Technical Data and Integration SME](https://himalayas.app/companies/vivsoft-technologies/jobs/sap-s-4hana-technical-data-and-integration-sme)  
+  Himalayas | posted Dec 18 22:14 UTC | score 3 | data extraction, automation, ai
+  Fit: 13 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Job title: SAP S/4HANA Technical Data and Integration SME Level: Senior / Subject Matter Expert Work type: Part-Time (On needed basis) About the company: VivSoft is an emerging technology company which specializes in using modern technologies to solve our clients' toughest mission challenges. We are focused on Cloud, Enterprise DevSecOps, Artificial Intelligence, and Digital Customer Experience to drive mission-enabling digital transformation. Our passion is building mission-focused, open, scalable solutions. We are a diverse team of strategists, engineers, designers, and creators experienc...
 - [SGS: Global Key Account Manager - Textiles](https://weworkremotely.com/remote-jobs/sgs-global-key-account-manager-textiles?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 18 19:20 UTC | score 3 | **$110,000 to $120,000** | full-stack, prompt, react
   Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
