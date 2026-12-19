@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 01:04 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 01:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-19 01:04 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown
   > Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities. We're looking for experienced software developers to contribute to programming-focused AI projects. Work includes writing code examples, reviewing AI-generated code, creating programming challenges and test cases, and evaluating model responses. We're open to full-stack, backend, frontend,...
-- [FlexQ: Contract Full-Stack Engineer (Electron, TypeScript)](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript)  
-  Himalayas | posted Dec 16 01:14 UTC | score 4 | **USD 45 to 60/hourly** | full-stack, typescript
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls. We ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us. The work is ordin...
 - [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
   Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
