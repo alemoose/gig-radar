@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 04:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 05:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,6 +15,11 @@ Updated 2026-12-19 04:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | data collection; posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
+- [Tilt: Senior Manager, AI-Enabled Operations](https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157)  
+  Remote OK | posted Dec 18 05:00 UTC | score 14 | **$160,000 to $190,000/yr** | automation, ai agent, automate, workflow, agents, claude
+  Fit: 23 | lead intake; workflow repair; explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > programming Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide, we're not just changing how people access financial products â we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity Tilt is seeking a Senior Manager, AI-Enabled Operations to lead the AI agent and automation work behind our member support...
 - [Springboard: Lecturer, AI for Programmers](https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers)  
   Himalayas | posted Dec 17 11:06 UTC | score 7 | typescript, agents, prompt, python, llm, ai
   Fit: 19 | explicit hiring intent
