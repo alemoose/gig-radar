@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-19 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > The Company At Springboard, we’re on a mission to bridge the world’s skills gap, offering transformative online education in data science, UI/UX design, machine learning, and coding. Our courses may be tech-enabled, but we're ultimately human-centric: each student taps into a vast community throughout their time with us, engaging with fellow students, industry-expert mentors, student advisors, and career coaches, the goal of which is to successfully transition students into their dream job. Through this hybrid approach, we’ve helped thousands of learners revamp their careers and, by extensi...
-- [Collaboration.Ai : Senior Software Engineer](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)  
-  We Work Remotely | posted Dec 16 18:35 UTC | score 14 | ai integration, postgresql, anthropic, workflow, agents, claude
-  Fit: 19 | workflow repair; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to accelerate breakthroughs that transform industries, empower communities, and create a more sustainable future. We collaborate with organizations across the defense ecosystem, helping them navigate complex challenges and drive transformative change. To learn more about us, visit collaboration.ai. Our Products NetworkOS Netw...
 - [Cogstate: Consulting Pediatric Neurologist - US](https://himalayas.app/companies/cogstate/jobs/consulting-pediatric-neurologist-us)  
   Himalayas | posted Dec 18 23:55 UTC | score 3 | problem: data collection
   Fit: 17 | data collection; explicit hiring intent
