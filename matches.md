@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 09:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 09:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -130,11 +130,6 @@ Updated 2026-12-19 09:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview Beech Valley is seeking experienced deal desk professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic deal desk problems based on your own work experience: pricing non-standard quotes, calc...
-- [Kentro: Remote Platform Analyst (VA ESOM)](https://himalayas.app/companies/kentro/jobs/remote-platform-analyst-va-esom)  
-  Himalayas | posted Dec 16 09:24 UTC | score 3 | **USD 94300 to 134700/annual** | automation, javascript, workflow
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview Thank you for considering IT Concepts dba Kentro, where innovation drives opportunity and collaboration leads to success. Our dynamic community of experts is fully committed to advancing our customers' missions, fostering professional growth, and making a positive impact on our communities. By joining our supportive community, you will find that Kentro is dedicated to your personal and professional development. Together, we can drive meaningful change, spark innovation, and achieve extraordinary milestones. Kentro is seeking a Platform Analyst – Workflows to support the Veterans Be...
 - [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
   Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
   Fit: 4 | budget stated, verify scope and currency
