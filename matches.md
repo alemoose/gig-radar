@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 14:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 14:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-19 14:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > programming About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â Â Want to be part...
-- [Creative Information Technology, Inc.: Jira Consultant - Remote](https://himalayas.app/companies/creative-information-technology-inc/jobs/jira-consultant-remote)  
-  Himalayas | posted Dec 16 14:21 UTC | score 4 | automation, agents, claude, ai
-  Fit: 8 | explicit hiring intent; small scope signal
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Jira Consultant - RemoteAbout us Creative Information Technology Inc (CITI) is an esteemed IT enterprise renowned for its exceptional customer service and innovation. We serve both government and commercial sectors, offering a range of solutions such as Healthcare IT, Human Services, Identity Credentialing, Cloud Computing, and Big Data Analytics. With clients in the US and abroad, we hold key contract vehicles including GSA IT Schedule 70, NIH CIO-SP3, GSA Alliant, and DHS-Eagle II. Join us in driving growth and seizing new business opportunities.Role and Responsibilities State of Hawaii i...
 - [VivSoft Technologies: SAP S/4HANA Technical Data and Integration SME](https://himalayas.app/companies/vivsoft-technologies/jobs/sap-s-4hana-technical-data-and-integration-sme)  
   Himalayas | posted Dec 18 22:14 UTC | score 3 | data extraction, automation, ai
   Fit: 7 | explicit hiring intent
