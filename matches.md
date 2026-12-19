@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 08:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 08:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-19 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > programming About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â Â Want to be part...
-- [Herd North America: Senior Graphic Designer](https://himalayas.app/companies/herd-north-america/jobs/senior-graphic-designer)  
-  Himalayas | posted Dec 16 08:30 UTC | score 5 | **USD 75 to 75/hourly** | workflow, ai, problem: website build
-  Fit: 9 | website build; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Canada, United States; seniority requirement needs review
-  > Senior Graphic Designer – B2B & ManufacturingPart-Time Contract | Fully Remote | Canada and United StatesWho We Are: At HERD, we are dedicated to creating products that improve the lives of hardworking people in the transportation industry by enhancing vehicle productivity, fleet operations, driver experience, and safety. HERD employees are empowered to leverage their talents to make life better. We unapologetically challenge our people to be on a journey of ongoing self-improvement and value creation. Our Development and Value Discussions (DVD) program helps employees unleash their potenti...
 - [Creative Information Technology, Inc.: Jira Consultant - Remote](https://himalayas.app/companies/creative-information-technology-inc/jobs/jira-consultant-remote)  
   Himalayas | posted Dec 16 14:21 UTC | score 4 | automation, agents, claude, ai
   Fit: 8 | explicit hiring intent; small scope signal
