@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 07:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 07:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,6 +45,11 @@ Updated 2026-12-19 07:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
+- [AppGate Cybersecurity, Inc.: Director of AI Operations](https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215)  
+  Remote OK | posted Dec 18 07:40 UTC | score 3 | **$205,000-$210,000** | automation, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > devops About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role The Director of AI Operations is responsible for establishing, leading and continuously evolving AppGateâs enterprise framework for the governance, engineering, validation, and operational management of AI-generat...
 - [DeVry University: Visiting Professor for Artificial Intelligence Online](https://himalayas.app/companies/devry-university/jobs/visiting-professor-for-artificial-intelligence-online-7526252945)  
   Himalayas | posted Dec 18 00:01 UTC | score 3 | **$1500-$2700** | full-stack, python, ai
   Fit: 10 | budget stated, verify scope and currency
