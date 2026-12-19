@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -120,11 +120,6 @@ Updated 2026-12-19 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
   > Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week Clera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution. Your work Assess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes. Compare agent outputs and explain which approach is technically stronger, including trade-offs and limitations. Deve...
-- [Tier One Technologies: DAE/SI Cyber Threat Analyst](https://himalayas.app/companies/tier-one-technologies/jobs/dae-si-cyber-threat-analyst)  
-  Himalayas | posted Dec 16 19:35 UTC | score 4 | api integration, automation, python, ai
-  Fit: 3 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Overview Tier One Technologies is looking for a Detection & Automation Engineering (DAE) / Super Intelligence (SI) Cyber Threat Analyst to support CISO Operations in designing, implementing, and maintaining automated/Super Intelligence security detection, integration capabilities across enterprise security monitoring technologies for our direct US Government client. This semi-remote Contract-to-Hire position can start in Falls Church, VA, Raleigh, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. R...
 - [SGS: Global Key Account Manager - Textiles](https://weworkremotely.com/remote-jobs/sgs-global-key-account-manager-textiles?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 18 19:20 UTC | score 3 | **$110,000 to $120,000** | full-stack, prompt, react
   Fit: 0 | budget stated, verify scope and currency
