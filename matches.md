@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 00:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 01:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,6 +70,11 @@ Updated 2026-12-19 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Deccan AI is seeking qualified native US English speakers currently residing in the United States to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to US English language conventions and cultural contexts.Project Scope Country: United States Language: English (US) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android...
+- [Xsolla: IT Procurement Specialist](https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122)  
+  Remote OK | posted Dec 18 01:00 UTC | score 5 | **$25k** | google sheets, chatgpt, claude, saas, ai
+  Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > other ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to...
 - [Netomi: SDE II Frontend (Contract)](https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086)  
   Remote OK | posted Dec 17 06:40 UTC | score 7 | automation, javascript, typescript, agents, react, saas
   Fit: 9 | explicit hiring intent
