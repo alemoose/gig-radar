@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-19 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | data collection; explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
-- [Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract](https://news.ycombinator.com/item?id=50916734)  
-  HN Who is hiring | posted Dec 16 08:54 UTC | score 6 | full-stack, javascript, typescript, python, ai
-  Fit: 17 | explicit hiring intent
-  Check: budget unknown
-  > Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities. We're looking for experienced software developers to contribute to programming-focused AI projects. Work includes writing code examples, reviewing AI-generated code, creating programming challenges and test cases, and evaluating model responses. We're open to full-stack, backend, frontend,...
 - [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
   Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
