@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 19:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-19 20:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -110,11 +110,6 @@ Updated 2026-12-19 19:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | budget stated, verify scope and currency; small scope signal
   Check: dollar currency unverified; seniority requirement needs review
   > programming Deal Desk Manager (US)About the Role As a Deal Desk Manager at ClickHouse, you will be the day-to-day owner of how we structure, price, negotiate, and close complex deals for our US field teams. You will sit inside Revenue Operations and work alongside account teams, Sales leadership, Finance, Legal, Revenue Accounting, and Product to turn our usage-based model into proposals that win with customers and protect margin. You will pair deal-by-deal advisory work with building the playbooks, workflows, and automation that make good deals repeatable and keep standard deals off your d...
-- [Beech Valley Solutions: Deal Desk Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/deal-desk-expert-ai-training)  
-  Himalayas | posted Dec 16 19:51 UTC | score 3 | **USD 50 to 70/hourly** | saas, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview Beech Valley is seeking experienced deal desk professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic deal desk problems based on your own work experience: pricing non-standard quotes, calc...
 - [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
   Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
   Fit: 4 | budget stated, verify scope and currency
