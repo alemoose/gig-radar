@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 19:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -140,8 +140,3 @@ Updated 2026-12-20 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Cyber Operations Lead Location: Remote in USContractRole purpose: Lead day-to-day security operations across Hines' global estate. This person detects, investigates, and contains threats, runs a mature 24x7 SOC model (in-house, managed or hybrid), and keeps operations aligned with business risk, regulatory duties, and investor expectations.Key responsibilities: SOC leadership: Run 24x7 monitoring, triage, and escalation across regions. Manage analysts and any MSSP or MDR partners against agreed SLAs. Incident response: Own the incident response playbooks, lead major incidents from detection...
-- [Datavant: Profee Coding Consultant, PRN - Surgery Coder](https://himalayas.app/companies/datavant/jobs/profee-coding-consultant-prn-surgery-coder)  
-  Himalayas | posted Dec 17 18:55 UTC | score 4 | **USD 20 to 28/hourly** | ai, problem: data collection
-  Fit: -8 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: United States; seniority requirement needs review
-  > Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s request for their medical records to powering the AI revolution in healthcare, Datavanters are building the future of how data is connected and used to improve health. By joining Datavant today, you’re stepping onto a driven and highly colla...
