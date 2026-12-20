@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 11:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 11:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-12-20 11:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Policy & Legislative Tracking Associate (Fully Remote: Permanent & Temporary Opportunities) Voting Rights Lab Location: Remote, U.S.-based Classification: Full-time, Exempt, 40 hours per week Term: Permanent, or Temporary, 4-6 months, ideally starting in early January 2027 Reporting to: Director of Legislative Tracking Managing: N/A Travel: Minimal, occasional travel for team gatherings or conferences Voting Rights Lab Overview Voting Rights Lab, a national nonpartisan 501(c)(3) organization, and its 501(c)(4) affiliate are fighting the state-level battles that will shape elections in 2028...
-- [Springboard: Lecturer, AI for Programmers](https://himalayas.app/companies/springboard/jobs/lecturer-ai-for-programmers)  
-  Himalayas | posted Dec 17 11:06 UTC | score 7 | typescript, agents, prompt, python, llm, ai
-  Fit: 19 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > The Company At Springboard, we’re on a mission to bridge the world’s skills gap, offering transformative online education in data science, UI/UX design, machine learning, and coding. Our courses may be tech-enabled, but we're ultimately human-centric: each student taps into a vast community throughout their time with us, engaging with fellow students, industry-expert mentors, student advisors, and career coaches, the goal of which is to successfully transition students into their dream job. Through this hybrid approach, we’ve helped thousands of learners revamp their careers and, by extensi...
 - [Prointegrate: Software Engineer - Backend](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend)  
   Himalayas | posted Dec 19 22:50 UTC | score 3 | typescript, workflow, ai
   Fit: 17 | explicit hiring intent
