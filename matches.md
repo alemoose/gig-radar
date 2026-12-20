@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 22:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 22:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-20 22:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: United States
   > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
-- [Deccan AI: Native Canadian English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project)  
-  Himalayas | posted Dec 17 22:19 UTC | score 4 | **USD 45 to 45/hourly** | ai agent, gemini, ai
-  Fit: 12 | budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
 - [Prointegrate: Remote Business Analyst, Excel and Forecasting (US) - Remote](https://himalayas.app/companies/prointegrate/jobs/remote-business-analyst-excel-and-forecasting-us-remote)  
   Himalayas | posted Dec 19 22:46 UTC | score 3 | **USD 25 to 45/hourly** | agents, claude, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
