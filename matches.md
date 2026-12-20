@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 06:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 06:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-20 06:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > The Company At Springboard, we’re on a mission to bridge the world’s skills gap, offering transformative online education in data science, UI/UX design, machine learning, and coding. Our courses may be tech-enabled, but we're ultimately human-centric: each student taps into a vast community throughout their time with us, engaging with fellow students, industry-expert mentors, student advisors, and career coaches, the goal of which is to successfully transition students into their dream job. Through this hybrid approach, we’ve helped thousands of learners revamp their careers and, by extensi...
-- [MKS2 Technologies: Test Engineer (Cloud & Data Systems)](https://himalayas.app/companies/mks2-technologies/jobs/test-engineer-cloud-data-systems)  
-  Himalayas | posted Dec 20 00:29 UTC | score 3 | automation, python, ai
-  Fit: 18 | posted within 6 hours
-  Check: budget unknown; check eligibility: United States
-  > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
 - [Prointegrate: Software Engineer - Backend](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend)  
   Himalayas | posted Dec 19 22:50 UTC | score 3 | typescript, workflow, ai
   Fit: 17 | explicit hiring intent
@@ -70,6 +65,11 @@ Updated 2026-12-20 06:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Job Description ICF is hiring flexible On-Call Bilingual REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This...
+- [MKS2 Technologies: Test Engineer (Cloud & Data Systems)](https://himalayas.app/companies/mks2-technologies/jobs/test-engineer-cloud-data-systems)  
+  Himalayas | posted Dec 20 00:29 UTC | score 3 | automation, python, ai
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: United States
+  > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
 - [Prointegrate: Backend Engineer](https://himalayas.app/companies/prointegrate/jobs/backend-engineer)  
   Himalayas | posted Dec 19 22:44 UTC | score 3 | postgresql, python, ai
   Fit: 12 | 
