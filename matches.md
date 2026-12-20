@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-20 21:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 21:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Lattice: GTM Engineer (Temporary)](https://himalayas.app/companies/lattice/jobs/gtm-engineer-temporary)  
-  Himalayas | posted Dec 19 21:26 UTC | score 11 | **USD 68 to 75/hourly** | automation, automate, workflow, agents, claude, openai
-  Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > This is GTM at Lattice We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems. This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications. This role sits at the intersection of Go-to-Market, Revenu...
 - [Prointegrate: Astrophysics Experts - Remote](https://himalayas.app/companies/prointegrate/jobs/astrophysics-experts-remote)  
   Himalayas | posted Dec 19 22:48 UTC | score 5 | **USD 60 to 120/hourly** | automate, workflow, agents, python, ai
   Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
@@ -30,6 +25,11 @@ Updated 2026-12-20 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Policy & Legislative Tracking Associate (Fully Remote: Permanent & Temporary Opportunities) Voting Rights Lab Location: Remote, U.S.-based Classification: Full-time, Exempt, 40 hours per week Term: Permanent, or Temporary, 4-6 months, ideally starting in early January 2027 Reporting to: Director of Legislative Tracking Managing: N/A Travel: Minimal, occasional travel for team gatherings or conferences Voting Rights Lab Overview Voting Rights Lab, a national nonpartisan 501(c)(3) organization, and its 501(c)(4) affiliate are fighting the state-level battles that will shape elections in 2028...
+- [Lattice: GTM Engineer (Temporary)](https://himalayas.app/companies/lattice/jobs/gtm-engineer-temporary)  
+  Himalayas | posted Dec 19 21:26 UTC | score 11 | **USD 68 to 75/hourly** | automation, automate, workflow, agents, claude, openai
+  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > This is GTM at Lattice We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems. This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications. This role sits at the intersection of Go-to-Market, Revenu...
 - [Prointegrate: Software Engineer - Backend](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend)  
   Himalayas | posted Dec 19 22:50 UTC | score 3 | typescript, workflow, ai
   Fit: 17 | explicit hiring intent
@@ -115,11 +115,6 @@ Updated 2026-12-20 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview MSQ DX is seeking a Certified Senior Scrum Master to join our growing delivery organization in a 1099 contractor capacity. This role supports multiple Agile teams across concurrent projects and plays a key leadership role in driving Agile and Lean practices at scale to ensure predictable, high-quality delivery outcomes. The Senior Scrum Master is engaged from project inception through delivery and serves as a servant leader, coach, and change agent. This role partners closely with Project Managers and senior stakeholders to improve delivery execution, team maturity, and cross-team...
-- [ION Group: Freelance Credit Analyst, North America](https://himalayas.app/companies/ion-group/jobs/freelance-credit-analyst-north-america)  
-  Himalayas | posted Dec 19 21:25 UTC | score 3 | automation, workflow, claude
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > The Role Debtwire is seeking an experienced freelance Credit Analyst to cover North American companies. The analyst will provide income statement, cash flow, balance sheet and industry analysis on US and Canadian issuers of high yield bonds and leveraged loans. These companies generally have debt of USD 150m to USD 5bn and are primarily in industries that are stressed, distressed or in transition. The analyst will also provide analysis on the trading of securities and on macro events that affect the companies we cover. The analysis is published in reports for subscribers of Debtwire and oth...
 - [VivSoft Technologies: SAP S/4HANA Technical Data and Integration SME](https://himalayas.app/companies/vivsoft-technologies/jobs/sap-s-4hana-technical-data-and-integration-sme)  
   Himalayas | posted Dec 18 22:14 UTC | score 3 | data extraction, automation, ai
   Fit: 1 | explicit hiring intent
@@ -130,3 +125,8 @@ Updated 2026-12-20 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Fairfield, NJ, United States Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services. Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We enc...
+- [ION Group: Freelance Credit Analyst, North America](https://himalayas.app/companies/ion-group/jobs/freelance-credit-analyst-north-america)  
+  Himalayas | posted Dec 19 21:25 UTC | score 3 | automation, workflow, claude
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > The Role Debtwire is seeking an experienced freelance Credit Analyst to cover North American companies. The analyst will provide income statement, cash flow, balance sheet and industry analysis on US and Canadian issuers of high yield bonds and leveraged loans. These companies generally have debt of USD 150m to USD 5bn and are primarily in industries that are stressed, distressed or in transition. The analyst will also provide analysis on the trading of securities and on macro events that affect the companies we cover. The analysis is published in reports for subscribers of Debtwire and oth...
