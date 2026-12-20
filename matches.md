@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 00:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -105,11 +105,6 @@ Updated 2026-12-20 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | budget stated, verify scope and currency; small scope signal
   Check: dollar currency unverified; seniority requirement needs review
   > programming Deal Desk Manager (US)About the Role As a Deal Desk Manager at ClickHouse, you will be the day-to-day owner of how we structure, price, negotiate, and close complex deals for our US field teams. You will sit inside Revenue Operations and work alongside account teams, Sales leadership, Finance, Legal, Revenue Accounting, and Product to turn our usage-based model into proposals that win with customers and protect margin. You will pair deal-by-deal advisory work with building the playbooks, workflows, and automation that make good deals repeatable and keep standard deals off your d...
-- [Clera: Senior Software Engineer – AI Code Evaluation (Freelance Project)](https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation)  
-  Himalayas | posted Dec 17 00:38 UTC | score 5 | **$100** | typescript, agents, python, ai
-  Fit: 4 | budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; check eligibility: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States; seniority requirement needs review
-  > Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week Clera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution. Your work Assess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes. Compare agent outputs and explain which approach is technically stronger, including trade-offs and limitations. Deve...
 - [VivSoft Technologies: SAP S/4HANA Technical Data and Integration SME](https://himalayas.app/companies/vivsoft-technologies/jobs/sap-s-4hana-technical-data-and-integration-sme)  
   Himalayas | posted Dec 18 22:14 UTC | score 3 | data extraction, automation, ai
   Fit: 1 | explicit hiring intent
