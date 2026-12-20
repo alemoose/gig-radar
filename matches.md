@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 06:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 06:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -130,11 +130,6 @@ Updated 2026-12-20 06:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > other ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to...
-- [Netomi: SDE II Frontend (Contract)](https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086)  
-  Remote OK | posted Dec 17 06:40 UTC | score 7 | automation, javascript, typescript, agents, react, saas
-  Fit: 9 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > programming About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â Â Want to be part...
 - [Reddit: Senior Business Engineer - Ads](https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255)  
   Remote OK | posted Dec 19 03:20 UTC | score 4 | **$180,200** | javascript, node.js, python, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
