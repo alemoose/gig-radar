@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-19 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 00:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-19 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > The Company At Springboard, we’re on a mission to bridge the world’s skills gap, offering transformative online education in data science, UI/UX design, machine learning, and coding. Our courses may be tech-enabled, but we're ultimately human-centric: each student taps into a vast community throughout their time with us, engaging with fellow students, industry-expert mentors, student advisors, and career coaches, the goal of which is to successfully transition students into their dream job. Through this hybrid approach, we’ve helped thousands of learners revamp their careers and, by extensi...
-- [Cogstate: Consulting Pediatric Neurologist - US](https://himalayas.app/companies/cogstate/jobs/consulting-pediatric-neurologist-us)  
-  Himalayas | posted Dec 18 23:55 UTC | score 3 | problem: data collection
-  Fit: 17 | data collection; explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
 - [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
   Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
@@ -35,6 +30,11 @@ Updated 2026-12-19 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project. Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.Project Scope Country: Canada Language: English (Canada) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or iOS) E...
+- [Cogstate: Consulting Pediatric Neurologist - US](https://himalayas.app/companies/cogstate/jobs/consulting-pediatric-neurologist-us)  
+  Himalayas | posted Dec 18 23:55 UTC | score 3 | problem: data collection
+  Fit: 11 | data collection; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
 - [AppGate Cybersecurity, Inc.: Director of AI Operations](https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215)  
   Remote OK | posted Dec 18 07:40 UTC | score 3 | **$205,000-$210,000** | automation, ai
   Fit: 10 | budget stated, verify scope and currency
