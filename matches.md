@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 22:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,21 +10,11 @@ Updated 2026-12-20 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Astronomy/Astrophysics Expert Pay: $60–$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for a highly skilled Materials Science Expert to contribute to an AI training project involving computational materials science, materials modeling, scientific simulation, and Python. Other coding languages like C++, MATLAB, etc. are acceptable. The work involves creating, solving, reviewing, and validating engineering tasks related to material structures, properties,...
-- [Prointegrate: Software Engineer - Backend - Remote](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend-remote)  
-  Himalayas | posted Dec 19 22:43 UTC | score 4 | **USD 50 to 100/hourly** | typescript, workflow, python, ai
-  Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Pay: $50–100 Time per task: 5 hours for trainers and 1.5 hours for reviewers Engagement: Project-based — paid per approved task Commitment: ~15 hours per week Location: Fully remote You’ll need: Hands-on expertise in at least one of Python, Java, Rust, Go, C++, or TypeScript Your tasks: Build challenging coding problems from real repositories, with reproducible environments and verifiers Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineeri...
 - [Tilt: Senior Manager, AI-Enabled Operations](https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157)  
   Remote OK | posted Dec 18 05:00 UTC | score 14 | **$160,000 to $190,000/yr** | automation, ai agent, automate, workflow, agents, claude
   Fit: 23 | lead intake; workflow repair; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide, we're not just changing how people access financial products â we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity Tilt is seeking a Senior Manager, AI-Enabled Operations to lead the AI agent and automation work behind our member support...
-- [Voting Rights Lab: Policy & Legislative Tracking Associate (Remote, Permanent & Temporary Roles)](https://himalayas.app/companies/voting-rights-lab/jobs/policy-legislative-tracking-associate-remote-permanent-temporary-roles)  
-  Himalayas | posted Dec 19 22:39 UTC | score 3 | **USD 90000 to 110000/annual** | airtable, workflow, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Policy & Legislative Tracking Associate (Fully Remote: Permanent & Temporary Opportunities) Voting Rights Lab Location: Remote, U.S.-based Classification: Full-time, Exempt, 40 hours per week Term: Permanent, or Temporary, 4-6 months, ideally starting in early January 2027 Reporting to: Director of Legislative Tracking Managing: N/A Travel: Minimal, occasional travel for team gatherings or conferences Voting Rights Lab Overview Voting Rights Lab, a national nonpartisan 501(c)(3) organization, and its 501(c)(4) affiliate are fighting the state-level battles that will shape elections in 2028...
 - [Lattice: GTM Engineer (Temporary)](https://himalayas.app/companies/lattice/jobs/gtm-engineer-temporary)  
   Himalayas | posted Dec 19 21:26 UTC | score 11 | **USD 68 to 75/hourly** | automation, automate, workflow, agents, claude, openai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
@@ -35,6 +25,11 @@ Updated 2026-12-20 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineering problems: tracking down subtle bugs, building non-trivial features, refactoring, and optimizing performance. Each task means defining the problem, building a reproducible environment, and writing a reference solution.Scope of Work Create realistic, challenging coding tasks for frontier AI models, drawn from repositories you know well. Design problems that require real engineering skill...
+- [Prointegrate: Software Engineer - Backend - Remote](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend-remote)  
+  Himalayas | posted Dec 19 22:43 UTC | score 4 | **USD 50 to 100/hourly** | typescript, workflow, python, ai
+  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Pay: $50–100 Time per task: 5 hours for trainers and 1.5 hours for reviewers Engagement: Project-based — paid per approved task Commitment: ~15 hours per week Location: Fully remote You’ll need: Hands-on expertise in at least one of Python, Java, Rust, Go, C++, or TypeScript Your tasks: Build challenging coding problems from real repositories, with reproducible environments and verifiers Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineeri...
 - [Didomi: Commercial Counsel (Part-Time)](https://himalayas.app/companies/didomi/jobs/commercial-counsel-part-time)  
   Himalayas | posted Dec 19 19:42 UTC | score 4 | **USD 95000 to 110000/annual** | chatgpt, claude, saas, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -45,21 +40,16 @@ Updated 2026-12-20 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Job Description ICF is hiring flexible On-Call REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This role is f...
+- [Voting Rights Lab: Policy & Legislative Tracking Associate (Remote, Permanent & Temporary Roles)](https://himalayas.app/companies/voting-rights-lab/jobs/policy-legislative-tracking-associate-remote-permanent-temporary-roles)  
+  Himalayas | posted Dec 19 22:39 UTC | score 3 | **USD 90000 to 110000/annual** | airtable, workflow, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Policy & Legislative Tracking Associate (Fully Remote: Permanent & Temporary Opportunities) Voting Rights Lab Location: Remote, U.S.-based Classification: Full-time, Exempt, 40 hours per week Term: Permanent, or Temporary, 4-6 months, ideally starting in early January 2027 Reporting to: Director of Legislative Tracking Managing: N/A Travel: Minimal, occasional travel for team gatherings or conferences Voting Rights Lab Overview Voting Rights Lab, a national nonpartisan 501(c)(3) organization, and its 501(c)(4) affiliate are fighting the state-level battles that will shape elections in 2028...
 - [MKS2 Technologies: Test Engineer (Cloud & Data Systems)](https://himalayas.app/companies/mks2-technologies/jobs/test-engineer-cloud-data-systems)  
   Himalayas | posted Dec 20 00:29 UTC | score 3 | automation, python, ai
   Fit: 12 | 
   Check: budget unknown; check eligibility: United States
   > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
-- [Prointegrate: Backend Engineer](https://himalayas.app/companies/prointegrate/jobs/backend-engineer)  
-  Himalayas | posted Dec 19 22:44 UTC | score 3 | postgresql, python, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: United States
-  > Job Title: Backend Engineer Job Type: Contractor Location: Remote Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Key Responsibilities: Design, develop, and maintain robust backend services and APIs leveraging Python, Java, FastAPI, and related frameworks. Architect scalable systems using microservices to ensure performance and reliability in cloud environments. Model,...
-- [Prointegrate: Backend C#/.NET Developer](https://himalayas.app/companies/prointegrate/jobs/backend-c-net-developer)  
-  Himalayas | posted Dec 19 22:42 UTC | score 3 | agents, llm, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: United States
-  > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
 - [Prointegrate: Remote Business Analyst, Excel and Forecasting (US) - Remote](https://himalayas.app/companies/prointegrate/jobs/remote-business-analyst-excel-and-forecasting-us-remote)  
   Himalayas | posted Dec 19 22:46 UTC | score 3 | **USD 25 to 45/hourly** | agents, claude, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
@@ -100,11 +90,16 @@ Updated 2026-12-20 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Reddit is entering a period of unprecedented innovation and growthâand thereâs never been a more exciting time to join. The...
-- [MSQ DX: Senior Scrum Master (1099 | Contractor)](https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor)  
-  Himalayas | posted Dec 17 22:31 UTC | score 3 | **USD 60 to 68/hourly** | problem: data collection
-  Fit: 5 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview MSQ DX is seeking a Certified Senior Scrum Master to join our growing delivery organization in a 1099 contractor capacity. This role supports multiple Agile teams across concurrent projects and plays a key leadership role in driving Agile and Lean practices at scale to ensure predictable, high-quality delivery outcomes. The Senior Scrum Master is engaged from project inception through delivery and serves as a servant leader, coach, and change agent. This role partners closely with Project Managers and senior stakeholders to improve delivery execution, team maturity, and cross-team...
+- [Prointegrate: Backend Engineer](https://himalayas.app/companies/prointegrate/jobs/backend-engineer)  
+  Himalayas | posted Dec 19 22:44 UTC | score 3 | postgresql, python, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: United States
+  > Job Title: Backend Engineer Job Type: Contractor Location: Remote Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Key Responsibilities: Design, develop, and maintain robust backend services and APIs leveraging Python, Java, FastAPI, and related frameworks. Architect scalable systems using microservices to ensure performance and reliability in cloud environments. Model,...
+- [Prointegrate: Backend C#/.NET Developer](https://himalayas.app/companies/prointegrate/jobs/backend-c-net-developer)  
+  Himalayas | posted Dec 19 22:42 UTC | score 3 | agents, llm, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: United States
+  > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
 - [VivSoft Technologies: SAP S/4HANA Technical Data and Integration SME](https://himalayas.app/companies/vivsoft-technologies/jobs/sap-s-4hana-technical-data-and-integration-sme)  
   Himalayas | posted Dec 18 22:14 UTC | score 3 | data extraction, automation, ai
   Fit: 1 | explicit hiring intent
