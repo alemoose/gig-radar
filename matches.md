@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 01:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 01:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-20 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 29 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Pay: $50–100 Time per task: 5 hours for trainers and 1.5 hours for reviewers Engagement: Project-based — paid per approved task Commitment: ~15 hours per week Location: Fully remote You’ll need: Hands-on expertise in at least one of Python, Java, Rust, Go, C++, or TypeScript Your tasks: Build challenging coding problems from real repositories, with reproducible environments and verifiers Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineeri...
-- [Didomi: Commercial Counsel (Part-Time)](https://himalayas.app/companies/didomi/jobs/commercial-counsel-part-time)  
-  Himalayas | posted Dec 19 19:42 UTC | score 4 | **USD 95000 to 110000/annual** | chatgpt, claude, saas, ai
-  Fit: 29 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Didomi helps organizations collect, store, and leverage user choices across multiple channels, increasing precision in marketing and advertising operations and building trust through transparent data practices. Through a comprehensive software platform and premium support services, Didomi enables large corporations to optimize the collection and activation of user choice data, monitor vendor and tracker activity, and reduce compliance risk under global privacy regulations. Following the 2025 acquisitions of Addingwell and Sourcepoint, Didomi has strengthened its end-to- end capabilities acr...
 - [Guidewire: AI Business Architect -Global Performance Solutions](https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100)  
   Remote OK | posted Dec 17 11:20 UTC | score 10 | **$132,000 - $198,000** | automation, agents, prompt, llm, rag, ai
   Fit: 29 | API connection; explicit hiring intent; budget stated, verify scope and currency
@@ -40,6 +35,11 @@ Updated 2026-12-20 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineering problems: tracking down subtle bugs, building non-trivial features, refactoring, and optimizing performance. Each task means defining the problem, building a reproducible environment, and writing a reference solution.Scope of Work Create realistic, challenging coding tasks for frontier AI models, drawn from repositories you know well. Design problems that require real engineering skill...
+- [Didomi: Commercial Counsel (Part-Time)](https://himalayas.app/companies/didomi/jobs/commercial-counsel-part-time)  
+  Himalayas | posted Dec 19 19:42 UTC | score 4 | **USD 95000 to 110000/annual** | chatgpt, claude, saas, ai
+  Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Didomi helps organizations collect, store, and leverage user choices across multiple channels, increasing precision in marketing and advertising operations and building trust through transparent data practices. Through a comprehensive software platform and premium support services, Didomi enables large corporations to optimize the collection and activation of user choice data, monitor vendor and tracker activity, and reduce compliance risk under global privacy regulations. Following the 2025 acquisitions of Addingwell and Sourcepoint, Didomi has strengthened its end-to- end capabilities acr...
 - [ICF: Survey Interviewer](https://himalayas.app/companies/icf/jobs/survey-interviewer)  
   Himalayas | posted Dec 19 17:51 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
   Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
