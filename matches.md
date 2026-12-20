@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 17:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 17:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-20 17:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About the Role Club Athletic is a community-first fitness brand built on Squad Training: people who train together, twice a week, at a set time, with a dedicated coach. We're looking for a seasoned closer. You're relentless in pursuit, warm in conversation, and skilled at turning objections into signatures. You don't wait for deals to happen. You make them happen. As a part-time Membership Advisor, you are a dedicated closer. Our SDRs handle first outreach, and you'll step in on initial touchpoints when needed to keep leads moving. This is a high-volume sales role. You'll spend most of your...
-- [ICF: Bilingual Survey Interviewer (English/Spanish)](https://himalayas.app/companies/icf/jobs/bilingual-survey-interviewer-english-spanish)  
-  Himalayas | posted Dec 19 17:42 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
-  Fit: 13 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Job Description ICF is hiring flexible On-Call Bilingual REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This...
 - [MKS2 Technologies: Test Engineer (Cloud & Data Systems)](https://himalayas.app/companies/mks2-technologies/jobs/test-engineer-cloud-data-systems)  
   Himalayas | posted Dec 20 00:29 UTC | score 3 | automation, python, ai
   Fit: 12 | 
@@ -110,6 +105,11 @@ Updated 2026-12-20 17:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > other ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to...
+- [ICF: Bilingual Survey Interviewer (English/Spanish)](https://himalayas.app/companies/icf/jobs/bilingual-survey-interviewer-english-spanish)  
+  Himalayas | posted Dec 19 17:42 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
+  Fit: 7 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Job Description ICF is hiring flexible On-Call Bilingual REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This...
 - [Reddit: Senior Business Engineer - Ads](https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255)  
   Remote OK | posted Dec 19 03:20 UTC | score 4 | **$180,200** | javascript, node.js, python, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
