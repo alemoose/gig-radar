@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 18:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 18:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -110,11 +110,6 @@ Updated 2026-12-20 18:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Reddit is entering a period of unprecedented innovation and growthâand thereâs never been a more exciting time to join. The...
-- [Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor](https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor)  
-  Himalayas | posted Dec 17 18:34 UTC | score 3 | automate, claude, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: United States
-  > Project Title: Legal Operations and Solutions Engineering Client: Braeburn Contractor Status: Independent Contractor (1099) Remote (Eastern time) Engagement: Contract (independent contractor), up to 20 hours per week Primary Liaison: General Counsel (Engagement Sponsor) Location: Remote; Eastern timeEngagement Objective: Braeburn's Legal team already has Ironclad in place and needs an engineer to build what comes next. Working with the Legal team up to 20 hours per week, the contractor will map how Legal actually works, find the gaps in our systems, and close them with workflows, integratio...
 - [MSQ DX: Senior Scrum Master (1099 | Contractor)](https://himalayas.app/companies/msq-dx/jobs/senior-scrum-master-1099-contractor)  
   Himalayas | posted Dec 17 22:31 UTC | score 3 | **USD 60 to 68/hourly** | problem: data collection
   Fit: 5 | data collection; explicit hiring intent; budget stated, verify scope and currency
