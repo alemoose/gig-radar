@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-20 22:48 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Prointegrate: Astrophysics Experts - Remote](https://himalayas.app/companies/prointegrate/jobs/astrophysics-experts-remote)  
-  Himalayas | posted Dec 19 22:48 UTC | score 5 | **USD 60 to 120/hourly** | automate, workflow, agents, python, ai
-  Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Astronomy/Astrophysics Expert Pay: $60–$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for a highly skilled Materials Science Expert to contribute to an AI training project involving computational materials science, materials modeling, scientific simulation, and Python. Other coding languages like C++, MATLAB, etc. are acceptable. The work involves creating, solving, reviewing, and validating engineering tasks related to material structures, properties,...
 - [Tilt: Senior Manager, AI-Enabled Operations](https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157)  
   Remote OK | posted Dec 18 05:00 UTC | score 14 | **$160,000 to $190,000/yr** | automation, ai agent, automate, workflow, agents, claude
   Fit: 23 | lead intake; workflow repair; explicit hiring intent; budget stated, verify scope and currency
@@ -20,11 +15,11 @@ Updated 2026-12-20 22:48 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > This is GTM at Lattice We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems. This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications. This role sits at the intersection of Go-to-Market, Revenu...
-- [Prointegrate: Software Engineer - Backend](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend)  
-  Himalayas | posted Dec 19 22:50 UTC | score 3 | typescript, workflow, ai
-  Fit: 17 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineering problems: tracking down subtle bugs, building non-trivial features, refactoring, and optimizing performance. Each task means defining the problem, building a reproducible environment, and writing a reference solution.Scope of Work Create realistic, challenging coding tasks for frontier AI models, drawn from repositories you know well. Design problems that require real engineering skill...
+- [Prointegrate: Astrophysics Experts - Remote](https://himalayas.app/companies/prointegrate/jobs/astrophysics-experts-remote)  
+  Himalayas | posted Dec 19 22:48 UTC | score 5 | **USD 60 to 120/hourly** | automate, workflow, agents, python, ai
+  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Astronomy/Astrophysics Expert Pay: $60–$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for a highly skilled Materials Science Expert to contribute to an AI training project involving computational materials science, materials modeling, scientific simulation, and Python. Other coding languages like C++, MATLAB, etc. are acceptable. The work involves creating, solving, reviewing, and validating engineering tasks related to material structures, properties,...
 - [Prointegrate: Software Engineer - Backend - Remote](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend-remote)  
   Himalayas | posted Dec 19 22:43 UTC | score 4 | **USD 50 to 100/hourly** | typescript, workflow, python, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -50,6 +45,11 @@ Updated 2026-12-20 22:48 UTC. Projects first, ranked by fit and freshness.
   Fit: 12 | 
   Check: budget unknown; check eligibility: United States
   > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
+- [Prointegrate: Software Engineer - Backend](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend)  
+  Himalayas | posted Dec 19 22:50 UTC | score 3 | typescript, workflow, ai
+  Fit: 11 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineering problems: tracking down subtle bugs, building non-trivial features, refactoring, and optimizing performance. Each task means defining the problem, building a reproducible environment, and writing a reference solution.Scope of Work Create realistic, challenging coding tasks for frontier AI models, drawn from repositories you know well. Design problems that require real engineering skill...
 - [Cogstate: Consulting Pediatric Neurologist - US](https://himalayas.app/companies/cogstate/jobs/consulting-pediatric-neurologist-us)  
   Himalayas | posted Dec 18 23:55 UTC | score 3 | problem: data collection
   Fit: 11 | data collection; explicit hiring intent
