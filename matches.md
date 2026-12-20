@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 02:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 02:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -165,11 +165,6 @@ Updated 2026-12-20 02:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > senior marketing design full time content writing We are hiring a Head of Marketing & Communications to tell the garden3d story across the internet, from wherever in the world you happen to be. Original job posting linkðAbout garden3d We are worker owned creative collective, innovating on everything from brands and IRL communities to IoT devices and cross platform apps. We share profit, open source everything, spin out new businesses, and invest in exciting ideas through financial and/or in-kind contributions. Our client roster includes Google, Stripe, Figma, Hinge, Black Socialists in A...
-- [ClickHouse: Senior Deal Desk Manager](https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074)  
-  Remote OK | posted Dec 17 02:40 UTC | score 3 | **$150,000 to $200,000/yr** | automation, workflow, ai
-  Fit: 5 | budget stated, verify scope and currency; small scope signal
-  Check: dollar currency unverified; seniority requirement needs review
-  > programming Deal Desk Manager (US)About the Role As a Deal Desk Manager at ClickHouse, you will be the day-to-day owner of how we structure, price, negotiate, and close complex deals for our US field teams. You will sit inside Revenue Operations and work alongside account teams, Sales leadership, Finance, Legal, Revenue Accounting, and Product to turn our usage-based model into proposals that win with customers and protect margin. You will pair deal-by-deal advisory work with building the playbooks, workflows, and automation that make good deals repeatable and keep standard deals off your d...
 - [VivSoft Technologies: SAP S/4HANA Technical Data and Integration SME](https://himalayas.app/companies/vivsoft-technologies/jobs/sap-s-4hana-technical-data-and-integration-sme)  
   Himalayas | posted Dec 18 22:14 UTC | score 3 | data extraction, automation, ai
   Fit: 1 | explicit hiring intent
