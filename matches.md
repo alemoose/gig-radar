@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 00:01 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 00:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -135,11 +135,6 @@ Updated 2026-12-20 00:01 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Staff Electrical Engineer | 1099 Independent Contractor Dojo Five | Remote – Contiguous USAbout Dojo Five Dojo Five is an embedded engineering consultancy that helps product companies modernize, build, and ship connected devices. Our engineers work inside client teams on hardware at every scale, from a single microcontroller reading a few sensors to multi-board systems that pair application processors with MCUs, run AI inference at the edge, and juggle high-speed interfaces like MIPI and PCIe alongside cellular, Wi-Fi, and BLE radios. Across all of it, we bring a strong bias toward automati...
-- [RemoExperts: Paid MIT Research Study: Voice Interviews on AI and Public Policy (US Residents,](https://himalayas.app/companies/remoexperts/jobs/paid-mit-research-study-voice-interviews-on-ai-and-public-policy-us-residents)  
-  Himalayas | posted Dec 17 00:13 UTC | score 3 | **$10** | chatbot, ai
-  Fit: -7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: project budget below preferred floor; low budget: lock scope in writing, 50% upfront; check eligibility: United States; seniority requirement needs review
-  > Share your views and get paid. Researchers at MIT are looking for adults in the United States to take part in a paid research study on how people think through current issues: two topics on artificial intelligence and one on health care policy. There are no right or wrong answers. We want your honest opinions, in your own words. In each session, you will talk out loud with an AI interviewer (a chatbot) on a set topic for about 20 minutes, then complete a short survey. Your speech is transcribed automatically. It is not a scripted reading task, and no prior experience is needed. Your respons...
 - [Datavant: Profee Coding Consultant, PRN - Surgery Coder](https://himalayas.app/companies/datavant/jobs/profee-coding-consultant-prn-surgery-coder)  
   Himalayas | posted Dec 17 18:55 UTC | score 4 | **USD 20 to 28/hourly** | ai, problem: data collection
   Fit: -8 | data collection; explicit hiring intent; budget stated, verify scope and currency
