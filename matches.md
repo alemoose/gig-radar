@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-20 03:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 03:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Lattice: GTM Engineer (Temporary)](https://himalayas.app/companies/lattice/jobs/gtm-engineer-temporary)  
-  Himalayas | posted Dec 19 21:26 UTC | score 11 | **USD 68 to 75/hourly** | automation, automate, workflow, agents, claude, openai
-  Fit: 33 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > This is GTM at Lattice We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems. This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications. This role sits at the intersection of Go-to-Market, Revenu...
 - [Prointegrate: Astrophysics Experts - Remote](https://himalayas.app/companies/prointegrate/jobs/astrophysics-experts-remote)  
   Himalayas | posted Dec 19 22:48 UTC | score 5 | **USD 60 to 120/hourly** | automate, workflow, agents, python, ai
   Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
@@ -30,6 +25,11 @@ Updated 2026-12-20 03:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Policy & Legislative Tracking Associate (Fully Remote: Permanent & Temporary Opportunities) Voting Rights Lab Location: Remote, U.S.-based Classification: Full-time, Exempt, 40 hours per week Term: Permanent, or Temporary, 4-6 months, ideally starting in early January 2027 Reporting to: Director of Legislative Tracking Managing: N/A Travel: Minimal, occasional travel for team gatherings or conferences Voting Rights Lab Overview Voting Rights Lab, a national nonpartisan 501(c)(3) organization, and its 501(c)(4) affiliate are fighting the state-level battles that will shape elections in 2028...
+- [Lattice: GTM Engineer (Temporary)](https://himalayas.app/companies/lattice/jobs/gtm-engineer-temporary)  
+  Himalayas | posted Dec 19 21:26 UTC | score 11 | **USD 68 to 75/hourly** | automation, automate, workflow, agents, claude, openai
+  Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > This is GTM at Lattice We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems. This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications. This role sits at the intersection of Go-to-Market, Revenu...
 - [Prointegrate: Software Engineer - Backend](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend)  
   Himalayas | posted Dec 19 22:50 UTC | score 3 | typescript, workflow, ai
   Fit: 23 | posted within 6 hours; explicit hiring intent
@@ -135,11 +135,11 @@ Updated 2026-12-20 03:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > programming About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â Â Want to be part...
-- [ION Group: Freelance Credit Analyst, North America](https://himalayas.app/companies/ion-group/jobs/freelance-credit-analyst-north-america)  
-  Himalayas | posted Dec 19 21:25 UTC | score 3 | automation, workflow, claude
-  Fit: 8 | posted within 6 hours
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > The Role Debtwire is seeking an experienced freelance Credit Analyst to cover North American companies. The analyst will provide income statement, cash flow, balance sheet and industry analysis on US and Canadian issuers of high yield bonds and leveraged loans. These companies generally have debt of USD 150m to USD 5bn and are primarily in industries that are stressed, distressed or in transition. The analyst will also provide analysis on the trading of securities and on macro events that affect the companies we cover. The analysis is published in reports for subscribers of Debtwire and oth...
+- [Reddit: Senior Business Engineer - Ads](https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255)  
+  Remote OK | posted Dec 19 03:20 UTC | score 4 | **$180,200** | javascript, node.js, python, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > programming Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Reddit is entering a period of unprecedented innovation and growthâand thereâs never been a more exciting time to join. The...
 - [Braeburn: Legal Operations and Solutions Engineer (Fractional) - Contractor](https://himalayas.app/companies/braeburn/jobs/legal-operations-and-solutions-engineer-fractional-contractor)  
   Himalayas | posted Dec 17 18:34 UTC | score 3 | automate, claude, ai
   Fit: 6 | 
@@ -165,6 +165,11 @@ Updated 2026-12-20 03:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > senior marketing design full time content writing We are hiring a Head of Marketing & Communications to tell the garden3d story across the internet, from wherever in the world you happen to be. Original job posting linkðAbout garden3d We are worker owned creative collective, innovating on everything from brands and IRL communities to IoT devices and cross platform apps. We share profit, open source everything, spin out new businesses, and invest in exciting ideas through financial and/or in-kind contributions. Our client roster includes Google, Stripe, Figma, Hinge, Black Socialists in A...
+- [ION Group: Freelance Credit Analyst, North America](https://himalayas.app/companies/ion-group/jobs/freelance-credit-analyst-north-america)  
+  Himalayas | posted Dec 19 21:25 UTC | score 3 | automation, workflow, claude
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > The Role Debtwire is seeking an experienced freelance Credit Analyst to cover North American companies. The analyst will provide income statement, cash flow, balance sheet and industry analysis on US and Canadian issuers of high yield bonds and leveraged loans. These companies generally have debt of USD 150m to USD 5bn and are primarily in industries that are stressed, distressed or in transition. The analyst will also provide analysis on the trading of securities and on macro events that affect the companies we cover. The analysis is published in reports for subscribers of Debtwire and oth...
 - [VivSoft Technologies: SAP S/4HANA Technical Data and Integration SME](https://himalayas.app/companies/vivsoft-technologies/jobs/sap-s-4hana-technical-data-and-integration-sme)  
   Himalayas | posted Dec 18 22:14 UTC | score 3 | data extraction, automation, ai
   Fit: 1 | explicit hiring intent
