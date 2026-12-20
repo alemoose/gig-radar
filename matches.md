@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 18:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-20 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Didomi helps organizations collect, store, and leverage user choices across multiple channels, increasing precision in marketing and advertising operations and building trust through transparent data practices. Through a comprehensive software platform and premium support services, Didomi enables large corporations to optimize the collection and activation of user choice data, monitor vendor and tracker activity, and reduce compliance risk under global privacy regulations. Following the 2025 acquisitions of Addingwell and Sourcepoint, Didomi has strengthened its end-to- end capabilities acr...
-- [ICF: Survey Interviewer](https://himalayas.app/companies/icf/jobs/survey-interviewer)  
-  Himalayas | posted Dec 19 17:51 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
-  Fit: 23 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Job Description ICF is hiring flexible On-Call REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This role is f...
 - [Tilt: Senior Manager, AI-Enabled Operations](https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157)  
   Remote OK | posted Dec 18 05:00 UTC | score 14 | **$160,000 to $190,000/yr** | automation, ai agent, automate, workflow, agents, claude
   Fit: 23 | lead intake; workflow repair; explicit hiring intent; budget stated, verify scope and currency
@@ -45,6 +40,11 @@ Updated 2026-12-20 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineering problems: tracking down subtle bugs, building non-trivial features, refactoring, and optimizing performance. Each task means defining the problem, building a reproducible environment, and writing a reference solution.Scope of Work Create realistic, challenging coding tasks for frontier AI models, drawn from repositories you know well. Design problems that require real engineering skill...
+- [ICF: Survey Interviewer](https://himalayas.app/companies/icf/jobs/survey-interviewer)  
+  Himalayas | posted Dec 19 17:51 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
+  Fit: 17 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Job Description ICF is hiring flexible On-Call REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This role is f...
 - [The Athletic Clubs: Part-time Membership (Sales) Advisor](https://himalayas.app/companies/the-athletic-clubs/jobs/part-time-membership-sales-advisor)  
   Himalayas | posted Dec 17 18:02 UTC | score 3 | **USD 25 to 35/hourly** | problem: lead intake
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
