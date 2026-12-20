@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 03:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -185,11 +185,6 @@ Updated 2026-12-20 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Cyber Operations Lead Location: Remote in USContractRole purpose: Lead day-to-day security operations across Hines' global estate. This person detects, investigates, and contains threats, runs a mature 24x7 SOC model (in-house, managed or hybrid), and keeps operations aligned with business risk, regulatory duties, and investor expectations.Key responsibilities: SOC leadership: Run 24x7 monitoring, triage, and escalation across regions. Manage analysts and any MSSP or MDR partners against agreed SLAs. Incident response: Own the incident response playbooks, lead major incidents from detection...
-- [Dojo Five: Staff Electrical Engineer | 1099 Independent Contractor](https://himalayas.app/companies/dojo-five/jobs/staff-electrical-engineer-1099-independent-contractor)  
-  Himalayas | posted Dec 17 03:00 UTC | score 3 | automation, python, ai
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Staff Electrical Engineer | 1099 Independent Contractor Dojo Five | Remote – Contiguous USAbout Dojo Five Dojo Five is an embedded engineering consultancy that helps product companies modernize, build, and ship connected devices. Our engineers work inside client teams on hardware at every scale, from a single microcontroller reading a few sensors to multi-board systems that pair application processors with MCUs, run AI inference at the edge, and juggle high-speed interfaces like MIPI and PCIe alongside cellular, Wi-Fi, and BLE radios. Across all of it, we bring a strong bias toward automati...
 - [Datavant: Profee Coding Consultant, PRN - Surgery Coder](https://himalayas.app/companies/datavant/jobs/profee-coding-consultant-prn-surgery-coder)  
   Himalayas | posted Dec 17 18:55 UTC | score 4 | **USD 20 to 28/hourly** | ai, problem: data collection
   Fit: -8 | data collection; explicit hiring intent; budget stated, verify scope and currency
