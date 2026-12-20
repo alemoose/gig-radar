@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 13:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 13:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -105,16 +105,6 @@ Updated 2026-12-20 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
-- [Deccan AI: Native Canadian French Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project)  
-  Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > Deccan AI is seeking qualified native Canadian French speakers currently residing in Canada to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian French language conventions and cultural contexts.Project Scope Country: Canada Language: French (Canadian) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android or...
-- [Deccan AI: Native US English Speakers - Remote Freelance Project](https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project)  
-  Himalayas | posted Dec 17 13:06 UTC | score 3 | **USD 45 to 45/hourly** | gemini, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > Deccan AI is seeking qualified native US English speakers currently residing in the United States to participate in an AI Assistant Evaluation project. Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to US English language conventions and cultural contexts.Project Scope Country: United States Language: English (US) Total Evaluation Tasks: 200 Evaluation Platform: Mobile (Android...
 - [Xsolla: IT Procurement Specialist](https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122)  
   Remote OK | posted Dec 18 01:00 UTC | score 5 | **$25k** | google sheets, chatgpt, claude, saas, ai
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
