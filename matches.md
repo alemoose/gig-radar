@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 20:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 21:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -115,11 +115,6 @@ Updated 2026-12-20 20:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview MSQ DX is seeking a Certified Senior Scrum Master to join our growing delivery organization in a 1099 contractor capacity. This role supports multiple Agile teams across concurrent projects and plays a key leadership role in driving Agile and Lean practices at scale to ensure predictable, high-quality delivery outcomes. The Senior Scrum Master is engaged from project inception through delivery and serves as a servant leader, coach, and change agent. This role partners closely with Project Managers and senior stakeholders to improve delivery execution, team maturity, and cross-team...
-- [SCAN: Revenue Accounting Specialist - SCAN Temp](https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp)  
-  Himalayas | posted Dec 17 20:56 UTC | score 3 | **USD 44.42 to 76.51/hourly** | data extraction, automation, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Founded in 1977 as the Senior Care Action Network, SCAN began with a simple but radical idea: that older adults deserve to stay healthy and independent. That belief was championed by a group of community activists we still honor today as the “12 Angry Seniors.” Their mission continues to guide everything we do. Today, SCAN is a nonprofit health organization serving more than 500,000 people across Arizona, California, Nevada, New Mexico, Texas, and Washington, with over $8 billion in annual revenue. With nearly five decades of experience, we have built a distinctive, values-driven platform d...
 - [ION Group: Freelance Credit Analyst, North America](https://himalayas.app/companies/ion-group/jobs/freelance-credit-analyst-north-america)  
   Himalayas | posted Dec 19 21:25 UTC | score 3 | automation, workflow, claude
   Fit: 2 | 
