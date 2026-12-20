@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-20 22:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-20 22:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -87,11 +87,6 @@ Updated 2026-12-20 22:00 UTC. Projects first, ranked by fit and freshness.
   > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
 - [DeVry University: Online Visiting Professor of Software Development](https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-software-development-3269651294)  
   Himalayas | posted Dec 17 23:12 UTC | score 3 | **$1500-$2700** | full-stack, python, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
-- [DeVry University: Online Visiting Professor of Manufacturing and Automation](https://himalayas.app/companies/devry-university/jobs/online-visiting-professor-of-manufacturing-and-automation-3674136018)  
-  Himalayas | posted Dec 17 22:04 UTC | score 3 | **$1500-$2700** | automation, ai
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
