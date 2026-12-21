@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 00:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 01:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-21 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > devops About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role The Director of AI Operations is responsible for establishing, leading and continuously evolving AppGateâs enterprise framework for the governance, engineering, validation, and operational management of AI-generat...
-- [Xsolla: IT Procurement Specialist](https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122)  
-  Remote OK | posted Dec 18 01:00 UTC | score 5 | **$25k** | google sheets, chatgpt, claude, saas, ai
-  Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > other ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to...
 - [ICF: Bilingual Survey Interviewer (English/Spanish)](https://himalayas.app/companies/icf/jobs/bilingual-survey-interviewer-english-spanish)  
   Himalayas | posted Dec 19 17:42 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
   Fit: 7 | data collection; explicit hiring intent; budget stated, verify scope and currency
