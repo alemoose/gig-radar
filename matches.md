@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 16:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 16:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -120,11 +120,6 @@ Updated 2026-12-21 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Role Title: Remote Business Analyst, Excel and Forecasting (US) Role Type: Contractor Location: U.S basedOpportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work in...
-- [Symmetrio: Senior Technical Program Manager (Data and AI Platforms)](https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms)  
-  Himalayas | posted Dec 20 16:30 UTC | score 4 | automation, workflow, ai
-  Fit: 4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Symmetrio is recruiting a Senior Technical Program Manager (Data and AI Platforms) on behalf of our customer, a Fortune 500 enterprise operating thousands of locations across North America, serving millions of customers every day, and investing heavily in data, AI, and retail technology. This consultant will lead complex enterprise technology initiatives supporting retail operations and business transformation across multiple lines of business. The role requires coordinating technology teams, business stakeholders, and external partners to drive implementation, manage dependencies, and deli...
 - [Simple Software Solutions Group: Senior Linux Platform Engineer (Podman & Automation)- REMOTE](https://himalayas.app/companies/simple-software-solutions-group/jobs/senior-linux-platform-engineer-podman-automation-remote)  
   Himalayas | posted Dec 20 23:11 UTC | score 3 | automation, automate
   Fit: 2 | 
@@ -140,6 +135,11 @@ Updated 2026-12-21 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Fairfield, NJ, United States Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services. Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We enc...
+- [Symmetrio: Senior Technical Program Manager (Data and AI Platforms)](https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms)  
+  Himalayas | posted Dec 20 16:30 UTC | score 4 | automation, workflow, ai
+  Fit: -2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Symmetrio is recruiting a Senior Technical Program Manager (Data and AI Platforms) on behalf of our customer, a Fortune 500 enterprise operating thousands of locations across North America, serving millions of customers every day, and investing heavily in data, AI, and retail technology. This consultant will lead complex enterprise technology initiatives supporting retail operations and business transformation across multiple lines of business. The role requires coordinating technology teams, business stakeholders, and external partners to drive implementation, manage dependencies, and deli...
 - [ION Group: Freelance Credit Analyst, North America](https://himalayas.app/companies/ion-group/jobs/freelance-credit-analyst-north-america)  
   Himalayas | posted Dec 19 21:25 UTC | score 3 | automation, workflow, claude
   Fit: -4 | 
