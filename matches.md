@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 22:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 22:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -130,11 +130,6 @@ Updated 2026-12-21 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Category: Financial Services Location: Jacksonville Arkansas United States Senior Linux Platform Engineer (Podman & Automation) 5 months - Remote Overview Senior Linux Platform Engineer with strong Red Hat Enterprise Linux (RHEL) and containerization expertise to help design, automate, and operationalize an enterprise Podman platform. This role will support the deployment of a new container service offering focused on security compliance, automation, and governance across a large enterprise environment. The ideal candidate will have hands-on experience with Linux infrastructure, automation,...
-- [VivSoft Technologies: SAP S/4HANA Technical Data and Integration SME](https://himalayas.app/companies/vivsoft-technologies/jobs/sap-s-4hana-technical-data-and-integration-sme)  
-  Himalayas | posted Dec 18 22:14 UTC | score 3 | data extraction, automation, ai
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Job title: SAP S/4HANA Technical Data and Integration SME Level: Senior / Subject Matter Expert Work type: Part-Time (On needed basis) About the company: VivSoft is an emerging technology company which specializes in using modern technologies to solve our clients' toughest mission challenges. We are focused on Cloud, Enterprise DevSecOps, Artificial Intelligence, and Digital Customer Experience to drive mission-enabling digital transformation. Our passion is building mission-focused, open, scalable solutions. We are a diverse team of strategists, engineers, designers, and creators experienc...
 - [Symmetrio: Senior Technical Program Manager (Data and AI Platforms)](https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms)  
   Himalayas | posted Dec 20 16:30 UTC | score 4 | automation, workflow, ai
   Fit: -2 | 
