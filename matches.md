@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 04:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 04:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-21 04:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | lead intake; workflow repair; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide, we're not just changing how people access financial products â we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity Tilt is seeking a Senior Manager, AI-Enabled Operations to lead the AI agent and automation work behind our member support...
-- [Maleda Tech: Associate Principal, Strategic Finance & Analytics](https://himalayas.app/companies/maleda-tech/jobs/associate-principal-strategic-finance-analytics-8735593234)  
-  Himalayas | posted Dec 20 22:26 UTC | score 5 | **USD 79 to 89/hourly** | automation, ai, problem: data collection
-  Fit: 21 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About the Role We are seeking an Associate Principal, Strategic Finance & Analytics to act as a finance and strategy partner to supply, quality, product, and finance leadership. You will drive planning and analysis, size and track the impact of product launches and strategic initiatives, and turn complex data into clear recommendations for senior leaders. Your work will directly shape decisions on growth and profitability across the partnership and supply side of the business.Key Responsibilities Annual & Quarterly Planning: Manage the annual and quarterly planning process with business par...
 - [Choate Agency: Part-Time Sales Executive — Remote | Warm Leads| Weekly Pay | U.S. Only](https://himalayas.app/companies/choate-agency/jobs/part-time-sales-executive-remote-warm-leads-weekly-pay-u-s-only-6344083863)  
   Himalayas | posted Dec 20 14:54 UTC | score 3 | **USD 75000 to 225000/annual** | agents, saas, ai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
@@ -55,6 +50,11 @@ Updated 2026-12-21 04:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
+- [Maleda Tech: Associate Principal, Strategic Finance & Analytics](https://himalayas.app/companies/maleda-tech/jobs/associate-principal-strategic-finance-analytics-8735593234)  
+  Himalayas | posted Dec 20 22:26 UTC | score 5 | **USD 79 to 89/hourly** | automation, ai, problem: data collection
+  Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About the Role We are seeking an Associate Principal, Strategic Finance & Analytics to act as a finance and strategy partner to supply, quality, product, and finance leadership. You will drive planning and analysis, size and track the impact of product launches and strategic initiatives, and turn complex data into clear recommendations for senior leaders. Your work will directly shape decisions on growth and profitability across the partnership and supply side of the business.Key Responsibilities Annual & Quarterly Planning: Manage the annual and quarterly planning process with business par...
 - [Voting Rights Lab: Policy & Legislative Tracking Associate (Remote, Permanent & Temporary Roles)](https://himalayas.app/companies/voting-rights-lab/jobs/policy-legislative-tracking-associate-remote-permanent-temporary-roles)  
   Himalayas | posted Dec 19 22:39 UTC | score 3 | **USD 90000 to 110000/annual** | airtable, workflow, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
