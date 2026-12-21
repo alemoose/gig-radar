@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 00:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 00:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-21 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Policy & Legislative Tracking Associate (Fully Remote: Permanent & Temporary Opportunities) Voting Rights Lab Location: Remote, U.S.-based Classification: Full-time, Exempt, 40 hours per week Term: Permanent, or Temporary, 4-6 months, ideally starting in early January 2027 Reporting to: Director of Legislative Tracking Managing: N/A Travel: Minimal, occasional travel for team gatherings or conferences Voting Rights Lab Overview Voting Rights Lab, a national nonpartisan 501(c)(3) organization, and its 501(c)(4) affiliate are fighting the state-level battles that will shape elections in 2028...
-- [MKS2 Technologies: Test Engineer (Cloud & Data Systems)](https://himalayas.app/companies/mks2-technologies/jobs/test-engineer-cloud-data-systems)  
-  Himalayas | posted Dec 20 00:29 UTC | score 3 | automation, python, ai
-  Fit: 12 | 
-  Check: budget unknown; check eligibility: United States
-  > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
 - [Prointegrate: Software Engineer - Backend](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend)  
   Himalayas | posted Dec 19 22:50 UTC | score 3 | typescript, workflow, ai
   Fit: 11 | explicit hiring intent
@@ -75,6 +70,11 @@ Updated 2026-12-21 00:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Reddit is entering a period of unprecedented innovation and growthâand thereâs never been a more exciting time to join. The...
+- [MKS2 Technologies: Test Engineer (Cloud & Data Systems)](https://himalayas.app/companies/mks2-technologies/jobs/test-engineer-cloud-data-systems)  
+  Himalayas | posted Dec 20 00:29 UTC | score 3 | automation, python, ai
+  Fit: 6 | 
+  Check: budget unknown; check eligibility: United States
+  > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
 - [Prointegrate: Backend Engineer](https://himalayas.app/companies/prointegrate/jobs/backend-engineer)  
   Himalayas | posted Dec 19 22:44 UTC | score 3 | postgresql, python, ai
   Fit: 6 | 
