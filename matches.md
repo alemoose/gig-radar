@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,6 +75,11 @@ Updated 2026-12-21 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | data collection; explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
+- [Zoom: Procurement Excellence and AI Lead](https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321)  
+  Remote OK | posted Dec 20 09:00 UTC | score 4 | **$126,500.00 - $276,700.00** | automation, workflow, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > product What You Can Expect As the Procurement Excellence and AI Enablement Lead for Strategic Sourcing and Procurement, reporting to the Head of Strategic Sourcing and Procurement, you will own the design and delivery of the department's transformation roadmap and establish the Center of Excellence (COE) that connects sourcing processes, policies, technology, and performance measurement into a scalable operating model. AI is central to this role: you will translate procurement knowledge into working solutions, from guided intake and policy assistance to contract intelligence, autonomous ne...
 - [ICF: Bilingual Survey Interviewer (English/Spanish)](https://himalayas.app/companies/icf/jobs/bilingual-survey-interviewer-english-spanish)  
   Himalayas | posted Dec 19 17:42 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
   Fit: 7 | data collection; explicit hiring intent; budget stated, verify scope and currency
