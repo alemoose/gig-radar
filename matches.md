@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-21 04:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 05:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Tilt: Senior Manager, AI-Enabled Operations](https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157)  
-  Remote OK | posted Dec 18 05:00 UTC | score 14 | **$160,000 to $190,000/yr** | automation, ai agent, automate, workflow, agents, claude
-  Fit: 23 | lead intake; workflow repair; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > programming Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide, we're not just changing how people access financial products â we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity Tilt is seeking a Senior Manager, AI-Enabled Operations to lead the AI agent and automation work behind our member support...
 - [Choate Agency: Part-Time Sales Executive — Remote | Warm Leads| Weekly Pay | U.S. Only](https://himalayas.app/companies/choate-agency/jobs/part-time-sales-executive-remote-warm-leads-weekly-pay-u-s-only-6344083863)  
   Himalayas | posted Dec 20 14:54 UTC | score 3 | **USD 75000 to 225000/annual** | agents, saas, ai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
