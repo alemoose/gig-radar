@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 07:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 07:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,11 +75,6 @@ Updated 2026-12-21 07:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | data collection; explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
-- [AppGate Cybersecurity, Inc.: Director of AI Operations](https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215)  
-  Remote OK | posted Dec 18 07:40 UTC | score 3 | **$205,000-$210,000** | automation, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > devops About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role The Director of AI Operations is responsible for establishing, leading and continuously evolving AppGateâs enterprise framework for the governance, engineering, validation, and operational management of AI-generat...
 - [ICF: Bilingual Survey Interviewer (English/Spanish)](https://himalayas.app/companies/icf/jobs/bilingual-survey-interviewer-english-spanish)  
   Himalayas | posted Dec 19 17:42 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
   Fit: 7 | data collection; explicit hiring intent; budget stated, verify scope and currency
