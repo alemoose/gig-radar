@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 00:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 00:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-21 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > devops About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role The Director of AI Operations is responsible for establishing, leading and continuously evolving AppGateâs enterprise framework for the governance, engineering, validation, and operational management of AI-generat...
-- [DeVry University: Visiting Professor for Artificial Intelligence Online](https://himalayas.app/companies/devry-university/jobs/visiting-professor-for-artificial-intelligence-online-7526252945)  
-  Himalayas | posted Dec 18 00:01 UTC | score 3 | **$1500-$2700** | full-stack, python, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Opportunity: DeVry University focuses on developing long-term relationships with superior instructors who have high professional standards, excellent communication skills, enthusiasm and a commitment to providing the finest practitioner-focused education. We are seeking primarily industry professionals to teach and share their knowledge and experience with undergraduate and graduate students in a variety of fields. Courses meet once or twice a week for eight weeks. Face-to-face interaction is blended with technology (such as online discussions and online assignments) for an enhanced learnin...
 - [Xsolla: IT Procurement Specialist](https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122)  
   Remote OK | posted Dec 18 01:00 UTC | score 5 | **$25k** | google sheets, chatgpt, claude, saas, ai
   Fit: 9 | explicit hiring intent; budget stated, verify scope and currency
