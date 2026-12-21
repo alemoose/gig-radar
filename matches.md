@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 14:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 14:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-21 14:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > This is GTM at Lattice We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems. This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications. This role sits at the intersection of Go-to-Market, Revenu...
-- [Trilogy Federal: Salesforce Developer - 1099 Contractor](https://himalayas.app/companies/trilogy-federal/jobs/salesforce-developer-1099-contractor)  
-  Himalayas | posted Dec 20 14:25 UTC | score 5 | **USD 85 to 87/hourly** | automation, javascript, agents, prompt, ai
-  Fit: 20 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Trilogy Federal drives innovative solutions for complex business challenges across financial management, healthcare, and government industries. Our collaborative, client-first service approach, combined with our commitment to the rapid implementation of pragmatic solutions, has earned Trilogy an unparalleled reputation for delivering transformative results. Trilogy Federal is seeking a Independent Contractor Salesforce Developer to support the Department of Veterans Affairs (VA). This role will design, develop, and modernize Salesforce applications, integrate enterprise systems, and impleme...
 - [Prointegrate: Astrophysics Experts - Remote](https://himalayas.app/companies/prointegrate/jobs/astrophysics-experts-remote)  
   Himalayas | posted Dec 19 22:48 UTC | score 5 | **USD 60 to 120/hourly** | automate, workflow, agents, python, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -55,6 +50,11 @@ Updated 2026-12-21 14:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Policy & Legislative Tracking Associate (Fully Remote: Permanent & Temporary Opportunities) Voting Rights Lab Location: Remote, U.S.-based Classification: Full-time, Exempt, 40 hours per week Term: Permanent, or Temporary, 4-6 months, ideally starting in early January 2027 Reporting to: Director of Legislative Tracking Managing: N/A Travel: Minimal, occasional travel for team gatherings or conferences Voting Rights Lab Overview Voting Rights Lab, a national nonpartisan 501(c)(3) organization, and its 501(c)(4) affiliate are fighting the state-level battles that will shape elections in 2028...
+- [Trilogy Federal: Salesforce Developer - 1099 Contractor](https://himalayas.app/companies/trilogy-federal/jobs/salesforce-developer-1099-contractor)  
+  Himalayas | posted Dec 20 14:25 UTC | score 5 | **USD 85 to 87/hourly** | automation, javascript, agents, prompt, ai
+  Fit: 14 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Trilogy Federal drives innovative solutions for complex business challenges across financial management, healthcare, and government industries. Our collaborative, client-first service approach, combined with our commitment to the rapid implementation of pragmatic solutions, has earned Trilogy an unparalleled reputation for delivering transformative results. Trilogy Federal is seeking a Independent Contractor Salesforce Developer to support the Department of Veterans Affairs (VA). This role will design, develop, and modernize Salesforce applications, integrate enterprise systems, and impleme...
 - [Airtable: Deal Desk Senior Manager](https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296)  
   Remote OK | posted Dec 20 00:40 UTC | score 7 | **$174,200** | automation, airtable, workflow, agents, saas, ai
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
