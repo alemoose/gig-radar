@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 21:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 21:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-21 21:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Job Description ICF is hiring flexible On-Call REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This role is f...
-- [MKS2 Technologies: Catalog Engineer](https://himalayas.app/companies/mks2-technologies/jobs/catalog-engineer)  
-  Himalayas | posted Dec 20 21:03 UTC | score 3 | **USD 140000 to 150000/annual** | automation, automate, python
-  Fit: 16 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
 - [Maleda Tech: Associate Principal, Strategic Finance & Analytics](https://himalayas.app/companies/maleda-tech/jobs/associate-principal-strategic-finance-analytics-8735593234)  
   Himalayas | posted Dec 20 22:26 UTC | score 5 | **USD 79 to 89/hourly** | automation, ai, problem: data collection
   Fit: 15 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -80,6 +75,11 @@ Updated 2026-12-21 21:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | data collection; explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
+- [MKS2 Technologies: Catalog Engineer](https://himalayas.app/companies/mks2-technologies/jobs/catalog-engineer)  
+  Himalayas | posted Dec 20 21:03 UTC | score 3 | **USD 140000 to 150000/annual** | automation, automate, python
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
 - [Guidewire: Staff Engineer / Tech Lead- HazardHub](https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336)  
   Remote OK | posted Dec 20 14:00 UTC | score 4 | **$160,000 - $277,000** | postgresql, claude, python, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
