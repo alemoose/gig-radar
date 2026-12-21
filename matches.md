@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 23:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -125,16 +125,16 @@ Updated 2026-12-21 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Role Title: Remote Business Analyst, Excel and Forecasting (US) Role Type: Contractor Location: U.S basedOpportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work in...
-- [Simple Software Solutions Group: Senior Linux Platform Engineer (Podman & Automation)- REMOTE](https://himalayas.app/companies/simple-software-solutions-group/jobs/senior-linux-platform-engineer-podman-automation-remote)  
-  Himalayas | posted Dec 20 23:11 UTC | score 3 | automation, automate
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Category: Financial Services Location: Jacksonville Arkansas United States Senior Linux Platform Engineer (Podman & Automation) 5 months - Remote Overview Senior Linux Platform Engineer with strong Red Hat Enterprise Linux (RHEL) and containerization expertise to help design, automate, and operationalize an enterprise Podman platform. This role will support the deployment of a new container service offering focused on security compliance, automation, and governance across a large enterprise environment. The ideal candidate will have hands-on experience with Linux infrastructure, automation,...
 - [Symmetrio: Senior Technical Program Manager (Data and AI Platforms)](https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms)  
   Himalayas | posted Dec 20 16:30 UTC | score 4 | automation, workflow, ai
   Fit: -2 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Symmetrio is recruiting a Senior Technical Program Manager (Data and AI Platforms) on behalf of our customer, a Fortune 500 enterprise operating thousands of locations across North America, serving millions of customers every day, and investing heavily in data, AI, and retail technology. This consultant will lead complex enterprise technology initiatives supporting retail operations and business transformation across multiple lines of business. The role requires coordinating technology teams, business stakeholders, and external partners to drive implementation, manage dependencies, and deli...
+- [Simple Software Solutions Group: Senior Linux Platform Engineer (Podman & Automation)- REMOTE](https://himalayas.app/companies/simple-software-solutions-group/jobs/senior-linux-platform-engineer-podman-automation-remote)  
+  Himalayas | posted Dec 20 23:11 UTC | score 3 | automation, automate
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Category: Financial Services Location: Jacksonville Arkansas United States Senior Linux Platform Engineer (Podman & Automation) 5 months - Remote Overview Senior Linux Platform Engineer with strong Red Hat Enterprise Linux (RHEL) and containerization expertise to help design, automate, and operationalize an enterprise Podman platform. This role will support the deployment of a new container service offering focused on security compliance, automation, and governance across a large enterprise environment. The ideal candidate will have hands-on experience with Linux infrastructure, automation,...
 - [ION Group: Freelance Credit Analyst, North America](https://himalayas.app/companies/ion-group/jobs/freelance-credit-analyst-north-america)  
   Himalayas | posted Dec 19 21:25 UTC | score 3 | automation, workflow, claude
   Fit: -4 | 
