@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 19:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 19:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -130,11 +130,6 @@ Updated 2026-12-21 19:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Job title: SAP S/4HANA Technical Data and Integration SME Level: Senior / Subject Matter Expert Work type: Part-Time (On needed basis) About the company: VivSoft is an emerging technology company which specializes in using modern technologies to solve our clients' toughest mission challenges. We are focused on Cloud, Enterprise DevSecOps, Artificial Intelligence, and Digital Customer Experience to drive mission-enabling digital transformation. Our passion is building mission-focused, open, scalable solutions. We are a diverse team of strategists, engineers, designers, and creators experienc...
-- [SGS: Global Key Account Manager - Textiles](https://weworkremotely.com/remote-jobs/sgs-global-key-account-manager-textiles?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 18 19:20 UTC | score 3 | **$110,000 to $120,000** | full-stack, prompt, react
-  Fit: 0 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Fairfield, NJ, United States Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services. Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We enc...
 - [Symmetrio: Senior Technical Program Manager (Data and AI Platforms)](https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms)  
   Himalayas | posted Dec 20 16:30 UTC | score 4 | automation, workflow, ai
   Fit: -2 | 
