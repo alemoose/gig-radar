@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 01:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 01:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,16 +10,41 @@ Updated 2026-12-21 01:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | lead intake; workflow repair; explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide, we're not just changing how people access financial products â we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity Tilt is seeking a Senior Manager, AI-Enabled Operations to lead the AI agent and automation work behind our member support...
+- [MKS2 Technologies: Catalog Engineer](https://himalayas.app/companies/mks2-technologies/jobs/catalog-engineer)  
+  Himalayas | posted Dec 20 21:03 UTC | score 3 | **USD 140000 to 150000/annual** | automation, automate, python
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
+- [Maleda Tech: Associate Principal, Strategic Finance & Analytics](https://himalayas.app/companies/maleda-tech/jobs/associate-principal-strategic-finance-analytics-8735593234)  
+  Himalayas | posted Dec 20 22:26 UTC | score 5 | **USD 79 to 89/hourly** | automation, ai, problem: data collection
+  Fit: 21 | data collection; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > About the Role We are seeking an Associate Principal, Strategic Finance & Analytics to act as a finance and strategy partner to supply, quality, product, and finance leadership. You will drive planning and analysis, size and track the impact of product launches and strategic initiatives, and turn complex data into clear recommendations for senior leaders. Your work will directly shape decisions on growth and profitability across the partnership and supply side of the business.Key Responsibilities Annual & Quarterly Planning: Manage the annual and quarterly planning process with business par...
+- [Choate Agency: Part-Time Sales Executive — Remote | Warm Leads| Weekly Pay | U.S. Only](https://himalayas.app/companies/choate-agency/jobs/part-time-sales-executive-remote-warm-leads-weekly-pay-u-s-only-6344083863)  
+  Himalayas | posted Dec 20 14:54 UTC | score 3 | **USD 75000 to 225000/annual** | agents, saas, ai
+  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > PART-TIME HOURS. FULL-TIME KILLER INSTINCT REQUIRED. Choate Agency | Symmetry Financial Group | Remote | U.S. Residents Only Most part-time roles are built for people who want less. This one is built for people who want more — but on their own terms. More income. More control. More proof that what they're capable of isn't being measured where they are right now. If you're already good at sales and you're sitting on 10–20 hours a week that could be earning real money, keep reading. ━━━━━━━━━━━━━━━━━━━━━━━━━━ WHO WE ARE ━━━━━━━━━━━━━━━━━━━━━━━━━━ The Choate Agency, part of Symmetry Financial...
 - [Lattice: GTM Engineer (Temporary)](https://himalayas.app/companies/lattice/jobs/gtm-engineer-temporary)  
   Himalayas | posted Dec 19 21:26 UTC | score 11 | **USD 68 to 75/hourly** | automation, automate, workflow, agents, claude, openai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > This is GTM at Lattice We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems. This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications. This role sits at the intersection of Go-to-Market, Revenu...
+- [Trilogy Federal: Salesforce Developer - 1099 Contractor](https://himalayas.app/companies/trilogy-federal/jobs/salesforce-developer-1099-contractor)  
+  Himalayas | posted Dec 20 14:25 UTC | score 5 | **USD 85 to 87/hourly** | automation, javascript, agents, prompt, ai
+  Fit: 20 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > Trilogy Federal drives innovative solutions for complex business challenges across financial management, healthcare, and government industries. Our collaborative, client-first service approach, combined with our commitment to the rapid implementation of pragmatic solutions, has earned Trilogy an unparalleled reputation for delivering transformative results. Trilogy Federal is seeking a Independent Contractor Salesforce Developer to support the Department of Veterans Affairs (VA). This role will design, develop, and modernize Salesforce applications, integrate enterprise systems, and impleme...
 - [Prointegrate: Astrophysics Experts - Remote](https://himalayas.app/companies/prointegrate/jobs/astrophysics-experts-remote)  
   Himalayas | posted Dec 19 22:48 UTC | score 5 | **USD 60 to 120/hourly** | automate, workflow, agents, python, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Astronomy/Astrophysics Expert Pay: $60–$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for a highly skilled Materials Science Expert to contribute to an AI training project involving computational materials science, materials modeling, scientific simulation, and Python. Other coding languages like C++, MATLAB, etc. are acceptable. The work involves creating, solving, reviewing, and validating engineering tasks related to material structures, properties,...
+- [Motum: Executive Assistant](https://himalayas.app/companies/motum/jobs/executive-assistant-4845531324)  
+  Himalayas | posted Dec 20 21:45 UTC | score 3 | **USD 2000 to 2450/monthly** | automate, claude, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
+  > International Executive Assistant (Venture Capital) Remote | LatAm - WE ARE EXCLUSIVELY CONSIDERING APPLICATIONS FROM INDIVIDUALS CURRENTLY RESIDING IN LATAM.PLEASE NOTE THAT THIS ROLE REQUIRES ENGLISH PROFICIENCY (C1-C2 LEVEL) START DATE: EARLY JANUARY 2027. This role is ideal for an experienced Executive Assistant who has supported partners, founders, or senior executives, ideally in venture capital, private equity, or finance.About Motum Motum focuses on creating high-performing international teams for US-based companies. Our mission is to empower ambitious and qualified individuals and...
 - [Prointegrate: Software Engineer - Backend - Remote](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend-remote)  
   Himalayas | posted Dec 19 22:43 UTC | score 4 | **USD 50 to 100/hourly** | typescript, workflow, python, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -60,6 +85,11 @@ Updated 2026-12-21 01:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > devops About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role The Director of AI Operations is responsible for establishing, leading and continuously evolving AppGateâs enterprise framework for the governance, engineering, validation, and operational management of AI-generat...
+- [Simple Software Solutions Group: Senior Linux Platform Engineer (Podman & Automation)- REMOTE](https://himalayas.app/companies/simple-software-solutions-group/jobs/senior-linux-platform-engineer-podman-automation-remote)  
+  Himalayas | posted Dec 20 23:11 UTC | score 3 | automation, automate
+  Fit: 8 | posted within 6 hours
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Category: Financial Services Location: Jacksonville Arkansas United States Senior Linux Platform Engineer (Podman & Automation) 5 months - Remote Overview Senior Linux Platform Engineer with strong Red Hat Enterprise Linux (RHEL) and containerization expertise to help design, automate, and operationalize an enterprise Podman platform. This role will support the deployment of a new container service offering focused on security compliance, automation, and governance across a large enterprise environment. The ideal candidate will have hands-on experience with Linux infrastructure, automation,...
 - [ICF: Bilingual Survey Interviewer (English/Spanish)](https://himalayas.app/companies/icf/jobs/bilingual-survey-interviewer-english-spanish)  
   Himalayas | posted Dec 19 17:42 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
   Fit: 7 | data collection; explicit hiring intent; budget stated, verify scope and currency
@@ -90,6 +120,11 @@ Updated 2026-12-21 01:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Role Title: Remote Business Analyst, Excel and Forecasting (US) Role Type: Contractor Location: U.S basedOpportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work in...
+- [Symmetrio: Senior Technical Program Manager (Data and AI Platforms)](https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms)  
+  Himalayas | posted Dec 20 16:30 UTC | score 4 | automation, workflow, ai
+  Fit: 4 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Symmetrio is recruiting a Senior Technical Program Manager (Data and AI Platforms) on behalf of our customer, a Fortune 500 enterprise operating thousands of locations across North America, serving millions of customers every day, and investing heavily in data, AI, and retail technology. This consultant will lead complex enterprise technology initiatives supporting retail operations and business transformation across multiple lines of business. The role requires coordinating technology teams, business stakeholders, and external partners to drive implementation, manage dependencies, and deli...
 - [VivSoft Technologies: SAP S/4HANA Technical Data and Integration SME](https://himalayas.app/companies/vivsoft-technologies/jobs/sap-s-4hana-technical-data-and-integration-sme)  
   Himalayas | posted Dec 18 22:14 UTC | score 3 | data extraction, automation, ai
   Fit: 1 | explicit hiring intent
