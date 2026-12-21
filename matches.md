@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 13:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-21 14:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,6 +75,11 @@ Updated 2026-12-21 13:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | data collection; explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
+- [Guidewire: Staff Engineer / Tech Lead- HazardHub](https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336)  
+  Remote OK | posted Dec 20 14:00 UTC | score 4 | **$160,000 - $277,000** | postgresql, claude, python, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > devops Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&C insurance industryâs most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. Youâll bring deep expertise in designing, architecting, building, and maintaining geospatial APIs and their surrounding ecosystem, and youâll be recognized across the organization as a subject matter expert in this space. Youâll work at the intersection of engineering, product, GIS, data science, and the business, bringing departments together and ke...
 - [Zoom: Procurement Excellence and AI Lead](https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321)  
   Remote OK | posted Dec 20 09:00 UTC | score 4 | **$126,500.00 - $276,700.00** | automation, workflow, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
