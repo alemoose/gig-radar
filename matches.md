@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 22:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 23:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-22 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 31 | API connection; posted within 6 hours; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support...
-- [Prointegrate: Astrophysics Experts - Remote](https://himalayas.app/companies/prointegrate/jobs/astrophysics-experts-remote)  
-  Himalayas | posted Dec 19 22:48 UTC | score 5 | **USD 60 to 120/hourly** | automate, workflow, agents, python, ai
-  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Astronomy/Astrophysics Expert Pay: $60–$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for a highly skilled Materials Science Expert to contribute to an AI training project involving computational materials science, materials modeling, scientific simulation, and Python. Other coding languages like C++, MATLAB, etc. are acceptable. The work involves creating, solving, reviewing, and validating engineering tasks related to material structures, properties,...
 - [Thomson Reuters: Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357)  
   Remote OK | posted Dec 21 04:40 UTC | score 8 | **$110,000** | automation, javascript, playwright, typescript, claude, python
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -35,11 +30,6 @@ Updated 2026-12-22 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming About the role Airtable helps organizations build the applications and workflows they need to run their most important business processes, without being constrained by off-the-shelf software. Its flexible platform combines a relational database, custom applications, automations, and AI, giving teams the building blocks to create solutions around the way they actually work. Just like Lego blocks, what our customers can build with Airtable is virtually limitless. That flexibility is why more than 500,000 organizations, including 80% of the Fortune 100, use Airtable to power critic...
-- [Prointegrate: Software Engineer - Backend](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend)  
-  Himalayas | posted Dec 19 22:50 UTC | score 3 | typescript, workflow, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineering problems: tracking down subtle bugs, building non-trivial features, refactoring, and optimizing performance. Each task means defining the problem, building a reproducible environment, and writing a reference solution.Scope of Work Create realistic, challenging coding tasks for frontier AI models, drawn from repositories you know well. Design problems that require real engineering skill...
 - [MKS2 Technologies: Catalog Engineer](https://himalayas.app/companies/mks2-technologies/jobs/catalog-engineer)  
   Himalayas | posted Dec 20 21:03 UTC | score 3 | **USD 140000 to 150000/annual** | automation, automate, python
   Fit: 10 | budget stated, verify scope and currency
@@ -50,6 +40,11 @@ Updated 2026-12-22 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About the Role We are seeking an Associate Principal, Strategic Finance & Analytics to act as a finance and strategy partner to supply, quality, product, and finance leadership. You will drive planning and analysis, size and track the impact of product launches and strategic initiatives, and turn complex data into clear recommendations for senior leaders. Your work will directly shape decisions on growth and profitability across the partnership and supply side of the business.Key Responsibilities Annual & Quarterly Planning: Manage the annual and quarterly planning process with business par...
+- [Reveleer: Senior Product Manager, Clinical Quality](https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383)  
+  Remote OK | posted Dec 21 23:00 UTC | score 4 | **$110,000 to $160,000/yr** | automation, workflow, saas, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > product Senior Product Manager, Clinical Quality US Remote About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into one governed system designed to support traceable documentation across diagnoses, quality measures, and submissions. With regulatory expertise and transparent, human-in-th...
 - [Twilio: Senior Director, GTM Enablement](https://weworkremotely.com/remote-jobs/twilio-senior-director-gtm-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 21 22:00 UTC | score 4 | **$211,920 - $238,410** | automation, full-stack, agents, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -100,11 +95,6 @@ Updated 2026-12-22 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
   > International Executive Assistant (Venture Capital) Remote | LatAm - WE ARE EXCLUSIVELY CONSIDERING APPLICATIONS FROM INDIVIDUALS CURRENTLY RESIDING IN LATAM.PLEASE NOTE THAT THIS ROLE REQUIRES ENGLISH PROFICIENCY (C1-C2 LEVEL) START DATE: EARLY JANUARY 2027. This role is ideal for an experienced Executive Assistant who has supported partners, founders, or senior executives, ideally in venture capital, private equity, or finance.About Motum Motum focuses on creating high-performing international teams for US-based companies. Our mission is to empower ambitious and qualified individuals and...
-- [Prointegrate: Remote Business Analyst, Excel and Forecasting (US) - Remote](https://himalayas.app/companies/prointegrate/jobs/remote-business-analyst-excel-and-forecasting-us-remote)  
-  Himalayas | posted Dec 19 22:46 UTC | score 3 | **USD 25 to 45/hourly** | agents, claude, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Role Title: Remote Business Analyst, Excel and Forecasting (US) Role Type: Contractor Location: U.S basedOpportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work in...
 - [ELITEBRAIN: Corporate Finance & Financial Modeling Expert - REMOTE](https://himalayas.app/companies/elitebrain/jobs/corporate-finance-financial-modeling-expert-remote)  
   Himalayas | posted Dec 21 06:50 UTC | score 5 | **USD 60 to 120/hourly** | ai agent, agents, claude, openai, ai
   Fit: 4 | budget stated, verify scope and currency
