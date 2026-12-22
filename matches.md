@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 06:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 07:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-22 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineering problems: tracking down subtle bugs, building non-trivial features, refactoring, and optimizing performance. Each task means defining the problem, building a reproducible environment, and writing a reference solution.Scope of Work Create realistic, challenging coding tasks for frontier AI models, drawn from repositories you know well. Design problems that require real engineering skill...
-- [ELITEBRAIN: Corporate Finance & Financial Modeling Expert - REMOTE](https://himalayas.app/companies/elitebrain/jobs/corporate-finance-financial-modeling-expert-remote)  
-  Himalayas | posted Dec 21 06:50 UTC | score 5 | **USD 60 to 120/hourly** | ai agent, agents, claude, openai, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United Kingdom, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > Key Responsibilities Build realistic financial work environments containing business context, financial data, reference documents, and supporting working files. Design complex, multi-step financial tasks involving corporate finance, Financial Planning & Analysis (FP&A), valuation, forecasting, and financial modeling. Develop professional financial models, business analyses, and supporting deliverables using advanced AI agents. Transform real-world corporate finance workflows into structured business scenarios. Create clear task instructions and objective evaluation criteria. Independently v...
 - [MKS2 Technologies: Catalog Engineer](https://himalayas.app/companies/mks2-technologies/jobs/catalog-engineer)  
   Himalayas | posted Dec 20 21:03 UTC | score 3 | **USD 140000 to 150000/annual** | automation, automate, python
   Fit: 10 | budget stated, verify scope and currency
@@ -135,6 +130,11 @@ Updated 2026-12-22 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Role Title: Remote Business Analyst, Excel and Forecasting (US) Role Type: Contractor Location: U.S basedOpportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work in...
+- [ELITEBRAIN: Corporate Finance & Financial Modeling Expert - REMOTE](https://himalayas.app/companies/elitebrain/jobs/corporate-finance-financial-modeling-expert-remote)  
+  Himalayas | posted Dec 21 06:50 UTC | score 5 | **USD 60 to 120/hourly** | ai agent, agents, claude, openai, ai
+  Fit: 4 | budget stated, verify scope and currency
+  Check: check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United Kingdom, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
+  > Key Responsibilities Build realistic financial work environments containing business context, financial data, reference documents, and supporting working files. Design complex, multi-step financial tasks involving corporate finance, Financial Planning & Analysis (FP&A), valuation, forecasting, and financial modeling. Develop professional financial models, business analyses, and supporting deliverables using advanced AI agents. Transform real-world corporate finance workflows into structured business scenarios. Create clear task instructions and objective evaluation criteria. Independently v...
 - [Thomson Reuters: Product Specialist](https://remoteOK.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351)  
   Remote OK | posted Dec 21 02:40 UTC | score 4 | **$74,200** | automation, prompt, saas, ai
   Fit: 2 | budget stated, verify scope and currency
