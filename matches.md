@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 18:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-22 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Didomi helps organizations collect, store, and leverage user choices across multiple channels, increasing precision in marketing and advertising operations and building trust through transparent data practices. Through a comprehensive software platform and premium support services, Didomi enables large corporations to optimize the collection and activation of user choice data, monitor vendor and tracker activity, and reduce compliance risk under global privacy regulations. Following the 2025 acquisitions of Addingwell and Sourcepoint, Didomi has strengthened its end-to- end capabilities acr...
-- [ICF: Survey Interviewer](https://himalayas.app/companies/icf/jobs/survey-interviewer)  
-  Himalayas | posted Dec 19 17:51 UTC | score 4 | **USD 25968 to 44146/annual** | ai, problem: data collection
-  Fit: 17 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Job Description ICF is hiring flexible On-Call REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This role is f...
 - [Thomson Reuters: Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357)  
   Remote OK | posted Dec 21 04:40 UTC | score 8 | **$110,000** | automation, javascript, playwright, typescript, claude, python
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
