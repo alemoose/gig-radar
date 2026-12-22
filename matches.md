@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 10:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 10:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-12-22 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming About the role Airtable helps organizations build the applications and workflows they need to run their most important business processes, without being constrained by off-the-shelf software. Its flexible platform combines a relational database, custom applications, automations, and AI, giving teams the building blocks to create solutions around the way they actually work. Just like Lego blocks, what our customers can build with Airtable is virtually limitless. That flexibility is why more than 500,000 organizations, including 80% of the Fortune 100, use Airtable to power critic...
-- [NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)](https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 22 04:09 UTC | score 5 | full-stack, javascript, claude, ai
-  Fit: 12 | posted within 6 hours
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopify store, Amazon and eBay. Our business runs on Rastro, an in-house PHP system that handles inventory, listings, sales, purchasing, shipping and accounting. It is ours, it works, and it needs someone who wants to make it better. The role You will maintain and extend Rastro: fixing bugs, building new features, and ke...
 - [Lifted (an Upwork Company): #141589 - Zuora Billing & Integration Consultant (Salesforce Revenue Cloud / CPQ](https://himalayas.app/companies/lifted-an-upwork-company/jobs/141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq)  
   Himalayas | posted Dec 21 20:17 UTC | score 3 | automate, workflow, stripe
   Fit: 12 | 
@@ -105,6 +100,11 @@ Updated 2026-12-22 10:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Job Description ICF is hiring flexible On-Call Bilingual REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This...
+- [NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)](https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 22 04:09 UTC | score 5 | full-stack, javascript, claude, ai
+  Fit: 6 | 
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopify store, Amazon and eBay. Our business runs on Rastro, an in-house PHP system that handles inventory, listings, sales, purchasing, shipping and accounting. It is ours, it works, and it needs someone who wants to make it better. The role You will maintain and extend Rastro: fixing bugs, building new features, and ke...
 - [MKS2 Technologies: Test Engineer (Cloud & Data Systems)](https://himalayas.app/companies/mks2-technologies/jobs/test-engineer-cloud-data-systems)  
   Himalayas | posted Dec 20 00:29 UTC | score 3 | automation, python, ai
   Fit: 6 | 
