@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 21:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 21:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,6 +65,11 @@ Updated 2026-12-22 21:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About the Role We are seeking an Associate Principal, Strategic Finance & Analytics to act as a finance and strategy partner to supply, quality, product, and finance leadership. You will drive planning and analysis, size and track the impact of product launches and strategic initiatives, and turn complex data into clear recommendations for senior leaders. Your work will directly shape decisions on growth and profitability across the partnership and supply side of the business.Key Responsibilities Annual & Quarterly Planning: Manage the annual and quarterly planning process with business par...
+- [Reveleer: Principal Analyst, Actuarial Services](https://remoteOK.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379)  
+  Remote OK | posted Dec 21 21:40 UTC | score 4 | **$175,000 to $215,000/yr** | automation, workflow, python, ai
+  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > customer support Principal Analyst, Actuarial Services Remote Opportunity About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into one governed system designed to support traceable documentation across diagnoses, quality measures, and submissions. With regulatory expertise and transpare...
 - [HighLevel: Sr. Litigation & IP Counsel](https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 21 16:20 UTC | score 4 | **$181000 - $227000** | automation, full-stack, saas, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
