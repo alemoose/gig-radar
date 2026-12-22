@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 03:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 04:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-22 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > This is GTM at Lattice We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems. This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications. This role sits at the intersection of Go-to-Market, Revenu...
-- [Twilio: Senior Director, GTM Enablement](https://weworkremotely.com/remote-jobs/twilio-senior-director-gtm-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 21 22:00 UTC | score 4 | **$211,920 - $238,410** | automation, full-stack, agents, ai
-  Fit: 19 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experie...
 - [Prointegrate: Astrophysics Experts - Remote](https://himalayas.app/companies/prointegrate/jobs/astrophysics-experts-remote)  
   Himalayas | posted Dec 19 22:48 UTC | score 5 | **USD 60 to 120/hourly** | automate, workflow, agents, python, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -50,6 +45,11 @@ Updated 2026-12-22 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Trilogy Federal drives innovative solutions for complex business challenges across financial management, healthcare, and government industries. Our collaborative, client-first service approach, combined with our commitment to the rapid implementation of pragmatic solutions, has earned Trilogy an unparalleled reputation for delivering transformative results. Trilogy Federal is seeking a Independent Contractor Salesforce Developer to support the Department of Veterans Affairs (VA). This role will design, develop, and modernize Salesforce applications, integrate enterprise systems, and impleme...
+- [Twilio: Senior Director, GTM Enablement](https://weworkremotely.com/remote-jobs/twilio-senior-director-gtm-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 21 22:00 UTC | score 4 | **$211,920 - $238,410** | automation, full-stack, agents, ai
+  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experie...
 - [HighLevel: Sr. Litigation & IP Counsel](https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 21 16:20 UTC | score 4 | **$181000 - $227000** | automation, full-stack, saas, ai
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
