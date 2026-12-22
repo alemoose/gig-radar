@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 22:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 22:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-22 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Astronomy/Astrophysics Expert Pay: $60–$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for a highly skilled Materials Science Expert to contribute to an AI training project involving computational materials science, materials modeling, scientific simulation, and Python. Other coding languages like C++, MATLAB, etc. are acceptable. The work involves creating, solving, reviewing, and validating engineering tasks related to material structures, properties,...
-- [Prointegrate: Software Engineer - Backend - Remote](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend-remote)  
-  Himalayas | posted Dec 19 22:43 UTC | score 4 | **USD 50 to 100/hourly** | typescript, workflow, python, ai
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Pay: $50–100 Time per task: 5 hours for trainers and 1.5 hours for reviewers Engagement: Project-based — paid per approved task Commitment: ~15 hours per week Location: Fully remote You’ll need: Hands-on expertise in at least one of Python, Java, Rust, Go, C++, or TypeScript Your tasks: Build challenging coding problems from real repositories, with reproducible environments and verifiers Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineeri...
 - [Thomson Reuters: Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357)  
   Remote OK | posted Dec 21 04:40 UTC | score 8 | **$110,000** | automation, javascript, playwright, typescript, claude, python
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -30,11 +25,6 @@ Updated 2026-12-22 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > PART-TIME HOURS. FULL-TIME KILLER INSTINCT REQUIRED. Choate Agency | Symmetry Financial Group | Remote | U.S. Residents Only Most part-time roles are built for people who want less. This one is built for people who want more — but on their own terms. More income. More control. More proof that what they're capable of isn't being measured where they are right now. If you're already good at sales and you're sitting on 10–20 hours a week that could be earning real money, keep reading. ━━━━━━━━━━━━━━━━━━━━━━━━━━ WHO WE ARE ━━━━━━━━━━━━━━━━━━━━━━━━━━ The Choate Agency, part of Symmetry Financial...
-- [Voting Rights Lab: Policy & Legislative Tracking Associate (Remote, Permanent & Temporary Roles)](https://himalayas.app/companies/voting-rights-lab/jobs/policy-legislative-tracking-associate-remote-permanent-temporary-roles)  
-  Himalayas | posted Dec 19 22:39 UTC | score 3 | **USD 90000 to 110000/annual** | airtable, workflow, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Policy & Legislative Tracking Associate (Fully Remote: Permanent & Temporary Opportunities) Voting Rights Lab Location: Remote, U.S.-based Classification: Full-time, Exempt, 40 hours per week Term: Permanent, or Temporary, 4-6 months, ideally starting in early January 2027 Reporting to: Director of Legislative Tracking Managing: N/A Travel: Minimal, occasional travel for team gatherings or conferences Voting Rights Lab Overview Voting Rights Lab, a national nonpartisan 501(c)(3) organization, and its 501(c)(4) affiliate are fighting the state-level battles that will shape elections in 2028...
 - [Trilogy Federal: Salesforce Developer - 1099 Contractor](https://himalayas.app/companies/trilogy-federal/jobs/salesforce-developer-1099-contractor)  
   Himalayas | posted Dec 20 14:25 UTC | score 5 | **USD 85 to 87/hourly** | automation, javascript, agents, prompt, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -100,16 +90,6 @@ Updated 2026-12-22 22:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: United States
   > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
-- [Prointegrate: Backend Engineer](https://himalayas.app/companies/prointegrate/jobs/backend-engineer)  
-  Himalayas | posted Dec 19 22:44 UTC | score 3 | postgresql, python, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: United States
-  > Job Title: Backend Engineer Job Type: Contractor Location: Remote Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.Key Responsibilities: Design, develop, and maintain robust backend services and APIs leveraging Python, Java, FastAPI, and related frameworks. Architect scalable systems using microservices to ensure performance and reliability in cloud environments. Model,...
-- [Prointegrate: Backend C#/.NET Developer](https://himalayas.app/companies/prointegrate/jobs/backend-c-net-developer)  
-  Himalayas | posted Dec 19 22:42 UTC | score 3 | agents, llm, ai
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: United States
-  > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
 - [Airalo: Frontend Engineer](https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369)  
   Remote OK | posted Dec 21 17:40 UTC | score 3 | **$72,400 to $108,600/yr** | javascript, prompt, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
