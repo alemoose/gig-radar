@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 03:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 03:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -100,11 +100,6 @@ Updated 2026-12-22 03:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Job Description ICF is hiring flexible On-Call Bilingual REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This...
-- [Reddit: Senior Business Engineer - Ads](https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255)  
-  Remote OK | posted Dec 19 03:20 UTC | score 4 | **$180,200** | javascript, node.js, python, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > programming Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Reddit is entering a period of unprecedented innovation and growthâand thereâs never been a more exciting time to join. The...
 - [MKS2 Technologies: Test Engineer (Cloud & Data Systems)](https://himalayas.app/companies/mks2-technologies/jobs/test-engineer-cloud-data-systems)  
   Himalayas | posted Dec 20 00:29 UTC | score 3 | automation, python, ai
   Fit: 6 | 
