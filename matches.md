@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 02:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 02:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -130,6 +130,11 @@ Updated 2026-12-22 02:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Role Title: Remote Business Analyst, Excel and Forecasting (US) Role Type: Contractor Location: U.S basedOpportunity Snapshot Pay: $25-45/hour Time per task: ~1.5 hours per run (evidence and scoring included) Project kickoff: Already active. Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned. Location: Remote You'll need: 5+ years of professional experience in a business function (operations, finance, sales, marketing, HR, project management, procurement, or strategy), recent hands-on work in...
+- [Thomson Reuters: Product Specialist](https://remoteOK.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351)  
+  Remote OK | posted Dec 21 02:40 UTC | score 4 | **$74,200** | automation, prompt, saas, ai
+  Fit: 2 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > product Job Description In the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and Westlawâespecially AI prompting and legal/risk use cases. You will deliver live trainings, workshops, webinars, office hours, and hands-on support, while creating scalable adoption resources such as tutorials, guides, newsletters, training decks, and in-product materials. You will also analyze usage data and customer feedback to identify adoption challenges, improve enablement content, support produc...
 - [Symmetrio: Senior Technical Program Manager (Data and AI Platforms)](https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms)  
   Himalayas | posted Dec 20 16:30 UTC | score 4 | automation, workflow, ai
   Fit: -2 | 
