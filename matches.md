@@ -1,10 +1,15 @@
 # Gig radar
 
-Updated 2026-12-22 19:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 19:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 22 18:58 UTC | score 16 | react native, automation, full-stack, typescript, next.js, node.js
+  Fit: 31 | API connection; posted within 6 hours; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support...
 - [Lattice: GTM Engineer (Temporary)](https://himalayas.app/companies/lattice/jobs/gtm-engineer-temporary)  
   Himalayas | posted Dec 19 21:26 UTC | score 11 | **USD 68 to 75/hourly** | automation, automate, workflow, agents, claude, openai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
