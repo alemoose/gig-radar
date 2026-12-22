@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 21:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 21:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-22 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 31 | API connection; posted within 6 hours; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support...
-- [Lattice: GTM Engineer (Temporary)](https://himalayas.app/companies/lattice/jobs/gtm-engineer-temporary)  
-  Himalayas | posted Dec 19 21:26 UTC | score 11 | **USD 68 to 75/hourly** | automation, automate, workflow, agents, claude, openai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > This is GTM at Lattice We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems. This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications. This role sits at the intersection of Go-to-Market, Revenu...
 - [Prointegrate: Astrophysics Experts - Remote](https://himalayas.app/companies/prointegrate/jobs/astrophysics-experts-remote)  
   Himalayas | posted Dec 19 22:48 UTC | score 5 | **USD 60 to 120/hourly** | automate, workflow, agents, python, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -145,8 +140,3 @@ Updated 2026-12-22 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: -4 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Category: Financial Services Location: Jacksonville Arkansas United States Senior Linux Platform Engineer (Podman & Automation) 5 months - Remote Overview Senior Linux Platform Engineer with strong Red Hat Enterprise Linux (RHEL) and containerization expertise to help design, automate, and operationalize an enterprise Podman platform. This role will support the deployment of a new container service offering focused on security compliance, automation, and governance across a large enterprise environment. The ideal candidate will have hands-on experience with Linux infrastructure, automation,...
-- [ION Group: Freelance Credit Analyst, North America](https://himalayas.app/companies/ion-group/jobs/freelance-credit-analyst-north-america)  
-  Himalayas | posted Dec 19 21:25 UTC | score 3 | automation, workflow, claude
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > The Role Debtwire is seeking an experienced freelance Credit Analyst to cover North American companies. The analyst will provide income statement, cash flow, balance sheet and industry analysis on US and Canadian issuers of high yield bonds and leveraged loans. These companies generally have debt of USD 150m to USD 5bn and are primarily in industries that are stressed, distressed or in transition. The analyst will also provide analysis on the trading of securities and on macro events that affect the companies we cover. The analysis is published in reports for subscribers of Debtwire and oth...
