@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 19:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 19:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-22 19:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Pay: $50–100 Time per task: 5 hours for trainers and 1.5 hours for reviewers Engagement: Project-based — paid per approved task Commitment: ~15 hours per week Location: Fully remote You’ll need: Hands-on expertise in at least one of Python, Java, Rust, Go, C++, or TypeScript Your tasks: Build challenging coding problems from real repositories, with reproducible environments and verifiers Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineeri...
-- [Didomi: Commercial Counsel (Part-Time)](https://himalayas.app/companies/didomi/jobs/commercial-counsel-part-time)  
-  Himalayas | posted Dec 19 19:42 UTC | score 4 | **USD 95000 to 110000/annual** | chatgpt, claude, saas, ai
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Didomi helps organizations collect, store, and leverage user choices across multiple channels, increasing precision in marketing and advertising operations and building trust through transparent data practices. Through a comprehensive software platform and premium support services, Didomi enables large corporations to optimize the collection and activation of user choice data, monitor vendor and tracker activity, and reduce compliance risk under global privacy regulations. Following the 2025 acquisitions of Addingwell and Sourcepoint, Didomi has strengthened its end-to- end capabilities acr...
 - [Thomson Reuters: Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357)  
   Remote OK | posted Dec 21 04:40 UTC | score 8 | **$110,000** | automation, javascript, playwright, typescript, claude, python
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
