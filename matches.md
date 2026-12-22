@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 02:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 02:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-22 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Astronomy/Astrophysics Expert Pay: $60–$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for a highly skilled Materials Science Expert to contribute to an AI training project involving computational materials science, materials modeling, scientific simulation, and Python. Other coding languages like C++, MATLAB, etc. are acceptable. The work involves creating, solving, reviewing, and validating engineering tasks related to material structures, properties,...
-- [Lifted (an Upwork Company): #141589 - Zuora Billing & Integration Consultant (Salesforce Revenue Cloud / CPQ](https://himalayas.app/companies/lifted-an-upwork-company/jobs/141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq)  
-  Himalayas | posted Dec 21 20:17 UTC | score 3 | automate, workflow, stripe
-  Fit: 18 | posted within 6 hours
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, India, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.
-  > The contractor will serve as a Zuora consultant whose main focus is Zuora Billing, with working-level experience in Zuora Payments and in integrating Zuora with Salesforce. The role owns the end-to-end Quote-to-Cash (Q2C) technical flow, ensuring accurate order ingestion, subscription provisioning, invoicing and payment processing across Salesforce and Zuora. Enterprise experience strongly preferred.Key Responsibilities Architect, configure and maintain core Zuora Billing setups, including product catalogs, rate plans, usage-based billing, invoicing and tax rules, alongside Zuora Payments s...
 - [Prointegrate: Software Engineer - Backend - Remote](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend-remote)  
   Himalayas | posted Dec 19 22:43 UTC | score 4 | **USD 50 to 100/hourly** | typescript, workflow, python, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -65,6 +60,11 @@ Updated 2026-12-22 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming About the role Airtable helps organizations build the applications and workflows they need to run their most important business processes, without being constrained by off-the-shelf software. Its flexible platform combines a relational database, custom applications, automations, and AI, giving teams the building blocks to create solutions around the way they actually work. Just like Lego blocks, what our customers can build with Airtable is virtually limitless. That flexibility is why more than 500,000 organizations, including 80% of the Fortune 100, use Airtable to power critic...
+- [Lifted (an Upwork Company): #141589 - Zuora Billing & Integration Consultant (Salesforce Revenue Cloud / CPQ](https://himalayas.app/companies/lifted-an-upwork-company/jobs/141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq)  
+  Himalayas | posted Dec 21 20:17 UTC | score 3 | automate, workflow, stripe
+  Fit: 12 | 
+  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, India, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.
+  > The contractor will serve as a Zuora consultant whose main focus is Zuora Billing, with working-level experience in Zuora Payments and in integrating Zuora with Salesforce. The role owns the end-to-end Quote-to-Cash (Q2C) technical flow, ensuring accurate order ingestion, subscription provisioning, invoicing and payment processing across Salesforce and Zuora. Enterprise experience strongly preferred.Key Responsibilities Architect, configure and maintain core Zuora Billing setups, including product catalogs, rate plans, usage-based billing, invoicing and tax rules, alongside Zuora Payments s...
 - [Prointegrate: Software Engineer - Backend](https://himalayas.app/companies/prointegrate/jobs/software-engineer-backend)  
   Himalayas | posted Dec 19 22:50 UTC | score 3 | typescript, workflow, ai
   Fit: 11 | explicit hiring intent
