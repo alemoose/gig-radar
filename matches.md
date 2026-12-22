@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-22 04:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 04:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,6 +30,11 @@ Updated 2026-12-22 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Job Description ICF is hiring flexible On-Call REMOTE Survey Research interviewers! The work supports vital health-focused surveys for our Federal and global health agencies. As a Survey Researcher at ICF, you’ll help collect data via specific telephone questions; the collected data is used to identify risks and monitor trends that allow our clients deliver targeted effective health policy interventions. Do you have great telephone communication skills, computer entry, time management and organization skills? If so, this might be the next role you are looking for-apply today. This role is f...
+- [Thomson Reuters: Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357)  
+  Remote OK | posted Dec 21 04:40 UTC | score 8 | **$110,000** | automation, javascript, playwright, typescript, claude, python
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > product Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technology to serve and protect our citizens home and abroad? Do you have the skills necessary to deliver high-quality client solutions? Then Thomson Reuters Special Services (TRSS) is looking for you! As a Sr. Automation QA Engineer, you will be responsible for developing and reviewing automated solutions, delivering high-quality tests and code contributions. You will be responsible for creating and e...
 - [Choate Agency: Part-Time Sales Executive — Remote | Warm Leads| Weekly Pay | U.S. Only](https://himalayas.app/companies/choate-agency/jobs/part-time-sales-executive-remote-warm-leads-weekly-pay-u-s-only-6344083863)  
   Himalayas | posted Dec 20 14:54 UTC | score 3 | **USD 75000 to 225000/annual** | agents, saas, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
