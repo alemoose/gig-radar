@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-21 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-22 00:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-12-21 23:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Role Title: Software Engineer - Backend Role Type: Contractor (~15 hrs a week) Location: Remote You’ll create Reinforcement Learning Environments that test a model’s ability to solve real software engineering problems: tracking down subtle bugs, building non-trivial features, refactoring, and optimizing performance. Each task means defining the problem, building a reproducible environment, and writing a reference solution.Scope of Work Create realistic, challenging coding tasks for frontier AI models, drawn from repositories you know well. Design problems that require real engineering skill...
-- [Cogstate: Consulting Pediatric Neurologist - US](https://himalayas.app/companies/cogstate/jobs/consulting-pediatric-neurologist-us)  
-  Himalayas | posted Dec 18 23:55 UTC | score 3 | problem: data collection
-  Fit: 11 | data collection; explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > About Cogstate At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the world, helping to drive breakthroughs in neuroscience and improve outcomes for people living with neurological conditions. Founded on decades of cognitive science and backed by rigorous validation, Cogstate’s assessments are used in more than 150 countries and over 2,000 clinical t...
 - [MKS2 Technologies: Catalog Engineer](https://himalayas.app/companies/mks2-technologies/jobs/catalog-engineer)  
   Himalayas | posted Dec 20 21:03 UTC | score 3 | **USD 140000 to 150000/annual** | automation, automate, python
   Fit: 10 | budget stated, verify scope and currency
