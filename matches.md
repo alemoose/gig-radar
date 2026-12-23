@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 16:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 16:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -115,11 +115,6 @@ Updated 2026-12-23 16:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | 
   Check: budget unknown; seniority requirement needs review
   > product As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations aro...
-- [Symmetrio: Senior Technical Program Manager (Data and AI Platforms)](https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms)  
-  Himalayas | posted Dec 20 16:30 UTC | score 4 | automation, workflow, ai
-  Fit: -2 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Symmetrio is recruiting a Senior Technical Program Manager (Data and AI Platforms) on behalf of our customer, a Fortune 500 enterprise operating thousands of locations across North America, serving millions of customers every day, and investing heavily in data, AI, and retail technology. This consultant will lead complex enterprise technology initiatives supporting retail operations and business transformation across multiple lines of business. The role requires coordinating technology teams, business stakeholders, and external partners to drive implementation, manage dependencies, and deli...
 - [Simple Software Solutions Group: Senior Linux Platform Engineer (Podman & Automation)- REMOTE](https://himalayas.app/companies/simple-software-solutions-group/jobs/senior-linux-platform-engineer-podman-automation-remote)  
   Himalayas | posted Dec 20 23:11 UTC | score 3 | automation, automate
   Fit: -4 | 
