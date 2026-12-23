@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 21:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 21:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-23 21:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a "maintenance" roleâyou will be an architect of change, leveraging AI, advanced statistics, and a builderâs mindset to reinvent how we handle quotas, incentives, and sales capacity. We need a hybrid talent: someone with the technical depth to code automated pipelines from scratch and the business savvy to translate those results into a "digestible story" for executive leader...
-- [MKS2 Technologies: Catalog Engineer](https://himalayas.app/companies/mks2-technologies/jobs/catalog-engineer)  
-  Himalayas | posted Dec 20 21:03 UTC | score 3 | **USD 140000 to 150000/annual** | automation, automate, python
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to excellence and our “Mission First” orientation has resulted in steady growth and an expanding client base across government agencies. We have employees nationwide and for the past three consecutive years were named one of the fastest growing Veteran-owned companies in the nation. P...
 - [Maleda Tech: Associate Principal, Strategic Finance & Analytics](https://himalayas.app/companies/maleda-tech/jobs/associate-principal-strategic-finance-analytics-8735593234)  
   Himalayas | posted Dec 20 22:26 UTC | score 5 | **USD 79 to 89/hourly** | automation, ai, problem: data collection
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
