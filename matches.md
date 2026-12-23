@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 00:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-23 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Trilogy Federal drives innovative solutions for complex business challenges across financial management, healthcare, and government industries. Our collaborative, client-first service approach, combined with our commitment to the rapid implementation of pragmatic solutions, has earned Trilogy an unparalleled reputation for delivering transformative results. Trilogy Federal is seeking a Independent Contractor Salesforce Developer to support the Department of Veterans Affairs (VA). This role will design, develop, and modernize Salesforce applications, integrate enterprise systems, and impleme...
-- [Airtable: Deal Desk Senior Manager](https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296)  
-  Remote OK | posted Dec 20 00:40 UTC | score 7 | **$174,200** | automation, airtable, workflow, agents, saas, ai
-  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > programming About the role Airtable helps organizations build the applications and workflows they need to run their most important business processes, without being constrained by off-the-shelf software. Its flexible platform combines a relational database, custom applications, automations, and AI, giving teams the building blocks to create solutions around the way they actually work. Just like Lego blocks, what our customers can build with Airtable is virtually limitless. That flexibility is why more than 500,000 organizations, including 80% of the Fortune 100, use Airtable to power critic...
 - [MKS2 Technologies: Catalog Engineer](https://himalayas.app/companies/mks2-technologies/jobs/catalog-engineer)  
   Himalayas | posted Dec 20 21:03 UTC | score 3 | **USD 140000 to 150000/annual** | automation, automate, python
   Fit: 10 | budget stated, verify scope and currency
