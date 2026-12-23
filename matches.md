@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 02:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 02:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -115,6 +115,11 @@ Updated 2026-12-23 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > product Job Description In the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and Westlawâespecially AI prompting and legal/risk use cases. You will deliver live trainings, workshops, webinars, office hours, and hands-on support, while creating scalable adoption resources such as tutorials, guides, newsletters, training decks, and in-product materials. You will also analyze usage data and customer feedback to identify adoption challenges, improve enablement content, support produc...
+- [Reddit: Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)](https://remoteOK.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395)  
+  Remote OK | posted Dec 22 02:20 UTC | score 3 | automation, workflow, ai
+  Fit: 1 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > other Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Reddit is seeking an experienced, detail-oriented Senior Specialist to support Redditâs Trust & Safety Policy (TSP) team. TSP focus...
 - [agiloft: Staff Software Engineer - Procurement Integrations](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391)  
   Remote OK | posted Dec 22 01:00 UTC | score 5 | ai agent, agents, python, saas, ai
   Fit: 0 | 
