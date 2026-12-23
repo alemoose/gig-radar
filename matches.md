@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-23 19:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 19:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [GliaCell Technologies: Junior Java Software Engineer](https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 23 13:05 UTC | score 5 | **$50,000 to $120,000** | full stack, full-stack, javascript, react, ai
-  Fit: 31 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Annapolis Junction, Maryland Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer who is ready for a new challenge that will launch your career to the next level? Tired of being treated like a company drone? Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again? Our engineers were certainly tired of the same. A...
 - [Prointegrate: 5-Axis & Mill-Turn CAM Expert (Autodesk Fusion)](https://himalayas.app/companies/prointegrate/jobs/5-axis-mill-turn-cam-expert-autodesk-fusion)  
