@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-23 00:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 01:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 22 18:58 UTC | score 16 | react native, automation, full-stack, typescript, next.js, node.js
-  Fit: 31 | API connection; posted within 6 hours; explicit hiring intent
+  Fit: 25 | API connection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support...
 - [Thomson Reuters: Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357)  
@@ -95,6 +95,11 @@ Updated 2026-12-23 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > product Job Description In the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and Westlawâespecially AI prompting and legal/risk use cases. You will deliver live trainings, workshops, webinars, office hours, and hands-on support, while creating scalable adoption resources such as tutorials, guides, newsletters, training decks, and in-product materials. You will also analyze usage data and customer feedback to identify adoption challenges, improve enablement content, support produc...
+- [agiloft: Staff Software Engineer - Procurement Integrations](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391)  
+  Remote OK | posted Dec 22 01:00 UTC | score 5 | ai agent, agents, python, saas, ai
+  Fit: 0 | 
+  Check: budget unknown; seniority requirement needs review
+  > product As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations aro...
 - [Symmetrio: Senior Technical Program Manager (Data and AI Platforms)](https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms)  
   Himalayas | posted Dec 20 16:30 UTC | score 4 | automation, workflow, ai
   Fit: -2 | 
