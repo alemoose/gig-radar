@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 22:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 22:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-23 22:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a "maintenance" roleâyou will be an architect of change, leveraging AI, advanced statistics, and a builderâs mindset to reinvent how we handle quotas, incentives, and sales capacity. We need a hybrid talent: someone with the technical depth to code automated pipelines from scratch and the business savvy to translate those results into a "digestible story" for executive leader...
-- [Maleda Tech: Associate Principal, Strategic Finance & Analytics](https://himalayas.app/companies/maleda-tech/jobs/associate-principal-strategic-finance-analytics-8735593234)  
-  Himalayas | posted Dec 20 22:26 UTC | score 5 | **USD 79 to 89/hourly** | automation, ai, problem: data collection
-  Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > About the Role We are seeking an Associate Principal, Strategic Finance & Analytics to act as a finance and strategy partner to supply, quality, product, and finance leadership. You will drive planning and analysis, size and track the impact of product launches and strategic initiatives, and turn complex data into clear recommendations for senior leaders. Your work will directly shape decisions on growth and profitability across the partnership and supply side of the business.Key Responsibilities Annual & Quarterly Planning: Manage the annual and quarterly planning process with business par...
 - [Darwoft: 1052 - Lead Product Designer (AI/UX/UI/Agentic) · Senior · Remote · LATAM](https://himalayas.app/companies/darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam)  
   Himalayas | posted Dec 22 20:12 UTC | score 6 | ai agent, agents, claude, prompt, ai
   Fit: 7 | explicit hiring intent
