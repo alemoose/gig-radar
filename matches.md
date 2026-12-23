@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 14:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 15:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-23 14:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > product Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technology to serve and protect our citizens home and abroad? Do you have the skills necessary to deliver high-quality client solutions? Then Thomson Reuters Special Services (TRSS) is looking for you! As a Sr. Automation QA Engineer, you will be responsible for developing and reviewing automated solutions, delivering high-quality tests and code contributions. You will be responsible for creating and e...
-- [Choate Agency: Part-Time Sales Executive — Remote | Warm Leads| Weekly Pay | U.S. Only](https://himalayas.app/companies/choate-agency/jobs/part-time-sales-executive-remote-warm-leads-weekly-pay-u-s-only-6344083863)  
-  Himalayas | posted Dec 20 14:54 UTC | score 3 | **USD 75000 to 225000/annual** | agents, saas, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > PART-TIME HOURS. FULL-TIME KILLER INSTINCT REQUIRED. Choate Agency | Symmetry Financial Group | Remote | U.S. Residents Only Most part-time roles are built for people who want less. This one is built for people who want more — but on their own terms. More income. More control. More proof that what they're capable of isn't being measured where they are right now. If you're already good at sales and you're sitting on 10–20 hours a week that could be earning real money, keep reading. ━━━━━━━━━━━━━━━━━━━━━━━━━━ WHO WE ARE ━━━━━━━━━━━━━━━━━━━━━━━━━━ The Choate Agency, part of Symmetry Financial...
 - [Darwoft: 1052 - Lead Product Designer (AI/UX/UI/Agentic) · Senior · Remote · LATAM](https://himalayas.app/companies/darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam)  
   Himalayas | posted Dec 22 20:12 UTC | score 6 | ai agent, agents, claude, prompt, ai
   Fit: 13 | explicit hiring intent
