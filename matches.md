@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 22:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-23 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've worked hard to keep what matters: trust, ownership, and the freedom for people to do great work without unnecessary layers or bureaucracy. We're fully remote by design, genuinely global, a...
-- [Motum: Executive Assistant](https://himalayas.app/companies/motum/jobs/executive-assistant-4845531324)  
-  Himalayas | posted Dec 20 21:45 UTC | score 3 | **USD 2000 to 2450/monthly** | automate, claude, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > International Executive Assistant (Venture Capital) Remote | LatAm - WE ARE EXCLUSIVELY CONSIDERING APPLICATIONS FROM INDIVIDUALS CURRENTLY RESIDING IN LATAM.PLEASE NOTE THAT THIS ROLE REQUIRES ENGLISH PROFICIENCY (C1-C2 LEVEL) START DATE: EARLY JANUARY 2027. This role is ideal for an experienced Executive Assistant who has supported partners, founders, or senior executives, ideally in venture capital, private equity, or finance.About Motum Motum focuses on creating high-performing international teams for US-based companies. Our mission is to empower ambitious and qualified individuals and...
 - [ELITEBRAIN: Corporate Finance & Financial Modeling Expert - REMOTE](https://himalayas.app/companies/elitebrain/jobs/corporate-finance-financial-modeling-expert-remote)  
   Himalayas | posted Dec 21 06:50 UTC | score 5 | **USD 60 to 120/hourly** | ai agent, agents, claude, openai, ai
   Fit: 4 | budget stated, verify scope and currency
