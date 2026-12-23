@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-23 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > devops Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&C insurance industryâs most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. Youâll bring deep expertise in designing, architecting, building, and maintaining geospatial APIs and their surrounding ecosystem, and youâll be recognized across the organization as a subject matter expert in this space. Youâll work at the intersection of engineering, product, GIS, data science, and the business, bringing departments together and ke...
-- [Zoom: Procurement Excellence and AI Lead](https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321)  
-  Remote OK | posted Dec 20 09:00 UTC | score 4 | **$126,500.00 - $276,700.00** | automation, workflow, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > product What You Can Expect As the Procurement Excellence and AI Enablement Lead for Strategic Sourcing and Procurement, reporting to the Head of Strategic Sourcing and Procurement, you will own the design and delivery of the department's transformation roadmap and establish the Center of Excellence (COE) that connects sourcing processes, policies, technology, and performance measurement into a scalable operating model. AI is central to this role: you will translate procurement knowledge into working solutions, from guided intake and policy assistance to contract intelligence, autonomous ne...
 - [Lifted (an Upwork Company): #141589 - Zuora Billing & Integration Consultant (Salesforce Revenue Cloud / CPQ](https://himalayas.app/companies/lifted-an-upwork-company/jobs/141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq)  
   Himalayas | posted Dec 21 20:17 UTC | score 3 | automate, workflow, stripe
   Fit: 6 | 
