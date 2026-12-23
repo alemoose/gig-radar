@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 14:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 14:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-23 14:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > PART-TIME HOURS. FULL-TIME KILLER INSTINCT REQUIRED. Choate Agency | Symmetry Financial Group | Remote | U.S. Residents Only Most part-time roles are built for people who want less. This one is built for people who want more — but on their own terms. More income. More control. More proof that what they're capable of isn't being measured where they are right now. If you're already good at sales and you're sitting on 10–20 hours a week that could be earning real money, keep reading. ━━━━━━━━━━━━━━━━━━━━━━━━━━ WHO WE ARE ━━━━━━━━━━━━━━━━━━━━━━━━━━ The Choate Agency, part of Symmetry Financial...
-- [Trilogy Federal: Salesforce Developer - 1099 Contractor](https://himalayas.app/companies/trilogy-federal/jobs/salesforce-developer-1099-contractor)  
-  Himalayas | posted Dec 20 14:25 UTC | score 5 | **USD 85 to 87/hourly** | automation, javascript, agents, prompt, ai
-  Fit: 14 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Trilogy Federal drives innovative solutions for complex business challenges across financial management, healthcare, and government industries. Our collaborative, client-first service approach, combined with our commitment to the rapid implementation of pragmatic solutions, has earned Trilogy an unparalleled reputation for delivering transformative results. Trilogy Federal is seeking a Independent Contractor Salesforce Developer to support the Department of Veterans Affairs (VA). This role will design, develop, and modernize Salesforce applications, integrate enterprise systems, and impleme...
 - [Darwoft: 1052 - Lead Product Designer (AI/UX/UI/Agentic) · Senior · Remote · LATAM](https://himalayas.app/companies/darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam)  
   Himalayas | posted Dec 22 20:12 UTC | score 6 | ai agent, agents, claude, prompt, ai
   Fit: 13 | explicit hiring intent
