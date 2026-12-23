@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 03:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,6 +95,11 @@ Updated 2026-12-23 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, India, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.
   > The contractor will serve as a Zuora consultant whose main focus is Zuora Billing, with working-level experience in Zuora Payments and in integrating Zuora with Salesforce. The role owns the end-to-end Quote-to-Cash (Q2C) technical flow, ensuring accurate order ingestion, subscription provisioning, invoicing and payment processing across Salesforce and Zuora. Enterprise experience strongly preferred.Key Responsibilities Architect, configure and maintain core Zuora Billing setups, including product catalogs, rate plans, usage-based billing, invoicing and tax rules, alongside Zuora Payments s...
+- [Reddit: Senior Product Manager, Ads Ranking](https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397)  
+  Remote OK | posted Dec 22 03:00 UTC | score 3 | **$190,800** | automation, mobile app, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > product Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. About the Role Reddit is the "front page of the internet," home to thousands of communities, endless conversation, and authentic hu...
 - [Airalo: Frontend Engineer](https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369)  
   Remote OK | posted Dec 21 17:40 UTC | score 3 | **$72,400 to $108,600/yr** | javascript, prompt, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
