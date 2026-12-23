@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 23:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -105,8 +105,3 @@ Updated 2026-12-23 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | 
   Check: budget unknown; seniority requirement needs review
   > product As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations aro...
-- [Simple Software Solutions Group: Senior Linux Platform Engineer (Podman & Automation)- REMOTE](https://himalayas.app/companies/simple-software-solutions-group/jobs/senior-linux-platform-engineer-podman-automation-remote)  
-  Himalayas | posted Dec 20 23:11 UTC | score 3 | automation, automate
-  Fit: -4 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Category: Financial Services Location: Jacksonville Arkansas United States Senior Linux Platform Engineer (Podman & Automation) 5 months - Remote Overview Senior Linux Platform Engineer with strong Red Hat Enterprise Linux (RHEL) and containerization expertise to help design, automate, and operationalize an enterprise Podman platform. This role will support the deployment of a new container service offering focused on security compliance, automation, and governance across a large enterprise environment. The ideal candidate will have hands-on experience with Linux infrastructure, automation,...
