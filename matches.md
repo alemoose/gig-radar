@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 04:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 04:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-23 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Trilogy Federal drives innovative solutions for complex business challenges across financial management, healthcare, and government industries. Our collaborative, client-first service approach, combined with our commitment to the rapid implementation of pragmatic solutions, has earned Trilogy an unparalleled reputation for delivering transformative results. Trilogy Federal is seeking a Independent Contractor Salesforce Developer to support the Department of Veterans Affairs (VA). This role will design, develop, and modernize Salesforce applications, integrate enterprise systems, and impleme...
-- [Prointegrate: Executive Presentation Strategy Expert (Business & Technical)](https://himalayas.app/companies/prointegrate/jobs/executive-presentation-strategy-expert-business-technical)  
-  Himalayas | posted Dec 22 22:06 UTC | score 3 | agents, llm, ai
-  Fit: 13 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
-  > micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable for advanced m...
 - [Darwoft: 1052 - Lead Product Designer (AI/UX/UI/Agentic) · Senior · Remote · LATAM](https://himalayas.app/companies/darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam)  
   Himalayas | posted Dec 22 20:12 UTC | score 6 | ai agent, agents, claude, prompt, ai
   Fit: 13 | explicit hiring intent
@@ -55,6 +50,11 @@ Updated 2026-12-23 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | data collection; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > About the Role We are seeking an Associate Principal, Strategic Finance & Analytics to act as a finance and strategy partner to supply, quality, product, and finance leadership. You will drive planning and analysis, size and track the impact of product launches and strategic initiatives, and turn complex data into clear recommendations for senior leaders. Your work will directly shape decisions on growth and profitability across the partnership and supply side of the business.Key Responsibilities Annual & Quarterly Planning: Manage the annual and quarterly planning process with business par...
+- [Prointegrate: Executive Presentation Strategy Expert (Business & Technical)](https://himalayas.app/companies/prointegrate/jobs/executive-presentation-strategy-expert-business-technical)  
+  Himalayas | posted Dec 22 22:06 UTC | score 3 | agents, llm, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
+  > micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable for advanced m...
 - [Reveleer: Senior Product Manager, Clinical Quality](https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383)  
   Remote OK | posted Dec 21 23:00 UTC | score 4 | **$110,000 to $160,000/yr** | automation, workflow, saas, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
@@ -85,11 +85,6 @@ Updated 2026-12-23 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > product What You Can Expect As the Procurement Excellence and AI Enablement Lead for Strategic Sourcing and Procurement, reporting to the Head of Strategic Sourcing and Procurement, you will own the design and delivery of the department's transformation roadmap and establish the Center of Excellence (COE) that connects sourcing processes, policies, technology, and performance measurement into a scalable operating model. AI is central to this role: you will translate procurement knowledge into working solutions, from guided intake and policy assistance to contract intelligence, autonomous ne...
-- [NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)](https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 22 04:09 UTC | score 5 | full-stack, javascript, claude, ai
-  Fit: 6 | 
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopify store, Amazon and eBay. Our business runs on Rastro, an in-house PHP system that handles inventory, listings, sales, purchasing, shipping and accounting. It is ours, it works, and it needs someone who wants to make it better. The role You will maintain and extend Rastro: fixing bugs, building new features, and ke...
 - [Lifted (an Upwork Company): #141589 - Zuora Billing & Integration Consultant (Salesforce Revenue Cloud / CPQ](https://himalayas.app/companies/lifted-an-upwork-company/jobs/141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq)  
   Himalayas | posted Dec 21 20:17 UTC | score 3 | automate, workflow, stripe
   Fit: 6 | 
@@ -125,6 +120,11 @@ Updated 2026-12-23 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > other Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Reddit is seeking an experienced, detail-oriented Senior Specialist to support Redditâs Trust & Safety Policy (TSP) team. TSP focus...
+- [NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)](https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 22 04:09 UTC | score 5 | full-stack, javascript, claude, ai
+  Fit: 0 | 
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopify store, Amazon and eBay. Our business runs on Rastro, an in-house PHP system that handles inventory, listings, sales, purchasing, shipping and accounting. It is ours, it works, and it needs someone who wants to make it better. The role You will maintain and extend Rastro: fixing bugs, building new features, and ke...
 - [agiloft: Staff Software Engineer - Procurement Integrations](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391)  
   Remote OK | posted Dec 22 01:00 UTC | score 5 | ai agent, agents, python, saas, ai
   Fit: 0 | 
