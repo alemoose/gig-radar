@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-23 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-23 18:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,16 +15,16 @@ Updated 2026-12-23 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | API connection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support...
-- [VaVa Virtual Assistants: LEAD GENERATION ASSISTANT](https://himalayas.app/companies/vava-virtual-assistants/jobs/lead-generation-assistant)  
-  Himalayas | posted Dec 22 17:59 UTC | score 7 | google sheets, scraping, chatgpt, claude, zapier, n8n
-  Fit: 25 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > LEAD GENERATION ASSISTANT Independent Contractor | Remote | Minimum 10 Hours/Week This is an independent contractor (1099) position. VaVa contractors are responsible for managing their own taxes, benefits, and business expenses. VaVa Virtual Assistants is a remote company based out of Atlanta, Georgia, built on the belief that businesses thrive when they have the right support behind them. We connect clients across industries like nonprofit, legal, coaching, and finance with skilled virtual professionals who bring genuine expertise to the work. Our team may be distributed, but the culture i...
 - [Prointegrate: 5-Axis & Mill-Turn CAM Expert (Autodesk Fusion)](https://himalayas.app/companies/prointegrate/jobs/5-axis-mill-turn-cam-expert-autodesk-fusion)  
   Himalayas | posted Dec 23 00:32 UTC | score 3 | **USD 60 to 120/hourly** | agents, llm, ai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > RequirementsAbout micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and mos...
+- [VaVa Virtual Assistants: LEAD GENERATION ASSISTANT](https://himalayas.app/companies/vava-virtual-assistants/jobs/lead-generation-assistant)  
+  Himalayas | posted Dec 22 17:59 UTC | score 7 | google sheets, scraping, chatgpt, claude, zapier, n8n
+  Fit: 19 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > LEAD GENERATION ASSISTANT Independent Contractor | Remote | Minimum 10 Hours/Week This is an independent contractor (1099) position. VaVa contractors are responsible for managing their own taxes, benefits, and business expenses. VaVa Virtual Assistants is a remote company based out of Atlanta, Georgia, built on the belief that businesses thrive when they have the right support behind them. We connect clients across industries like nonprofit, legal, coaching, and finance with skilled virtual professionals who bring genuine expertise to the work. Our team may be distributed, but the culture i...
 - [Thomson Reuters: Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357)  
   Remote OK | posted Dec 21 04:40 UTC | score 8 | **$110,000** | automation, javascript, playwright, typescript, claude, python
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
