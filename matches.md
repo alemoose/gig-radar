@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 15:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 16:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,6 +70,11 @@ Updated 2026-12-24 15:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | 
   Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, India, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.
   > The contractor will serve as a Zuora consultant whose main focus is Zuora Billing, with working-level experience in Zuora Payments and in integrating Zuora with Salesforce. The role owns the end-to-end Quote-to-Cash (Q2C) technical flow, ensuring accurate order ingestion, subscription provisioning, invoicing and payment processing across Salesforce and Zuora. Enterprise experience strongly preferred.Key Responsibilities Architect, configure and maintain core Zuora Billing setups, including product catalogs, rate plans, usage-based billing, invoicing and tax rules, alongside Zuora Payments s...
+- [OpsMill: IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466)  
+  Remote OK | posted Dec 23 16:00 UTC | score 5 | automation, automate, workflow, saas, ai
+  Fit: 5 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > infosec design saas education technical customer support dev exec finance cloud admin ops engineer part time digital nomad About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build. Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-sour...
 - [Reddit: Senior Product Manager, Ads Ranking](https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397)  
   Remote OK | posted Dec 22 03:00 UTC | score 3 | **$190,800** | automation, mobile app, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
