@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 00:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-24 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Annapolis Junction, Maryland Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer who is ready for a new challenge that will launch your career to the next level? Tired of being treated like a company drone? Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again? Our engineers were certainly tired of the same. A...
-- [Prointegrate: 5-Axis & Mill-Turn CAM Expert (Autodesk Fusion)](https://himalayas.app/companies/prointegrate/jobs/5-axis-mill-turn-cam-expert-autodesk-fusion)  
-  Himalayas | posted Dec 23 00:32 UTC | score 3 | **USD 60 to 120/hourly** | agents, llm, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > RequirementsAbout micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and mos...
 - [Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 22 18:58 UTC | score 16 | react native, automation, full-stack, typescript, next.js, node.js
   Fit: 19 | API connection; explicit hiring intent
@@ -25,6 +20,16 @@ Updated 2026-12-24 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > LEAD GENERATION ASSISTANT Independent Contractor | Remote | Minimum 10 Hours/Week This is an independent contractor (1099) position. VaVa contractors are responsible for managing their own taxes, benefits, and business expenses. VaVa Virtual Assistants is a remote company based out of Atlanta, Georgia, built on the belief that businesses thrive when they have the right support behind them. We connect clients across industries like nonprofit, legal, coaching, and finance with skilled virtual professionals who bring genuine expertise to the work. Our team may be distributed, but the culture i...
+- [agiloft: Staff Software Engineer - Backend](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441)  
+  Remote OK | posted Dec 23 00:40 UTC | score 10 | data extraction, automation, ai agent, agents, python, vector
+  Fit: 15 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > product As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations aro...
+- [Prointegrate: 5-Axis & Mill-Turn CAM Expert (Autodesk Fusion)](https://himalayas.app/companies/prointegrate/jobs/5-axis-mill-turn-cam-expert-autodesk-fusion)  
+  Himalayas | posted Dec 23 00:32 UTC | score 3 | **USD 60 to 120/hourly** | agents, llm, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > RequirementsAbout micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and mos...
 - [Thomson Reuters: Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357)  
   Remote OK | posted Dec 21 04:40 UTC | score 8 | **$110,000** | automation, javascript, playwright, typescript, claude, python
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
