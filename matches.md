@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 22:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-24 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > product Senior Product Manager, Clinical Quality US Remote About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into one governed system designed to support traceable documentation across diagnoses, quality measures, and submissions. With regulatory expertise and transparent, human-in-th...
-- [Twilio: Senior Director, GTM Enablement](https://weworkremotely.com/remote-jobs/twilio-senior-director-gtm-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 21 22:00 UTC | score 4 | **$211,920 - $238,410** | automation, full-stack, agents, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experie...
 - [OpsMill: IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466)  
   Remote OK | posted Dec 23 16:00 UTC | score 5 | automation, automate, workflow, saas, ai
   Fit: 5 | explicit hiring intent
