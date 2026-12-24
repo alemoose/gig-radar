@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 13:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 13:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -12,7 +12,7 @@ Updated 2026-12-24 13:00 UTC. Projects first, ranked by fit and freshness.
   > Headquarters: Philippines URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) machine learning initiatives. We connect skilled professionals with technology and AI projects that improve the accuracy, quality, and usefulness of AI systems. About the Opportunity We are building a candidate pipeline for a potential upcoming clinical AI project. Clinicians will create original, entirely fictional clinical encounters and reference materials used to...
 - [GliaCell Technologies: Junior Java Software Engineer](https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 23 13:05 UTC | score 5 | **$50,000 to $120,000** | full stack, full-stack, javascript, react, ai
-  Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
+  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Annapolis Junction, Maryland Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer who is ready for a new challenge that will launch your career to the next level? Tired of being treated like a company drone? Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again? Our engineers were certainly tired of the same. A...
 - [Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
