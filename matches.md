@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 20:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2026-12-24 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > customer support Principal Analyst, Actuarial Services Remote Opportunity About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into one governed system designed to support traceable documentation across diagnoses, quality measures, and submissions. With regulatory expertise and transpare...
-- [Lifted (an Upwork Company): #141589 - Zuora Billing & Integration Consultant (Salesforce Revenue Cloud / CPQ](https://himalayas.app/companies/lifted-an-upwork-company/jobs/141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq)  
-  Himalayas | posted Dec 21 20:17 UTC | score 3 | automate, workflow, stripe
-  Fit: 6 | 
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, India, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.
-  > The contractor will serve as a Zuora consultant whose main focus is Zuora Billing, with working-level experience in Zuora Payments and in integrating Zuora with Salesforce. The role owns the end-to-end Quote-to-Cash (Q2C) technical flow, ensuring accurate order ingestion, subscription provisioning, invoicing and payment processing across Salesforce and Zuora. Enterprise experience strongly preferred.Key Responsibilities Architect, configure and maintain core Zuora Billing setups, including product catalogs, rate plans, usage-based billing, invoicing and tax rules, alongside Zuora Payments s...
 - [OpsMill: IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466)  
   Remote OK | posted Dec 23 16:00 UTC | score 5 | automation, automate, workflow, saas, ai
   Fit: 5 | explicit hiring intent
