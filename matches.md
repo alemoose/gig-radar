@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 19:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 19:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,6 +35,11 @@ Updated 2026-12-24 19:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > RequirementsAbout micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and mos...
+- [Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)](https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 24 19:00 UTC | score 3 | full-stack, postgresql, ai
+  Fit: 13 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: Austin, TX, United States Company Description OleOle is building a global, football-first SuperApp that combines social networking, private messaging, digital payments, and a Mini Program ecosystem into one integrated platform. Inspired by the interconnected ecosystem pioneered by WeChat, OleOle is creating a digital home for football fans, clubs, national teams, creators, brands, and businesses worldwide. Football is our starting point, but our ambition extends well beyond sports content. We're building a platform where people can connect, communicate, discover, transact, and...
 - [Red Hat: Senior Data Scientist, Go-To-Market Strategy & Transformation](https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424)  
   Remote OK | posted Dec 22 19:00 UTC | score 7 | **$123,130.00 - $203,100.00** | ai integration, google sheets, automation, prompt, python, llm
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
