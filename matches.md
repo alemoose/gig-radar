@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 04:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 04:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-24 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > RequirementsAbout micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and mos...
-- [Thomson Reuters: Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357)  
-  Remote OK | posted Dec 21 04:40 UTC | score 8 | **$110,000** | automation, javascript, playwright, typescript, claude, python
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > product Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technology to serve and protect our citizens home and abroad? Do you have the skills necessary to deliver high-quality client solutions? Then Thomson Reuters Special Services (TRSS) is looking for you! As a Sr. Automation QA Engineer, you will be responsible for developing and reviewing automated solutions, delivering high-quality tests and code contributions. You will be responsible for creating and e...
 - [Red Hat: Senior Data Scientist, Go-To-Market Strategy & Transformation](https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424)  
   Remote OK | posted Dec 22 19:00 UTC | score 7 | **$123,130.00 - $203,100.00** | ai integration, google sheets, automation, prompt, python, llm
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
