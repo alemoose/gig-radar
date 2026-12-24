@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 16:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 16:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-24 16:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > customer support Principal Analyst, Actuarial Services Remote Opportunity About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into one governed system designed to support traceable documentation across diagnoses, quality measures, and submissions. With regulatory expertise and transpare...
-- [HighLevel: Sr. Litigation & IP Counsel](https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 21 16:20 UTC | score 4 | **$181000 - $227000** | automation, full-stack, saas, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States Reporting to : Vice President of Legal About HighLevel HighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide. We started in 2018 with one conviction: help small businesses get more customers and make more money. That conviction hasn’t changed. What has changed is the scale at which we’re doing it. What started as an agency platform grew into a full operating system with AI at the core, one that now powers how businesses attract leads, close deals, retain customers and operate more efficiently, all from a single...
 - [Lifted (an Upwork Company): #141589 - Zuora Billing & Integration Consultant (Salesforce Revenue Cloud / CPQ](https://himalayas.app/companies/lifted-an-upwork-company/jobs/141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq)  
   Himalayas | posted Dec 21 20:17 UTC | score 3 | automate, workflow, stripe
   Fit: 6 | 
