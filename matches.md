@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 06:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 07:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,11 +75,6 @@ Updated 2026-12-24 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've worked hard to keep what matters: trust, ownership, and the freedom for people to do great work without unnecessary layers or bureaucracy. We're fully remote by design, genuinely global, a...
-- [ELITEBRAIN: Corporate Finance & Financial Modeling Expert - REMOTE](https://himalayas.app/companies/elitebrain/jobs/corporate-finance-financial-modeling-expert-remote)  
-  Himalayas | posted Dec 21 06:50 UTC | score 5 | **USD 60 to 120/hourly** | ai agent, agents, claude, openai, ai
-  Fit: 4 | budget stated, verify scope and currency
-  Check: check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United Kingdom, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > Key Responsibilities Build realistic financial work environments containing business context, financial data, reference documents, and supporting working files. Design complex, multi-step financial tasks involving corporate finance, Financial Planning & Analysis (FP&A), valuation, forecasting, and financial modeling. Develop professional financial models, business analyses, and supporting deliverables using advanced AI agents. Transform real-world corporate finance workflows into structured business scenarios. Create clear task instructions and objective evaluation criteria. Independently v...
 - [Prointegrate: Executive Presentation Strategy Expert (Business & Technical)](https://himalayas.app/companies/prointegrate/jobs/executive-presentation-strategy-expert-business-technical)  
   Himalayas | posted Dec 22 22:06 UTC | score 3 | agents, llm, ai
   Fit: 1 | explicit hiring intent
