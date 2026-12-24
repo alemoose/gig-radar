@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 02:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 02:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-24 02:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United Kingdom, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
   > Key Responsibilities Build realistic financial work environments containing business context, financial data, reference documents, and supporting working files. Design complex, multi-step financial tasks involving corporate finance, Financial Planning & Analysis (FP&A), valuation, forecasting, and financial modeling. Develop professional financial models, business analyses, and supporting deliverables using advanced AI agents. Transform real-world corporate finance workflows into structured business scenarios. Create clear task instructions and objective evaluation criteria. Independently v...
-- [Thomson Reuters: Product Specialist](https://remoteOK.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351)  
-  Remote OK | posted Dec 21 02:40 UTC | score 4 | **$74,200** | automation, prompt, saas, ai
-  Fit: 2 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > product Job Description In the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and Westlawâespecially AI prompting and legal/risk use cases. You will deliver live trainings, workshops, webinars, office hours, and hands-on support, while creating scalable adoption resources such as tutorials, guides, newsletters, training decks, and in-product materials. You will also analyze usage data and customer feedback to identify adoption challenges, improve enablement content, support produc...
 - [Prointegrate: Executive Presentation Strategy Expert (Business & Technical)](https://himalayas.app/companies/prointegrate/jobs/executive-presentation-strategy-expert-business-technical)  
   Himalayas | posted Dec 22 22:06 UTC | score 3 | agents, llm, ai
   Fit: 1 | explicit hiring intent
