@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 17:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 17:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,11 +75,6 @@ Updated 2026-12-24 17:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > product Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. About the Role Reddit is the "front page of the internet," home to thousands of communities, endless conversation, and authentic hu...
-- [Airalo: Frontend Engineer](https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369)  
-  Remote OK | posted Dec 21 17:40 UTC | score 3 | **$72,400 to $108,600/yr** | javascript, prompt, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > programming Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've worked hard to keep what matters: trust, ownership, and the freedom for people to do great work without unnecessary layers or bureaucracy. We're fully remote by design, genuinely global, a...
 - [Prointegrate: Executive Presentation Strategy Expert (Business & Technical)](https://himalayas.app/companies/prointegrate/jobs/executive-presentation-strategy-expert-business-technical)  
   Himalayas | posted Dec 22 22:06 UTC | score 3 | agents, llm, ai
   Fit: 1 | explicit hiring intent
