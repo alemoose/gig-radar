@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-24 14:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 15:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Volga Partners: Clinical Specialists - AI Note Evaluation | Global Remote](https://weworkremotely.com/remote-jobs/volga-partners-clinical-specialists-ai-note-evaluation-global-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 24 09:00 UTC | score 3 | **$20-$25** | full-stack, ai
-  Fit: 27 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > Headquarters: Philippines URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) machine learning initiatives. We connect skilled professionals with technology and AI projects that improve the accuracy, quality, and usefulness of AI systems. About the Opportunity We are building a candidate pipeline for a potential upcoming clinical AI project. Clinicians will create original, entirely fictional clinical encounters and reference materials used to...
 - [GliaCell Technologies: Junior Java Software Engineer](https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
