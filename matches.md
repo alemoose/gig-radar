@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-24 22:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-24 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,11 +50,6 @@ Updated 2026-12-24 22:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
   > 1052 - Lead Product Designer (AI/UX/UI/Agentic Experiences) · Senior · Remote · LATAM Location: Anywhere in LATAM Work Model: 100% Remote Engagement: Full-time Contractor Payment: USD Project: Healthcare / Data Analytics / Artificial Intelligence Seniority: Senior / Lead English Level: Advanced (C1) Get to Know Darwoft At Darwoft, we build digital products with heart. We're a Latin American technology company focused on creating impactful, human-centered software in partnership with companies around the globe. Our remote-first culture is built on trust, continuous learning, technical excell...
-- [Reveleer: Senior Product Manager, Clinical Quality](https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383)  
-  Remote OK | posted Dec 21 23:00 UTC | score 4 | **$110,000 to $160,000/yr** | automation, workflow, saas, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > product Senior Product Manager, Clinical Quality US Remote About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into one governed system designed to support traceable documentation across diagnoses, quality measures, and submissions. With regulatory expertise and transparent, human-in-th...
 - [OpsMill: IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466)  
   Remote OK | posted Dec 23 16:00 UTC | score 5 | automation, automate, workflow, saas, ai
   Fit: 5 | explicit hiring intent
