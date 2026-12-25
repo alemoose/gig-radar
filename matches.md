@@ -1,20 +1,15 @@
 # Gig radar
 
-Updated 2026-12-25 07:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 08:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Prointegrate: Materials Science Expert](https://himalayas.app/companies/prointegrate/jobs/materials-science-expert)  
   Himalayas | posted Dec 25 01:51 UTC | score 6 | **USD 60 to 120/hourly** | automate, workflow, agents, python, llm, ai
-  Fit: 33 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
-- [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
-  Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
-  Fit: 25 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Job Title: Human Data Manager Location: Remote (U.S. based) The Role We are looking for a technically inclined, data-driven individual to help design, manage, and optimize human data workflows that support the development of next-generation AI systems. You will take a hands-on approach to solving operational challenges, improving data quality, and driving efficiency across scalable workflows. No prior AI experience is required — we value technical aptitude, analytical thinking, ownership, and a strong willingness to learn. What You’ll Be Doing Design, implement, and optimize workflows for d...
 - [Direct Agents, Inc.: Senior Analytics Implementation Specialist (GA4 and GTM) (Part-Time, Contract)](https://himalayas.app/companies/direct-agents-inc/jobs/senior-analytics-implementation-specialist-ga4-and-gtm-part-time-contract)  
   Himalayas | posted Dec 24 23:31 UTC | score 9 | **USD 45 to 65/hourly** | workflow, chatgpt, agents, claude, ai, problem: website build
   Fit: 23 | website build; explicit hiring intent; budget stated, verify scope and currency
@@ -25,6 +20,11 @@ Updated 2026-12-25 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > Headquarters: Philippines URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) machine learning initiatives. We connect skilled professionals with technology and AI projects that improve the accuracy, quality, and usefulness of AI systems. About the Opportunity We are building a candidate pipeline for a potential upcoming clinical AI project. Clinicians will create original, entirely fictional clinical encounters and reference materials used to...
+- [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
+  Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
+  Fit: 19 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Job Title: Human Data Manager Location: Remote (U.S. based) The Role We are looking for a technically inclined, data-driven individual to help design, manage, and optimize human data workflows that support the development of next-generation AI systems. You will take a hands-on approach to solving operational challenges, improving data quality, and driving efficiency across scalable workflows. No prior AI experience is required — we value technical aptitude, analytical thinking, ownership, and a strong willingness to learn. What You’ll Be Doing Design, implement, and optimize workflows for d...
 - [GliaCell Technologies: Junior Java Software Engineer](https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 23 13:05 UTC | score 5 | **$50,000 to $120,000** | full stack, full-stack, javascript, react, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
