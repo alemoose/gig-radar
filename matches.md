@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 04:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 04:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,6 +40,11 @@ Updated 2026-12-25 04:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > LEAD GENERATION ASSISTANT Independent Contractor | Remote | Minimum 10 Hours/Week This is an independent contractor (1099) position. VaVa contractors are responsible for managing their own taxes, benefits, and business expenses. VaVa Virtual Assistants is a remote company based out of Atlanta, Georgia, built on the belief that businesses thrive when they have the right support behind them. We connect clients across industries like nonprofit, legal, coaching, and finance with skilled virtual professionals who bring genuine expertise to the work. Our team may be distributed, but the culture i...
+- [Juniper Square: Order Operations Analyst](https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501)  
+  Remote OK | posted Dec 24 04:20 UTC | score 4 | **$300** | automate, workflow, saas, ai
+  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
+  > other About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, weâve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, weâre reimagining how privat...
 - [Moring Ai: Contract Technical Recruiter](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter)  
   Himalayas | posted Dec 24 23:42 UTC | score 4 | agents, prompt, ai
   Fit: 15 | posted within 6 hours; explicit hiring intent
