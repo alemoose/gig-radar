@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 20:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 20:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-25 20:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > About us Moring.ai builds enterprise AI that runs in production for regulated industries: financial services and other compliance-heavy organizations. We ship AI applications and agents inside our customers' own cloud environments, wired into the systems they already run. We're early-stage, lean, and profitable, so the people you hire will see their work reach serious enterprises fast.About the role We are hiring a contract technical recruiter to grow our Engineering/AI team over the next six months. You'll run each search from the first conversation about the role through to the signed off...
-- [Darwoft: 1052 - Lead Product Designer (AI/UX/UI/Agentic) · Senior · Remote · LATAM](https://himalayas.app/companies/darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam)  
-  Himalayas | posted Dec 22 20:12 UTC | score 6 | ai agent, agents, claude, prompt, ai
-  Fit: 7 | explicit hiring intent
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > 1052 - Lead Product Designer (AI/UX/UI/Agentic Experiences) · Senior · Remote · LATAM Location: Anywhere in LATAM Work Model: 100% Remote Engagement: Full-time Contractor Payment: USD Project: Healthcare / Data Analytics / Artificial Intelligence Seniority: Senior / Lead English Level: Advanced (C1) Get to Know Darwoft At Darwoft, we build digital products with heart. We're a Latin American technology company focused on creating impactful, human-centered software in partnership with companies around the globe. Our remote-first culture is built on trust, continuous learning, technical excell...
 - [Mindrift: Commercial Contracts Attorney (US): Freelance AI Project](https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-freelance-ai-project)  
   Himalayas | posted Dec 25 01:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
   Fit: 6 | budget stated, verify scope and currency
