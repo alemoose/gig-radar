@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 19:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-25 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Annapolis Junction, Maryland Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer who is ready for a new challenge that will launch your career to the next level? Tired of being treated like a company drone? Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again? Our engineers were certainly tired of the same. A...
-- [Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 22 18:58 UTC | score 16 | react native, automation, full-stack, typescript, next.js, node.js
-  Fit: 19 | API connection; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support...
 - [Juniper Square: Order Operations Analyst](https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501)  
   Remote OK | posted Dec 24 04:20 UTC | score 4 | **$300** | automate, workflow, saas, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -55,21 +50,11 @@ Updated 2026-12-25 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > RequirementsAbout micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and mos...
-- [Red Hat: Senior Data Scientist, Go-To-Market Strategy & Transformation](https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424)  
-  Remote OK | posted Dec 22 19:00 UTC | score 7 | **$123,130.00 - $203,100.00** | ai integration, google sheets, automation, prompt, python, llm
-  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > programming About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a "maintenance" roleâyou will be an architect of change, leveraging AI, advanced statistics, and a builderâs mindset to reinvent how we handle quotas, incentives, and sales capacity. We need a hybrid talent: someone with the technical depth to code automated pipelines from scratch and the business savvy to translate those results into a "digestible story" for executive leader...
 - [Moring Ai: Contract Technical Recruiter](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter)  
   Himalayas | posted Dec 24 23:42 UTC | score 4 | agents, prompt, ai
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > About us Moring.ai builds enterprise AI that runs in production for regulated industries: financial services and other compliance-heavy organizations. We ship AI applications and agents inside our customers' own cloud environments, wired into the systems they already run. We're early-stage, lean, and profitable, so the people you hire will see their work reach serious enterprises fast.About the role We are hiring a contract technical recruiter to grow our Engineering/AI team over the next six months. You'll run each search from the first conversation about the role through to the signed off...
-- [Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)](https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 24 19:00 UTC | score 3 | full-stack, postgresql, ai
-  Fit: 7 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Austin, TX, United States Company Description OleOle is building a global, football-first SuperApp that combines social networking, private messaging, digital payments, and a Mini Program ecosystem into one integrated platform. Inspired by the interconnected ecosystem pioneered by WeChat, OleOle is creating a digital home for football fans, clubs, national teams, creators, brands, and businesses worldwide. Football is our starting point, but our ambition extends well beyond sports content. We're building a platform where people can connect, communicate, discover, transact, and...
 - [Darwoft: 1052 - Lead Product Designer (AI/UX/UI/Agentic) · Senior · Remote · LATAM](https://himalayas.app/companies/darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam)  
   Himalayas | posted Dec 22 20:12 UTC | score 6 | ai agent, agents, claude, prompt, ai
   Fit: 7 | explicit hiring intent
@@ -85,6 +70,11 @@ Updated 2026-12-25 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > infosec design saas education technical customer support dev exec finance cloud admin ops engineer part time digital nomad About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build. Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-sour...
+- [Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)](https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 24 19:00 UTC | score 3 | full-stack, postgresql, ai
+  Fit: 1 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: Austin, TX, United States Company Description OleOle is building a global, football-first SuperApp that combines social networking, private messaging, digital payments, and a Mini Program ecosystem into one integrated platform. Inspired by the interconnected ecosystem pioneered by WeChat, OleOle is creating a digital home for football fans, clubs, national teams, creators, brands, and businesses worldwide. Football is our starting point, but our ambition extends well beyond sports content. We're building a platform where people can connect, communicate, discover, transact, and...
 - [Prointegrate: Executive Presentation Strategy Expert (Business & Technical)](https://himalayas.app/companies/prointegrate/jobs/executive-presentation-strategy-expert-business-technical)  
   Himalayas | posted Dec 22 22:06 UTC | score 3 | agents, llm, ai
   Fit: 1 | explicit hiring intent
