@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 04:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 04:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,8 +90,3 @@ Updated 2026-12-25 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
   > micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable for advanced m...
-- [NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)](https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 22 04:09 UTC | score 5 | full-stack, javascript, claude, ai
-  Fit: 0 | 
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopify store, Amazon and eBay. Our business runs on Rastro, an in-house PHP system that handles inventory, listings, sales, purchasing, shipping and accounting. It is ours, it works, and it needs someone who wants to make it better. The role You will maintain and extend Rastro: fixing bugs, building new features, and ke...
