@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 22:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 22:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,8 +70,3 @@ Updated 2026-12-25 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Austin, TX, United States Company Description OleOle is building a global, football-first SuperApp that combines social networking, private messaging, digital payments, and a Mini Program ecosystem into one integrated platform. Inspired by the interconnected ecosystem pioneered by WeChat, OleOle is creating a digital home for football fans, clubs, national teams, creators, brands, and businesses worldwide. Football is our starting point, but our ambition extends well beyond sports content. We're building a platform where people can connect, communicate, discover, transact, and...
-- [Prointegrate: Executive Presentation Strategy Expert (Business & Technical)](https://himalayas.app/companies/prointegrate/jobs/executive-presentation-strategy-expert-business-technical)  
-  Himalayas | posted Dec 22 22:06 UTC | score 3 | agents, llm, ai
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
-  > micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable for advanced m...
