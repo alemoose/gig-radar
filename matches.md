@@ -1,10 +1,25 @@
 # Gig radar
 
-Updated 2026-12-25 02:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 02:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [Prointegrate: Materials Science Expert](https://himalayas.app/companies/prointegrate/jobs/materials-science-expert)  
+  Himalayas | posted Dec 25 01:51 UTC | score 6 | **USD 60 to 120/hourly** | automate, workflow, agents, python, llm, ai
+  Fit: 33 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
+- [Direct Agents, Inc.: Senior Analytics Implementation Specialist (GA4 and GTM) (Part-Time, Contract)](https://himalayas.app/companies/direct-agents-inc/jobs/senior-analytics-implementation-specialist-ga4-and-gtm-part-time-contract)  
+  Himalayas | posted Dec 24 23:31 UTC | score 9 | **USD 45 to 65/hourly** | workflow, chatgpt, agents, claude, ai, problem: website build
+  Fit: 29 | website build; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Direct Agents is seeking an experienced Senior Analytics Implementation Specialist (GA4 and GTM) to join our Analytics team on a part-time contract basis. The ideal candidate has led full GA4 and Google Tag Manager builds on large websites, writes specifications that developers can build from, and is confident leading client calls.Compensation $45 to $65 per hour, based on experience. This is a part-time contract role at approximately 10 to 15 hours per week, during US business hours. Weekly hours are tentative and may vary by project phase.The Role As Senior Analytics Implementation Specia...
+- [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
+  Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
+  Fit: 25 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Job Title: Human Data Manager Location: Remote (U.S. based) The Role We are looking for a technically inclined, data-driven individual to help design, manage, and optimize human data workflows that support the development of next-generation AI systems. You will take a hands-on approach to solving operational challenges, improving data quality, and driving efficiency across scalable workflows. No prior AI experience is required — we value technical aptitude, analytical thinking, ownership, and a strong willingness to learn. What You’ll Be Doing Design, implement, and optimize workflows for d...
 - [Volga Partners: Clinical Specialists - AI Note Evaluation | Global Remote](https://weworkremotely.com/remote-jobs/volga-partners-clinical-specialists-ai-note-evaluation-global-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 24 09:00 UTC | score 3 | **$20-$25** | full-stack, ai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
@@ -25,6 +40,11 @@ Updated 2026-12-25 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > LEAD GENERATION ASSISTANT Independent Contractor | Remote | Minimum 10 Hours/Week This is an independent contractor (1099) position. VaVa contractors are responsible for managing their own taxes, benefits, and business expenses. VaVa Virtual Assistants is a remote company based out of Atlanta, Georgia, built on the belief that businesses thrive when they have the right support behind them. We connect clients across industries like nonprofit, legal, coaching, and finance with skilled virtual professionals who bring genuine expertise to the work. Our team may be distributed, but the culture i...
+- [Moring Ai: Contract Technical Recruiter](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter)  
+  Himalayas | posted Dec 24 23:42 UTC | score 4 | agents, prompt, ai
+  Fit: 15 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > About us Moring.ai builds enterprise AI that runs in production for regulated industries: financial services and other compliance-heavy organizations. We ship AI applications and agents inside our customers' own cloud environments, wired into the systems they already run. We're early-stage, lean, and profitable, so the people you hire will see their work reach serious enterprises fast.About the role We are hiring a contract technical recruiter to grow our Engineering/AI team over the next six months. You'll run each search from the first conversation about the role through to the signed off...
 - [agiloft: Staff Software Engineer - Backend](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441)  
   Remote OK | posted Dec 23 00:40 UTC | score 10 | data extraction, automation, ai agent, agents, python, vector
   Fit: 15 | explicit hiring intent
@@ -40,6 +60,11 @@ Updated 2026-12-25 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a "maintenance" roleâyou will be an architect of change, leveraging AI, advanced statistics, and a builderâs mindset to reinvent how we handle quotas, incentives, and sales capacity. We need a hybrid talent: someone with the technical depth to code automated pipelines from scratch and the business savvy to translate those results into a "digestible story" for executive leader...
+- [Mindrift: Commercial Contracts Attorney (US): Freelance AI Project](https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-freelance-ai-project)  
+  Himalayas | posted Dec 25 01:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
+  Fit: 12 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...
 - [Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)](https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 24 19:00 UTC | score 3 | full-stack, postgresql, ai
   Fit: 7 | explicit hiring intent
@@ -65,11 +90,6 @@ Updated 2026-12-25 02:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
   > micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable for advanced m...
-- [Reddit: Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)](https://remoteOK.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395)  
-  Remote OK | posted Dec 22 02:20 UTC | score 3 | automation, workflow, ai
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > other Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. Reddit is seeking an experienced, detail-oriented Senior Specialist to support Redditâs Trust & Safety Policy (TSP) team. TSP focus...
 - [NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)](https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 22 04:09 UTC | score 5 | full-stack, javascript, claude, ai
   Fit: 0 | 
