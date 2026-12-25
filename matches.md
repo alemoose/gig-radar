@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 00:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 01:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,16 +35,16 @@ Updated 2026-12-25 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > RequirementsAbout micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and mos...
-- [Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)](https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 24 19:00 UTC | score 3 | full-stack, postgresql, ai
-  Fit: 13 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Austin, TX, United States Company Description OleOle is building a global, football-first SuperApp that combines social networking, private messaging, digital payments, and a Mini Program ecosystem into one integrated platform. Inspired by the interconnected ecosystem pioneered by WeChat, OleOle is creating a digital home for football fans, clubs, national teams, creators, brands, and businesses worldwide. Football is our starting point, but our ambition extends well beyond sports content. We're building a platform where people can connect, communicate, discover, transact, and...
 - [Red Hat: Senior Data Scientist, Go-To-Market Strategy & Transformation](https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424)  
   Remote OK | posted Dec 22 19:00 UTC | score 7 | **$123,130.00 - $203,100.00** | ai integration, google sheets, automation, prompt, python, llm
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > programming About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a "maintenance" roleâyou will be an architect of change, leveraging AI, advanced statistics, and a builderâs mindset to reinvent how we handle quotas, incentives, and sales capacity. We need a hybrid talent: someone with the technical depth to code automated pipelines from scratch and the business savvy to translate those results into a "digestible story" for executive leader...
+- [Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)](https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 24 19:00 UTC | score 3 | full-stack, postgresql, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: Austin, TX, United States Company Description OleOle is building a global, football-first SuperApp that combines social networking, private messaging, digital payments, and a Mini Program ecosystem into one integrated platform. Inspired by the interconnected ecosystem pioneered by WeChat, OleOle is creating a digital home for football fans, clubs, national teams, creators, brands, and businesses worldwide. Football is our starting point, but our ambition extends well beyond sports content. We're building a platform where people can connect, communicate, discover, transact, and...
 - [Darwoft: 1052 - Lead Product Designer (AI/UX/UI/Agentic) · Senior · Remote · LATAM](https://himalayas.app/companies/darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam)  
   Himalayas | posted Dec 22 20:12 UTC | score 6 | ai agent, agents, claude, prompt, ai
   Fit: 7 | explicit hiring intent
@@ -75,8 +75,3 @@ Updated 2026-12-25 00:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopify store, Amazon and eBay. Our business runs on Rastro, an in-house PHP system that handles inventory, listings, sales, purchasing, shipping and accounting. It is ours, it works, and it needs someone who wants to make it better. The role You will maintain and extend Rastro: fixing bugs, building new features, and ke...
-- [agiloft: Staff Software Engineer - Procurement Integrations](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391)  
-  Remote OK | posted Dec 22 01:00 UTC | score 5 | ai agent, agents, python, saas, ai
-  Fit: 0 | 
-  Check: budget unknown; seniority requirement needs review
-  > product As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations aro...
