@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-25 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 23 | website build; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Direct Agents is seeking an experienced Senior Analytics Implementation Specialist (GA4 and GTM) to join our Analytics team on a part-time contract basis. The ideal candidate has led full GA4 and Google Tag Manager builds on large websites, writes specifications that developers can build from, and is confident leading client calls.Compensation $45 to $65 per hour, based on experience. This is a part-time contract role at approximately 10 to 15 hours per week, during US business hours. Weekly hours are tentative and may vary by project phase.The Role As Senior Analytics Implementation Specia...
-- [Volga Partners: Clinical Specialists - AI Note Evaluation | Global Remote](https://weworkremotely.com/remote-jobs/volga-partners-clinical-specialists-ai-note-evaluation-global-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 24 09:00 UTC | score 3 | **$20-$25** | full-stack, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
-  > Headquarters: Philippines URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) machine learning initiatives. We connect skilled professionals with technology and AI projects that improve the accuracy, quality, and usefulness of AI systems. About the Opportunity We are building a candidate pipeline for a potential upcoming clinical AI project. Clinicians will create original, entirely fictional clinical encounters and reference materials used to...
 - [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
   Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
   Fit: 19 | explicit hiring intent
@@ -45,6 +40,11 @@ Updated 2026-12-25 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > other About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, weâve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, weâre reimagining how privat...
+- [Volga Partners: Clinical Specialists - AI Note Evaluation | Global Remote](https://weworkremotely.com/remote-jobs/volga-partners-clinical-specialists-ai-note-evaluation-global-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 24 09:00 UTC | score 3 | **$20-$25** | full-stack, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
+  > Headquarters: Philippines URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) machine learning initiatives. We connect skilled professionals with technology and AI projects that improve the accuracy, quality, and usefulness of AI systems. About the Opportunity We are building a candidate pipeline for a potential upcoming clinical AI project. Clinicians will create original, entirely fictional clinical encounters and reference materials used to...
 - [AllTrails: Outdoor Data Operations Contractor](https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499)  
   Remote OK | posted Dec 24 03:40 UTC | score 3 | **$41,600 to $52,000/yr** | automation, workflow, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
