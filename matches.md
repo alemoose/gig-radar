@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 23:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 23:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,11 +10,6 @@ Updated 2026-12-25 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
-- [Direct Agents, Inc.: Senior Analytics Implementation Specialist (GA4 and GTM) (Part-Time, Contract)](https://himalayas.app/companies/direct-agents-inc/jobs/senior-analytics-implementation-specialist-ga4-and-gtm-part-time-contract)  
-  Himalayas | posted Dec 24 23:31 UTC | score 9 | **USD 45 to 65/hourly** | workflow, chatgpt, agents, claude, ai, problem: website build
-  Fit: 23 | website build; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Direct Agents is seeking an experienced Senior Analytics Implementation Specialist (GA4 and GTM) to join our Analytics team on a part-time contract basis. The ideal candidate has led full GA4 and Google Tag Manager builds on large websites, writes specifications that developers can build from, and is confident leading client calls.Compensation $45 to $65 per hour, based on experience. This is a part-time contract role at approximately 10 to 15 hours per week, during US business hours. Weekly hours are tentative and may vary by project phase.The Role As Senior Analytics Implementation Specia...
 - [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
   Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
   Fit: 19 | explicit hiring intent
@@ -25,6 +20,11 @@ Updated 2026-12-25 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Annapolis Junction, Maryland Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer who is ready for a new challenge that will launch your career to the next level? Tired of being treated like a company drone? Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again? Our engineers were certainly tired of the same. A...
+- [Direct Agents, Inc.: Senior Analytics Implementation Specialist (GA4 and GTM) (Part-Time, Contract)](https://himalayas.app/companies/direct-agents-inc/jobs/senior-analytics-implementation-specialist-ga4-and-gtm-part-time-contract)  
+  Himalayas | posted Dec 24 23:31 UTC | score 9 | **USD 45 to 65/hourly** | workflow, chatgpt, agents, claude, ai, problem: website build
+  Fit: 17 | website build; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Direct Agents is seeking an experienced Senior Analytics Implementation Specialist (GA4 and GTM) to join our Analytics team on a part-time contract basis. The ideal candidate has led full GA4 and Google Tag Manager builds on large websites, writes specifications that developers can build from, and is confident leading client calls.Compensation $45 to $65 per hour, based on experience. This is a part-time contract role at approximately 10 to 15 hours per week, during US business hours. Weekly hours are tentative and may vary by project phase.The Role As Senior Analytics Implementation Specia...
 - [Juniper Square: Order Operations Analyst](https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501)  
   Remote OK | posted Dec 24 04:20 UTC | score 4 | **$300** | automate, workflow, saas, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -50,11 +50,6 @@ Updated 2026-12-25 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > RequirementsAbout micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and mos...
-- [Moring Ai: Contract Technical Recruiter](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter)  
-  Himalayas | posted Dec 24 23:42 UTC | score 4 | agents, prompt, ai
-  Fit: 9 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > About us Moring.ai builds enterprise AI that runs in production for regulated industries: financial services and other compliance-heavy organizations. We ship AI applications and agents inside our customers' own cloud environments, wired into the systems they already run. We're early-stage, lean, and profitable, so the people you hire will see their work reach serious enterprises fast.About the role We are hiring a contract technical recruiter to grow our Engineering/AI team over the next six months. You'll run each search from the first conversation about the role through to the signed off...
 - [Mindrift: Commercial Contracts Attorney (US): Freelance AI Project](https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-freelance-ai-project)  
   Himalayas | posted Dec 25 01:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
   Fit: 6 | budget stated, verify scope and currency
@@ -65,6 +60,11 @@ Updated 2026-12-25 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > infosec design saas education technical customer support dev exec finance cloud admin ops engineer part time digital nomad About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build. Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-sour...
+- [Moring Ai: Contract Technical Recruiter](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter)  
+  Himalayas | posted Dec 24 23:42 UTC | score 4 | agents, prompt, ai
+  Fit: 3 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > About us Moring.ai builds enterprise AI that runs in production for regulated industries: financial services and other compliance-heavy organizations. We ship AI applications and agents inside our customers' own cloud environments, wired into the systems they already run. We're early-stage, lean, and profitable, so the people you hire will see their work reach serious enterprises fast.About the role We are hiring a contract technical recruiter to grow our Engineering/AI team over the next six months. You'll run each search from the first conversation about the role through to the signed off...
 - [Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)](https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 24 19:00 UTC | score 3 | full-stack, postgresql, ai
   Fit: 1 | explicit hiring intent
