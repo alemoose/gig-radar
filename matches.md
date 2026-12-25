@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 03:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-25 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > infosec design saas education technical customer support dev exec finance cloud admin ops engineer part time digital nomad About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build. Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-sour...
-- [Reddit: Senior Product Manager, Ads Ranking](https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397)  
-  Remote OK | posted Dec 22 03:00 UTC | score 3 | **$190,800** | automation, mobile app, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > product Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com. About the Role Reddit is the "front page of the internet," home to thousands of communities, endless conversation, and authentic hu...
 - [Prointegrate: Executive Presentation Strategy Expert (Business & Technical)](https://himalayas.app/companies/prointegrate/jobs/executive-presentation-strategy-expert-business-technical)  
   Himalayas | posted Dec 22 22:06 UTC | score 3 | agents, llm, ai
   Fit: 1 | explicit hiring intent
