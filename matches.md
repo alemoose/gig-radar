@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 18:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-25 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | API connection; explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support...
-- [VaVa Virtual Assistants: LEAD GENERATION ASSISTANT](https://himalayas.app/companies/vava-virtual-assistants/jobs/lead-generation-assistant)  
-  Himalayas | posted Dec 22 17:59 UTC | score 7 | google sheets, scraping, chatgpt, claude, zapier, n8n
-  Fit: 19 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > LEAD GENERATION ASSISTANT Independent Contractor | Remote | Minimum 10 Hours/Week This is an independent contractor (1099) position. VaVa contractors are responsible for managing their own taxes, benefits, and business expenses. VaVa Virtual Assistants is a remote company based out of Atlanta, Georgia, built on the belief that businesses thrive when they have the right support behind them. We connect clients across industries like nonprofit, legal, coaching, and finance with skilled virtual professionals who bring genuine expertise to the work. Our team may be distributed, but the culture i...
 - [Juniper Square: Order Operations Analyst](https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501)  
   Remote OK | posted Dec 24 04:20 UTC | score 4 | **$300** | automate, workflow, saas, ai
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
