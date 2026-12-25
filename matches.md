@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-25 03:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-25 03:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,6 +45,11 @@ Updated 2026-12-25 03:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > About us Moring.ai builds enterprise AI that runs in production for regulated industries: financial services and other compliance-heavy organizations. We ship AI applications and agents inside our customers' own cloud environments, wired into the systems they already run. We're early-stage, lean, and profitable, so the people you hire will see their work reach serious enterprises fast.About the role We are hiring a contract technical recruiter to grow our Engineering/AI team over the next six months. You'll run each search from the first conversation about the role through to the signed off...
+- [AllTrails: Outdoor Data Operations Contractor](https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499)  
+  Remote OK | posted Dec 24 03:40 UTC | score 3 | **$41,600 to $52,000/yr** | automation, workflow, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > other About AllTrailsÂ AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor community, with members and trails around the globe, and supports inclusive access to nature. Every day, we solve incredibly hard problems to get more people outside, for their wellbeing and the collective care of the natural world. Join us! Â Â About the role AllTrails is looking for a U.S.-based Outdoor Data Operations Contractor to help build the nextÂ generation of high-value outdoor...
 - [agiloft: Staff Software Engineer - Backend](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441)  
   Remote OK | posted Dec 23 00:40 UTC | score 10 | data extraction, automation, ai agent, agents, python, vector
   Fit: 15 | explicit hiring intent
