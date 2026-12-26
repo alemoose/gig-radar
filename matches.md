@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-26 06:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-26 06:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -12,7 +12,7 @@ Updated 2026-12-26 06:30 UTC. Projects first, ranked by fit and freshness.
   > Location: North America / South America Employment Type: Part-Time / Contract Work Arrangement: 100% Remote Compensation: $1,000 USD per month Schedule: Flexible, based on project needsAbout the Role We are looking for a skilled and reliable Full Stack Software Engineer to help test, maintain, and improve our software product. This is a flexible, part-time remote opportunity for an experienced developer who enjoys solving technical challenges, identifying bugs, and improving application performance. You will work with our team on an as-needed basis, providing technical feedback, troubleshoo...
 - [Prointegrate: Full Stack Developer](https://himalayas.app/companies/prointegrate/jobs/full-stack-developer)  
   Himalayas | posted Dec 25 06:42 UTC | score 10 | **USD 65 to 120/hourly** | full stack, full-stack, javascript, typescript, node.js, claude
-  Fit: 30 | budget stated, verify scope and currency
+  Fit: 24 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Job Title: Full Stack Developer Job Type: Contractor Location: Remote Payrate: $65 - $120/hour micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project. In this role, you'll apply your end-to-end development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training...
 - [Prointegrate: AI Trainer (Mathematics & Statistics)](https://himalayas.app/companies/prointegrate/jobs/ai-trainer-mathematics-statistics)  
@@ -35,11 +35,6 @@ Updated 2026-12-26 06:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Annapolis Junction, Maryland Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer who is ready for a new challenge that will launch your career to the next level? Tired of being treated like a company drone? Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again? Our engineers were certainly tired of the same. A...
-- [Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor](https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 26 00:40 UTC | score 3 | **$5** | full-stack, ai
-  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: Sitka, Alaska, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation is project-based and is not an employment relationship. What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card. This project is about the card itself — its layout, fields, and design — not about your personal information. Personal d...
 - [Direct Agents, Inc.: Senior Analytics Implementation Specialist (GA4 and GTM) (Part-Time, Contract)](https://himalayas.app/companies/direct-agents-inc/jobs/senior-analytics-implementation-specialist-ga4-and-gtm-part-time-contract)  
   Himalayas | posted Dec 24 23:31 UTC | score 9 | **USD 45 to 65/hourly** | workflow, chatgpt, agents, claude, ai, problem: website build
   Fit: 17 | website build; explicit hiring intent; budget stated, verify scope and currency
@@ -80,6 +75,11 @@ Updated 2026-12-26 06:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Job Title: Human Data Manager Location: Remote (U.S. based) The Role We are looking for a technically inclined, data-driven individual to help design, manage, and optimize human data workflows that support the development of next-generation AI systems. You will take a hands-on approach to solving operational challenges, improving data quality, and driving efficiency across scalable workflows. No prior AI experience is required — we value technical aptitude, analytical thinking, ownership, and a strong willingness to learn. What You’ll Be Doing Design, implement, and optimize workflows for d...
+- [Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor](https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 26 00:40 UTC | score 3 | **$5** | full-stack, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: Sitka, Alaska, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation is project-based and is not an employment relationship. What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card. This project is about the card itself — its layout, fields, and design — not about your personal information. Personal d...
 - [REW Technology: Network Domain Architect](https://himalayas.app/companies/rew-technology/jobs/network-domain-architect)  
   Himalayas | posted Dec 25 17:53 UTC | score 4 | automation, problem: API connection
   Fit: 9 | API connection; explicit hiring intent
