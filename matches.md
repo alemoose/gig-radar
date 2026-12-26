@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-26 15:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-26 16:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2026-12-26 15:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | website build; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > About the role Idera is looking for a senior visual designer to lead brand and web design across its software brands, as a long-term contract engagement. The first project is a complete refresh of the Yellowfin brand and website. Idera owns a portfolio of B2B software brands for data professionals and developers, including Yellowfin, RAD Studio, ER/Studio, SQL Diagnostic Manager, and Sencha. Several brands are due for a modern visual identity, and this role owns that work from concept to final assets. You will work independently, move fast, and use AI tools where they speed up the work. You...
-- [OpsMill: IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466)  
-  Remote OK | posted Dec 23 16:00 UTC | score 5 | automation, automate, workflow, saas, ai
-  Fit: 5 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > infosec design saas education technical customer support dev exec finance cloud admin ops engineer part time digital nomad About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build. Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-sour...
 - [Moring Ai: Contract Technical Recruiter](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter)  
   Himalayas | posted Dec 24 23:42 UTC | score 4 | agents, prompt, ai
   Fit: 3 | explicit hiring intent
