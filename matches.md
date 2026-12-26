@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-26 01:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-26 01:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-12-26 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > other About AllTrailsÂ AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor community, with members and trails around the globe, and supports inclusive access to nature. Every day, we solve incredibly hard problems to get more people outside, for their wellbeing and the collective care of the natural world. Join us! Â Â About the role AllTrails is looking for a U.S.-based Outdoor Data Operations Contractor to help build the nextÂ generation of high-value outdoor...
-- [Mindrift: Commercial Contracts Attorney (US): Freelance AI Project](https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-freelance-ai-project)  
-  Himalayas | posted Dec 25 01:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
-  Fit: 6 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...
 - [OpsMill: IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466)  
   Remote OK | posted Dec 23 16:00 UTC | score 5 | automation, automate, workflow, saas, ai
   Fit: 5 | explicit hiring intent
@@ -65,3 +60,8 @@ Updated 2026-12-26 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 1 | explicit hiring intent
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Austin, TX, United States Company Description OleOle is building a global, football-first SuperApp that combines social networking, private messaging, digital payments, and a Mini Program ecosystem into one integrated platform. Inspired by the interconnected ecosystem pioneered by WeChat, OleOle is creating a digital home for football fans, clubs, national teams, creators, brands, and businesses worldwide. Football is our starting point, but our ambition extends well beyond sports content. We're building a platform where people can connect, communicate, discover, transact, and...
+- [Mindrift: Commercial Contracts Attorney (US): Freelance AI Project](https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-freelance-ai-project)  
+  Himalayas | posted Dec 25 01:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
+  Fit: 0 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...
