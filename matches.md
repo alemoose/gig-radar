@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-26 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-26 00:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,6 +20,11 @@ Updated 2026-12-26 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: Annapolis Junction, Maryland Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer who is ready for a new challenge that will launch your career to the next level? Tired of being treated like a company drone? Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again? Our engineers were certainly tired of the same. A...
+- [Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor](https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 26 00:40 UTC | score 3 | **$5** | full-stack, ai
+  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: Sitka, Alaska, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation is project-based and is not an employment relationship. What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card. This project is about the card itself — its layout, fields, and design — not about your personal information. Personal d...
 - [Direct Agents, Inc.: Senior Analytics Implementation Specialist (GA4 and GTM) (Part-Time, Contract)](https://himalayas.app/companies/direct-agents-inc/jobs/senior-analytics-implementation-specialist-ga4-and-gtm-part-time-contract)  
   Himalayas | posted Dec 24 23:31 UTC | score 9 | **USD 45 to 65/hourly** | workflow, chatgpt, agents, claude, ai, problem: website build
   Fit: 17 | website build; explicit hiring intent; budget stated, verify scope and currency
@@ -40,16 +45,6 @@ Updated 2026-12-26 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > other About AllTrailsÂ AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor community, with members and trails around the globe, and supports inclusive access to nature. Every day, we solve incredibly hard problems to get more people outside, for their wellbeing and the collective care of the natural world. Join us! Â Â About the role AllTrails is looking for a U.S.-based Outdoor Data Operations Contractor to help build the nextÂ generation of high-value outdoor...
-- [agiloft: Staff Software Engineer - Backend](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441)  
-  Remote OK | posted Dec 23 00:40 UTC | score 10 | data extraction, automation, ai agent, agents, python, vector
-  Fit: 15 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > product As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations aro...
-- [Prointegrate: 5-Axis & Mill-Turn CAM Expert (Autodesk Fusion)](https://himalayas.app/companies/prointegrate/jobs/5-axis-mill-turn-cam-expert-autodesk-fusion)  
-  Himalayas | posted Dec 23 00:32 UTC | score 3 | **USD 60 to 120/hourly** | agents, llm, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > RequirementsAbout micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and mos...
 - [Mindrift: Commercial Contracts Attorney (US): Freelance AI Project](https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-freelance-ai-project)  
   Himalayas | posted Dec 25 01:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
   Fit: 6 | budget stated, verify scope and currency
