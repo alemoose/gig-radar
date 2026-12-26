@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-26 06:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-26 07:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-26 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Mathematicians, Statisticians, and Optimization Experts with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems. You will use your mathematical expertise and programming skills to create challenging technical tasks, evaluate model-generated code and reasoning, identify failures, and establish objective standards for correct s...
-- [Prointegrate: Math Programmer (Lean 4)](https://himalayas.app/companies/prointegrate/jobs/math-programmer-lean-4)  
-  Himalayas | posted Dec 25 06:52 UTC | score 3 | **USD 60 to 120/hourly** | agents, llm, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
 - [Prointegrate: Materials Science Expert](https://himalayas.app/companies/prointegrate/jobs/materials-science-expert)  
   Himalayas | posted Dec 25 01:51 UTC | score 6 | **USD 60 to 120/hourly** | automate, workflow, agents, python, llm, ai
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
@@ -55,6 +50,11 @@ Updated 2026-12-26 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | 
   Check: budget unknown; check eligibility: United States
   > Client is engaging skilled Software Developers to support a customer's innovative AI research project. In this role, you'll apply your coding and software development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training experience is not required.Scope of Work Apply software development expertise to AI rese...
+- [Prointegrate: Math Programmer (Lean 4)](https://himalayas.app/companies/prointegrate/jobs/math-programmer-lean-4)  
+  Himalayas | posted Dec 25 06:52 UTC | score 3 | **USD 60 to 120/hourly** | agents, llm, ai
+  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
 - [Volga Partners: Clinical Specialists - AI Note Evaluation | Global Remote](https://weworkremotely.com/remote-jobs/volga-partners-clinical-specialists-ai-note-evaluation-global-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 24 09:00 UTC | score 3 | **$20-$25** | full-stack, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
