@@ -1,20 +1,15 @@
 # Gig radar
 
-Updated 2026-12-26 01:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-26 02:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Prointegrate: Materials Science Expert](https://himalayas.app/companies/prointegrate/jobs/materials-science-expert)  
   Himalayas | posted Dec 25 01:51 UTC | score 6 | **USD 60 to 120/hourly** | automate, workflow, agents, python, llm, ai
-  Fit: 27 | explicit hiring intent; budget stated, verify scope and currency
+  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
-- [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
-  Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
-  Fit: 19 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Job Title: Human Data Manager Location: Remote (U.S. based) The Role We are looking for a technically inclined, data-driven individual to help design, manage, and optimize human data workflows that support the development of next-generation AI systems. You will take a hands-on approach to solving operational challenges, improving data quality, and driving efficiency across scalable workflows. No prior AI experience is required — we value technical aptitude, analytical thinking, ownership, and a strong willingness to learn. What You’ll Be Doing Design, implement, and optimize workflows for d...
 - [GliaCell Technologies: Junior Java Software Engineer](https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 23 13:05 UTC | score 5 | **$50,000 to $120,000** | full stack, full-stack, javascript, react, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -45,6 +40,11 @@ Updated 2026-12-26 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > other About AllTrailsÂ AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor community, with members and trails around the globe, and supports inclusive access to nature. Every day, we solve incredibly hard problems to get more people outside, for their wellbeing and the collective care of the natural world. Join us! Â Â About the role AllTrails is looking for a U.S.-based Outdoor Data Operations Contractor to help build the nextÂ generation of high-value outdoor...
+- [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
+  Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
+  Fit: 13 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States
+  > Job Title: Human Data Manager Location: Remote (U.S. based) The Role We are looking for a technically inclined, data-driven individual to help design, manage, and optimize human data workflows that support the development of next-generation AI systems. You will take a hands-on approach to solving operational challenges, improving data quality, and driving efficiency across scalable workflows. No prior AI experience is required — we value technical aptitude, analytical thinking, ownership, and a strong willingness to learn. What You’ll Be Doing Design, implement, and optimize workflows for d...
 - [OpsMill: IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466)  
   Remote OK | posted Dec 23 16:00 UTC | score 5 | automation, automate, workflow, saas, ai
   Fit: 5 | explicit hiring intent
