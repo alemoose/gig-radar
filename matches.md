@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-26 13:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-26 13:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-26 13:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
-- [GliaCell Technologies: Junior Java Software Engineer](https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 23 13:05 UTC | score 5 | **$50,000 to $120,000** | full stack, full-stack, javascript, react, ai
-  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Headquarters: Annapolis Junction, Maryland Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer who is ready for a new challenge that will launch your career to the next level? Tired of being treated like a company drone? Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again? Our engineers were certainly tired of the same. A...
 - [Direct Agents, Inc.: Senior Analytics Implementation Specialist (GA4 and GTM) (Part-Time, Contract)](https://himalayas.app/companies/direct-agents-inc/jobs/senior-analytics-implementation-specialist-ga4-and-gtm-part-time-contract)  
   Himalayas | posted Dec 24 23:31 UTC | score 9 | **USD 45 to 65/hourly** | workflow, chatgpt, agents, claude, ai, problem: website build
   Fit: 17 | website build; explicit hiring intent; budget stated, verify scope and currency
