@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-26 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-26 18:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -70,16 +70,16 @@ Updated 2026-12-26 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States
   > Client is engaging skilled Software Developers to support a customer's innovative AI research project. In this role, you'll apply your coding and software development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training experience is not required.Scope of Work Apply software development expertise to AI rese...
-- [REW Technology: Network Domain Architect](https://himalayas.app/companies/rew-technology/jobs/network-domain-architect)  
-  Himalayas | posted Dec 25 17:53 UTC | score 4 | automation, problem: API connection
-  Fit: 9 | API connection; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > The engagement follows the industry-standard PDIOO lifecycle — Plan, Design, Implement, Operate and Optimize — to establish a robust, scalable and secure foundation for network infrastructure services. Scope includes legacy data migration, integration with the existing VW Group corporate Infoblox Grid, architectural alignment, DNS view strategy, DHCP scope design, IPAM policy definition, security integration and operational knowledge transfer. The Network Domain Architect is the technical authority on the engagement: owning the architecture and design across both the Infoblox DDI and Meinbe...
 - [Idera, Inc.: Sr. Visual Designer](https://himalayas.app/companies/idera-inc/jobs/sr-visual-designer)  
   Himalayas | posted Dec 25 13:16 UTC | score 6 | workflow, saas, ai, problem: website build
   Fit: 7 | website build; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > About the role Idera is looking for a senior visual designer to lead brand and web design across its software brands, as a long-term contract engagement. The first project is a complete refresh of the Yellowfin brand and website. Idera owns a portfolio of B2B software brands for data professionals and developers, including Yellowfin, RAD Studio, ER/Studio, SQL Diagnostic Manager, and Sencha. Several brands are due for a modern visual identity, and this role owns that work from concept to final assets. You will work independently, move fast, and use AI tools where they speed up the work. You...
+- [REW Technology: Network Domain Architect](https://himalayas.app/companies/rew-technology/jobs/network-domain-architect)  
+  Himalayas | posted Dec 25 17:53 UTC | score 4 | automation, problem: API connection
+  Fit: 3 | API connection; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > The engagement follows the industry-standard PDIOO lifecycle — Plan, Design, Implement, Operate and Optimize — to establish a robust, scalable and secure foundation for network infrastructure services. Scope includes legacy data migration, integration with the existing VW Group corporate Infoblox Grid, architectural alignment, DNS view strategy, DHCP scope design, IPAM policy definition, security integration and operational knowledge transfer. The Network Domain Architect is the technical authority on the engagement: owning the architecture and design across both the Infoblox DDI and Meinbe...
 - [Moring Ai: Contract Technical Recruiter](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter)  
   Himalayas | posted Dec 24 23:42 UTC | score 4 | agents, prompt, ai
   Fit: 3 | explicit hiring intent
