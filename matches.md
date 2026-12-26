@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-26 13:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-26 13:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-26 13:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Financial Professional Type: Contract Compensation: $100–$200/hour Location: RemoteRole Responsibilities Review AI-generated outputs across a range of finance topics. Verify figures and rules against authoritative sources, including quantitative checks. Assess financial reasoning and provide structured feedback on model performance. Collaborate...
-- [Prointegrate: Software Developer](https://himalayas.app/companies/prointegrate/jobs/software-developer)  
-  Himalayas | posted Dec 25 13:28 UTC | score 5 | javascript, typescript, claude, python, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: United States
-  > Client is engaging skilled Software Developers to support a customer's innovative AI research project. In this role, you'll apply your coding and software development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training experience is not required.Scope of Work Apply software development expertise to AI rese...
 - [Prointegrate: AI Trainer (Mathematics & Statistics)](https://himalayas.app/companies/prointegrate/jobs/ai-trainer-mathematics-statistics)  
   Himalayas | posted Dec 25 07:18 UTC | score 3 | **USD 60 to 120/hourly** | python, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -60,11 +55,6 @@ Updated 2026-12-26 13:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > other About AllTrailsÂ AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor community, with members and trails around the globe, and supports inclusive access to nature. Every day, we solve incredibly hard problems to get more people outside, for their wellbeing and the collective care of the natural world. Join us! Â Â About the role AllTrails is looking for a U.S.-based Outdoor Data Operations Contractor to help build the nextÂ generation of high-value outdoor...
-- [Idera, Inc.: Sr. Visual Designer](https://himalayas.app/companies/idera-inc/jobs/sr-visual-designer)  
-  Himalayas | posted Dec 25 13:16 UTC | score 6 | workflow, saas, ai, problem: website build
-  Fit: 13 | website build; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > About the role Idera is looking for a senior visual designer to lead brand and web design across its software brands, as a long-term contract engagement. The first project is a complete refresh of the Yellowfin brand and website. Idera owns a portfolio of B2B software brands for data professionals and developers, including Yellowfin, RAD Studio, ER/Studio, SQL Diagnostic Manager, and Sencha. Several brands are due for a modern visual identity, and this role owns that work from concept to final assets. You will work independently, move fast, and use AI tools where they speed up the work. You...
 - [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
   Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
   Fit: 13 | explicit hiring intent
@@ -75,11 +65,21 @@ Updated 2026-12-26 13:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: Sitka, Alaska, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation is project-based and is not an employment relationship. What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card. This project is about the card itself — its layout, fields, and design — not about your personal information. Personal d...
+- [Prointegrate: Software Developer](https://himalayas.app/companies/prointegrate/jobs/software-developer)  
+  Himalayas | posted Dec 25 13:28 UTC | score 5 | javascript, typescript, claude, python, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: United States
+  > Client is engaging skilled Software Developers to support a customer's innovative AI research project. In this role, you'll apply your coding and software development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training experience is not required.Scope of Work Apply software development expertise to AI rese...
 - [REW Technology: Network Domain Architect](https://himalayas.app/companies/rew-technology/jobs/network-domain-architect)  
   Himalayas | posted Dec 25 17:53 UTC | score 4 | automation, problem: API connection
   Fit: 9 | API connection; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > The engagement follows the industry-standard PDIOO lifecycle — Plan, Design, Implement, Operate and Optimize — to establish a robust, scalable and secure foundation for network infrastructure services. Scope includes legacy data migration, integration with the existing VW Group corporate Infoblox Grid, architectural alignment, DNS view strategy, DHCP scope design, IPAM policy definition, security integration and operational knowledge transfer. The Network Domain Architect is the technical authority on the engagement: owning the architecture and design across both the Infoblox DDI and Meinbe...
+- [Idera, Inc.: Sr. Visual Designer](https://himalayas.app/companies/idera-inc/jobs/sr-visual-designer)  
+  Himalayas | posted Dec 25 13:16 UTC | score 6 | workflow, saas, ai, problem: website build
+  Fit: 7 | website build; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > About the role Idera is looking for a senior visual designer to lead brand and web design across its software brands, as a long-term contract engagement. The first project is a complete refresh of the Yellowfin brand and website. Idera owns a portfolio of B2B software brands for data professionals and developers, including Yellowfin, RAD Studio, ER/Studio, SQL Diagnostic Manager, and Sencha. Several brands are due for a modern visual identity, and this role owns that work from concept to final assets. You will work independently, move fast, and use AI tools where they speed up the work. You...
 - [OpsMill: IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466)  
   Remote OK | posted Dec 23 16:00 UTC | score 5 | automation, automate, workflow, saas, ai
   Fit: 5 | explicit hiring intent
