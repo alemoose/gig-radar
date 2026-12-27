@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-27 00:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-27 00:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2026-12-27 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent
   Check: budget unknown; check eligibility: United States
   > Job Title: Human Data Manager Location: Remote (U.S. based) The Role We are looking for a technically inclined, data-driven individual to help design, manage, and optimize human data workflows that support the development of next-generation AI systems. You will take a hands-on approach to solving operational challenges, improving data quality, and driving efficiency across scalable workflows. No prior AI experience is required — we value technical aptitude, analytical thinking, ownership, and a strong willingness to learn. What You’ll Be Doing Design, implement, and optimize workflows for d...
-- [Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor](https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 26 00:40 UTC | score 3 | **$5** | full-stack, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: Sitka, Alaska, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation is project-based and is not an employment relationship. What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card. This project is about the card itself — its layout, fields, and design — not about your personal information. Personal d...
 - [Mercor: Financial Analyst - AI Trainer](https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer-3661982910)  
   Himalayas | posted Dec 25 15:36 UTC | score 3 | **USD 100 to 200/hourly** | stripe, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -80,6 +75,11 @@ Updated 2026-12-27 00:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | website build; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > About the role Idera is looking for a senior visual designer to lead brand and web design across its software brands, as a long-term contract engagement. The first project is a complete refresh of the Yellowfin brand and website. Idera owns a portfolio of B2B software brands for data professionals and developers, including Yellowfin, RAD Studio, ER/Studio, SQL Diagnostic Manager, and Sencha. Several brands are due for a modern visual identity, and this role owns that work from concept to final assets. You will work independently, move fast, and use AI tools where they speed up the work. You...
+- [Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor](https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 26 00:40 UTC | score 3 | **$5** | full-stack, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: Sitka, Alaska, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation is project-based and is not an employment relationship. What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card. This project is about the card itself — its layout, fields, and design — not about your personal information. Personal d...
 - [REW Technology: Network Domain Architect](https://himalayas.app/companies/rew-technology/jobs/network-domain-architect)  
   Himalayas | posted Dec 25 17:53 UTC | score 4 | automation, problem: API connection
   Fit: 3 | API connection; explicit hiring intent
