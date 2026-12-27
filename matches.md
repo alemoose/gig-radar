@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-27 02:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-27 02:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,11 @@ Updated 2026-12-27 02:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 33 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Argentina, Brazil, Canada, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, Mexico, Peru, United States, Uruguay
   > Location: North America / South America Employment Type: Part-Time / Contract Work Arrangement: 100% Remote Compensation: $1,000 USD per month Schedule: Flexible, based on project needsAbout the Role We are looking for a skilled and reliable Full Stack Software Engineer to help test, maintain, and improve our software product. This is a flexible, part-time remote opportunity for an experienced developer who enjoys solving technical challenges, identifying bugs, and improving application performance. You will work with our team on an as-needed basis, providing technical feedback, troubleshoo...
+- [Mercor: Backend Engineer - AI Coding Agent](https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent)  
+  Himalayas | posted Dec 27 02:07 UTC | score 5 | **USD 85 to 85/hourly** | agents, claude, gemini, ai
+  Fit: 26 | posted within 6 hours; budget stated, verify scope and currency
+  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Backend Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex engineering tasks. Review model-generated code for correctness, quality, maintainability, and performance. Identify bugs, edge cases, and failure modes in model outp...
 - [SkyCell AG: Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530)  
   Remote OK | posted Dec 26 00:00 UTC | score 10 | full stack, full-stack, playwright, postgresql, typescript, postgres
   Fit: 25 | explicit hiring intent
@@ -55,6 +60,11 @@ Updated 2026-12-27 02:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: dollar currency unverified
   > other About AllTrailsÂ AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor community, with members and trails around the globe, and supports inclusive access to nature. Every day, we solve incredibly hard problems to get more people outside, for their wellbeing and the collective care of the natural world. Join us! Â Â About the role AllTrails is looking for a U.S.-based Outdoor Data Operations Contractor to help build the nextÂ generation of high-value outdoor...
+- [TripleTen: Outbound Sales Development Representative USA](https://himalayas.app/companies/tripleten/jobs/outbound-sales-development-representative-usa-4823236639)  
+  Himalayas | posted Dec 26 14:53 UTC | score 6 | automation, workflow, chatgpt, claude, n8n, ai
+  Fit: 13 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Description Nebius Academy helps companies transform the way they work with AI. We partner with organizations to identify opportunities for automation, improve business processes, and equip their teams with the skills to turn AI adoption into measurable business results. We are looking for an Outbound Sales Development Representative to help us grow our presence in the US market by initiating conversations with decision-makers at mid-market and large companies about AI transformation. It's a hands-on SDR role with a GTM engineering side: you'll use Clay, Apollo, and AI to decide who we cont...
 - [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
   Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
   Fit: 13 | explicit hiring intent
