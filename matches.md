@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-27 23:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-27 23:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,11 +30,6 @@ Updated 2026-12-27 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Backend Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex engineering tasks. Review model-generated code for correctness, quality, maintainability, and performance. Identify bugs, edge cases, and failure modes in model outp...
-- [Direct Agents, Inc.: Senior Analytics Implementation Specialist (GA4 and GTM) (Part-Time, Contract)](https://himalayas.app/companies/direct-agents-inc/jobs/senior-analytics-implementation-specialist-ga4-and-gtm-part-time-contract)  
-  Himalayas | posted Dec 24 23:31 UTC | score 9 | **USD 45 to 65/hourly** | workflow, chatgpt, agents, claude, ai, problem: website build
-  Fit: 17 | website build; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Direct Agents is seeking an experienced Senior Analytics Implementation Specialist (GA4 and GTM) to join our Analytics team on a part-time contract basis. The ideal candidate has led full GA4 and Google Tag Manager builds on large websites, writes specifications that developers can build from, and is confident leading client calls.Compensation $45 to $65 per hour, based on experience. This is a part-time contract role at approximately 10 to 15 hours per week, during US business hours. Weekly hours are tentative and may vary by project phase.The Role As Senior Analytics Implementation Specia...
 - [Prointegrate: AI Trainer (Mathematics & Statistics)](https://himalayas.app/companies/prointegrate/jobs/ai-trainer-mathematics-statistics)  
   Himalayas | posted Dec 25 07:18 UTC | score 3 | **USD 60 to 120/hourly** | python, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -80,11 +75,6 @@ Updated 2026-12-27 23:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | API connection; explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > The engagement follows the industry-standard PDIOO lifecycle — Plan, Design, Implement, Operate and Optimize — to establish a robust, scalable and secure foundation for network infrastructure services. Scope includes legacy data migration, integration with the existing VW Group corporate Infoblox Grid, architectural alignment, DNS view strategy, DHCP scope design, IPAM policy definition, security integration and operational knowledge transfer. The Network Domain Architect is the technical authority on the engagement: owning the architecture and design across both the Infoblox DDI and Meinbe...
-- [Moring Ai: Contract Technical Recruiter](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter)  
-  Himalayas | posted Dec 24 23:42 UTC | score 4 | agents, prompt, ai
-  Fit: 3 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > About us Moring.ai builds enterprise AI that runs in production for regulated industries: financial services and other compliance-heavy organizations. We ship AI applications and agents inside our customers' own cloud environments, wired into the systems they already run. We're early-stage, lean, and profitable, so the people you hire will see their work reach serious enterprises fast.About the role We are hiring a contract technical recruiter to grow our Engineering/AI team over the next six months. You'll run each search from the first conversation about the role through to the signed off...
 - [Mindrift: Finance & Accounting Expert: Freelance AI Project](https://himalayas.app/companies/mindrift/jobs/finance-accounting-expert-freelance-ai-project)  
   Himalayas | posted Dec 25 09:33 UTC | score 3 | **USD 60 to 60/hourly** | google sheets, ai
   Fit: 0 | budget stated, verify scope and currency
