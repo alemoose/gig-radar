@@ -1,15 +1,20 @@
 # Gig radar
 
-Updated 2026-12-26 23:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-27 00:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Nadia Solver: Part-Time Full Stack Software Engineer](https://himalayas.app/companies/nadia-solver/jobs/part-time-full-stack-software-engineer)  
   Himalayas | posted Dec 25 23:50 UTC | score 12 | **USD 1000 to 1000/monthly** | full stack, full-stack, javascript, playwright, typescript, next.js
-  Fit: 39 | explicit hiring intent; budget stated, verify scope and currency
+  Fit: 33 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Argentina, Brazil, Canada, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, Mexico, Peru, United States, Uruguay
   > Location: North America / South America Employment Type: Part-Time / Contract Work Arrangement: 100% Remote Compensation: $1,000 USD per month Schedule: Flexible, based on project needsAbout the Role We are looking for a skilled and reliable Full Stack Software Engineer to help test, maintain, and improve our software product. This is a flexible, part-time remote opportunity for an experienced developer who enjoys solving technical challenges, identifying bugs, and improving application performance. You will work with our team on an as-needed basis, providing technical feedback, troubleshoo...
+- [SkyCell AG: Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530)  
+  Remote OK | posted Dec 26 00:00 UTC | score 10 | full stack, full-stack, playwright, postgresql, typescript, postgres
+  Fit: 25 | explicit hiring intent
+  Check: budget unknown
+  > full stack dev design react front end infosec docker technical customer support testing marketing quality assurance finance java postgres typescript api ops sys admin medical engineer backend digital nomad Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend a...
 - [Prointegrate: Full Stack Developer](https://himalayas.app/companies/prointegrate/jobs/full-stack-developer)  
   Himalayas | posted Dec 25 06:42 UTC | score 10 | **USD 65 to 120/hourly** | full stack, full-stack, javascript, typescript, node.js, claude
   Fit: 24 | budget stated, verify scope and currency
