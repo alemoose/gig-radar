@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-27 03:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-27 03:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-27 03:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
   > Headquarters: Philippines URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) machine learning initiatives. We connect skilled professionals with technology and AI projects that improve the accuracy, quality, and usefulness of AI systems. About the Opportunity We are building a candidate pipeline for a potential upcoming clinical AI project. Clinicians will create original, entirely fictional clinical encounters and reference materials used to...
-- [AllTrails: Outdoor Data Operations Contractor](https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499)  
-  Remote OK | posted Dec 24 03:40 UTC | score 3 | **$41,600 to $52,000/yr** | automation, workflow, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > other About AllTrailsÂ AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor community, with members and trails around the globe, and supports inclusive access to nature. Every day, we solve incredibly hard problems to get more people outside, for their wellbeing and the collective care of the natural world. Join us! Â Â About the role AllTrails is looking for a U.S.-based Outdoor Data Operations Contractor to help build the nextÂ generation of high-value outdoor...
 - [TripleTen: Outbound Sales Development Representative USA](https://himalayas.app/companies/tripleten/jobs/outbound-sales-development-representative-usa-4823236639)  
   Himalayas | posted Dec 26 14:53 UTC | score 6 | automation, workflow, chatgpt, claude, n8n, ai
   Fit: 13 | explicit hiring intent
