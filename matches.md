@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-27 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-27 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-12-27 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
-- [Volga Partners: Clinical Specialists - AI Note Evaluation | Global Remote](https://weworkremotely.com/remote-jobs/volga-partners-clinical-specialists-ai-note-evaluation-global-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 24 09:00 UTC | score 3 | **$20-$25** | full-stack, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
-  > Headquarters: Philippines URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) machine learning initiatives. We connect skilled professionals with technology and AI projects that improve the accuracy, quality, and usefulness of AI systems. About the Opportunity We are building a candidate pipeline for a potential upcoming clinical AI project. Clinicians will create original, entirely fictional clinical encounters and reference materials used to...
 - [TripleTen: Outbound Sales Development Representative USA](https://himalayas.app/companies/tripleten/jobs/outbound-sales-development-representative-usa-4823236639)  
   Himalayas | posted Dec 26 14:53 UTC | score 6 | automation, workflow, chatgpt, claude, n8n, ai
   Fit: 13 | explicit hiring intent
