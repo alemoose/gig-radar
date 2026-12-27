@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-27 04:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-27 04:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-27 04:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | website build; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Direct Agents is seeking an experienced Senior Analytics Implementation Specialist (GA4 and GTM) to join our Analytics team on a part-time contract basis. The ideal candidate has led full GA4 and Google Tag Manager builds on large websites, writes specifications that developers can build from, and is confident leading client calls.Compensation $45 to $65 per hour, based on experience. This is a part-time contract role at approximately 10 to 15 hours per week, during US business hours. Weekly hours are tentative and may vary by project phase.The Role As Senior Analytics Implementation Specia...
-- [Juniper Square: Order Operations Analyst](https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501)  
-  Remote OK | posted Dec 24 04:20 UTC | score 4 | **$300** | automate, workflow, saas, ai
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified
-  > other About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, weâve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, weâre reimagining how privat...
 - [Prointegrate: AI Trainer (Mathematics & Statistics)](https://himalayas.app/companies/prointegrate/jobs/ai-trainer-mathematics-statistics)  
   Himalayas | posted Dec 25 07:18 UTC | score 3 | **USD 60 to 120/hourly** | python, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
