@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-27 14:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-27 15:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2026-12-27 14:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
-- [TripleTen: Outbound Sales Development Representative USA](https://himalayas.app/companies/tripleten/jobs/outbound-sales-development-representative-usa-4823236639)  
-  Himalayas | posted Dec 26 14:53 UTC | score 6 | automation, workflow, chatgpt, claude, n8n, ai
-  Fit: 13 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Description Nebius Academy helps companies transform the way they work with AI. We partner with organizations to identify opportunities for automation, improve business processes, and equip their teams with the skills to turn AI adoption into measurable business results. We are looking for an Outbound Sales Development Representative to help us grow our presence in the US market by initiating conversations with decision-makers at mid-market and large companies about AI transformation. It's a hands-on SDR role with a GTM engineering side: you'll use Clay, Apollo, and AI to decide who we cont...
 - [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
   Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
   Fit: 13 | explicit hiring intent
@@ -65,6 +60,11 @@ Updated 2026-12-27 14:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States
   > Client is engaging skilled Software Developers to support a customer's innovative AI research project. In this role, you'll apply your coding and software development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training experience is not required.Scope of Work Apply software development expertise to AI rese...
+- [TripleTen: Outbound Sales Development Representative USA](https://himalayas.app/companies/tripleten/jobs/outbound-sales-development-representative-usa-4823236639)  
+  Himalayas | posted Dec 26 14:53 UTC | score 6 | automation, workflow, chatgpt, claude, n8n, ai
+  Fit: 7 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Description Nebius Academy helps companies transform the way they work with AI. We partner with organizations to identify opportunities for automation, improve business processes, and equip their teams with the skills to turn AI adoption into measurable business results. We are looking for an Outbound Sales Development Representative to help us grow our presence in the US market by initiating conversations with decision-makers at mid-market and large companies about AI transformation. It's a hands-on SDR role with a GTM engineering side: you'll use Clay, Apollo, and AI to decide who we cont...
 - [Idera, Inc.: Sr. Visual Designer](https://himalayas.app/companies/idera-inc/jobs/sr-visual-designer)  
   Himalayas | posted Dec 25 13:16 UTC | score 6 | workflow, saas, ai, problem: website build
   Fit: 7 | website build; explicit hiring intent
