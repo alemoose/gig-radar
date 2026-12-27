@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-27 18:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-27 19:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2026-12-27 18:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > About us Moring.ai builds enterprise AI that runs in production for regulated industries: financial services and other compliance-heavy organizations. We ship AI applications and agents inside our customers' own cloud environments, wired into the systems they already run. We're early-stage, lean, and profitable, so the people you hire will see their work reach serious enterprises fast.About the role We are hiring a contract technical recruiter to grow our Engineering/AI team over the next six months. You'll run each search from the first conversation about the role through to the signed off...
-- [Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)](https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 24 19:00 UTC | score 3 | full-stack, postgresql, ai
-  Fit: 1 | explicit hiring intent
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Austin, TX, United States Company Description OleOle is building a global, football-first SuperApp that combines social networking, private messaging, digital payments, and a Mini Program ecosystem into one integrated platform. Inspired by the interconnected ecosystem pioneered by WeChat, OleOle is creating a digital home for football fans, clubs, national teams, creators, brands, and businesses worldwide. Football is our starting point, but our ambition extends well beyond sports content. We're building a platform where people can connect, communicate, discover, transact, and...
 - [Mindrift: Finance & Accounting Expert: Freelance AI Project](https://himalayas.app/companies/mindrift/jobs/finance-accounting-expert-freelance-ai-project)  
   Himalayas | posted Dec 25 09:33 UTC | score 3 | **USD 60 to 60/hourly** | google sheets, ai
   Fit: 0 | budget stated, verify scope and currency
