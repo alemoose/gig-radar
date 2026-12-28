@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 03:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 04:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-28 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 24 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Job Title: Full Stack Developer Job Type: Contractor Location: Remote Payrate: $65 - $120/hour micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project. In this role, you'll apply your end-to-end development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training...
-- [Marisa Peer: Performance Marketing Specialist – Therapists & Coaches](https://himalayas.app/companies/marisa-peer/jobs/performance-marketing-specialist-therapists-coaches)  
-  Himalayas | posted Dec 27 03:45 UTC | score 4 | automation, problem: lead intake
-  Fit: 19 | lead intake; explicit hiring intent
-  Check: budget unknown; check eligibility: Australia, Canada, United Kingdom, United States
-  > Help Therapists and Coaches Build Thriving Practices. 💰 Type of Engagement: Full-time / Part-time / Freelance 📍 Location: Remote, UK, US, Canada, Australia 👥 Company: Marisa Peer Group – Inner Belief 🎯 The Opportunity Marisa Peer, creator of Rapid Transformational Therapy (RTT), has a mission to help people transform their lives through powerful therapeutic techniques. Through Inner Belief, we're building a coaching and therapy accelerator designed to help thousands of therapists and coaches attract more clients, grow their practices and build thriving businesses. We're looking for an exper...
 - [Prointegrate: AI Trainer (Mathematics & Statistics)](https://himalayas.app/companies/prointegrate/jobs/ai-trainer-mathematics-statistics)  
   Himalayas | posted Dec 25 07:18 UTC | score 3 | **USD 60 to 120/hourly** | python, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -40,6 +35,11 @@ Updated 2026-12-28 03:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 14 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Backend Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: RemoteRole Responsibilities Use frontier AI coding agents to complete and evaluate complex engineering tasks. Review model-generated code for correctness, quality, maintainability, and performance. Identify bugs, edge cases, and failure modes in model outp...
+- [Marisa Peer: Performance Marketing Specialist – Therapists & Coaches](https://himalayas.app/companies/marisa-peer/jobs/performance-marketing-specialist-therapists-coaches)  
+  Himalayas | posted Dec 27 03:45 UTC | score 4 | automation, problem: lead intake
+  Fit: 13 | lead intake; explicit hiring intent
+  Check: budget unknown; check eligibility: Australia, Canada, United Kingdom, United States
+  > Help Therapists and Coaches Build Thriving Practices. 💰 Type of Engagement: Full-time / Part-time / Freelance 📍 Location: Remote, UK, US, Canada, Australia 👥 Company: Marisa Peer Group – Inner Belief 🎯 The Opportunity Marisa Peer, creator of Rapid Transformational Therapy (RTT), has a mission to help people transform their lives through powerful therapeutic techniques. Through Inner Belief, we're building a coaching and therapy accelerator designed to help thousands of therapists and coaches attract more clients, grow their practices and build thriving businesses. We're looking for an exper...
 - [Mercor: Financial Analyst - AI Trainer](https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer-3661982910)  
   Himalayas | posted Dec 25 15:36 UTC | score 3 | **USD 100 to 200/hourly** | stripe, ai
   Fit: 10 | budget stated, verify scope and currency
