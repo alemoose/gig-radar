@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 15:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 15:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-28 15:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Australia, Canada, United Kingdom, United States
   > Help Therapists and Coaches Build Thriving Practices. 💰 Type of Engagement: Full-time / Part-time / Freelance 📍 Location: Remote, UK, US, Canada, Australia 👥 Company: Marisa Peer Group – Inner Belief 🎯 The Opportunity Marisa Peer, creator of Rapid Transformational Therapy (RTT), has a mission to help people transform their lives through powerful therapeutic techniques. Through Inner Belief, we're building a coaching and therapy accelerator designed to help thousands of therapists and coaches attract more clients, grow their practices and build thriving businesses. We're looking for an exper...
-- [Mercor: Financial Analyst - AI Trainer](https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer-3661982910)  
-  Himalayas | posted Dec 25 15:36 UTC | score 3 | **USD 100 to 200/hourly** | stripe, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Financial Professional Type: Contract Compensation: $100–$200/hour Location: RemoteRole Responsibilities Review AI-generated outputs across a range of finance topics. Verify figures and rules against authoritative sources, including quantitative checks. Assess financial reasoning and provide structured feedback on model performance. Collaborate...
 - [Mindrift: Commercial Contracts Attorney (US): AI Evaluation Expert](https://weworkremotely.com/remote-jobs/mindrift-commercial-contracts-attorney-us-ai-evaluation-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 28 08:20 UTC | score 4 | **$100 per hour** | full-stack, saas, ai
   Fit: 8 | budget stated, verify scope and currency
