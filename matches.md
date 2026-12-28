@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 17:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 18:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -50,8 +50,3 @@ Updated 2026-12-28 17:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Malayalam Type: Contract Compensation: $16–$22/hour Location: RemoteRole Responsibilities Red team conversational AI models and agents to identify jailbreaks, prompt injections, and misuse cases. Generate high-quality human data by annotating failures, classifying vulnerabilities, and flagging systemic risks. Apply...
-- [REW Technology: Network Domain Architect](https://himalayas.app/companies/rew-technology/jobs/network-domain-architect)  
-  Himalayas | posted Dec 25 17:53 UTC | score 4 | automation, problem: API connection
-  Fit: 3 | API connection; explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > The engagement follows the industry-standard PDIOO lifecycle — Plan, Design, Implement, Operate and Optimize — to establish a robust, scalable and secure foundation for network infrastructure services. Scope includes legacy data migration, integration with the existing VW Group corporate Infoblox Grid, architectural alignment, DNS view strategy, DHCP scope design, IPAM policy definition, security integration and operational knowledge transfer. The Network Domain Architect is the technical authority on the engagement: owning the architecture and design across both the Infoblox DDI and Meinbe...
