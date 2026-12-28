@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 14:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 14:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-28 14:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent
   Check: budget unknown
   > full stack dev design react front end infosec docker technical customer support testing marketing quality assurance finance java postgres typescript api ops sys admin medical engineer backend digital nomad Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend a...
-- [Mindrift: Commercial Contracts Attorney (US): AI Evaluation Expert](https://weworkremotely.com/remote-jobs/mindrift-commercial-contracts-attorney-us-ai-evaluation-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 28 08:20 UTC | score 4 | **$100 per hour** | full-stack, saas, ai
-  Fit: 14 | posted within 6 hours; budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Memphis, Tennessee, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Re...
 - [Mercor: Backend Engineer - AI Coding Agent](https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent)  
   Himalayas | posted Dec 27 02:07 UTC | score 5 | **USD 85 to 85/hourly** | agents, claude, gemini, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -35,6 +30,11 @@ Updated 2026-12-28 14:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Financial Professional Type: Contract Compensation: $100–$200/hour Location: RemoteRole Responsibilities Review AI-generated outputs across a range of finance topics. Verify figures and rules against authoritative sources, including quantitative checks. Assess financial reasoning and provide structured feedback on model performance. Collaborate...
+- [Mindrift: Commercial Contracts Attorney (US): AI Evaluation Expert](https://weworkremotely.com/remote-jobs/mindrift-commercial-contracts-attorney-us-ai-evaluation-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 28 08:20 UTC | score 4 | **$100 per hour** | full-stack, saas, ai
+  Fit: 8 | budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Memphis, Tennessee, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Re...
 - [TripleTen: Outbound Sales Development Representative USA](https://himalayas.app/companies/tripleten/jobs/outbound-sales-development-representative-usa-4823236639)  
   Himalayas | posted Dec 26 14:53 UTC | score 6 | automation, workflow, chatgpt, claude, n8n, ai
   Fit: 7 | explicit hiring intent
