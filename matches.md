@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 06:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 07:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-28 06:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Mathematicians, Statisticians, and Optimization Experts with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems. You will use your mathematical expertise and programming skills to create challenging technical tasks, evaluate model-generated code and reasoning, identify failures, and establish objective standards for correct s...
-- [Prointegrate: Math Programmer (Lean 4)](https://himalayas.app/companies/prointegrate/jobs/math-programmer-lean-4)  
-  Himalayas | posted Dec 25 06:52 UTC | score 3 | **USD 60 to 120/hourly** | agents, llm, ai
-  Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
 - [Mercor: Backend Engineer - AI Coding Agent](https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent)  
   Himalayas | posted Dec 27 02:07 UTC | score 5 | **USD 85 to 85/hourly** | agents, claude, gemini, ai
   Fit: 14 | budget stated, verify scope and currency
