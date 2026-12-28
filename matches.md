@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 01:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 02:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-28 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 24 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Job Title: Full Stack Developer Job Type: Contractor Location: Remote Payrate: $65 - $120/hour micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project. In this role, you'll apply your end-to-end development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training...
-- [Prointegrate: Materials Science Expert](https://himalayas.app/companies/prointegrate/jobs/materials-science-expert)  
-  Himalayas | posted Dec 25 01:51 UTC | score 6 | **USD 60 to 120/hourly** | automate, workflow, agents, python, llm, ai
-  Fit: 21 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
 - [Mercor: Backend Engineer - AI Coding Agent](https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent)  
   Himalayas | posted Dec 27 02:07 UTC | score 5 | **USD 85 to 85/hourly** | agents, claude, gemini, ai
   Fit: 20 | budget stated, verify scope and currency
@@ -40,11 +35,6 @@ Updated 2026-12-28 01:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About micro1 micro1 is a data lab that helps AI labs & Enterprises train foundational models and agents. We provide frontier evaluations and reinforcement learning environments to improve LLM capabilities, as well as contextual evaluations to monitor and improve AI agents in enterprise settings. Our AI recruiting agent sources and vets domain experts for our data platform that enables rapid production of high-quality training data. Our research spans high-value, specialized domains (legal, medical, finance, coding, etc.), where expert-level data is the hardest to produce and most valuable f...
-- [Prointegrate: Human Data Manager](https://himalayas.app/companies/prointegrate/jobs/human-data-manager)  
-  Himalayas | posted Dec 25 02:00 UTC | score 4 | automation, workflow, python, ai
-  Fit: 13 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States
-  > Job Title: Human Data Manager Location: Remote (U.S. based) The Role We are looking for a technically inclined, data-driven individual to help design, manage, and optimize human data workflows that support the development of next-generation AI systems. You will take a hands-on approach to solving operational challenges, improving data quality, and driving efficiency across scalable workflows. No prior AI experience is required — we value technical aptitude, analytical thinking, ownership, and a strong willingness to learn. What You’ll Be Doing Design, implement, and optimize workflows for d...
 - [Mercor: Financial Analyst - AI Trainer](https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer-3661982910)  
   Himalayas | posted Dec 25 15:36 UTC | score 3 | **USD 100 to 200/hourly** | stripe, ai
   Fit: 10 | budget stated, verify scope and currency
