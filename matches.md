@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 01:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 01:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,8 +80,3 @@ Updated 2026-12-28 01:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Build and review realistic finance tasks (models, close packs, variance analyses, accounting memos) that a large tech client uses to test AI on real finance work.Responsibilities Create realistic finance scenarios with supporting files: Excel / Google Sheets models, P&Ls, budgets, reconciliations. Review AI and expert outputs for accuracy, judgement and presentation. Requirements 5+ years in FP&A, controllership...
-- [Mindrift: Commercial Contracts Attorney (US): Freelance AI Project](https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-freelance-ai-project)  
-  Himalayas | posted Dec 25 01:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
-  Fit: 0 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...
