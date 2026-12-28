@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 22:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,11 @@ Updated 2026-12-28 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 33 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: Argentina, Brazil, Canada, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, Mexico, Peru, United States, Uruguay
   > Location: North America / South America Employment Type: Part-Time / Contract Work Arrangement: 100% Remote Compensation: $1,000 USD per month Schedule: Flexible, based on project needsAbout the Role We are looking for a skilled and reliable Full Stack Software Engineer to help test, maintain, and improve our software product. This is a flexible, part-time remote opportunity for an experienced developer who enjoys solving technical challenges, identifying bugs, and improving application performance. You will work with our team on an as-needed basis, providing technical feedback, troubleshoo...
+- [ClickHouse: Sr. Software Engineer - Console Core API](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 28 21:40 UTC | score 9 | **$500** | full-stack, typescript, automate, node.js, agents, claude
+  Fit: 29 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
+  > Headquarters: United States About the team The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on. About the role We are looking for a Senior Backend Engineer who...
 - [SkyCell AG: Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530)  
   Remote OK | posted Dec 26 00:00 UTC | score 10 | full stack, full-stack, playwright, postgresql, typescript, postgres
   Fit: 25 | explicit hiring intent
