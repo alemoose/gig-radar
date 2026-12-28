@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 03:01 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,6 +20,11 @@ Updated 2026-12-28 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 24 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > Job Title: Full Stack Developer Job Type: Contractor Location: Remote Payrate: $65 - $120/hour micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project. In this role, you'll apply your end-to-end development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training...
+- [Marisa Peer: Performance Marketing Specialist – Therapists & Coaches](https://himalayas.app/companies/marisa-peer/jobs/performance-marketing-specialist-therapists-coaches)  
+  Himalayas | posted Dec 27 03:45 UTC | score 4 | automation, problem: lead intake
+  Fit: 19 | lead intake; explicit hiring intent
+  Check: budget unknown; check eligibility: Australia, Canada, United Kingdom, United States
+  > Help Therapists and Coaches Build Thriving Practices. 💰 Type of Engagement: Full-time / Part-time / Freelance 📍 Location: Remote, UK, US, Canada, Australia 👥 Company: Marisa Peer Group – Inner Belief 🎯 The Opportunity Marisa Peer, creator of Rapid Transformational Therapy (RTT), has a mission to help people transform their lives through powerful therapeutic techniques. Through Inner Belief, we're building a coaching and therapy accelerator designed to help thousands of therapists and coaches attract more clients, grow their practices and build thriving businesses. We're looking for an exper...
 - [Prointegrate: AI Trainer (Mathematics & Statistics)](https://himalayas.app/companies/prointegrate/jobs/ai-trainer-mathematics-statistics)  
   Himalayas | posted Dec 25 07:18 UTC | score 3 | **USD 60 to 120/hourly** | python, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
@@ -45,6 +50,11 @@ Updated 2026-12-28 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: United States
   > Client is engaging skilled Software Developers to support a customer's innovative AI research project. In this role, you'll apply your coding and software development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training experience is not required.Scope of Work Apply software development expertise to AI rese...
+- [Mercor: AI Safety Expert - Fully Remote | Upto $22/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-upto-22-hr)  
+  Himalayas | posted Dec 28 02:45 UTC | score 4 | **USD 16 to 22/hourly** | agents, prompt, ai
+  Fit: 9 | posted within 6 hours; budget stated, verify scope and currency
+  Check: hourly budget below preferred floor; check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
+  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Malayalam Type: Contract Compensation: $16–$22/hour Location: RemoteRole Responsibilities Red team conversational AI models and agents to identify jailbreaks, prompt injections, and misuse cases. Generate high-quality human data by annotating failures, classifying vulnerabilities, and flagging systemic risks. Apply...
 - [TripleTen: Outbound Sales Development Representative USA](https://himalayas.app/companies/tripleten/jobs/outbound-sales-development-representative-usa-4823236639)  
   Himalayas | posted Dec 26 14:53 UTC | score 6 | automation, workflow, chatgpt, claude, n8n, ai
   Fit: 7 | explicit hiring intent
