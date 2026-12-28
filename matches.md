@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 06:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 06:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-28 06:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent
   Check: budget unknown
   > full stack dev design react front end infosec docker technical customer support testing marketing quality assurance finance java postgres typescript api ops sys admin medical engineer backend digital nomad Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend a...
-- [Prointegrate: Full Stack Developer](https://himalayas.app/companies/prointegrate/jobs/full-stack-developer)  
-  Himalayas | posted Dec 25 06:42 UTC | score 10 | **USD 65 to 120/hourly** | full stack, full-stack, javascript, typescript, node.js, claude
-  Fit: 24 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > Job Title: Full Stack Developer Job Type: Contractor Location: Remote Payrate: $65 - $120/hour micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project. In this role, you'll apply your end-to-end development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training...
 - [Prointegrate: AI Trainer (Mathematics & Statistics)](https://himalayas.app/companies/prointegrate/jobs/ai-trainer-mathematics-statistics)  
   Himalayas | posted Dec 25 07:18 UTC | score 3 | **USD 60 to 120/hourly** | python, ai
   Fit: 15 | explicit hiring intent; budget stated, verify scope and currency
