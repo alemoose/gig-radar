@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 08:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 08:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,6 +15,11 @@ Updated 2026-12-28 08:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent
   Check: budget unknown
   > full stack dev design react front end infosec docker technical customer support testing marketing quality assurance finance java postgres typescript api ops sys admin medical engineer backend digital nomad Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend a...
+- [Mindrift: Commercial Contracts Attorney (US): AI Evaluation Expert](https://weworkremotely.com/remote-jobs/mindrift-commercial-contracts-attorney-us-ai-evaluation-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 28 08:20 UTC | score 4 | **$100 per hour** | full-stack, saas, ai
+  Fit: 14 | posted within 6 hours; budget stated, verify scope and currency
+  Check: dollar currency unverified; seniority requirement needs review
+  > Headquarters: Memphis, Tennessee, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Re...
 - [Mercor: Backend Engineer - AI Coding Agent](https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent)  
   Himalayas | posted Dec 27 02:07 UTC | score 5 | **USD 85 to 85/hourly** | agents, claude, gemini, ai
   Fit: 14 | budget stated, verify scope and currency
