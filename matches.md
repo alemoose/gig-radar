@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-28 22:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-28 22:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-28 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent
   Check: budget unknown
   > full stack dev design react front end infosec docker technical customer support testing marketing quality assurance finance java postgres typescript api ops sys admin medical engineer backend digital nomad Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend a...
-- [System One: Software QA / Test Automation Engineer - 2 positions - 100% remote](https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 28 16:08 UTC | score 7 | automation, full-stack, playwright, postgresql, postgres, ai
-  Fit: 16 | posted within 6 hours
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Ashburn, Virginia Job Description Job Description Job Title: Software QA / Test Automation Engineer Number of positions: 2, Mid and Senior Level Location: 100 % remote BUT local to MD, VA, DC Type: Contract, 1 year expected Compensation: W-2 only, negotiable Hours: 40 hours/week Security Clearance: FAA end client, requires citizenship with Public Trust Responsibilities Design, develop, and maintain automated testing frameworks and QA standards. Implement automated unit, integration, API, and end-to-end testing within CI/CD pipelines. Develop and maintain AI-driven test-script...
 - [Mercor: Backend Engineer - AI Coding Agent](https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent)  
   Himalayas | posted Dec 27 02:07 UTC | score 5 | **USD 85 to 85/hourly** | agents, claude, gemini, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -35,6 +30,11 @@ Updated 2026-12-28 22:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Australia, Canada, United Kingdom, United States
   > Help Therapists and Coaches Build Thriving Practices. 💰 Type of Engagement: Full-time / Part-time / Freelance 📍 Location: Remote, UK, US, Canada, Australia 👥 Company: Marisa Peer Group – Inner Belief 🎯 The Opportunity Marisa Peer, creator of Rapid Transformational Therapy (RTT), has a mission to help people transform their lives through powerful therapeutic techniques. Through Inner Belief, we're building a coaching and therapy accelerator designed to help thousands of therapists and coaches attract more clients, grow their practices and build thriving businesses. We're looking for an exper...
+- [System One: Software QA / Test Automation Engineer - 2 positions - 100% remote](https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 28 16:08 UTC | score 7 | automation, full-stack, playwright, postgresql, postgres, ai
+  Fit: 10 | 
+  Check: budget unknown; seniority requirement needs review
+  > Headquarters: Ashburn, Virginia Job Description Job Description Job Title: Software QA / Test Automation Engineer Number of positions: 2, Mid and Senior Level Location: 100 % remote BUT local to MD, VA, DC Type: Contract, 1 year expected Compensation: W-2 only, negotiable Hours: 40 hours/week Security Clearance: FAA end client, requires citizenship with Public Trust Responsibilities Design, develop, and maintain automated testing frameworks and QA standards. Implement automated unit, integration, API, and end-to-end testing within CI/CD pipelines. Develop and maintain AI-driven test-script...
 - [Mindrift: Commercial Contracts Attorney (US): AI Evaluation Expert](https://weworkremotely.com/remote-jobs/mindrift-commercial-contracts-attorney-us-ai-evaluation-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 28 08:20 UTC | score 4 | **$100 per hour** | full-stack, saas, ai
   Fit: 8 | budget stated, verify scope and currency
