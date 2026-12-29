@@ -2,6 +2,42 @@
   "schema_version": 1,
   "gigs": [
     {
+      "id": "himalayas:https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation",
+      "source": "Himalayas",
+      "title": "Scalify: Cold Email & LinkedIn Manager (Georgia) | B2B Lead Generation",
+      "url": "https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation",
+      "posted": "2026-12-28T22:55:55+00:00",
+      "body": "Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude.\nAt Scalify we book meetings with B2B buyers through cold email and LinkedIn. We are looking for someone who has personally written and run both channels for campaigns targeting the UK or US market and can own the client relationship.\nYou decide who to target, build and check lists, write the messages and follow-ups yourself, run both channels, watch email deliverability and make sure every positive reply gets a next step. You also speak with clients directly, report what is working and say what you will change if a campaign is not delivering.\nStart your application with a real B2B campaign you ran. Show the actual cold emails and LinkedIn messages, including follow-ups, and the results for each sequence. If your best examples come from different campaigns, keep them separate and tie each sequence to its own numbers. For each one, state the target buyer, date range, number of unique prospects, replies and positive replies. Add booked meetings if you tracked them. Do not mix channel totals or warm contacts with cold results. Briefly explain what you handled personally, how you maintained deliverability and how you handled replies. If you used Swan GTM or a similar platform, say what for.\nRemove client names and identifying details. Existing work only. This is a hands-on, client-facing role for a specialist based in Georgia, with room to grow into a team lead. No agencies, appointment setting teams or automation-only specialists.\nExperience managing Meta ad campaigns is a bonus.\nA high level of English is required.\nSkills: lead generation, B2B marketing, email outreach, LinkedIn, cold email.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 7,
+      "matched": [
+        "automation",
+        "claude",
+        "gpt",
+        "ai",
+        "problem: lead intake"
+      ],
+      "queue": "contract",
+      "priority": 31,
+      "reasons": [
+        "lead intake",
+        "posted within 6 hours",
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation?utm_source=api",
+      "expires": "2027-01-27T08:26:21+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "wwr:https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api",
       "source": "We Work Remotely",
       "title": "ClickHouse: Sr. Software Engineer - Console Core API",
@@ -39,6 +75,106 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
+      "source": "Himalayas",
+      "title": "Yestonite LTD: Backend Developer",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
+      "posted": "2026-12-28T22:55:53+00:00",
+      "body": "You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app.About YesTonite\nYesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event.\nWe launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities.\nOur plan is to grow city by city. First we want a few cities to be busy every weekend, together with bars, event organisers and local communities, because the app is at its best when many people nearby are out. Then we repeat what works in the next cities. An iPhone app is planned too.\nThe company is YESTONITE LTD, registered in London. The team is small: your work goes live quickly and you see what it does.\nYour part in it: More busy cities mean more messages, more places on the map and more traffic at the same hour. You make sure that everything holds.What you do\nDesign and build APIs for the website and the mobile app\nWrite database changes and queries that stay fast as the number of members grows\nWork on payments, notifications, moderation and protection against abuse\nTest your work, release it and look after it once it is live\nKeep members' personal data safe and private\nWhat you need\nAt least three years of backend work in production with Node.js and TypeScript\nSolid knowledge of PostgreSQL and API design\nCare for security and privacy, with examples from your own work\nGood written English for clear plans and reviews\nNice to have\nExperience with Directus, Docker or AWS\nWork on chat, location or payment features\nConfident use of AI coding tools, with your own careful review\nWhat is hard about it\nThere is no large team behind you. You decide a lot yourself, and real people notice when something breaks.The terms\nWhere: Remote, from any country we can work with\nContract: Freelance to start, employment possible later\nHours: Part-time or full-time, agreed with you\nPay: Per project, agreed in writing before you start\nPaid per project, for example a feature from the first plan to its release.\nYou must be 18 or older.How to apply\nSend your CV and a short motivation letter to with \"Backend Developer\" in the subject line. Tell us the country you work from and your usual rate.\nAll our open jobs: \nTell us about one backend you built or improved: the problem, your decision and what happened after the release.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 5,
+      "matched": [
+        "mobile app",
+        "postgresql",
+        "typescript",
+        "node.js",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
+      "expires": "2027-01-27T05:32:44+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer",
+      "source": "Himalayas",
+      "title": "Yestonite LTD: Mobile App Developer",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer",
+      "posted": "2026-12-28T22:55:53+00:00",
+      "body": "You build the YesTonite mobile app with React Native, Expo and TypeScript. The Android app is live on Google Play, and the iPhone version is the next big step.About YesTonite\nYesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event.\nWe launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities.\nOur plan is to grow city by city. First we want a few cities to be busy every weekend, together with bars, event organisers and local communities, because the app is at its best when many people nearby are out. Then we repeat what works in the next cities. An iPhone app is planned too.\nThe company is YESTONITE LTD, registered in London. The team is small: your work goes live quickly and you see what it does.\nYour part in it: The iPhone app opens YesTonite to many people we cannot reach yet, and a good app is a reason to come back next weekend.What you do\nBuild new features for the app and keep it in step with the website\nPrepare the iPhone version and its release in the App Store\nWork on notifications, location, camera and purchases inside the app\nFind and fix crashes, slow screens and battery problems\nPrepare and test releases for Google Play\nWhat you need\nAt least three years of mobile development, including React Native in production\nAt least one app in Google Play or the App Store that you can show us\nGood TypeScript and experience with Expo\nExperience with app store rules and releases\nNice to have\nNative Android or iOS skills in Kotlin or Swift\nWork with subscriptions and other purchases in an app\nA Mac and an iPhone for testing\nWhat is hard about it\nPhones differ a lot: a screen that works on yours can fail on an older one. You need patience for testing and for app store reviews.The terms\nWhere: Remote, from any country we can work with\nContract: Freelance to start, employment possible later\nHours: Part-time or full-time, agreed with you\nPay: Per project, agreed in writing before you start\nPaid per project, for example a feature or an app release.\nYou must be 18 or older.How to apply\nSend your CV and a short motivation letter to with \"Mobile App Developer\" in the subject line. Tell us the country you work from and your usual rate.\nAll our open jobs: \nTell us about one app you released: your part in it and the hardest problem you solved.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 5,
+      "matched": [
+        "app developer",
+        "react native",
+        "mobile app",
+        "typescript"
+      ],
+      "queue": "contract",
+      "priority": 22,
+      "reasons": [
+        "posted within 6 hours"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api",
+      "expires": "2027-01-27T05:33:28+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer",
+      "source": "Himalayas",
+      "title": "Yestonite LTD: Frontend Developer",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer",
+      "posted": "2026-12-28T22:55:53+00:00",
+      "body": "You build what people see and touch on : the web app for members and the public pages that bring new people in. It is made with React, Next.js, TypeScript and Tailwind CSS, and it runs in 44 languages.About YesTonite\nYesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event.\nWe launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities.\nOur plan is to grow city by city. First we want a few cities to be busy every weekend, together with bars, event organisers and local communities, because the app is at its best when many people nearby are out. Then we repeat what works in the next cities. An iPhone app is planned too.\nThe company is YESTONITE LTD, registered in London. The team is small: your work goes live quickly and you see what it does.\nYour part in it: Many new members meet us on the website first. You make that first visit fast and clear, in every language.What you do\nBuild new screens and pages, and improve the ones we have\nKeep the site fast, easy to use with a screen reader and correct on small phones\nMake layouts work in every language, including those written from right to left\nWork with the backend and mobile developers so that web and app match\nTest on real devices before every release\nWhat you need\nAt least three years of professional work with React and TypeScript\nExperience with Next.js in production\nA good eye for detail: spacing, type, states and motion\nLinks to live websites or web apps, with your own part in them\nNice to have\nExperience with Tailwind CSS\nKnowledge of technical SEO and page speed\nWork on a product in several languages\nWhat is hard about it\nOne small change has to look right in 44 languages and on hundreds of pages. You need patience for the last details.The terms\nWhere: Remote, from any country we can work with\nContract: Freelance to start, employment possible later\nHours: Part-time or full-time, agreed with you\nPay: Per project, agreed in writing before you start\nPaid per project, for example a feature or a set of pages from design to release.\nYou must be 18 or older.How to apply\nSend your CV and a short motivation letter to with \"Frontend Developer\" in the subject line. Tell us the country you work from and your usual rate.\nAll our open jobs: \nSend us one page or app you are proud of and tell us what was difficult about it.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "typescript",
+        "next.js",
+        "web app",
+        "react"
+      ],
+      "queue": "contract",
+      "priority": 20,
+      "reasons": [
+        "posted within 6 hours"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api",
+      "expires": "2027-01-27T05:33:12+00:00",
       "imported": false,
       "date_basis": "posted"
     },
