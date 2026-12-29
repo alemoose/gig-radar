@@ -57,7 +57,7 @@
         "ai"
       ],
       "queue": "contract",
-      "priority": 23,
+      "priority": 17,
       "reasons": [
         "explicit hiring intent",
         "budget stated, verify scope and currency"
