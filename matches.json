@@ -222,7 +222,7 @@
         "ai"
       ],
       "queue": "contract",
-      "priority": 3,
+      "priority": -3,
       "reasons": [
         "budget stated, verify scope and currency"
       ],

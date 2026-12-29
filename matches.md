@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-29 00:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-29 02:50 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -37,6 +37,6 @@ Updated 2026-12-29 00:45 UTC. Projects first, ranked by fit and freshness.
   > Description Nebius Academy helps companies transform the way they work with AI. We partner with organizations to identify opportunities for automation, improve business processes, and equip their teams with the skills to turn AI adoption into measurable business results. We are looking for an Outbound Sales Development Representative to help us grow our presence in the US market by initiating conversations with decision-makers at mid-market and large companies about AI transformation. It's a hands-on SDR role with a GTM engineering side: you'll use Clay, Apollo, and AI to decide who we cont...
 - [Mercor: AI Safety Expert - Fully Remote | Upto $22/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-upto-22-hr)  
   Himalayas | posted Dec 28 02:45 UTC | score 4 | **USD 16 to 22/hourly** | agents, prompt, ai
-  Fit: 3 | budget stated, verify scope and currency
+  Fit: -3 | budget stated, verify scope and currency
   Check: hourly budget below preferred floor; check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Malayalam Type: Contract Compensation: $16–$22/hour Location: RemoteRole Responsibilities Red team conversational AI models and agents to identify jailbreaks, prompt injections, and misuse cases. Generate high-quality human data by annotating failures, classifying vulnerabilities, and flagging systemic risks. Apply...
