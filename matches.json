@@ -252,7 +252,7 @@
         "ai"
       ],
       "queue": "contract",
-      "priority": 10,
+      "priority": 4,
       "reasons": [],
       "flags": [
         "budget unknown",

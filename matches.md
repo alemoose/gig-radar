@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-29 15:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-29 16:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -42,7 +42,7 @@ Updated 2026-12-29 15:00 UTC. Projects first, ranked by fit and freshness.
   > Help Therapists and Coaches Build Thriving Practices. 💰 Type of Engagement: Full-time / Part-time / Freelance 📍 Location: Remote, UK, US, Canada, Australia 👥 Company: Marisa Peer Group – Inner Belief 🎯 The Opportunity Marisa Peer, creator of Rapid Transformational Therapy (RTT), has a mission to help people transform their lives through powerful therapeutic techniques. Through Inner Belief, we're building a coaching and therapy accelerator designed to help thousands of therapists and coaches attract more clients, grow their practices and build thriving businesses. We're looking for an exper...
 - [System One: Software QA / Test Automation Engineer - 2 positions - 100% remote](https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 28 16:08 UTC | score 7 | automation, full-stack, playwright, postgresql, postgres, ai
-  Fit: 10 | 
+  Fit: 4 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Ashburn, Virginia Job Description Job Description Job Title: Software QA / Test Automation Engineer Number of positions: 2, Mid and Senior Level Location: 100 % remote BUT local to MD, VA, DC Type: Contract, 1 year expected Compensation: W-2 only, negotiable Hours: 40 hours/week Security Clearance: FAA end client, requires citizenship with Public Trust Responsibilities Design, develop, and maintain automated testing frameworks and QA standards. Implement automated unit, integration, API, and end-to-end testing within CI/CD pipelines. Develop and maintain AI-driven test-script...
 - [Mindrift: Commercial Contracts Attorney (US): AI Evaluation Expert](https://weworkremotely.com/remote-jobs/mindrift-commercial-contracts-attorney-us-ai-evaluation-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
