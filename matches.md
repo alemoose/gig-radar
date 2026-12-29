@@ -1,13 +1,13 @@
 # Gig radar
 
-Updated 2026-12-29 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-29 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
 - [Scalify: Cold Email & LinkedIn Manager (Georgia) | B2B Lead Generation](https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation)  
   Himalayas | posted Dec 28 22:55 UTC | score 7 | automation, claude, gpt, ai, problem: lead intake
-  Fit: 25 | lead intake; explicit hiring intent
+  Fit: 19 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude. At Scalify we book meetings with B2B buyers through cold email and LinkedIn. We are looking for someone who has personally written and run both channels for campaigns targeting the UK or US market and can own the client relationship. You decide who to target, build and check lists, write the messages and follow-ups yourself, run both channels, watch email deliverability and make sure every positive reply gets a next step. You also speak with clients directly, report what is working and say what yo...
 - [ClickHouse: Sr. Software Engineer - Console Core API](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
@@ -15,21 +15,6 @@ Updated 2026-12-29 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: United States About the team The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on. About the role We are looking for a Senior Backend Engineer who...
-- [Yestonite LTD: Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer)  
-  Himalayas | posted Dec 28 22:55 UTC | score 5 | mobile app, postgresql, typescript, node.js, ai
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries,...
-- [Yestonite LTD: Mobile App Developer](https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer)  
-  Himalayas | posted Dec 28 22:55 UTC | score 5 | app developer, react native, mobile app, typescript
-  Fit: 16 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > You build the YesTonite mobile app with React Native, Expo and TypeScript. The Android app is live on Google Play, and the iPhone version is the next big step.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guide...
-- [Yestonite LTD: Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer)  
-  Himalayas | posted Dec 28 22:55 UTC | score 4 | typescript, next.js, web app, react
-  Fit: 14 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > You build what people see and touch on : the web app for members and the public pages that bring new people in. It is made with React, Next.js, TypeScript and Tailwind CSS, and it runs in 44 languages.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and...
 - [Mercor: Backend Engineer - AI Coding Agent](https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent)  
   Himalayas | posted Dec 27 02:07 UTC | score 5 | **USD 85 to 85/hourly** | agents, claude, gemini, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -40,6 +25,21 @@ Updated 2026-12-29 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Australia, Canada, United Kingdom, United States
   > Help Therapists and Coaches Build Thriving Practices. 💰 Type of Engagement: Full-time / Part-time / Freelance 📍 Location: Remote, UK, US, Canada, Australia 👥 Company: Marisa Peer Group – Inner Belief 🎯 The Opportunity Marisa Peer, creator of Rapid Transformational Therapy (RTT), has a mission to help people transform their lives through powerful therapeutic techniques. Through Inner Belief, we're building a coaching and therapy accelerator designed to help thousands of therapists and coaches attract more clients, grow their practices and build thriving businesses. We're looking for an exper...
+- [Yestonite LTD: Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer)  
+  Himalayas | posted Dec 28 22:55 UTC | score 5 | mobile app, postgresql, typescript, node.js, ai
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries,...
+- [Yestonite LTD: Mobile App Developer](https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer)  
+  Himalayas | posted Dec 28 22:55 UTC | score 5 | app developer, react native, mobile app, typescript
+  Fit: 10 | 
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > You build the YesTonite mobile app with React Native, Expo and TypeScript. The Android app is live on Google Play, and the iPhone version is the next big step.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guide...
+- [Yestonite LTD: Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer)  
+  Himalayas | posted Dec 28 22:55 UTC | score 4 | typescript, next.js, web app, react
+  Fit: 8 | 
+  Check: budget unknown; check eligibility: Worldwide (check timezone)
+  > You build what people see and touch on : the web app for members and the public pages that bring new people in. It is made with React, Next.js, TypeScript and Tailwind CSS, and it runs in 44 languages.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and...
 - [System One: Software QA / Test Automation Engineer - 2 positions - 100% remote](https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 28 16:08 UTC | score 7 | automation, full-stack, playwright, postgresql, postgres, ai
   Fit: 4 | 
