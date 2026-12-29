@@ -18,10 +18,9 @@
         "problem: lead intake"
       ],
       "queue": "contract",
-      "priority": 31,
+      "priority": 25,
       "reasons": [
         "lead intake",
-        "posted within 6 hours",
         "explicit hiring intent"
       ],
       "flags": [
@@ -94,10 +93,8 @@
         "ai"
       ],
       "queue": "contract",
-      "priority": 22,
-      "reasons": [
-        "posted within 6 hours"
-      ],
+      "priority": 16,
+      "reasons": [],
       "flags": [
         "budget unknown",
         "check eligibility: Worldwide (check timezone)"
@@ -127,10 +124,8 @@
         "typescript"
       ],
       "queue": "contract",
-      "priority": 22,
-      "reasons": [
-        "posted within 6 hours"
-      ],
+      "priority": 16,
+      "reasons": [],
       "flags": [
         "budget unknown",
         "check eligibility: Worldwide (check timezone)"
@@ -160,10 +155,8 @@
         "react"
       ],
       "queue": "contract",
-      "priority": 20,
-      "reasons": [
-        "posted within 6 hours"
-      ],
+      "priority": 14,
+      "reasons": [],
       "flags": [
         "budget unknown",
         "check eligibility: Worldwide (check timezone)"
