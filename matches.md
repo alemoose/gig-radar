@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-29 00:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-29 00:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2026-12-29 00:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Description Nebius Academy helps companies transform the way they work with AI. We partner with organizations to identify opportunities for automation, improve business processes, and equip their teams with the skills to turn AI adoption into measurable business results. We are looking for an Outbound Sales Development Representative to help us grow our presence in the US market by initiating conversations with decision-makers at mid-market and large companies about AI transformation. It's a hands-on SDR role with a GTM engineering side: you'll use Clay, Apollo, and AI to decide who we cont...
-- [Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor](https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 26 00:40 UTC | score 3 | **$5** | full-stack, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: Sitka, Alaska, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation is project-based and is not an employment relationship. What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card. This project is about the card itself — its layout, fields, and design — not about your personal information. Personal d...
 - [Mercor: AI Safety Expert - Fully Remote | Upto $22/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-upto-22-hr)  
   Himalayas | posted Dec 28 02:45 UTC | score 4 | **USD 16 to 22/hourly** | agents, prompt, ai
   Fit: 3 | budget stated, verify scope and currency
