@@ -77,38 +77,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent",
-      "source": "Himalayas",
-      "title": "Mercor: Backend Engineer - AI Coding Agent",
-      "url": "https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent",
-      "posted": "2026-12-27T02:07:09+00:00",
-      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Backend Engineer (Coding Agent Experience)\n Type: Contract\n Compensation: $85/hour\n Location: RemoteRole Responsibilities \nUse frontier AI coding agents to complete and evaluate complex engineering tasks. \nReview model-generated code for correctness, quality, maintainability, and performance. \nIdentify bugs, edge cases, and failure modes in model outputs. \nCompare outputs from multiple frontier models and assess their strengths and weaknesses. \nApply professional engineering judgment to realistic backend engineering scenarios. \nWork independently and asynchronously to meet deadlines while improving AI model performance. QualificationsMust-Have \n2+ years of professional backend engineering experience. \nExperience building APIs, distributed systems, microservices, backend platforms, or databases. \nRegular use of AI coding agents such as Cursor, Claude Code, Codex, Windsurf, Gemini CLI, or similar tools. \nAbility to evaluate model-generated code and identify bugs, edge cases, and architectural tradeoffs. Preferred \nExperience working on large-scale production systems. Compensation & Legal \n$400 per accepted task. \nTypical tasks take approximately 1–3 hours after ramp-up. \nNo fixed task limits. \nCompensation is tied to accepted work. Application Process (Takes 20–30 mins to complete) \nUpload resume \nAI interview based on your resume \nSubmit form Resources & Support \nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
-      "budget": "USD 85 to 85/hourly",
-      "score": 5,
-      "matched": [
-        "agents",
-        "claude",
-        "gemini",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 14,
-      "reasons": [
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam"
-      ],
-      "aliases": [],
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent?utm_source=api",
-      "expires": "2027-02-25T02:07:09+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/marisa-peer/jobs/performance-marketing-specialist-therapists-coaches",
       "source": "Himalayas",
       "title": "Marisa Peer: Performance Marketing Specialist – Therapists & Coaches",
