@@ -1,15 +1,10 @@
 # Gig radar
 
-Updated 2026-12-30 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-30 21:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [Thomson Reuters: Implementation Consultant, HighQ](https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 30 15:15 UTC | score 3 | **$74,200** | full-stack, saas, ai
-  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
 - [Fondo: Event Data Coordinator (Contract)](https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract)  
   Himalayas | posted Dec 29 20:09 UTC | score 5 | **USD 30 to 35/hourly** | google sheets, automation, airtable, claude, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -25,6 +20,11 @@ Updated 2026-12-30 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: United States About the team The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on. About the role We are looking for a Senior Backend Engineer who...
+- [Thomson Reuters: Implementation Consultant, HighQ](https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 30 15:15 UTC | score 3 | **$74,200** | full-stack, saas, ai
+  Fit: 16 | budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
 - [Beech Valley Solutions: Customer Success Operations Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training)  
   Himalayas | posted Dec 30 00:09 UTC | score 3 | **USD 40 to 60/hourly** | saas, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
