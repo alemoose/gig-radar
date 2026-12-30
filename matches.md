@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-30 04:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-30 06:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-30 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude. At Scalify we book meetings with B2B buyers through cold email and LinkedIn. We are looking for someone who has personally written and run both channels for campaigns targeting the UK or US market and can own the client relationship. You decide who to target, build and check lists, write the messages and follow-ups yourself, run both channels, watch email deliverability and make sure every positive reply gets a next step. You also speak with clients directly, report what is working and say what yo...
-- [Beech Valley Solutions: Customer Success Operations Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training)  
-  Himalayas | posted Dec 30 00:09 UTC | score 3 | **USD 40 to 60/hourly** | saas, ai
-  Fit: 17 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview Beech Valley is seeking experienced customer success operations professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real customer success operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic customer success operations problems based on your own wor...
 - [ClickHouse: Sr. Software Engineer - Console Core API](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 28 21:40 UTC | score 9 | **$500** | full-stack, typescript, automate, node.js, agents, claude
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
@@ -35,6 +30,11 @@ Updated 2026-12-30 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Senior / Principal Security Consultant Purple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | Contract to start, with a path to full-time W-2About the opportunity Purple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find a Senior or Principal Security Consultant. The firm is a trusted security partner to organizations in regulated industries. It helps clients run their security programs, respond to incidents, meet regulatory requirements and adopt AI safely. The team is small and senior, and every consultant work...
+- [Beech Valley Solutions: Customer Success Operations Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training)  
+  Himalayas | posted Dec 30 00:09 UTC | score 3 | **USD 40 to 60/hourly** | saas, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Overview Beech Valley is seeking experienced customer success operations professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real customer success operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic customer success operations problems based on your own wor...
 - [Beech Valley Solutions: Sales Commissions Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/sales-commissions-expert-ai-training)  
   Himalayas | posted Dec 29 15:45 UTC | score 3 | **USD 45 to 65/hourly** | saas, ai
   Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
