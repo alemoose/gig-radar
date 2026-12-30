@@ -2,6 +2,40 @@
   "schema_version": 1,
   "gigs": [
     {
+      "id": "himalayas:https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract",
+      "source": "Himalayas",
+      "title": "Fondo: Event Data Coordinator (Contract)",
+      "url": "https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract",
+      "posted": "2026-12-29T20:09:47+00:00",
+      "body": "About Us\nFondo is an all-in-one accounting platform built for startups, automating bookkeeping, taxes, and tax credits for 2,000+ high-growth companies. We combine powerful automation with expert, CPA-led accounting teams who know startups inside and out, helping founders stay compliant, maximize runway, and focus on growth. Our customers receive an average of $21K cash back from the IRS each year, with some receiving up to $500K.\nWe’re a remote-first team headquartered in San Francisco, with our GTM team based in SF. Backed by Y Combinator, Money Forward, Liquid 2 Ventures, and Motley Fool Ventures, we’re building the financial infrastructure that helps startups scale.\nAbout the Engagement\nWe’re seeking a highly organized and detail-oriented Event Data Coordinator for an independent contractor engagement supporting our growing event marketing program through attendee research, list management, data cleansing, enrichment & process automation. The accuracy of this work directly impacts our ability to identify qualified prospects, measure the success of our events, and understand their contribution to Fondo’s growth.\nThe Director of Marketing will serve as your primary point of contact. You’ll collaborate closely with Marketing and regularly with the Chief Community Officer and Community team to ensure event attendee data is properly researched, qualified, organized, and prepared for accurate data imports and pre- and post-event engagement.\nThis is a highly data-focused engagement rather than creative marketing or event planning. Projects will primarily involve working with spreadsheets and large datasets, conducting research, validating information, identifying inconsistencies, and solving data-related challenges.\nWe’re looking for someone who genuinely enjoys digging into data, working with numbers, uncovering patterns, and turning messy information into clean, reliable, and actionable data. The ideal candidate finds satisfaction in solving complex data problems, identifying gaps, and discovering more efficient ways to complete tasks.\nYou should be someone who thrives in detail-oriented, sometimes repetitive work without losing focus, curiosity, or accuracy. Rather than simply completing a task, you’re naturally inclined to ask, “How can I make this faster, smarter, or more accurate?”Scope of ServicesEvent Research & Data Management\nConduct pre- and post-event attendee research to identify relevant contacts and companies.\nBuild, cleanse, enrich, and standardize event attendee lists.\nResearch and verify contact information, company details, job titles, and other relevant data points.\nIdentify and qualify contacts and companies based on our ideal customer profile (ICP).\nSegment event attendee lists based on established targeting and qualification criteria.\nIdentify and remove duplicate, incomplete, inaccurate, or irrelevant records.\nCross-reference event attendee lists against existing contacts and companies in HubSpot.\nIdentify existing customers, active opportunities, and net-new prospects within event lists.\nMaintain accurate and organized event data across HubSpot, Airtable, and other marketing tools.\nEnsure accurate event attribution, contact associations, and campaign tracking.\nCoordinate with the Marketing and Community teams to ensure event lists are processed within established timelines.\nHelp document and improve event research, list cleansing, and data management processes.\nIdentify inefficiencies and opportunities to improve data quality and operational efficiency.\nAI, Automation & Process Improvement\nLeverage AI tools such as Claude to support data research, cleansing, enrichment, and validation.\nUse AI to identify data gaps, inconsistencies, missing information, and potential solutions.\nProactively identify process gaps and recommend solutions that improve operational efficiency and scalability.\nValidate AI-generated outputs to ensure accuracy, reliability, and adherence to company data privacy standards.\nWhat We’re Looking For\n1–2 years of experience in data management, lead research, marketing operations, or a related field.\nStrong organizational, analytical, research, and problem-solving skills.\nExceptional attention to detail and commitment to data accuracy.\nExperience with data cleansing, list building, data enrichment, or contact research.\nComfortable working in tools like HubSpot, Airtable, Clay, Google Sheets, and LinkedIn.\nExperience using AI tools such as Claude to support research, data analysis, and process improvement.\nAbility to develop and refine AI prompts to achieve accurate and consistent outputs.\nAbility to identify process gaps, troubleshoot issues, and recommend practical solutions.\nFamiliarity with prospect research and data enrichment tools such as Apollo or LinkedIn Sales Navigator is a plus.\nAbility to work with large datasets while maintaining accuracy and consistency.\nStrong written communication and documentation skills.\nAbility to independently manage multiple tasks and meet deadlines in a fast-paced environment.\nA proactive, technology-driven mindset with a natural curiosity for finding more efficient ways to work.\nA willingness to continuously learn, experiment with new technologies, and challenge existing processes to drive improvement.\n1099 Contract Structure & Compensation\nThis is an independent contractor engagement compensated at an hourly rate of $30–$35, depending on experience. The contractor will invoice for hours worked on agreed-upon project scopes.\nThe anticipated workload is up to 35 hours per week, depending on project needs. Hours may vary and are not guaranteed.How to Apply\nExcited about this consulting opportunity? Please submit your application along with your resume and a brief note outlining your relevant experience and interest in working with Fondo.We Are an Equal Opportunity Employer\nFondo is an equal opportunity employer. We make employment decisions based on qualifications, merit, and business needs, and do not discriminate on the basis of any characteristic protected by applicable federal, state, or local law.\nOriginally posted on Himalayas",
+      "budget": "USD 30 to 35/hourly",
+      "score": 5,
+      "matched": [
+        "google sheets",
+        "automation",
+        "airtable",
+        "claude",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 25,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract?utm_source=api",
+      "expires": "2027-02-27T20:09:46+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation",
       "source": "Himalayas",
       "title": "Scalify: Cold Email & LinkedIn Manager (Georgia) | B2B Lead Generation",
@@ -33,6 +67,39 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation?utm_source=api",
       "expires": "2027-01-27T08:26:21+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training",
+      "source": "Himalayas",
+      "title": "Beech Valley Solutions: Customer Success Operations Expert - AI Training",
+      "url": "https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training",
+      "posted": "2026-12-30T00:09:05+00:00",
+      "body": "Overview\nBeech Valley is seeking experienced customer success operations professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real customer success operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do\nWrite realistic customer success operations problems based on your own work experience: building customer health scores, reporting on renewals and churn, forecasting retention, and designing customer success processes\nDefine what a correct, complete answer looks like for each problem\nBuild grading criteria that separate strong answers from weak ones\nReview AI model responses and explain where they fall short\nWhat We're Looking For\n5+ years of customer success operations experience, ideally at a software or SaaS company\nHands-on experience building health scores, renewal and churn reporting, and customer segmentation\nExperience with customer success platforms such as Gainsight, ChurnZero or Totango, and with Salesforce\nClear, precise written communication\nAvailable 10 to 20 hours per week, starting immediately\nResident of the United States\nNext Steps\nQualified applicants will receive a link to a short AI interview. Most people who complete it are invited to a paid written assessment of about 10 hours, and those who pass are offered ongoing work.Why Beech Valley?\nFlexibility: Accept and reject projects to fit your life and goals\nCompensation: Get paid for every hour you work\nGrowth: Build your network and expand your skill set across exciting clients and projects\nSalary: $40 – $60 / hour\nOriginally posted on Himalayas",
+      "budget": "USD 40 to 60/hourly",
+      "score": 3,
+      "matched": [
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 17,
+      "reasons": [
+        "posted within 6 hours",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training?utm_source=api",
+      "expires": "2027-02-28T00:09:04+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -77,6 +144,74 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr",
+      "source": "Himalayas",
+      "title": "Mercor: Full Stack Engineer - Fully Remote | Upto $130/hr",
+      "url": "https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr",
+      "posted": "2026-12-30T02:33:12+00:00",
+      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Senior Software Engineer Expert\n Type: Contract\n Compensation: $80–$130/hour\n Location: RemoteRole Responsibilities \nDesign, develop, and maintain full-stack applications using Python. \nBuild and integrate APIs and MCP-based systems. \nCollaborate closely with engineering and product teams to enhance system scalability. \nWrite clean, scalable, and production-ready code for robust application performance. \nTroubleshoot, optimize, and improve application performance. \nParticipate in architecture and technical design discussions to drive innovation. QualificationsMust-Have \nMultiple years of experience as a Full Stack Developer. \nStrong proficiency in Python. \nExperience with MCP and API development. \nAbility to work at least 8 hours per day. \nExperience building and maintaining production-grade applications. \nStrong problem-solving and communication skills. Application Process (Takes 20–30 mins to complete) \nUpload resume \nAI interview based on your resume \nSubmit form Resources & Support \nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
+      "budget": "USD 80 to 130/hourly",
+      "score": 5,
+      "matched": [
+        "full stack",
+        "full-stack",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 16,
+      "reasons": [
+        "posted within 6 hours",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr?utm_source=api",
+      "expires": "2027-02-28T02:33:11+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant",
+      "source": "Himalayas",
+      "title": "Purple Squirrel Enterprises: Senior / Principal Security Consultant",
+      "url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant",
+      "posted": "2026-12-29T13:37:00+00:00",
+      "body": "Senior / Principal Security Consultant\nPurple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | Contract to start, with a path to full-time W-2About the opportunity\nPurple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find a Senior or Principal Security Consultant. The firm is a trusted security partner to organizations in regulated industries. It helps clients run their security programs, respond to incidents, meet regulatory requirements and adopt AI safely.\nThe team is small and senior, and every consultant works directly with clients. Half of this job is great security work, and the other half is great client service. All work is performed virtually.The role\nWe're looking for a senior or principal security consultant who is a real engineer at heart. You understand how systems actually work, all the way down, and you can figure out any security problem put in front of you. One week that means running a client's security program as their vCISO. The next, it means leading an incident, hardening a Microsoft 365 tenant or assessing how a company is deploying AI.\nYou'll serve several clients at once across different industries, and you'll be the person they lean on and trust.\nWe value people who use AI to do excellent work faster, but AI doesn't replace knowing how to do the work. We're hiring for the expertise underneath.What you'll do\nSecurity leadership (vCISO)\nRun client security programs end to end, including strategy, policies, the risk register and the roadmap\nLead risk assessments and third-party vendor security reviews\nDeliver monthly security reports to leadership and regular updates to boards\nBuild multi-year security roadmaps that fit each client's size, budget and risk\nTranslate technical risk into business decisions executives can act on\nIncident response\nTake charge when an incident hits, and bring the right people into the room, including executives, legal and outside counsel, cyber insurers and forensic firms\nCoordinate containment, investigation, communication and recovery through to closure\nLead post-incident reviews and turn the lessons into lasting fixes\nCompliance and frameworks\nGuide clients through the FTC Safeguards Rule and GLBA, a core focus for the firm's financial services clients\nWork fluently with SOC 2, ISO 27001, NIST CSF 2.0 and, for banks, FFIEC expectations\nAnswer the regulatory and contractual questions that come up in day-to-day client work\nAI governance and AI security\nAI work is expected to grow quickly in 2027, and this person will help lead it.\nApply ISO/IEC 42001, the NIST AI Risk Management Framework and related AI guidance\nPerform AI risk assessments and threat modeling, covering prompt injection, data leakage, model and supply chain risk, and misuse of AI agents and tools\nWrite AI acceptable use policies and governance programs that people actually follow\nAdvise clients on deploying AI securely, from Copilot and ChatGPT Enterprise rollouts to custom AI applications, going well beyond \"make sure it doesn't train on your data\"\nHands-on technical work\nAdminister and harden Microsoft 365, Entra ID and Azure\nAssess and harden AWS environments\nAssess and harden AI platforms and integrations\nReview applications and architecture for security weaknesses\nTurn pen test and assessment findings into clear, prioritized fixes, and contribute to offensive security work where your skills fit\nThought leadership\nHelp publish security advisories, research and practical guidance\nSpeak at conferences and events, and stay active in the security community\nHelp grow the firm's brand and reputation\nWhat we're looking for\nExperience\n10+ years in security, including time as a CISO, vCISO, CAIO or other security leader\nReal hands-on engineering depth. This is not a compliance-only CISO role.\nA broad generalist who is as comfortable in a cloud console as in a boardroom\nConsulting or MSSP experience serving several clients at once is a strong plus\nCertifications\nCertifications that prove you can do the work yourself matter most.\nHands-on technical certifications are strongly preferred, such as OSCP, OSEP, OSWE, HTB CPTS, PNPT, or GIAC certifications like GPEN and GCIH\nCloud certifications such as AWS Certified Security Specialty, Microsoft SC-100 or AZ-500, or CCSP\nAI governance and security certifications such as ISACA AAISM, IAPP AIGP, or ISO/IEC 42001 Lead Implementer or Lead Auditor\nLeadership certifications such as CISSP or CISM\nPublic presence\nPublished research, blog posts, conference talks or open-source work are a strong plus, including work done under a previous employer's name.\nHow you work\nYou're an excellent communicator and well-spoken, in writing and in person\nYou're a genuinely good listener, collaborative rather than argumentative or rigid\nYou're confident, professional and friendly\nYou're punctual and presentable, and you show up prepared\nYou have sound judgment and stay calm in a crisis, so clients trust you quickly\nYou care about client service as much as the technical work\nSchedule and terms\nRemote, for candidates based in the U.S. All work is performed virtually.\nEastern Time business hours are required.\nThis isn't a strict 9-to-5 job. Clients sometimes need you after hours, especially during incidents, and occasionally need timely email replies in the evening.\nYou'll start as an independent contractor at about 20 hours a week, with a path to a full-time W-2 role as the work grows.\nCompensation: $120–$140 per hour, depending on experience.\nTarget start date: January 2027.\nCandidates must not currently own or operate a competing security consulting business.\nEqual opportunity\nPurple Squirrel Enterprises and our client are committed to equal opportunity. All qualified applicants will be considered without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, genetic information, veteran status, or any other characteristic protected by applicable federal, state or local law.\nOriginally posted on Himalayas",
+      "budget": "USD 120 to 140/hourly",
+      "score": 4,
+      "matched": [
+        "chatgpt",
+        "agents",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 13,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant?utm_source=api",
+      "expires": "2027-02-27T13:36:59+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/marisa-peer/jobs/performance-marketing-specialist-therapists-coaches",
       "source": "Himalayas",
       "title": "Marisa Peer: Performance Marketing Specialist – Therapists & Coaches",
@@ -105,6 +240,38 @@
       "currency": "",
       "apply_url": "https://himalayas.app/companies/marisa-peer/jobs/performance-marketing-specialist-therapists-coaches?utm_source=api",
       "expires": "2027-02-25T03:45:28+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/beech-valley-solutions/jobs/sales-commissions-expert-ai-training",
+      "source": "Himalayas",
+      "title": "Beech Valley Solutions: Sales Commissions Expert - AI Training",
+      "url": "https://himalayas.app/companies/beech-valley-solutions/jobs/sales-commissions-expert-ai-training",
+      "posted": "2026-12-29T15:45:50+00:00",
+      "body": "Overview\nBeech Valley is seeking experienced sales commissions and incentive compensation professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales compensation work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do\nWrite realistic sales compensation problems based on your own work experience: administering comp plans, calculating commissions against quotas, resolving disputes and booking commission accruals\nDefine what a correct, complete answer looks like for each problem\nBuild grading criteria that separate strong answers from weak ones\nReview AI model responses and explain where they fall short\nWhat We're Looking For\n5+ years of sales commissions or incentive compensation experience, ideally at a software or SaaS company\nHands-on experience calculating commission payouts, handling plan exceptions and disputes, and preparing commission accruals\nExperience with commission tools such as Xactly, CaptivateIQ, Spiff or Varicent, and with Salesforce\nClear, precise written communication\nAvailable 10 to 20 hours per week, starting immediately\nResident of the United States\nNext Steps\nQualified applicants will receive a link to a short AI interview. Most people who complete it are invited to a paid written assessment of about 10 hours, and those who pass are offered ongoing work.Why Beech Valley?\nFlexibility: Accept and reject projects to fit your life and goals\nCompensation: Get paid for every hour you work\nGrowth: Build your network and expand your skill set across exciting clients and projects\nSalary: $45 – $65 / hour\nOriginally posted on Himalayas",
+      "budget": "USD 45 to 65/hourly",
+      "score": 3,
+      "matched": [
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 11,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/beech-valley-solutions/jobs/sales-commissions-expert-ai-training?utm_source=api",
+      "expires": "2027-02-27T15:45:49+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -199,6 +366,37 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api",
       "expires": "2027-01-27T05:33:12+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects",
+      "source": "Himalayas",
+      "title": "Mindrift: US Commercial Contracts Attorney for AI Projects",
+      "url": "https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects",
+      "posted": "2026-12-29T10:30:10+00:00",
+      "body": "This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role\nHelp a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities\nWrite realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real estate agreements.\nRedline and review drafts, and judge them against a clear rubric.\nAs a Final QA reviewer: check other experts' work for legal accuracy and consistency.\nRequirements\nAn active US bar license in good standing, with 5+ years in practice.\nRegular, current commercial-contract drafting and redlining (several agreements a month).\nTransactional, in-house or law firm experience. Litigation-only profiles are not a fit.\nFluent professional English.\nA Google account (Gmail or Google Workspace) to sign in: the project tools run on Google.\nYou do the work yourself: no AI tools to produce your answers, no subcontracting, no account sharing.\nYou're not currently employed by, or contracting with, the end client.\nLocation: we can’t accept candidates based in the UK, mainland China, Hong Kong or Macau, or in US-embargoed or sanctioned countries. US residents in California, Delaware, Illinois, Maine, Massachusetts, Nebraska, New Hampshire, New Jersey or Vermont are not eligible.\nWillingness to pass ID verification, a sanctions check and an NDA.\nWhy is this freelance opportunity a great fit for you?\nEarn up to $100 per hour, depending on your experience and track (Final QA reviewers at the top of the range). Your rate is shown in your Mindrift profile before your first task.\nFully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).\nUse your professional expertise in a new way and shape how advanced AI handles real work in your field.\nWork alongside other senior experts in your domain, with guidelines and support from the project team.\nHow it works\nApply → if your profile is a match, we'll send you a few short screening questions to answer by email or through a form → once we've reviewed your answers, you're invited to a group information call for your domain, where the project team walks you through the work and answers questions → onboarding session → first tasks within a few days. There's no individual interview.\nOriginally posted on Himalayas",
+      "budget": "USD 100 to 100/hourly",
+      "score": 3,
+      "matched": [
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 6,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects?utm_source=api",
+      "expires": "2027-02-27T10:30:09+00:00",
       "imported": false,
       "date_basis": "posted"
     },
