@@ -2,40 +2,6 @@
   "schema_version": 1,
   "gigs": [
     {
-      "id": "himalayas:https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract",
-      "source": "Himalayas",
-      "title": "Fondo: Event Data Coordinator (Contract)",
-      "url": "https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract",
-      "posted": "2026-12-29T20:09:47+00:00",
-      "body": "About Us\nFondo is an all-in-one accounting platform built for startups, automating bookkeeping, taxes, and tax credits for 2,000+ high-growth companies. We combine powerful automation with expert, CPA-led accounting teams who know startups inside and out, helping founders stay compliant, maximize runway, and focus on growth. Our customers receive an average of $21K cash back from the IRS each year, with some receiving up to $500K.\nWe’re a remote-first team headquartered in San Francisco, with our GTM team based in SF. Backed by Y Combinator, Money Forward, Liquid 2 Ventures, and Motley Fool Ventures, we’re building the financial infrastructure that helps startups scale.\nAbout the Engagement\nWe’re seeking a highly organized and detail-oriented Event Data Coordinator for an independent contractor engagement supporting our growing event marketing program through attendee research, list management, data cleansing, enrichment & process automation. The accuracy of this work directly impacts our ability to identify qualified prospects, measure the success of our events, and understand their contribution to Fondo’s growth.\nThe Director of Marketing will serve as your primary point of contact. You’ll collaborate closely with Marketing and regularly with the Chief Community Officer and Community team to ensure event attendee data is properly researched, qualified, organized, and prepared for accurate data imports and pre- and post-event engagement.\nThis is a highly data-focused engagement rather than creative marketing or event planning. Projects will primarily involve working with spreadsheets and large datasets, conducting research, validating information, identifying inconsistencies, and solving data-related challenges.\nWe’re looking for someone who genuinely enjoys digging into data, working with numbers, uncovering patterns, and turning messy information into clean, reliable, and actionable data. The ideal candidate finds satisfaction in solving complex data problems, identifying gaps, and discovering more efficient ways to complete tasks.\nYou should be someone who thrives in detail-oriented, sometimes repetitive work without losing focus, curiosity, or accuracy. Rather than simply completing a task, you’re naturally inclined to ask, “How can I make this faster, smarter, or more accurate?”Scope of ServicesEvent Research & Data Management\nConduct pre- and post-event attendee research to identify relevant contacts and companies.\nBuild, cleanse, enrich, and standardize event attendee lists.\nResearch and verify contact information, company details, job titles, and other relevant data points.\nIdentify and qualify contacts and companies based on our ideal customer profile (ICP).\nSegment event attendee lists based on established targeting and qualification criteria.\nIdentify and remove duplicate, incomplete, inaccurate, or irrelevant records.\nCross-reference event attendee lists against existing contacts and companies in HubSpot.\nIdentify existing customers, active opportunities, and net-new prospects within event lists.\nMaintain accurate and organized event data across HubSpot, Airtable, and other marketing tools.\nEnsure accurate event attribution, contact associations, and campaign tracking.\nCoordinate with the Marketing and Community teams to ensure event lists are processed within established timelines.\nHelp document and improve event research, list cleansing, and data management processes.\nIdentify inefficiencies and opportunities to improve data quality and operational efficiency.\nAI, Automation & Process Improvement\nLeverage AI tools such as Claude to support data research, cleansing, enrichment, and validation.\nUse AI to identify data gaps, inconsistencies, missing information, and potential solutions.\nProactively identify process gaps and recommend solutions that improve operational efficiency and scalability.\nValidate AI-generated outputs to ensure accuracy, reliability, and adherence to company data privacy standards.\nWhat We’re Looking For\n1–2 years of experience in data management, lead research, marketing operations, or a related field.\nStrong organizational, analytical, research, and problem-solving skills.\nExceptional attention to detail and commitment to data accuracy.\nExperience with data cleansing, list building, data enrichment, or contact research.\nComfortable working in tools like HubSpot, Airtable, Clay, Google Sheets, and LinkedIn.\nExperience using AI tools such as Claude to support research, data analysis, and process improvement.\nAbility to develop and refine AI prompts to achieve accurate and consistent outputs.\nAbility to identify process gaps, troubleshoot issues, and recommend practical solutions.\nFamiliarity with prospect research and data enrichment tools such as Apollo or LinkedIn Sales Navigator is a plus.\nAbility to work with large datasets while maintaining accuracy and consistency.\nStrong written communication and documentation skills.\nAbility to independently manage multiple tasks and meet deadlines in a fast-paced environment.\nA proactive, technology-driven mindset with a natural curiosity for finding more efficient ways to work.\nA willingness to continuously learn, experiment with new technologies, and challenge existing processes to drive improvement.\n1099 Contract Structure & Compensation\nThis is an independent contractor engagement compensated at an hourly rate of $30–$35, depending on experience. The contractor will invoice for hours worked on agreed-upon project scopes.\nThe anticipated workload is up to 35 hours per week, depending on project needs. Hours may vary and are not guaranteed.How to Apply\nExcited about this consulting opportunity? Please submit your application along with your resume and a brief note outlining your relevant experience and interest in working with Fondo.We Are an Equal Opportunity Employer\nFondo is an equal opportunity employer. We make employment decisions based on qualifications, merit, and business needs, and do not discriminate on the basis of any characteristic protected by applicable federal, state, or local law.\nOriginally posted on Himalayas",
-      "budget": "USD 30 to 35/hourly",
-      "score": 5,
-      "matched": [
-        "google sheets",
-        "automation",
-        "airtable",
-        "claude",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 25,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract?utm_source=api",
-      "expires": "2027-02-27T20:09:46+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "wwr:https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq",
       "source": "We Work Remotely",
       "title": "Thomson Reuters: Implementation Consultant, HighQ",
@@ -64,6 +30,40 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract",
+      "source": "Himalayas",
+      "title": "Fondo: Event Data Coordinator (Contract)",
+      "url": "https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract",
+      "posted": "2026-12-29T20:09:47+00:00",
+      "body": "About Us\nFondo is an all-in-one accounting platform built for startups, automating bookkeeping, taxes, and tax credits for 2,000+ high-growth companies. We combine powerful automation with expert, CPA-led accounting teams who know startups inside and out, helping founders stay compliant, maximize runway, and focus on growth. Our customers receive an average of $21K cash back from the IRS each year, with some receiving up to $500K.\nWe’re a remote-first team headquartered in San Francisco, with our GTM team based in SF. Backed by Y Combinator, Money Forward, Liquid 2 Ventures, and Motley Fool Ventures, we’re building the financial infrastructure that helps startups scale.\nAbout the Engagement\nWe’re seeking a highly organized and detail-oriented Event Data Coordinator for an independent contractor engagement supporting our growing event marketing program through attendee research, list management, data cleansing, enrichment & process automation. The accuracy of this work directly impacts our ability to identify qualified prospects, measure the success of our events, and understand their contribution to Fondo’s growth.\nThe Director of Marketing will serve as your primary point of contact. You’ll collaborate closely with Marketing and regularly with the Chief Community Officer and Community team to ensure event attendee data is properly researched, qualified, organized, and prepared for accurate data imports and pre- and post-event engagement.\nThis is a highly data-focused engagement rather than creative marketing or event planning. Projects will primarily involve working with spreadsheets and large datasets, conducting research, validating information, identifying inconsistencies, and solving data-related challenges.\nWe’re looking for someone who genuinely enjoys digging into data, working with numbers, uncovering patterns, and turning messy information into clean, reliable, and actionable data. The ideal candidate finds satisfaction in solving complex data problems, identifying gaps, and discovering more efficient ways to complete tasks.\nYou should be someone who thrives in detail-oriented, sometimes repetitive work without losing focus, curiosity, or accuracy. Rather than simply completing a task, you’re naturally inclined to ask, “How can I make this faster, smarter, or more accurate?”Scope of ServicesEvent Research & Data Management\nConduct pre- and post-event attendee research to identify relevant contacts and companies.\nBuild, cleanse, enrich, and standardize event attendee lists.\nResearch and verify contact information, company details, job titles, and other relevant data points.\nIdentify and qualify contacts and companies based on our ideal customer profile (ICP).\nSegment event attendee lists based on established targeting and qualification criteria.\nIdentify and remove duplicate, incomplete, inaccurate, or irrelevant records.\nCross-reference event attendee lists against existing contacts and companies in HubSpot.\nIdentify existing customers, active opportunities, and net-new prospects within event lists.\nMaintain accurate and organized event data across HubSpot, Airtable, and other marketing tools.\nEnsure accurate event attribution, contact associations, and campaign tracking.\nCoordinate with the Marketing and Community teams to ensure event lists are processed within established timelines.\nHelp document and improve event research, list cleansing, and data management processes.\nIdentify inefficiencies and opportunities to improve data quality and operational efficiency.\nAI, Automation & Process Improvement\nLeverage AI tools such as Claude to support data research, cleansing, enrichment, and validation.\nUse AI to identify data gaps, inconsistencies, missing information, and potential solutions.\nProactively identify process gaps and recommend solutions that improve operational efficiency and scalability.\nValidate AI-generated outputs to ensure accuracy, reliability, and adherence to company data privacy standards.\nWhat We’re Looking For\n1–2 years of experience in data management, lead research, marketing operations, or a related field.\nStrong organizational, analytical, research, and problem-solving skills.\nExceptional attention to detail and commitment to data accuracy.\nExperience with data cleansing, list building, data enrichment, or contact research.\nComfortable working in tools like HubSpot, Airtable, Clay, Google Sheets, and LinkedIn.\nExperience using AI tools such as Claude to support research, data analysis, and process improvement.\nAbility to develop and refine AI prompts to achieve accurate and consistent outputs.\nAbility to identify process gaps, troubleshoot issues, and recommend practical solutions.\nFamiliarity with prospect research and data enrichment tools such as Apollo or LinkedIn Sales Navigator is a plus.\nAbility to work with large datasets while maintaining accuracy and consistency.\nStrong written communication and documentation skills.\nAbility to independently manage multiple tasks and meet deadlines in a fast-paced environment.\nA proactive, technology-driven mindset with a natural curiosity for finding more efficient ways to work.\nA willingness to continuously learn, experiment with new technologies, and challenge existing processes to drive improvement.\n1099 Contract Structure & Compensation\nThis is an independent contractor engagement compensated at an hourly rate of $30–$35, depending on experience. The contractor will invoice for hours worked on agreed-upon project scopes.\nThe anticipated workload is up to 35 hours per week, depending on project needs. Hours may vary and are not guaranteed.How to Apply\nExcited about this consulting opportunity? Please submit your application along with your resume and a brief note outlining your relevant experience and interest in working with Fondo.We Are an Equal Opportunity Employer\nFondo is an equal opportunity employer. We make employment decisions based on qualifications, merit, and business needs, and do not discriminate on the basis of any characteristic protected by applicable federal, state, or local law.\nOriginally posted on Himalayas",
+      "budget": "USD 30 to 35/hourly",
+      "score": 5,
+      "matched": [
+        "google sheets",
+        "automation",
+        "airtable",
+        "claude",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 19,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract?utm_source=api",
+      "expires": "2027-02-27T20:09:46+00:00",
       "imported": false,
       "date_basis": "posted"
     },
