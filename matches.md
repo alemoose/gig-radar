@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-30 13:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-30 15:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -10,6 +10,11 @@ Updated 2026-12-30 13:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About Us Fondo is an all-in-one accounting platform built for startups, automating bookkeeping, taxes, and tax credits for 2,000+ high-growth companies. We combine powerful automation with expert, CPA-led accounting teams who know startups inside and out, helping founders stay compliant, maximize runway, and focus on growth. Our customers receive an average of $21K cash back from the IRS each year, with some receiving up to $500K. We’re a remote-first team headquartered in San Francisco, with our GTM team based in SF. Backed by Y Combinator, Money Forward, Liquid 2 Ventures, and Motley Fool...
+- [Thomson Reuters: Implementation Consultant, HighQ](https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
+  We Work Remotely | posted Dec 30 15:15 UTC | score 3 | **$74,200** | full-stack, saas, ai
+  Fit: 22 | posted within 6 hours; budget stated, verify scope and currency
+  Check: dollar currency unverified
+  > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
 - [Scalify: Cold Email & LinkedIn Manager (Georgia) | B2B Lead Generation](https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation)  
   Himalayas | posted Dec 28 22:55 UTC | score 7 | automation, claude, gpt, ai, problem: lead intake
   Fit: 19 | lead intake; explicit hiring intent
