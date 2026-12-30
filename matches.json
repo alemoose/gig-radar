@@ -111,40 +111,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant",
-      "source": "Himalayas",
-      "title": "Purple Squirrel Enterprises: Senior / Principal Security Consultant",
-      "url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant",
-      "posted": "2026-12-29T13:37:00+00:00",
-      "body": "Senior / Principal Security Consultant\nPurple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | Contract to start, with a path to full-time W-2About the opportunity\nPurple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find a Senior or Principal Security Consultant. The firm is a trusted security partner to organizations in regulated industries. It helps clients run their security programs, respond to incidents, meet regulatory requirements and adopt AI safely.\nThe team is small and senior, and every consultant works directly with clients. Half of this job is great security work, and the other half is great client service. All work is performed virtually.The role\nWe're looking for a senior or principal security consultant who is a real engineer at heart. You understand how systems actually work, all the way down, and you can figure out any security problem put in front of you. One week that means running a client's security program as their vCISO. The next, it means leading an incident, hardening a Microsoft 365 tenant or assessing how a company is deploying AI.\nYou'll serve several clients at once across different industries, and you'll be the person they lean on and trust.\nWe value people who use AI to do excellent work faster, but AI doesn't replace knowing how to do the work. We're hiring for the expertise underneath.What you'll do\nSecurity leadership (vCISO)\nRun client security programs end to end, including strategy, policies, the risk register and the roadmap\nLead risk assessments and third-party vendor security reviews\nDeliver monthly security reports to leadership and regular updates to boards\nBuild multi-year security roadmaps that fit each client's size, budget and risk\nTranslate technical risk into business decisions executives can act on\nIncident response\nTake charge when an incident hits, and bring the right people into the room, including executives, legal and outside counsel, cyber insurers and forensic firms\nCoordinate containment, investigation, communication and recovery through to closure\nLead post-incident reviews and turn the lessons into lasting fixes\nCompliance and frameworks\nGuide clients through the FTC Safeguards Rule and GLBA, a core focus for the firm's financial services clients\nWork fluently with SOC 2, ISO 27001, NIST CSF 2.0 and, for banks, FFIEC expectations\nAnswer the regulatory and contractual questions that come up in day-to-day client work\nAI governance and AI security\nAI work is expected to grow quickly in 2027, and this person will help lead it.\nApply ISO/IEC 42001, the NIST AI Risk Management Framework and related AI guidance\nPerform AI risk assessments and threat modeling, covering prompt injection, data leakage, model and supply chain risk, and misuse of AI agents and tools\nWrite AI acceptable use policies and governance programs that people actually follow\nAdvise clients on deploying AI securely, from Copilot and ChatGPT Enterprise rollouts to custom AI applications, going well beyond \"make sure it doesn't train on your data\"\nHands-on technical work\nAdminister and harden Microsoft 365, Entra ID and Azure\nAssess and harden AWS environments\nAssess and harden AI platforms and integrations\nReview applications and architecture for security weaknesses\nTurn pen test and assessment findings into clear, prioritized fixes, and contribute to offensive security work where your skills fit\nThought leadership\nHelp publish security advisories, research and practical guidance\nSpeak at conferences and events, and stay active in the security community\nHelp grow the firm's brand and reputation\nWhat we're looking for\nExperience\n10+ years in security, including time as a CISO, vCISO, CAIO or other security leader\nReal hands-on engineering depth. This is not a compliance-only CISO role.\nA broad generalist who is as comfortable in a cloud console as in a boardroom\nConsulting or MSSP experience serving several clients at once is a strong plus\nCertifications\nCertifications that prove you can do the work yourself matter most.\nHands-on technical certifications are strongly preferred, such as OSCP, OSEP, OSWE, HTB CPTS, PNPT, or GIAC certifications like GPEN and GCIH\nCloud certifications such as AWS Certified Security Specialty, Microsoft SC-100 or AZ-500, or CCSP\nAI governance and security certifications such as ISACA AAISM, IAPP AIGP, or ISO/IEC 42001 Lead Implementer or Lead Auditor\nLeadership certifications such as CISSP or CISM\nPublic presence\nPublished research, blog posts, conference talks or open-source work are a strong plus, including work done under a previous employer's name.\nHow you work\nYou're an excellent communicator and well-spoken, in writing and in person\nYou're a genuinely good listener, collaborative rather than argumentative or rigid\nYou're confident, professional and friendly\nYou're punctual and presentable, and you show up prepared\nYou have sound judgment and stay calm in a crisis, so clients trust you quickly\nYou care about client service as much as the technical work\nSchedule and terms\nRemote, for candidates based in the U.S. All work is performed virtually.\nEastern Time business hours are required.\nThis isn't a strict 9-to-5 job. Clients sometimes need you after hours, especially during incidents, and occasionally need timely email replies in the evening.\nYou'll start as an independent contractor at about 20 hours a week, with a path to a full-time W-2 role as the work grows.\nCompensation: $120–$140 per hour, depending on experience.\nTarget start date: January 2027.\nCandidates must not currently own or operate a competing security consulting business.\nEqual opportunity\nPurple Squirrel Enterprises and our client are committed to equal opportunity. All qualified applicants will be considered without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, genetic information, veteran status, or any other characteristic protected by applicable federal, state or local law.\nOriginally posted on Himalayas",
-      "budget": "USD 120 to 140/hourly",
-      "score": 4,
-      "matched": [
-        "chatgpt",
-        "agents",
-        "prompt",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 13,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant?utm_source=api",
-      "expires": "2027-02-27T13:36:59+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training",
       "source": "Himalayas",
       "title": "Beech Valley Solutions: Customer Success Operations Expert - AI Training",
@@ -332,6 +298,40 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api",
       "expires": "2027-01-27T05:33:12+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant",
+      "source": "Himalayas",
+      "title": "Purple Squirrel Enterprises: Senior / Principal Security Consultant",
+      "url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant",
+      "posted": "2026-12-29T13:37:00+00:00",
+      "body": "Senior / Principal Security Consultant\nPurple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | Contract to start, with a path to full-time W-2About the opportunity\nPurple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find a Senior or Principal Security Consultant. The firm is a trusted security partner to organizations in regulated industries. It helps clients run their security programs, respond to incidents, meet regulatory requirements and adopt AI safely.\nThe team is small and senior, and every consultant works directly with clients. Half of this job is great security work, and the other half is great client service. All work is performed virtually.The role\nWe're looking for a senior or principal security consultant who is a real engineer at heart. You understand how systems actually work, all the way down, and you can figure out any security problem put in front of you. One week that means running a client's security program as their vCISO. The next, it means leading an incident, hardening a Microsoft 365 tenant or assessing how a company is deploying AI.\nYou'll serve several clients at once across different industries, and you'll be the person they lean on and trust.\nWe value people who use AI to do excellent work faster, but AI doesn't replace knowing how to do the work. We're hiring for the expertise underneath.What you'll do\nSecurity leadership (vCISO)\nRun client security programs end to end, including strategy, policies, the risk register and the roadmap\nLead risk assessments and third-party vendor security reviews\nDeliver monthly security reports to leadership and regular updates to boards\nBuild multi-year security roadmaps that fit each client's size, budget and risk\nTranslate technical risk into business decisions executives can act on\nIncident response\nTake charge when an incident hits, and bring the right people into the room, including executives, legal and outside counsel, cyber insurers and forensic firms\nCoordinate containment, investigation, communication and recovery through to closure\nLead post-incident reviews and turn the lessons into lasting fixes\nCompliance and frameworks\nGuide clients through the FTC Safeguards Rule and GLBA, a core focus for the firm's financial services clients\nWork fluently with SOC 2, ISO 27001, NIST CSF 2.0 and, for banks, FFIEC expectations\nAnswer the regulatory and contractual questions that come up in day-to-day client work\nAI governance and AI security\nAI work is expected to grow quickly in 2027, and this person will help lead it.\nApply ISO/IEC 42001, the NIST AI Risk Management Framework and related AI guidance\nPerform AI risk assessments and threat modeling, covering prompt injection, data leakage, model and supply chain risk, and misuse of AI agents and tools\nWrite AI acceptable use policies and governance programs that people actually follow\nAdvise clients on deploying AI securely, from Copilot and ChatGPT Enterprise rollouts to custom AI applications, going well beyond \"make sure it doesn't train on your data\"\nHands-on technical work\nAdminister and harden Microsoft 365, Entra ID and Azure\nAssess and harden AWS environments\nAssess and harden AI platforms and integrations\nReview applications and architecture for security weaknesses\nTurn pen test and assessment findings into clear, prioritized fixes, and contribute to offensive security work where your skills fit\nThought leadership\nHelp publish security advisories, research and practical guidance\nSpeak at conferences and events, and stay active in the security community\nHelp grow the firm's brand and reputation\nWhat we're looking for\nExperience\n10+ years in security, including time as a CISO, vCISO, CAIO or other security leader\nReal hands-on engineering depth. This is not a compliance-only CISO role.\nA broad generalist who is as comfortable in a cloud console as in a boardroom\nConsulting or MSSP experience serving several clients at once is a strong plus\nCertifications\nCertifications that prove you can do the work yourself matter most.\nHands-on technical certifications are strongly preferred, such as OSCP, OSEP, OSWE, HTB CPTS, PNPT, or GIAC certifications like GPEN and GCIH\nCloud certifications such as AWS Certified Security Specialty, Microsoft SC-100 or AZ-500, or CCSP\nAI governance and security certifications such as ISACA AAISM, IAPP AIGP, or ISO/IEC 42001 Lead Implementer or Lead Auditor\nLeadership certifications such as CISSP or CISM\nPublic presence\nPublished research, blog posts, conference talks or open-source work are a strong plus, including work done under a previous employer's name.\nHow you work\nYou're an excellent communicator and well-spoken, in writing and in person\nYou're a genuinely good listener, collaborative rather than argumentative or rigid\nYou're confident, professional and friendly\nYou're punctual and presentable, and you show up prepared\nYou have sound judgment and stay calm in a crisis, so clients trust you quickly\nYou care about client service as much as the technical work\nSchedule and terms\nRemote, for candidates based in the U.S. All work is performed virtually.\nEastern Time business hours are required.\nThis isn't a strict 9-to-5 job. Clients sometimes need you after hours, especially during incidents, and occasionally need timely email replies in the evening.\nYou'll start as an independent contractor at about 20 hours a week, with a path to a full-time W-2 role as the work grows.\nCompensation: $120–$140 per hour, depending on experience.\nTarget start date: January 2027.\nCandidates must not currently own or operate a competing security consulting business.\nEqual opportunity\nPurple Squirrel Enterprises and our client are committed to equal opportunity. All qualified applicants will be considered without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, genetic information, veteran status, or any other characteristic protected by applicable federal, state or local law.\nOriginally posted on Himalayas",
+      "budget": "USD 120 to 140/hourly",
+      "score": 4,
+      "matched": [
+        "chatgpt",
+        "agents",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 7,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant?utm_source=api",
+      "expires": "2027-02-27T13:36:59+00:00",
       "imported": false,
       "date_basis": "posted"
     },
