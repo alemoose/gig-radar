@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-30 08:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-30 10:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -55,11 +55,6 @@ Updated 2026-12-30 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 8 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > You build what people see and touch on : the web app for members and the public pages that bring new people in. It is made with React, Next.js, TypeScript and Tailwind CSS, and it runs in 44 languages.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and...
-- [Mindrift: US Commercial Contracts Attorney for AI Projects](https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects)  
-  Himalayas | posted Dec 29 10:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
-  Fit: 6 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...
 - [System One: Software QA / Test Automation Engineer - 2 positions - 100% remote](https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 28 16:08 UTC | score 7 | automation, full-stack, playwright, postgresql, postgres, ai
   Fit: 4 | 
@@ -70,6 +65,11 @@ Updated 2026-12-30 08:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | budget stated, verify scope and currency
   Check: dollar currency unverified; seniority requirement needs review
   > Headquarters: Memphis, Tennessee, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Re...
+- [Mindrift: US Commercial Contracts Attorney for AI Projects](https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects)  
+  Himalayas | posted Dec 29 10:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
+  Fit: 0 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...
 - [Mercor: AI Safety Expert - Fully Remote | Upto $22/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-upto-22-hr)  
   Himalayas | posted Dec 28 02:45 UTC | score 4 | **USD 16 to 22/hourly** | agents, prompt, ai
   Fit: -3 | budget stated, verify scope and currency
