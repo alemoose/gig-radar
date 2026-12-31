@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-31 21:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 21:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2026-12-31 21:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | lead intake; explicit hiring intent
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude. At Scalify we book meetings with B2B buyers through cold email and LinkedIn. We are looking for someone who has personally written and run both channels for campaigns targeting the UK or US market and can own the client relationship. You decide who to target, build and check lists, write the messages and follow-ups yourself, run both channels, watch email deliverability and make sure every positive reply gets a next step. You also speak with clients directly, report what is working and say what yo...
-- [ClickHouse: Sr. Software Engineer - Console Core API](https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 28 21:40 UTC | score 9 | **$500** | full-stack, typescript, automate, node.js, agents, claude
-  Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
-  Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
-  > Headquarters: United States About the team The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on. About the role We are looking for a Senior Backend Engineer who...
 - [Call a Human: AI Engineer](https://himalayas.app/companies/call-a-human/jobs/ai-engineer)  
   Himalayas | posted Dec 30 20:03 UTC | score 5 | **USD 1000 to 12000/monthly** | scraping, agents, claude, ai
   Fit: 14 | budget stated, verify scope and currency

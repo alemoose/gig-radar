@@ -160,46 +160,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api",
-      "source": "We Work Remotely",
-      "title": "ClickHouse: Sr. Software Engineer - Console Core API",
-      "url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted": "2026-12-28T21:40:14+00:00",
-      "body": "Headquarters: United States\nAbout the team\nThe API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on.\nAbout the role\nWe are looking for a Senior Backend Engineer who treats an API as a product. You will design and build customer-facing interfaces, keep them consistent and backward compatible as the platform grows, and run the services behind them under high traffic.\nYou will also help evolve the control plane architecture for the next stage of growth: stronger isolation between tenants, a smaller blast radius for failures, and reliable execution of long-running operations.\nYou will own problems end to end: understand the need, write the design, ship the change and operate it in production.\nWhat you'll do\nDesign, build and evolve public API features end to end: the contract, the implementation, authorization, documentation, versioning and deprecation, and the matching Terraform and CLI support.\nBuild the standards and tooling that keep the API consistent across many contributing teams: spec-driven validation, compatibility checks and code generation.\nScale and harden multi-tenant, multi-region services: rate limiting, caching, fair use between tenants and protection of shared dependencies.\nContribute to the architecture of the control plane: tenant isolation, failure containment and reliable execution of long-running, multi-step operations.\nRun what you build: define service-level objectives, instrument your services, and take part in the on-call rotation and incident investigations.\nUse feedback from customers, partners and internal teams to decide what to build next, and write the RFCs that align several teams before a large change lands.What you bring\n6+ years of backend engineering, including the design and operation of large distributed systems under high traffic, with a solid grasp of consistency, availability and failure modes.\nStrong TypeScript and Node.js skills, or the same depth in another backend language and the readiness to work in TypeScript.\nExperience building large public APIs and running them as highly available, fault-tolerant services, including OpenAPI-driven contracts, versioning and backward compatibility.\nExperience operating production services: the databases, caches and queues behind them, and the tracing, metrics and service-level objectives needed to run them.\nA data-driven approach. You define what success looks like, measure the impact of your work with operational and product metrics, and use the results to decide what to do next.\nClear written communication. Most of our coordination happens in design documents, RFCs and code review.\nYou use AI coding tools such as Claude Code or Cursor well and honestly.Nice to have\nGo or Rust, and experience building developer tooling: Terraform providers, CLIs, SDKs, or integrations for AI agents such as MCP servers. Open-source work is a plus.\nExperience at a SaaS company similar to ours: a managed database, a data platform, a developer platform or a cloud infrastructure provider.\nExperience making long-running, multi-step operations reliable: retries, idempotency, and reconciliation of desired and actual state.\nExperience isolating tenants in a large multi-tenant system, so that a failure or a noisy tenant affects only a small part of it.\nExperience with AWS, Kubernetes or ClickHouse.\nBasic frontend experience (React).Why this role\nThe API is how customers, partners and AI agents automate ClickHouse Cloud. Your work reaches every one of them.\nYou will shape the standards that every product team in ClickHouse Cloud follows when it exposes a feature.\nYou will work on architecture-level problems while the platform grows fast, in a small team with high ownership. Part of your work is open source.Perks\nFlexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.\nHealthcare - Employer contributions towards your healthcare.\nEquity in the company - Every new eligible team member who joins our company receives equity.\nTime off - Flexible time off in the US, generous entitlement in other countries.\nA USD$500 Home office setup if you’re a remote employee.\nGlobal Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.Culture - We All Shape It\nAs part of a rapidly scaling start-up, you will be instrumental in shaping our culture.\nAre you interested in finding out more about our culture? Learn more about our values here. Check out our blog posts or follow us on LinkedIn to find out more about what’s happening at ClickHouse.Equal Opportunity & Privacy\nClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.\nPlease see here for our Privacy Statement.\nTo apply: https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "budget": "$500",
-      "score": 9,
-      "matched": [
-        "full-stack",
-        "typescript",
-        "automate",
-        "node.js",
-        "agents",
-        "claude",
-        "react",
-        "saas",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 17,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "low budget: lock scope in writing, 50% upfront",
-        "dollar currency unverified",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "",
-      "employment_type": "",
-      "currency": "",
-      "apply_url": "",
-      "expires": null,
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/call-a-human/jobs/ai-engineer",
       "source": "Himalayas",
       "title": "Call a Human: AI Engineer",
