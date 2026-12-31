@@ -1,10 +1,35 @@
 # Gig radar
 
-Updated 2026-12-31 03:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 03:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
+- [PhillyTech.Co: Senior Platform / Applied AI Engineer | $90 to $105 per hour | Remote C2H | Buil](https://himalayas.app/companies/phillytech-co/jobs/senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-buil)  
+  Himalayas | posted Dec 30 23:17 UTC | score 15 | **USD 90 to 105/hourly** | full stack, postgresql, typescript, workflow, claude, prompt
+  Fit: 35 | app build; posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > You will own the platform and applied AI work behind a production AI coach, from product problem and data flow through architecture, implementation, evaluation, observability, and iteration. This is a hands-on senior engineering role. You will ship member-facing product, improve the AI system behind it, and help keep production reliable as the platform grows.Responsibilities include: Own production LLM features end to end, from discovery and architecture through implementation, launch, and iteration. Build and improve retrieval, memory, and personalization, helping the AI coach use past con...
+- [TMS, LLC: AI FullStack Engineer- .NET](https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net)  
+  Himalayas | posted Dec 31 00:04 UTC | score 17 | automation, full stack, typescript, anthropic, langchain, chatgpt
+  Fit: 31 | posted within 6 hours; explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Role: AI FullStack Engineer- .NET Duration: Long Term Location: United States- RemoteAbout the Role We are looking for an experienced Senior Full Stack Engineer with strong expertise in .NET, Next.js, and AI/LLM integration to join our engineering team. The ideal candidate will have experience building scalable applications, integrating LLMs into production systems, and designing event-driven architectures. We are particularly interested in engineers who actively use AI-powered development tools and agentic workflows to improve engineering productivity and help establish AI-first developmen...
+- [Call a Human: AI Engineer](https://himalayas.app/companies/call-a-human/jobs/ai-engineer)  
+  Himalayas | posted Dec 30 20:03 UTC | score 5 | **USD 1000 to 12000/monthly** | scraping, agents, claude, ai
+  Fit: 20 | budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Your friends are tired of hearing about what you built with Claude. We want to see it. Call a Human gives companies their own fractional AI engineer, on call from inside Claude. You get to be that dedicated engineer for a group of our customers. They call you when they're stuck, have an idea, or want to talk through building internal tools, skills, automations and agents. Your job is to find the problem, sketch out the system, and build it with their team. WHAT YOU WILL BUILD Company brains. Every new customer starts with one, built on top of HQ. It holds the full context of the business, s...
+- [Plan A Technologies: Executive in Residence – Venture Capital, Private Equity & Startup Ecosystem](https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393)  
+  Himalayas | posted Dec 31 00:52 UTC | score 4 | **USD 200 to 200/hourly** | ai agent, automate, agents, ai
+  Fit: 19 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > JOB OVERVIEW Plan A Technologies is seeking an Executive in Residence (EiR) with deep relationships across the venture capital, private equity, and technology startup ecosystems. This is a high-impact, flexible position designed for an experienced venture capitalist, private equity executive, startup founder, accelerator leader, or senior technology executive who has spent their career building relationships with entrepreneurs, investors, and high-growth technology companies. This role is roughly a 5 to 10 hour per week commitment, with a strong emphasis on strategic introductions and advis...
+- [MSP Hire, Inc.: Senior IT & Cloud Solutions Engineer](https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer)  
+  Himalayas | posted Dec 30 21:02 UTC | score 7 | **USD 50 to 60/hourly** | ai integration, automation, anthropic, automate, claude, openai
+  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Remote (United States) | Part-time W-2, 30 hrs/week, with a path to full-time | $50–$60/hour If you're the engineer who can lock down a Microsoft 365 tenant in the morning, build a Power Automate flow after lunch, and still happily help a user who can't get into Outlook, keep reading. Rapha Technologies is a growing managed IT, cybersecurity, cloud, AI integration and business process automation firm. We're looking for a senior technical generalist to take on client-facing technical delivery across multiple client environments, working directly with our leadership. This isn't a help desk-on...
 - [Fondo: Event Data Coordinator (Contract)](https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract)  
   Himalayas | posted Dec 29 20:09 UTC | score 5 | **USD 30 to 35/hourly** | google sheets, automation, airtable, claude, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -25,6 +50,11 @@ Updated 2026-12-31 03:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
+- [Blink Interactive, Inc.: Senior UX Engineer](https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer)  
+  Himalayas | posted Dec 30 19:05 UTC | score 5 | **USD 165000 to 185000/annual** | agents, ai, problem: document assistant
+  Fit: 15 | document assistant; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Blink is the user experience firm for the world’s leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy for clients such as Amazon, Meta, Microsoft, NASA, Starbucks, and USAA. This opportunity is a part of Blink's Embedded practice which supports long-term opportunities with some of Blink’s largest client partners. - Duration: 6 months to start, high likelihood of extension / ongoing contract assig...
 - [Yestonite LTD: Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer)  
   Himalayas | posted Dec 28 22:55 UTC | score 5 | mobile app, postgresql, typescript, node.js, ai
   Fit: 10 | 

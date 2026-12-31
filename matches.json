@@ -2,6 +2,201 @@
   "schema_version": 1,
   "gigs": [
     {
+      "id": "himalayas:https://himalayas.app/companies/phillytech-co/jobs/senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-buil",
+      "source": "Himalayas",
+      "title": "PhillyTech.Co: Senior Platform / Applied AI Engineer | $90 to $105 per hour | Remote C2H | Buil",
+      "url": "https://himalayas.app/companies/phillytech-co/jobs/senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-buil",
+      "posted": "2026-12-30T23:17:49+00:00",
+      "body": "You will own the platform and applied AI work behind a production AI coach, from product problem and data flow through architecture, implementation, evaluation, observability, and iteration.\nThis is a hands-on senior engineering role. You will ship member-facing product, improve the AI system behind it, and help keep production reliable as the platform grows.Responsibilities include:\nOwn production LLM features end to end, from discovery and architecture through implementation, launch, and iteration.\nBuild and improve retrieval, memory, and personalization, helping the AI coach use past conversations well.\nDesign evaluation sets, quality checks, and feedback loops that show whether AI changes actually improve member outcomes.\nInstrument prompts, model calls, latency, cost, errors, and user feedback so the team can debug and optimize with evidence.\nShip full stack product features across TypeScript, Vue, Node, and PostgreSQL.\nHarden APIs, background jobs, integrations, and data flows that support the member experience.\nPartner with product and design on scope, tradeoffs, and measurable outcomes.\nReview code, raise the technical bar, and document decisions that future engineers will inherit.\nShare on call and help keep production systems reliable for members.\nCurrent Stack\nApplication: TypeScript, Vue, Node, PostgreSQL.\nApplied AI: production LLM features, retrieval, memory, personalization, evaluation, and observability.\nIntegrations and operations: APIs, background jobs, integrations, data flows, monitoring, and production support.\nThe team uses Claude Code in the development workflow. You should be comfortable using AI coding tools critically, reviewing their output, and owning the final code.\n6-10+ years of experience shipping production software used by real customers.\nDeep TypeScript, Vue, and Node experience, with strong PostgreSQL and API design skills.\nProduction LLM or RAG feature ownership, not just prototypes or prompt experiments.\nEvidence of AI evaluation and optimization: eval sets, quality checks, feedback loops, latency, cost, or outcome measurement.\nStrong product judgment and the ability to scope ambiguous work into measurable outcomes.\nProduction reliability experience: observability, debugging, incident response, and on call.\nPreferred Experience\nCoaching, education, wellness, community, or membership products.\nPersonalization, recommendation, memory, or conversational AI systems.\nPrivacy sensitive applications, mobile web, PWA development, real time systems, or cloud infrastructure.\nWhat Success Looks Like\nFirst 30 days: build a working understanding of the product and architecture, ship meaningful changes, review teammate work, and begin sharing testing and release responsibility.\nBy 60 days: independently own substantial development across the stack, contribute to AI and architecture decisions, and support production troubleshooting and release readiness.\nBy 90 days: operate as a trusted engineering peer with broad platform knowledge, deliver new capabilities independently, contribute to applied AI development, provide meaningful production coverage, lead a release, rehearse rollback and recovery, and respond to a simulated production incident without relying on the other engineer.\nClear written communication and peer code review experience.\nAbout SaaS Talent\nSaaS Talent is more than just a recruiting company. We're your hiring, business development and growth partner with 20+ years of experience in SaaS and Hi-Tech that helps you scale and transform your business. We've worked with 100+ companies and helped them achieve their goals. From streamlining sales, marketing, and operations to hiring ideal talent and getting funding, if you're struggling to grow, we're an ideal choice.\nReach out to us at www.saas-talent.com to learn more about how we can help you.SMS Communication Consent Disclaimer\nBy applying for this position, you agree to receive text message updates from SaaS Talent related to job opportunities. Standard message and data rates may apply, and messaging frequency varies. Text HELP for help and STOP to cancel. Learn more about our opt-in SMS Communication consent policy here: \nARE YOU READY TO HELP CREATE LIFE CHANGING EXPERIENCES THAT EMPOWER THOUSANDS OF PEOPLE TO TRANSFORM THEIR LIVES, BUSINESSES, AND FUTURES?\nThis is a remote C2H role, 30 to 40 hours per week, $90 to $105 per hour.\nThis role is for a Senior Platform and Applied AI Engineer who will own the platform and applied AI work behind a production AI coach used by thousands of members.\nYou will build the platform and applied AI systems behind the most powerful AI coach for an Inc. 500 coaching company. This role is not basic LLM integration. It is not prompt configuration. It is not AI assisted coding with a new label. We need a senior engineer who can own a production AI feature end to end, from product problem and data flow through architecture, implementation, evaluation, observability, and iteration.\nOur client is a fast growing coaching and personal development company founded in 2016 with a mission to help entrepreneurs and individuals end personal suffering and develop the mindset, tools, and practices needed to achieve their full potential.\nTheir annual live event was named by Inc. as a Top 3 Must Attend Personal Development Event for Entrepreneurs, alongside Tony Robbins' Date With Destiny. Their founder was named by Inc. as a leading expert on mindset and business, and SUCCESS Magazine referred to his methodology as the next evolution in personal development. He has also been featured on Impact Theory, where his appearance was rated among the show's Top 5 interviews, and his videos have received millions of views online. The company was also ranked in the top 100 on the Inc. 500 list of fastest-growing companies.\nTheir founder is more than a motivational speaker and coach; he is an entrepreneur and an early pioneer of SEO and e-commerce, where he led the sales team that sold the first motorcycle online, generating $70M in less than 2 years.Benefits\n100% Remote\nMultiple medical insurance options\nEmployer contribution toward medical insurance premiums\nDental and vision insurance options\nSupplemental life insurance\nVoluntary short-term and long-term disability insurance\n15 days of PTO annually\n7 paid company holidays\nAccess to company-certified coaches and personal development opportunities\nOpportunities to attend company live events\nTravel and leisure membership benefits\nContract and Schedule\nRemote C2H role.\n30 to 40 hours per week, $90 to $105 per hour.\nInitial 3 month contract with long term intent.\nMaintain at least half a working day of overlap with team hours across U.S. Mountain and Eastern time zones.\nDaily standup generally in the afternoon Eastern Time.\nShared on call about 50% of the time, including evenings and weekends, with one other engineer.\nCritical incidents require prompt acknowledgment and investigation outside normal working hours. Lower severity issues are assessed and prioritized, and non urgent fixes generally wait for regular working hours.\nOriginally posted on Himalayas",
+      "budget": "USD 90 to 105/hourly",
+      "score": 15,
+      "matched": [
+        "full stack",
+        "postgresql",
+        "typescript",
+        "workflow",
+        "claude",
+        "prompt",
+        "node",
+        "saas",
+        "llm",
+        "rag",
+        "ai",
+        "problem: app build"
+      ],
+      "queue": "contract",
+      "priority": 35,
+      "reasons": [
+        "app build",
+        "posted within 6 hours",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Temporary",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/phillytech-co/jobs/senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-buil?utm_source=api",
+      "expires": "2027-02-28T23:17:48+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net",
+      "source": "Himalayas",
+      "title": "TMS, LLC: AI FullStack Engineer- .NET",
+      "url": "https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net",
+      "posted": "2026-12-31T00:04:25+00:00",
+      "body": "Role: AI FullStack Engineer- .NET\nDuration: Long Term\nLocation: United States- RemoteAbout the Role\nWe are looking for an experienced Senior Full Stack Engineer with strong expertise in .NET, Next.js, and AI/LLM integration to join our engineering team.\nThe ideal candidate will have experience building scalable applications, integrating LLMs into production systems, and designing event-driven architectures.\nWe are particularly interested in engineers who actively use AI-powered development tools and agentic workflows to improve engineering productivity and help establish AI-first development practices across the team.Key Responsibilities\nDesign and develop scalable applications using C#, .NET, Next.js, React, and TypeScript.\nIntegrate LLM APIs such as OpenAI, Anthropic, and Azure OpenAI into production applications.\nBuild AI-powered workflows involving prompt engineering, streaming responses, response validation, hallucination management, and human-in-the-loop processes.\nLeverage AI development tools such as Claude Code, Cursor, and GitHub Copilot to accelerate software development.\nExplore and implement agentic AI workflows for coding, testing, debugging, and development automation.\nDesign and implement event-driven architectures using Azure Service Bus, RabbitMQ, or similar technologies.\nWork with Cosmos DB and other document-oriented databases.\nDrive architectural decisions and ensure applications are scalable, reliable, and maintainable.\nHelp establish AI-driven engineering practices and mentor other developers.\nRequired Skills & Experience\n8+ years of software engineering experience.\nStrong hands-on experience with C#, .NET, and ASP.NET Core.\nProven experience integrating LLM APIs (OpenAI, Anthropic, Azure OpenAI, or similar) into production applications.\nExperience with prompt engineering, streaming, structured outputs, hallucination mitigation, and human-in-the-loop workflows.\nAdvanced practical experience using AI coding tools such as Claude Code, Cursor, or GitHub Copilot.\nExperience with AI agents, agentic workflows, or LLM orchestration.\nStrong experience with Next.js, React, and TypeScript, including App Router, Server Components, and Server Actions.\nExperience with event-driven architecture and messaging technologies such as Azure Service Bus or RabbitMQ.\nHands-on experience with Cosmos DB, MongoDB, or similar document databases.\nStrong understanding of system design, software architecture, and distributed systems.\nNice to Have\nExperience with Azure cloud services.\nExperience with Semantic Kernel, LangChain, or similar frameworks.\nKnowledge of RAG, vector databases, and AI evaluation frameworks.\nExperience with Docker, Kubernetes, and CI/CD.\nIdeal Candidate\nWe are looking for someone who:\nHas built and deployed real-world LLM-powered applications, not just experimented with ChatGPT.\nActively uses AI coding agents and tools beyond basic code autocomplete.\nHas strong architectural thinking and can make independent technical decisions.\nHas deep expertise in the core technologies rather than superficial exposure to many tools.\nCan help the broader engineering team adopt AI-first development practices.\nAll your information will be kept confidential according to EEO guidelines.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 17,
+      "matched": [
+        "automation",
+        "full stack",
+        "typescript",
+        "anthropic",
+        "langchain",
+        "chatgpt",
+        "next.js",
+        "agents",
+        "claude",
+        "openai",
+        "prompt",
+        "vector",
+        "react",
+        "llm",
+        "rag",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 31,
+      "reasons": [
+        "posted within 6 hours",
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net?utm_source=api",
+      "expires": "2027-03-01T00:04:25+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/call-a-human/jobs/ai-engineer",
+      "source": "Himalayas",
+      "title": "Call a Human: AI Engineer",
+      "url": "https://himalayas.app/companies/call-a-human/jobs/ai-engineer",
+      "posted": "2026-12-30T20:03:28+00:00",
+      "body": "Your friends are tired of hearing about what you built with Claude. We want to see it.\nCall a Human gives companies their own fractional AI engineer, on call from inside Claude. You get to be that dedicated engineer for a group of our customers. They call you when they're stuck, have an idea, or want to talk through building internal tools, skills, automations and agents. Your job is to find the problem, sketch out the system, and build it with their team.\nWHAT YOU WILL BUILD\nCompany brains. Every new customer starts with one, built on top of HQ. It holds the full context of the business, so Claude, their agents, automations and workflows can actually use it\nSkills, plugins, automations, workflows and agents\nOperations, growth and marketing systems: lead research, outreach, scraping, sales enablement, CRMs and other internal tools\nConnections between the tools a company already uses\nTHIS IS YOU\nYou are fluent in Claude and Claude Code, and use them every day\nYou think in systems, and are comfortable running multiple agents at a time\nYou can take a vague wish, outline it, and ship a useful first version\nYou follow the top AI builders closely, and try what they share\nYou explain your work in clear, fluent spoken English\nTHE DEAL\nEarn up to $120K USD per year, plus performance bonuses\nStart part-time on a fractional basis, then scale up to full-time hours as we add customers\nIndependent contractor, paid twice a month, never by the hour\n100% remote, Monday to Friday, 9 to 5 US Eastern\nHOW WE HIRE\n1. A short application with recent projects and a 2-minute Loom video in English. No resume needed\n2. A call with our founder\n3. A paid trial with us\n4. You start getting customers\nOriginally posted on Himalayas",
+      "budget": "USD 1000 to 12000/monthly",
+      "score": 5,
+      "matched": [
+        "scraping",
+        "agents",
+        "claude",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 20,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/call-a-human/jobs/ai-engineer?utm_source=api",
+      "expires": "2027-01-29T17:51:54+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393",
+      "source": "Himalayas",
+      "title": "Plan A Technologies: Executive in Residence – Venture Capital, Private Equity & Startup Ecosystem",
+      "url": "https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393",
+      "posted": "2026-12-31T00:52:20+00:00",
+      "body": "JOB OVERVIEW\nPlan A Technologies is seeking an Executive in Residence (EiR) with deep relationships across the venture capital, private equity, and technology startup ecosystems. This is a high-impact, flexible position designed for an experienced venture capitalist, private equity executive, startup founder, accelerator leader, or senior technology executive who has spent their career building relationships with entrepreneurs, investors, and high-growth technology companies.\nThis role is roughly a 5 to 10 hour per week commitment, with a strong emphasis on strategic introductions and advising clients. Multiple executive partnership programs are available, depending on what works best for a particular candidate.\nThere are two components to the role. First, you'll leverage your extensive personal network to introduce Plan A to startup founders, CEOs, CTOs, venture capital firms, private equity groups, accelerators, and other influential players in the technology ecosystem. Second, as an advisor, you'll provide strategic technology advice to our existing and prospective clients, helping ambitious companies scale, use AI as effectively as possible, and build technology to navigate critical stages of growth.\nWe're looking for someone who is exceptionally well-connected, enjoys opening doors, and understands how to turn relationships into meaningful business opportunities.RESPONSIBILITIES\nStrategic Advisory: Serve as a trusted senior advisor to clients navigating critical technology decisions, from building and launching new products to scaling infrastructure, preparing for investment or acquisition, and implementing AI-driven efficiencies.\nIntroductions: Actively leverage your network to identify opportunities and facilitate warm introductions to founders, CEOs, CTOs, investors, and other decision-makers at technology companies.\nVC, PE & Accelerator Relationships: Help us develop more strategic partnerships with venture capital firms, private equity groups, startup accelerators, incubators, and venture studios. Help position Plan A as a trusted technology partner that these organizations can recommend to their portfolio companies and the entrepreneurs they support.\nStartup & Portfolio Company Growth: Identify opportunities for Plan A to help venture-backed startups, growth-stage businesses, and PE-backed companies build products, scale engineering teams, modernize technology, implement AI, and accelerate growth.\nRelationship Development: Help Plan A establish lasting relationships with influential investors, entrepreneurs, and ecosystem leaders who can become ongoing sources of referrals, partnerships, and new business.\nEXPERIENCE & QUALIFICATIONS\nDeep Startup Ecosystem Experience: At least 15 years of relevant experience in venture capital, private equity, startup leadership, technology investing, accelerators, or the broader entrepreneurial ecosystem.\nExceptional Personal Network: You possess an extensive, active network of close relationships with VC and/or PE investors, founders, startup executives, accelerator leaders, and influential technology entrepreneurs. We're especially interested in candidates who have established trusted relationships with multiple investment firms and their portfolio companies.\nTechnology Fluency: You understand how technology startups are built and scaled, including software product development, engineering team expansion, AI adoption, cloud infrastructure, and the technical challenges that emerge as companies grow.\nUnderstanding of the Investment Lifecycle: You are familiar with the challenges facing companies at different stages of growth, including fundraising, product-market fit, rapid scaling, technical due diligence, operational improvement, and preparing for an acquisition or exit.\nCommunication & Relationship Skills: You are an exceptional communicator who can build credibility with founders, investors, and senior executives. You are equally comfortable discussing high-level business strategy and facilitating productive conversations about technology.\nABOUT THE COMPANY\nPlan A Technologies is a global engineering firm created to solve the toughest tech challenges facing today's businesses. Founded by software entrepreneurs Aron Ezra and Slav Kulik, Plan A helps organizations analyze their tech ecosystem to identify exactly what needs to be improved across their products and infrastructure—and then builds the solutions to fix it.\nRather than offering theoretical ideas or software that never launches, Plan A combines elite engineering talent with custom-built, proprietary AI agents to deliver fast, secure, production-ready solutions. Its capabilities span proprietary AI agent deployment, custom software development, application modernization, data platforms, cloud migrations, systems integration, and practical technical advice.\nWith more than 500 successful product deployments completed worldwide, Plan A helps organizations of every size—from ambitious startups to global enterprises—modernize their systems, automate complex operations, and stay ahead of the technology curve.\nPay: $200/hour plus a commission percentage of revenue you bring to the company.\nRead more about us here: \nLocation: Work from home 100% of the time, or come into one of our global offices. Up to you.\nGreat colleagues and an upbeat work environment: You'll join a wonderful team of brilliant people around the world who work hard and support each other while delivering remarkable results to our clients.\nIf you're a highly connected leader in the startup and investment world who loves bringing great people and companies together, we'd love to hear from you!\nOriginally posted on Himalayas",
+      "budget": "USD 200 to 200/hourly",
+      "score": 4,
+      "matched": [
+        "ai agent",
+        "automate",
+        "agents",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 19,
+      "reasons": [
+        "posted within 6 hours",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393?utm_source=api",
+      "expires": "2027-03-01T00:52:19+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer",
+      "source": "Himalayas",
+      "title": "MSP Hire, Inc.: Senior IT & Cloud Solutions Engineer",
+      "url": "https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer",
+      "posted": "2026-12-30T21:02:42+00:00",
+      "body": "Remote (United States) | Part-time W-2, 30 hrs/week, with a path to full-time | $50–$60/hour\nIf you're the engineer who can lock down a Microsoft 365 tenant in the morning, build a Power Automate flow after lunch, and still happily help a user who can't get into Outlook, keep reading.\nRapha Technologies is a growing managed IT, cybersecurity, cloud, AI integration and business process automation firm. We're looking for a senior technical generalist to take on client-facing technical delivery across multiple client environments, working directly with our leadership.\nThis isn't a help desk-only job, and it isn't an infrastructure-only or AI-only role either. It's all of it, and that's the fun part.What you'll do\nAdminister Microsoft 365 across client tenants: Entra ID, Exchange Online, SharePoint Online, Teams, OneDrive and Intune\nSet up Conditional Access, MFA and role-based access, and support Microsoft Defender, EDR and email security\nBuild, troubleshoot and maintain Power Automate workflows for onboarding, offboarding, approvals, notifications and document management\nPut AI to work in real business processes with tools like Microsoft Copilot, Copilot Studio, Azure AI services, OpenAI and Anthropic Claude\nConnect Microsoft 365 and third-party apps with connectors, REST APIs and webhooks\nDeliver Tier I through advanced Tier III support, and cover operations when leadership is away\nSupport Windows Server, Active Directory and hybrid environments, and troubleshoot DNS, DHCP, VPN and firewall issues\nKeep documentation, SOPs and client records accurate and up to date\nWhat you bring\nAt least 5 years of progressively responsible experience in IT, systems administration, cloud engineering or technical consulting\nHands-on experience independently administering Microsoft 365, including Entra ID, Exchange Online, SharePoint Online, Teams and Intune\nExperience building and maintaining Power Automate workflows and implementing AI-enabled solutions for organizations\nSolid troubleshooting across endpoints, cloud services, business applications and identity systems, using ticketing, remote support, RMM or ITSM platforms\nExperience implementing cybersecurity controls and running technical projects with limited supervision\nWorking knowledge of PowerShell or similar scripting, REST APIs, JSON and webhooks\nClear communication with clients and nontechnical users, and the ownership to see work through from intake to resolution\nWillingness to handle routine end-user support alongside advanced engineering work\nThe details\nRemote, anywhere in the United States, during agreed U.S. business-hour coverage\nRegular part-time W-2 employee, starting at 30 hours per week\nAnticipated move to full-time (40 hours per week) within 3–6 months, depending on growth, client needs and performance\n$50–$60 per hour, based on experience and qualifications\nRoom to grow into technical leadership, mentoring and project leadership as we grow\nYou'll need a reliable internet connection and a secure, private home workspace\nOriginally posted on Himalayas",
+      "budget": "USD 50 to 60/hourly",
+      "score": 7,
+      "matched": [
+        "ai integration",
+        "automation",
+        "anthropic",
+        "automate",
+        "claude",
+        "openai",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 19,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer?utm_source=api",
+      "expires": "2027-02-28T21:02:41+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract",
       "source": "Himalayas",
       "title": "Fondo: Event Data Coordinator (Contract)",
@@ -138,6 +333,40 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer",
+      "source": "Himalayas",
+      "title": "Blink Interactive, Inc.: Senior UX Engineer",
+      "url": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer",
+      "posted": "2026-12-30T19:05:18+00:00",
+      "body": "Blink is the user experience firm for the world’s leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy for clients such as Amazon, Meta, Microsoft, NASA, Starbucks, and USAA.\nThis opportunity is a part of Blink's Embedded practice which supports long-term opportunities with some of Blink’s largest client partners.\n-\nDuration: 6 months to start, high likelihood of extension / ongoing contract assignment\nLocation: Remote within the United States\nWe are looking for a Senior UX Engineer with deep front-end expertise, strong design judgment and clear storytelling skills to join a multidisciplinary experience strategy and design studio. You will connect research, design and engineering to bring AI-powered experiences to life, turning user insights and product concepts into working prototypes, reusable design patterns and production-ready solutions.What you'll be doing\nDesign and build \nCreate and refine functional prototypes using feedback from teams, leaders and customers \nBuild responsive front-end components, animations, interactions and tools \nTurn user insights and unspoken needs into end-to-end design solutions \nGrow and promote secure codebases and design systems \nUphold accessibility, performance, reuse, brand and user-centered standards \nBuild in security and privacy, from threat reviews and code checks to data handling \nPartner and lead \nWork across design, research, writing, product, engineering, marketing and sales \nBalance technology, business and marketing needs for complex products \nHelp set priorities and planning for sprints, and guide products from concept to launch \nSupport with technical direction and overall strategy What you'll bring \nDegree in computer science, software engineering, graphic, product or visual design, human-computer interaction or related field, or equivalent experience \nDeep expertise in front-end technologies and engineering fundamentals, including source control \nStrong design judgment and systems thinking \nThe ability to influence people across disciplines and translate design vision into working experiences \nNice to have \n4+ years collaboratively shipping production code \n2+ years with AI design-to-code tools \nDesign system product owner or tech lead: multiple teams, versioning, migration, dark mode or multi-brand theming \nAI design infrastructure: assistant access to component docs and design tokens, AI prototyping or code-exploration platforms \nAI product design: assistants, agents, generative interfaces \nDesign and research studio experience (not one feature team), across multiple partner engineering organizations \nBlink is an Equal Employment Opportunity (EEO) employer and does not discriminate on the basis of race, color, national origin, religion, gender, age, veteran status, political affiliation, sexual orientation, marital status, or disability.\nOriginally posted on Himalayas",
+      "budget": "USD 165000 to 185000/annual",
+      "score": 5,
+      "matched": [
+        "agents",
+        "ai",
+        "problem: document assistant"
+      ],
+      "queue": "contract",
+      "priority": 15,
+      "reasons": [
+        "document assistant",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer?utm_source=api",
+      "expires": "2027-02-28T19:05:17+00:00",
       "imported": false,
       "date_basis": "posted"
     },
