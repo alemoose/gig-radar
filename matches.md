@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-31 07:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 08:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,11 +95,6 @@ Updated 2026-12-31 07:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | 
   Check: budget unknown; seniority requirement needs review
   > Headquarters: Ashburn, Virginia Job Description Job Description Job Title: Software QA / Test Automation Engineer Number of positions: 2, Mid and Senior Level Location: 100 % remote BUT local to MD, VA, DC Type: Contract, 1 year expected Compensation: W-2 only, negotiable Hours: 40 hours/week Security Clearance: FAA end client, requires citizenship with Public Trust Responsibilities Design, develop, and maintain automated testing frameworks and QA standards. Implement automated unit, integration, API, and end-to-end testing within CI/CD pipelines. Develop and maintain AI-driven test-script...
-- [Mindrift: Commercial Contracts Attorney (US): AI Evaluation Expert](https://weworkremotely.com/remote-jobs/mindrift-commercial-contracts-attorney-us-ai-evaluation-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 28 08:20 UTC | score 4 | **$100 per hour** | full-stack, saas, ai
-  Fit: 2 | budget stated, verify scope and currency
-  Check: dollar currency unverified; seniority requirement needs review
-  > Headquarters: Memphis, Tennessee, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Re...
 - [Mindrift: US Commercial Contracts Attorney for AI Projects](https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects)  
   Himalayas | posted Dec 29 10:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
   Fit: 0 | budget stated, verify scope and currency
