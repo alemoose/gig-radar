@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-31 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 03:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -75,8 +75,3 @@ Updated 2026-12-31 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...
-- [Mercor: AI Safety Expert - Fully Remote | Upto $22/hr](https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-upto-22-hr)  
-  Himalayas | posted Dec 28 02:45 UTC | score 4 | **USD 16 to 22/hourly** | agents, prompt, ai
-  Fit: -3 | budget stated, verify scope and currency
-  Check: hourly budget below preferred floor; check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: AI Safety Experts — English & Malayalam Type: Contract Compensation: $16–$22/hour Location: RemoteRole Responsibilities Red team conversational AI models and agents to identify jailbreaks, prompt injections, and misuse cases. Generate high-quality human data by annotating failures, classifying vulnerabilities, and flagging systemic risks. Apply...

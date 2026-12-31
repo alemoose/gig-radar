@@ -461,38 +461,6 @@
       "expires": "2027-02-27T10:30:09+00:00",
       "imported": false,
       "date_basis": "posted"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-upto-22-hr",
-      "source": "Himalayas",
-      "title": "Mercor: AI Safety Expert - Fully Remote | Upto $22/hr",
-      "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-upto-22-hr",
-      "posted": "2026-12-28T02:45:40+00:00",
-      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: AI Safety Experts — English & Malayalam\n Type: Contract\n Compensation: $16–$22/hour\n Location: RemoteRole Responsibilities \nRed team conversational AI models and agents to identify jailbreaks, prompt injections, and misuse cases. \nGenerate high-quality human data by annotating failures, classifying vulnerabilities, and flagging systemic risks. \nApply structure by following taxonomies, benchmarks, and playbooks to ensure consistent testing. \nDocument reproducibly by producing reports, datasets, and attack cases that customers can act on. \nWork independently and asynchronously to meet deadlines while improving AI model performance. QualificationsMust-Have \nFluent Language Skills Required: English & Malayalam. Native fluency in English and Malayalam is required. \nStrong judgment about language and content accuracy. \nRigorous attention to detail and ability to notice subtle errors. \nStructured approach to work following guidelines and quality standards. \nClear communication skills for technical and non-technical audiences. \nAdaptability across projects, task types, and customers. Preferred \nExperience in Adversarial ML: jailbreak datasets, prompt injection, RLHF/DPO attacks, model extraction. \nCybersecurity skills: penetration testing, exploit development, reverse engineering. \nUnderstanding of socio-technical risk: harassment/disinfo probing, abuse analysis, conversational AI testing. \nCreative probing skills: psychology, acting, writing for unconventional adversarial thinking. Application Process (Takes 20–30 mins to complete) \nUpload resume \nAI interview based on your resume \nSubmit form Resources & Support \nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
-      "budget": "USD 16 to 22/hourly",
-      "score": 4,
-      "matched": [
-        "agents",
-        "prompt",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": -3,
-      "reasons": [
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "hourly budget below preferred floor",
-        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam"
-      ],
-      "aliases": [],
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-upto-22-hr?utm_source=api",
-      "expires": "2027-02-26T02:45:39+00:00",
-      "imported": false,
-      "date_basis": "posted"
     }
   ]
 }
