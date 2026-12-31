@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-31 15:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 16:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2026-12-31 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam; seniority requirement needs review
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Senior Software Engineer Expert Type: Contract Compensation: $80–$130/hour Location: RemoteRole Responsibilities Design, develop, and maintain full-stack applications using Python. Build and integrate APIs and MCP-based systems. Collaborate closely with engineering and product teams to enhance system scalability. Write clean, scalable, and produ...
-- [System One: Software QA / Test Automation Engineer - 2 positions - 100% remote](https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 28 16:08 UTC | score 7 | automation, full-stack, playwright, postgresql, postgres, ai
-  Fit: 4 | 
-  Check: budget unknown; seniority requirement needs review
-  > Headquarters: Ashburn, Virginia Job Description Job Description Job Title: Software QA / Test Automation Engineer Number of positions: 2, Mid and Senior Level Location: 100 % remote BUT local to MD, VA, DC Type: Contract, 1 year expected Compensation: W-2 only, negotiable Hours: 40 hours/week Security Clearance: FAA end client, requires citizenship with Public Trust Responsibilities Design, develop, and maintain automated testing frameworks and QA standards. Implement automated unit, integration, API, and end-to-end testing within CI/CD pipelines. Develop and maintain AI-driven test-script...
 - [Mindrift: US Commercial Contracts Attorney for AI Projects](https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects)  
   Himalayas | posted Dec 29 10:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
   Fit: 0 | budget stated, verify scope and currency

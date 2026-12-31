@@ -593,39 +593,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote",
-      "source": "We Work Remotely",
-      "title": "System One: Software QA / Test Automation Engineer - 2 positions - 100% remote",
-      "url": "https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted": "2026-12-28T16:08:03+00:00",
-      "body": "Headquarters: Ashburn, Virginia\nJob Description\nJob Description\nJob Title: Software QA / Test Automation Engineer \n Number of positions: 2, Mid and Senior Level\n Location: 100 % remote BUT local to MD, VA, DC \n Type: Contract, 1 year expected\n Compensation: W-2 only, negotiable\n Hours: 40 hours/week\n Security Clearance: FAA end client, requires citizenship with Public Trust \nResponsibilities \nDesign, develop, and maintain automated testing frameworks and QA standards. \nImplement automated unit, integration, API, and end-to-end testing within CI/CD pipelines. \nDevelop and maintain AI-driven test-script generation capabilities to improve testing efficiency and coverage. \nPerform feature and functional testing of Java-based cloud applications deployed across AWS ECS, EKS, and OpenShift. \nValidate application functionality across Development, Test, and Operations environments. \nConduct security and compliance testing, including SAST/DAST integration and FISMA High control validation. \nSupport continuous monitoring, ATO documentation, and testing evidence requirements. \nCollaborate with software developers, cloud engineers, and DevSecOps teams to identify and resolve defects. \nRequirements \nStrong experience in software quality assurance and automated testing. \nHands-on experience developing automated test scripts and frameworks. \nExperience with AI-driven test generation or AI-assisted testing tools. \nExperience with testing tools such as Playwright, JUnit, TestNG, or similar frameworks. \nExperience with API testing, REST services, integration testing, and performance testing. \nExperience integrating automated tests into CI/CD pipelines. \nFamiliarity with Java-based applications, microservices, and containerized environments. \nExperience testing cloud-native applications deployed on AWS ECS, EKS, or OpenShift. \nUnderstanding of DevSecOps, secure software development, and federal security requirements. \nPrevious experience supporting FAA, DOT, or other federal government programs. \nExperience with AWS GovCloud and cloud migration testing. \nKnowledge of FISMA High/FedRAMP High, NIST 800-53, and ATO processes. \nExperience with GitLab, Tekton, Argo CD, and container-based test automation. \nFamiliarity with MongoDB, PostgreSQL, and database validation. \nExperience working in Scaled Agile (SAFe) environments Of importance - cross cutting experience desired - \nOn-prem?AWS migration of containerized workloads — lift-and-reshape / re-platforming; cutover, parallel-run, data-tier (Mongo/Postgres) connectivity; rollback planning. \nHands-on across all three container platforms: Amazon ECS (task definitions, EC2, Service Connect, ALB/WAF), Amazon EKS (Kubernetes, Helm, operators, NetworkPolicies, Ingress), and Red Hat OpenShift (self-managed on EC2; SCCs, Routes, BuildConfigs/Tekton, internal registry/Quay). \nAWS GovCloud + commercial (Leidos CloudBank), multi-account/VPC, DMZ vs. private segmentation for internet-facing vs. internal tiers. \nFISMA High / FedRAMP High build and sustainment — STIG hardening, NIST 800-53 control implementation, SSP/ATO support, continuous monitoring (ConMon), POA&M. \nDevSecOps toolchain / secure SDLC — CI/CD (GitLab/Tekton/Argo CD), SAST/DAST/SCA/IaC scanning, SBOM, image signing/scanning (Quay/Clair/ACS), secrets management (Vault/External Secrets), policy-as-code. \nScaled Agile (SAFe) delivery integrated into mixed Leidos/customer teams; Java ecosystem familiarity (it’s a Java-AI–heavy program). \nSystem One, and its subsidiaries including Mountain Ltd., are leaders in delivering outsourced services and workforce solutions across North America. We help clients get work done more efficiently and economically, without compromising quality. System One not only serves as a valued partner for our clients, but we offer eligible employees health and welfare benefits coverage options including medical, dental, vision, spending accounts, life insurance, voluntary plans, as well as participation in a 401(k) plan. \nSystem One is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, age, national origin, disability, family care or medical leave status, genetic information, veteran status, marital status, or any other characteristic protected by applicable federal, state, or local law. \n#M1\n #LI-CB3\n Ref: #851-Rockville-S1\nTo apply: https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "budget": null,
-      "score": 7,
-      "matched": [
-        "automation",
-        "full-stack",
-        "playwright",
-        "postgresql",
-        "postgres",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 4,
-      "reasons": [],
-      "flags": [
-        "budget unknown",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "",
-      "employment_type": "",
-      "currency": "",
-      "apply_url": "",
-      "expires": null,
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects",
       "source": "Himalayas",
       "title": "Mindrift: US Commercial Contracts Attorney for AI Projects",
