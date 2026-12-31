@@ -1,20 +1,20 @@
 # Gig radar
 
-Updated 2026-12-31 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 23:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
 
-- [PhillyTech.Co: Senior Platform / Applied AI Engineer | $90 to $105 per hour | Remote C2H | Buil](https://himalayas.app/companies/phillytech-co/jobs/senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-buil)  
-  Himalayas | posted Dec 30 23:17 UTC | score 15 | **USD 90 to 105/hourly** | full stack, postgresql, typescript, workflow, claude, prompt
-  Fit: 29 | app build; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > You will own the platform and applied AI work behind a production AI coach, from product problem and data flow through architecture, implementation, evaluation, observability, and iteration. This is a hands-on senior engineering role. You will ship member-facing product, improve the AI system behind it, and help keep production reliable as the platform grows.Responsibilities include: Own production LLM features end to end, from discovery and architecture through implementation, launch, and iteration. Build and improve retrieval, memory, and personalization, helping the AI coach use past con...
 - [TMS, LLC: AI FullStack Engineer- .NET](https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net)  
   Himalayas | posted Dec 31 00:04 UTC | score 17 | automation, full stack, typescript, anthropic, langchain, chatgpt
   Fit: 25 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Role: AI FullStack Engineer- .NET Duration: Long Term Location: United States- RemoteAbout the Role We are looking for an experienced Senior Full Stack Engineer with strong expertise in .NET, Next.js, and AI/LLM integration to join our engineering team. The ideal candidate will have experience building scalable applications, integrating LLMs into production systems, and designing event-driven architectures. We are particularly interested in engineers who actively use AI-powered development tools and agentic workflows to improve engineering productivity and help establish AI-first developmen...
+- [PhillyTech.Co: Senior Platform / Applied AI Engineer | $90 to $105 per hour | Remote C2H | Buil](https://himalayas.app/companies/phillytech-co/jobs/senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-buil)  
+  Himalayas | posted Dec 30 23:17 UTC | score 15 | **USD 90 to 105/hourly** | full stack, postgresql, typescript, workflow, claude, prompt
+  Fit: 23 | app build; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > You will own the platform and applied AI work behind a production AI coach, from product problem and data flow through architecture, implementation, evaluation, observability, and iteration. This is a hands-on senior engineering role. You will ship member-facing product, improve the AI system behind it, and help keep production reliable as the platform grows.Responsibilities include: Own production LLM features end to end, from discovery and architecture through implementation, launch, and iteration. Build and improve retrieval, memory, and personalization, helping the AI coach use past con...
 - [Fondo: Event Data Coordinator (Contract)](https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract)  
   Himalayas | posted Dec 29 20:09 UTC | score 5 | **USD 30 to 35/hourly** | google sheets, automation, airtable, claude, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
