@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-31 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 21:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-31 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Role: AI FullStack Engineer- .NET Duration: Long Term Location: United States- RemoteAbout the Role We are looking for an experienced Senior Full Stack Engineer with strong expertise in .NET, Next.js, and AI/LLM integration to join our engineering team. The ideal candidate will have experience building scalable applications, integrating LLMs into production systems, and designing event-driven architectures. We are particularly interested in engineers who actively use AI-powered development tools and agentic workflows to improve engineering productivity and help establish AI-first developmen...
-- [MSP Hire, Inc.: Senior IT & Cloud Solutions Engineer](https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer)  
-  Himalayas | posted Dec 30 21:02 UTC | score 7 | **USD 50 to 60/hourly** | ai integration, automation, anthropic, automate, claude, openai
-  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Remote (United States) | Part-time W-2, 30 hrs/week, with a path to full-time | $50–$60/hour If you're the engineer who can lock down a Microsoft 365 tenant in the morning, build a Power Automate flow after lunch, and still happily help a user who can't get into Outlook, keep reading. Rapha Technologies is a growing managed IT, cybersecurity, cloud, AI integration and business process automation firm. We're looking for a senior technical generalist to take on client-facing technical delivery across multiple client environments, working directly with our leadership. This isn't a help desk-on...
 - [Fondo: Event Data Coordinator (Contract)](https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract)  
   Himalayas | posted Dec 29 20:09 UTC | score 5 | **USD 30 to 35/hourly** | google sheets, automation, airtable, claude, ai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -45,6 +40,11 @@ Updated 2026-12-31 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > JOB OVERVIEW Plan A Technologies is seeking an Executive in Residence (EiR) with deep relationships across the venture capital, private equity, and technology startup ecosystems. This is a high-impact, flexible position designed for an experienced venture capitalist, private equity executive, startup founder, accelerator leader, or senior technology executive who has spent their career building relationships with entrepreneurs, investors, and high-growth technology companies. This role is roughly a 5 to 10 hour per week commitment, with a strong emphasis on strategic introductions and advis...
+- [MSP Hire, Inc.: Senior IT & Cloud Solutions Engineer](https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer)  
+  Himalayas | posted Dec 30 21:02 UTC | score 7 | **USD 50 to 60/hourly** | ai integration, automation, anthropic, automate, claude, openai
+  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Remote (United States) | Part-time W-2, 30 hrs/week, with a path to full-time | $50–$60/hour If you're the engineer who can lock down a Microsoft 365 tenant in the morning, build a Power Automate flow after lunch, and still happily help a user who can't get into Outlook, keep reading. Rapha Technologies is a growing managed IT, cybersecurity, cloud, AI integration and business process automation firm. We're looking for a senior technical generalist to take on client-facing technical delivery across multiple client environments, working directly with our leadership. This isn't a help desk-on...
 - [Thomson Reuters: Implementation Consultant, HighQ](https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 30 15:15 UTC | score 3 | **$74,200** | full-stack, saas, ai
   Fit: 10 | budget stated, verify scope and currency

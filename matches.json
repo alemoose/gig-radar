@@ -91,43 +91,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer",
-      "source": "Himalayas",
-      "title": "MSP Hire, Inc.: Senior IT & Cloud Solutions Engineer",
-      "url": "https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer",
-      "posted": "2026-12-30T21:02:42+00:00",
-      "body": "Remote (United States) | Part-time W-2, 30 hrs/week, with a path to full-time | $50–$60/hour\nIf you're the engineer who can lock down a Microsoft 365 tenant in the morning, build a Power Automate flow after lunch, and still happily help a user who can't get into Outlook, keep reading.\nRapha Technologies is a growing managed IT, cybersecurity, cloud, AI integration and business process automation firm. We're looking for a senior technical generalist to take on client-facing technical delivery across multiple client environments, working directly with our leadership.\nThis isn't a help desk-only job, and it isn't an infrastructure-only or AI-only role either. It's all of it, and that's the fun part.What you'll do\nAdminister Microsoft 365 across client tenants: Entra ID, Exchange Online, SharePoint Online, Teams, OneDrive and Intune\nSet up Conditional Access, MFA and role-based access, and support Microsoft Defender, EDR and email security\nBuild, troubleshoot and maintain Power Automate workflows for onboarding, offboarding, approvals, notifications and document management\nPut AI to work in real business processes with tools like Microsoft Copilot, Copilot Studio, Azure AI services, OpenAI and Anthropic Claude\nConnect Microsoft 365 and third-party apps with connectors, REST APIs and webhooks\nDeliver Tier I through advanced Tier III support, and cover operations when leadership is away\nSupport Windows Server, Active Directory and hybrid environments, and troubleshoot DNS, DHCP, VPN and firewall issues\nKeep documentation, SOPs and client records accurate and up to date\nWhat you bring\nAt least 5 years of progressively responsible experience in IT, systems administration, cloud engineering or technical consulting\nHands-on experience independently administering Microsoft 365, including Entra ID, Exchange Online, SharePoint Online, Teams and Intune\nExperience building and maintaining Power Automate workflows and implementing AI-enabled solutions for organizations\nSolid troubleshooting across endpoints, cloud services, business applications and identity systems, using ticketing, remote support, RMM or ITSM platforms\nExperience implementing cybersecurity controls and running technical projects with limited supervision\nWorking knowledge of PowerShell or similar scripting, REST APIs, JSON and webhooks\nClear communication with clients and nontechnical users, and the ownership to see work through from intake to resolution\nWillingness to handle routine end-user support alongside advanced engineering work\nThe details\nRemote, anywhere in the United States, during agreed U.S. business-hour coverage\nRegular part-time W-2 employee, starting at 30 hours per week\nAnticipated move to full-time (40 hours per week) within 3–6 months, depending on growth, client needs and performance\n$50–$60 per hour, based on experience and qualifications\nRoom to grow into technical leadership, mentoring and project leadership as we grow\nYou'll need a reliable internet connection and a secure, private home workspace\nOriginally posted on Himalayas",
-      "budget": "USD 50 to 60/hourly",
-      "score": 7,
-      "matched": [
-        "ai integration",
-        "automation",
-        "anthropic",
-        "automate",
-        "claude",
-        "openai",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 19,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Part Time",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer?utm_source=api",
-      "expires": "2027-02-28T21:02:41+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract",
       "source": "Himalayas",
       "title": "Fondo: Event Data Coordinator (Contract)",
@@ -299,6 +262,43 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393?utm_source=api",
       "expires": "2027-03-01T00:52:19+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer",
+      "source": "Himalayas",
+      "title": "MSP Hire, Inc.: Senior IT & Cloud Solutions Engineer",
+      "url": "https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer",
+      "posted": "2026-12-30T21:02:42+00:00",
+      "body": "Remote (United States) | Part-time W-2, 30 hrs/week, with a path to full-time | $50–$60/hour\nIf you're the engineer who can lock down a Microsoft 365 tenant in the morning, build a Power Automate flow after lunch, and still happily help a user who can't get into Outlook, keep reading.\nRapha Technologies is a growing managed IT, cybersecurity, cloud, AI integration and business process automation firm. We're looking for a senior technical generalist to take on client-facing technical delivery across multiple client environments, working directly with our leadership.\nThis isn't a help desk-only job, and it isn't an infrastructure-only or AI-only role either. It's all of it, and that's the fun part.What you'll do\nAdminister Microsoft 365 across client tenants: Entra ID, Exchange Online, SharePoint Online, Teams, OneDrive and Intune\nSet up Conditional Access, MFA and role-based access, and support Microsoft Defender, EDR and email security\nBuild, troubleshoot and maintain Power Automate workflows for onboarding, offboarding, approvals, notifications and document management\nPut AI to work in real business processes with tools like Microsoft Copilot, Copilot Studio, Azure AI services, OpenAI and Anthropic Claude\nConnect Microsoft 365 and third-party apps with connectors, REST APIs and webhooks\nDeliver Tier I through advanced Tier III support, and cover operations when leadership is away\nSupport Windows Server, Active Directory and hybrid environments, and troubleshoot DNS, DHCP, VPN and firewall issues\nKeep documentation, SOPs and client records accurate and up to date\nWhat you bring\nAt least 5 years of progressively responsible experience in IT, systems administration, cloud engineering or technical consulting\nHands-on experience independently administering Microsoft 365, including Entra ID, Exchange Online, SharePoint Online, Teams and Intune\nExperience building and maintaining Power Automate workflows and implementing AI-enabled solutions for organizations\nSolid troubleshooting across endpoints, cloud services, business applications and identity systems, using ticketing, remote support, RMM or ITSM platforms\nExperience implementing cybersecurity controls and running technical projects with limited supervision\nWorking knowledge of PowerShell or similar scripting, REST APIs, JSON and webhooks\nClear communication with clients and nontechnical users, and the ownership to see work through from intake to resolution\nWillingness to handle routine end-user support alongside advanced engineering work\nThe details\nRemote, anywhere in the United States, during agreed U.S. business-hour coverage\nRegular part-time W-2 employee, starting at 30 hours per week\nAnticipated move to full-time (40 hours per week) within 3–6 months, depending on growth, client needs and performance\n$50–$60 per hour, based on experience and qualifications\nRoom to grow into technical leadership, mentoring and project leadership as we grow\nYou'll need a reliable internet connection and a secure, private home workspace\nOriginally posted on Himalayas",
+      "budget": "USD 50 to 60/hourly",
+      "score": 7,
+      "matched": [
+        "ai integration",
+        "automation",
+        "anthropic",
+        "automate",
+        "claude",
+        "openai",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 13,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer?utm_source=api",
+      "expires": "2027-02-28T21:02:41+00:00",
       "imported": false,
       "date_basis": "posted"
     },
