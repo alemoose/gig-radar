@@ -269,40 +269,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer",
-      "source": "Himalayas",
-      "title": "Blink Interactive, Inc.: Senior UX Engineer",
-      "url": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer",
-      "posted": "2026-12-30T19:05:18+00:00",
-      "body": "Blink is the user experience firm for the world’s leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy for clients such as Amazon, Meta, Microsoft, NASA, Starbucks, and USAA.\nThis opportunity is a part of Blink's Embedded practice which supports long-term opportunities with some of Blink’s largest client partners.\n-\nDuration: 6 months to start, high likelihood of extension / ongoing contract assignment\nLocation: Remote within the United States\nWe are looking for a Senior UX Engineer with deep front-end expertise, strong design judgment and clear storytelling skills to join a multidisciplinary experience strategy and design studio. You will connect research, design and engineering to bring AI-powered experiences to life, turning user insights and product concepts into working prototypes, reusable design patterns and production-ready solutions.What you'll be doing\nDesign and build \nCreate and refine functional prototypes using feedback from teams, leaders and customers \nBuild responsive front-end components, animations, interactions and tools \nTurn user insights and unspoken needs into end-to-end design solutions \nGrow and promote secure codebases and design systems \nUphold accessibility, performance, reuse, brand and user-centered standards \nBuild in security and privacy, from threat reviews and code checks to data handling \nPartner and lead \nWork across design, research, writing, product, engineering, marketing and sales \nBalance technology, business and marketing needs for complex products \nHelp set priorities and planning for sprints, and guide products from concept to launch \nSupport with technical direction and overall strategy What you'll bring \nDegree in computer science, software engineering, graphic, product or visual design, human-computer interaction or related field, or equivalent experience \nDeep expertise in front-end technologies and engineering fundamentals, including source control \nStrong design judgment and systems thinking \nThe ability to influence people across disciplines and translate design vision into working experiences \nNice to have \n4+ years collaboratively shipping production code \n2+ years with AI design-to-code tools \nDesign system product owner or tech lead: multiple teams, versioning, migration, dark mode or multi-brand theming \nAI design infrastructure: assistant access to component docs and design tokens, AI prototyping or code-exploration platforms \nAI product design: assistants, agents, generative interfaces \nDesign and research studio experience (not one feature team), across multiple partner engineering organizations \nBlink is an Equal Employment Opportunity (EEO) employer and does not discriminate on the basis of race, color, national origin, religion, gender, age, veteran status, political affiliation, sexual orientation, marital status, or disability.\nOriginally posted on Himalayas",
-      "budget": "USD 165000 to 185000/annual",
-      "score": 5,
-      "matched": [
-        "agents",
-        "ai",
-        "problem: document assistant"
-      ],
-      "queue": "contract",
-      "priority": 15,
-      "reasons": [
-        "document assistant",
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer?utm_source=api",
-      "expires": "2027-02-28T19:05:17+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393",
       "source": "Himalayas",
       "title": "Plan A Technologies: Executive in Residence – Venture Capital, Private Equity & Startup Ecosystem",
@@ -427,6 +393,40 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api",
       "expires": "2027-01-27T05:33:28+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer",
+      "source": "Himalayas",
+      "title": "Blink Interactive, Inc.: Senior UX Engineer",
+      "url": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer",
+      "posted": "2026-12-30T19:05:18+00:00",
+      "body": "Blink is the user experience firm for the world’s leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy for clients such as Amazon, Meta, Microsoft, NASA, Starbucks, and USAA.\nThis opportunity is a part of Blink's Embedded practice which supports long-term opportunities with some of Blink’s largest client partners.\n-\nDuration: 6 months to start, high likelihood of extension / ongoing contract assignment\nLocation: Remote within the United States\nWe are looking for a Senior UX Engineer with deep front-end expertise, strong design judgment and clear storytelling skills to join a multidisciplinary experience strategy and design studio. You will connect research, design and engineering to bring AI-powered experiences to life, turning user insights and product concepts into working prototypes, reusable design patterns and production-ready solutions.What you'll be doing\nDesign and build \nCreate and refine functional prototypes using feedback from teams, leaders and customers \nBuild responsive front-end components, animations, interactions and tools \nTurn user insights and unspoken needs into end-to-end design solutions \nGrow and promote secure codebases and design systems \nUphold accessibility, performance, reuse, brand and user-centered standards \nBuild in security and privacy, from threat reviews and code checks to data handling \nPartner and lead \nWork across design, research, writing, product, engineering, marketing and sales \nBalance technology, business and marketing needs for complex products \nHelp set priorities and planning for sprints, and guide products from concept to launch \nSupport with technical direction and overall strategy What you'll bring \nDegree in computer science, software engineering, graphic, product or visual design, human-computer interaction or related field, or equivalent experience \nDeep expertise in front-end technologies and engineering fundamentals, including source control \nStrong design judgment and systems thinking \nThe ability to influence people across disciplines and translate design vision into working experiences \nNice to have \n4+ years collaboratively shipping production code \n2+ years with AI design-to-code tools \nDesign system product owner or tech lead: multiple teams, versioning, migration, dark mode or multi-brand theming \nAI design infrastructure: assistant access to component docs and design tokens, AI prototyping or code-exploration platforms \nAI product design: assistants, agents, generative interfaces \nDesign and research studio experience (not one feature team), across multiple partner engineering organizations \nBlink is an Equal Employment Opportunity (EEO) employer and does not discriminate on the basis of race, color, national origin, religion, gender, age, veteran status, political affiliation, sexual orientation, marital status, or disability.\nOriginally posted on Himalayas",
+      "budget": "USD 165000 to 185000/annual",
+      "score": 5,
+      "matched": [
+        "agents",
+        "ai",
+        "problem: document assistant"
+      ],
+      "queue": "contract",
+      "priority": 9,
+      "reasons": [
+        "document assistant",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer?utm_source=api",
+      "expires": "2027-02-28T19:05:17+00:00",
       "imported": false,
       "date_basis": "posted"
     },

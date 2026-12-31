@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-31 19:01 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 19:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2026-12-31 19:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: United States About the team The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on. About the role We are looking for a Senior Backend Engineer who...
-- [Blink Interactive, Inc.: Senior UX Engineer](https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer)  
-  Himalayas | posted Dec 30 19:05 UTC | score 5 | **USD 165000 to 185000/annual** | agents, ai, problem: document assistant
-  Fit: 15 | document assistant; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Blink is the user experience firm for the world’s leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy for clients such as Amazon, Meta, Microsoft, NASA, Starbucks, and USAA. This opportunity is a part of Blink's Embedded practice which supports long-term opportunities with some of Blink’s largest client partners. - Duration: 6 months to start, high likelihood of extension / ongoing contract assig...
 - [Plan A Technologies: Executive in Residence – Venture Capital, Private Equity & Startup Ecosystem](https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393)  
   Himalayas | posted Dec 31 00:52 UTC | score 4 | **USD 200 to 200/hourly** | ai agent, automate, agents, ai
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
@@ -65,6 +60,11 @@ Updated 2026-12-31 19:01 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | 
   Check: budget unknown; check eligibility: Worldwide (check timezone)
   > You build the YesTonite mobile app with React Native, Expo and TypeScript. The Android app is live on Google Play, and the iPhone version is the next big step.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guide...
+- [Blink Interactive, Inc.: Senior UX Engineer](https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer)  
+  Himalayas | posted Dec 30 19:05 UTC | score 5 | **USD 165000 to 185000/annual** | agents, ai, problem: document assistant
+  Fit: 9 | document assistant; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Blink is the user experience firm for the world’s leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy for clients such as Amazon, Meta, Microsoft, NASA, Starbucks, and USAA. This opportunity is a part of Blink's Embedded practice which supports long-term opportunities with some of Blink’s largest client partners. - Duration: 6 months to start, high likelihood of extension / ongoing contract assig...
 - [Yestonite LTD: Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer)  
   Himalayas | posted Dec 28 22:55 UTC | score 4 | typescript, next.js, web app, react
   Fit: 8 | 
