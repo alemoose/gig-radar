@@ -91,38 +91,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/call-a-human/jobs/ai-engineer",
-      "source": "Himalayas",
-      "title": "Call a Human: AI Engineer",
-      "url": "https://himalayas.app/companies/call-a-human/jobs/ai-engineer",
-      "posted": "2026-12-30T20:03:28+00:00",
-      "body": "Your friends are tired of hearing about what you built with Claude. We want to see it.\nCall a Human gives companies their own fractional AI engineer, on call from inside Claude. You get to be that dedicated engineer for a group of our customers. They call you when they're stuck, have an idea, or want to talk through building internal tools, skills, automations and agents. Your job is to find the problem, sketch out the system, and build it with their team.\nWHAT YOU WILL BUILD\nCompany brains. Every new customer starts with one, built on top of HQ. It holds the full context of the business, so Claude, their agents, automations and workflows can actually use it\nSkills, plugins, automations, workflows and agents\nOperations, growth and marketing systems: lead research, outreach, scraping, sales enablement, CRMs and other internal tools\nConnections between the tools a company already uses\nTHIS IS YOU\nYou are fluent in Claude and Claude Code, and use them every day\nYou think in systems, and are comfortable running multiple agents at a time\nYou can take a vague wish, outline it, and ship a useful first version\nYou follow the top AI builders closely, and try what they share\nYou explain your work in clear, fluent spoken English\nTHE DEAL\nEarn up to $120K USD per year, plus performance bonuses\nStart part-time on a fractional basis, then scale up to full-time hours as we add customers\nIndependent contractor, paid twice a month, never by the hour\n100% remote, Monday to Friday, 9 to 5 US Eastern\nHOW WE HIRE\n1. A short application with recent projects and a 2-minute Loom video in English. No resume needed\n2. A call with our founder\n3. A paid trial with us\n4. You start getting customers\nOriginally posted on Himalayas",
-      "budget": "USD 1000 to 12000/monthly",
-      "score": 5,
-      "matched": [
-        "scraping",
-        "agents",
-        "claude",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 20,
-      "reasons": [
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: Worldwide (check timezone)"
-      ],
-      "aliases": [],
-      "location": "Worldwide (check timezone)",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/call-a-human/jobs/ai-engineer?utm_source=api",
-      "expires": "2027-01-29T17:51:54+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer",
       "source": "Himalayas",
       "title": "MSP Hire, Inc.: Senior IT & Cloud Solutions Engineer",
@@ -265,6 +233,38 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/call-a-human/jobs/ai-engineer",
+      "source": "Himalayas",
+      "title": "Call a Human: AI Engineer",
+      "url": "https://himalayas.app/companies/call-a-human/jobs/ai-engineer",
+      "posted": "2026-12-30T20:03:28+00:00",
+      "body": "Your friends are tired of hearing about what you built with Claude. We want to see it.\nCall a Human gives companies their own fractional AI engineer, on call from inside Claude. You get to be that dedicated engineer for a group of our customers. They call you when they're stuck, have an idea, or want to talk through building internal tools, skills, automations and agents. Your job is to find the problem, sketch out the system, and build it with their team.\nWHAT YOU WILL BUILD\nCompany brains. Every new customer starts with one, built on top of HQ. It holds the full context of the business, so Claude, their agents, automations and workflows can actually use it\nSkills, plugins, automations, workflows and agents\nOperations, growth and marketing systems: lead research, outreach, scraping, sales enablement, CRMs and other internal tools\nConnections between the tools a company already uses\nTHIS IS YOU\nYou are fluent in Claude and Claude Code, and use them every day\nYou think in systems, and are comfortable running multiple agents at a time\nYou can take a vague wish, outline it, and ship a useful first version\nYou follow the top AI builders closely, and try what they share\nYou explain your work in clear, fluent spoken English\nTHE DEAL\nEarn up to $120K USD per year, plus performance bonuses\nStart part-time on a fractional basis, then scale up to full-time hours as we add customers\nIndependent contractor, paid twice a month, never by the hour\n100% remote, Monday to Friday, 9 to 5 US Eastern\nHOW WE HIRE\n1. A short application with recent projects and a 2-minute Loom video in English. No resume needed\n2. A call with our founder\n3. A paid trial with us\n4. You start getting customers\nOriginally posted on Himalayas",
+      "budget": "USD 1000 to 12000/monthly",
+      "score": 5,
+      "matched": [
+        "scraping",
+        "agents",
+        "claude",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 14,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: Worldwide (check timezone)"
+      ],
+      "aliases": [],
+      "location": "Worldwide (check timezone)",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/call-a-human/jobs/ai-engineer?utm_source=api",
+      "expires": "2027-01-29T17:51:54+00:00",
       "imported": false,
       "date_basis": "posted"
     },

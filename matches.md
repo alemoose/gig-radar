@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-31 19:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 20:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2026-12-31 19:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 25 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Role: AI FullStack Engineer- .NET Duration: Long Term Location: United States- RemoteAbout the Role We are looking for an experienced Senior Full Stack Engineer with strong expertise in .NET, Next.js, and AI/LLM integration to join our engineering team. The ideal candidate will have experience building scalable applications, integrating LLMs into production systems, and designing event-driven architectures. We are particularly interested in engineers who actively use AI-powered development tools and agentic workflows to improve engineering productivity and help establish AI-first developmen...
-- [Call a Human: AI Engineer](https://himalayas.app/companies/call-a-human/jobs/ai-engineer)  
-  Himalayas | posted Dec 30 20:03 UTC | score 5 | **USD 1000 to 12000/monthly** | scraping, agents, claude, ai
-  Fit: 20 | budget stated, verify scope and currency
-  Check: check eligibility: Worldwide (check timezone)
-  > Your friends are tired of hearing about what you built with Claude. We want to see it. Call a Human gives companies their own fractional AI engineer, on call from inside Claude. You get to be that dedicated engineer for a group of our customers. They call you when they're stuck, have an idea, or want to talk through building internal tools, skills, automations and agents. Your job is to find the problem, sketch out the system, and build it with their team. WHAT YOU WILL BUILD Company brains. Every new customer starts with one, built on top of HQ. It holds the full context of the business, s...
 - [MSP Hire, Inc.: Senior IT & Cloud Solutions Engineer](https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer)  
   Himalayas | posted Dec 30 21:02 UTC | score 7 | **USD 50 to 60/hourly** | ai integration, automation, anthropic, automate, claude, openai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -40,6 +35,11 @@ Updated 2026-12-31 19:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 17 | explicit hiring intent; budget stated, verify scope and currency
   Check: low budget: lock scope in writing, 50% upfront; dollar currency unverified; seniority requirement needs review
   > Headquarters: United States About the team The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on. About the role We are looking for a Senior Backend Engineer who...
+- [Call a Human: AI Engineer](https://himalayas.app/companies/call-a-human/jobs/ai-engineer)  
+  Himalayas | posted Dec 30 20:03 UTC | score 5 | **USD 1000 to 12000/monthly** | scraping, agents, claude, ai
+  Fit: 14 | budget stated, verify scope and currency
+  Check: check eligibility: Worldwide (check timezone)
+  > Your friends are tired of hearing about what you built with Claude. We want to see it. Call a Human gives companies their own fractional AI engineer, on call from inside Claude. You get to be that dedicated engineer for a group of our customers. They call you when they're stuck, have an idea, or want to talk through building internal tools, skills, automations and agents. Your job is to find the problem, sketch out the system, and build it with their team. WHAT YOU WILL BUILD Company brains. Every new customer starts with one, built on top of HQ. It holds the full context of the business, s...
 - [Plan A Technologies: Executive in Residence – Venture Capital, Private Equity & Startup Ecosystem](https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393)  
   Himalayas | posted Dec 31 00:52 UTC | score 4 | **USD 200 to 200/hourly** | ai agent, automate, agents, ai
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
