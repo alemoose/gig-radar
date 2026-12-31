@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-31 21:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-31 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States
   > About Us Fondo is an all-in-one accounting platform built for startups, automating bookkeeping, taxes, and tax credits for 2,000+ high-growth companies. We combine powerful automation with expert, CPA-led accounting teams who know startups inside and out, helping founders stay compliant, maximize runway, and focus on growth. Our customers receive an average of $21K cash back from the IRS each year, with some receiving up to $500K. We’re a remote-first team headquartered in San Francisco, with our GTM team based in SF. Backed by Y Combinator, Money Forward, Liquid 2 Ventures, and Motley Fool...
-- [Scalify: Cold Email & LinkedIn Manager (Georgia) | B2B Lead Generation](https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation)  
-  Himalayas | posted Dec 28 22:55 UTC | score 7 | automation, claude, gpt, ai, problem: lead intake
-  Fit: 19 | lead intake; explicit hiring intent
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude. At Scalify we book meetings with B2B buyers through cold email and LinkedIn. We are looking for someone who has personally written and run both channels for campaigns targeting the UK or US market and can own the client relationship. You decide who to target, build and check lists, write the messages and follow-ups yourself, run both channels, watch email deliverability and make sure every positive reply gets a next step. You also speak with clients directly, report what is working and say what yo...
 - [Call a Human: AI Engineer](https://himalayas.app/companies/call-a-human/jobs/ai-engineer)  
   Himalayas | posted Dec 30 20:03 UTC | score 5 | **USD 1000 to 12000/monthly** | scraping, agents, claude, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -45,26 +40,11 @@ Updated 2026-12-31 21:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
-- [Yestonite LTD: Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer)  
-  Himalayas | posted Dec 28 22:55 UTC | score 5 | mobile app, postgresql, typescript, node.js, ai
-  Fit: 10 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries,...
-- [Yestonite LTD: Mobile App Developer](https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer)  
-  Himalayas | posted Dec 28 22:55 UTC | score 5 | app developer, react native, mobile app, typescript
-  Fit: 10 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > You build the YesTonite mobile app with React Native, Expo and TypeScript. The Android app is live on Google Play, and the iPhone version is the next big step.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guide...
 - [Blink Interactive, Inc.: Senior UX Engineer](https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer)  
   Himalayas | posted Dec 30 19:05 UTC | score 5 | **USD 165000 to 185000/annual** | agents, ai, problem: document assistant
   Fit: 9 | document assistant; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Blink is the user experience firm for the world’s leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy for clients such as Amazon, Meta, Microsoft, NASA, Starbucks, and USAA. This opportunity is a part of Blink's Embedded practice which supports long-term opportunities with some of Blink’s largest client partners. - Duration: 6 months to start, high likelihood of extension / ongoing contract assig...
-- [Yestonite LTD: Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer)  
-  Himalayas | posted Dec 28 22:55 UTC | score 4 | typescript, next.js, web app, react
-  Fit: 8 | 
-  Check: budget unknown; check eligibility: Worldwide (check timezone)
-  > You build what people see and touch on : the web app for members and the public pages that bring new people in. It is made with React, Next.js, TypeScript and Tailwind CSS, and it runs in 44 languages.About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and...
 - [Purple Squirrel Enterprises: Senior / Principal Security Consultant](https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant)  
   Himalayas | posted Dec 29 13:37 UTC | score 4 | **USD 120 to 140/hourly** | chatgpt, agents, prompt, ai
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
