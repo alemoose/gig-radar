@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2026-12-31 06:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2026-12-31 07:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -20,11 +20,6 @@ Updated 2026-12-31 06:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 20 | budget stated, verify scope and currency
   Check: check eligibility: Worldwide (check timezone)
   > Your friends are tired of hearing about what you built with Claude. We want to see it. Call a Human gives companies their own fractional AI engineer, on call from inside Claude. You get to be that dedicated engineer for a group of our customers. They call you when they're stuck, have an idea, or want to talk through building internal tools, skills, automations and agents. Your job is to find the problem, sketch out the system, and build it with their team. WHAT YOU WILL BUILD Company brains. Every new customer starts with one, built on top of HQ. It holds the full context of the business, s...
-- [Plan A Technologies: Executive in Residence – Venture Capital, Private Equity & Startup Ecosystem](https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393)  
-  Himalayas | posted Dec 31 00:52 UTC | score 4 | **USD 200 to 200/hourly** | ai agent, automate, agents, ai
-  Fit: 19 | posted within 6 hours; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > JOB OVERVIEW Plan A Technologies is seeking an Executive in Residence (EiR) with deep relationships across the venture capital, private equity, and technology startup ecosystems. This is a high-impact, flexible position designed for an experienced venture capitalist, private equity executive, startup founder, accelerator leader, or senior technology executive who has spent their career building relationships with entrepreneurs, investors, and high-growth technology companies. This role is roughly a 5 to 10 hour per week commitment, with a strong emphasis on strategic introductions and advis...
 - [MSP Hire, Inc.: Senior IT & Cloud Solutions Engineer](https://himalayas.app/companies/msp-hire-inc/jobs/senior-it-cloud-solutions-engineer)  
   Himalayas | posted Dec 30 21:02 UTC | score 7 | **USD 50 to 60/hourly** | ai integration, automation, anthropic, automate, claude, openai
   Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
@@ -55,6 +50,11 @@ Updated 2026-12-31 06:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | document assistant; explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Blink is the user experience firm for the world’s leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy for clients such as Amazon, Meta, Microsoft, NASA, Starbucks, and USAA. This opportunity is a part of Blink's Embedded practice which supports long-term opportunities with some of Blink’s largest client partners. - Duration: 6 months to start, high likelihood of extension / ongoing contract assig...
+- [Plan A Technologies: Executive in Residence – Venture Capital, Private Equity & Startup Ecosystem](https://himalayas.app/companies/plan-a-technologies/jobs/executive-in-residence-venture-capital-private-equity-startup-ecosystem-232152393)  
+  Himalayas | posted Dec 31 00:52 UTC | score 4 | **USD 200 to 200/hourly** | ai agent, automate, agents, ai
+  Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > JOB OVERVIEW Plan A Technologies is seeking an Executive in Residence (EiR) with deep relationships across the venture capital, private equity, and technology startup ecosystems. This is a high-impact, flexible position designed for an experienced venture capitalist, private equity executive, startup founder, accelerator leader, or senior technology executive who has spent their career building relationships with entrepreneurs, investors, and high-growth technology companies. This role is roughly a 5 to 10 hour per week commitment, with a strong emphasis on strategic introductions and advis...
 - [Yestonite LTD: Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer)  
   Himalayas | posted Dec 28 22:55 UTC | score 5 | mobile app, postgresql, typescript, node.js, ai
   Fit: 10 | 
