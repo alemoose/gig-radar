@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 20:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-01 20:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2027-01-01 20:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Role: AI FullStack Engineer- .NET Duration: Long Term Location: United States- RemoteAbout the Role We are looking for an experienced Senior Full Stack Engineer with strong expertise in .NET, Next.js, and AI/LLM integration to join our engineering team. The ideal candidate will have experience building scalable applications, integrating LLMs into production systems, and designing event-driven architectures. We are particularly interested in engineers who actively use AI-powered development tools and agentic workflows to improve engineering productivity and help establish AI-first developmen...
-- [Fondo: Event Data Coordinator (Contract)](https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract)  
-  Himalayas | posted Dec 29 20:09 UTC | score 5 | **USD 30 to 35/hourly** | google sheets, automation, airtable, claude, ai
-  Fit: 19 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About Us Fondo is an all-in-one accounting platform built for startups, automating bookkeeping, taxes, and tax credits for 2,000+ high-growth companies. We combine powerful automation with expert, CPA-led accounting teams who know startups inside and out, helping founders stay compliant, maximize runway, and focus on growth. Our customers receive an average of $21K cash back from the IRS each year, with some receiving up to $500K. We’re a remote-first team headquartered in San Francisco, with our GTM team based in SF. Backed by Y Combinator, Money Forward, Liquid 2 Ventures, and Motley Fool...
 - [OneForma: Malay Language QA Tester](https://himalayas.app/companies/oneforma/jobs/malay-language-qa-tester)  
   Himalayas | posted Dec 31 22:50 UTC | score 3 | **USD 25 to 25/hourly** | vector, rag, ai
   Fit: 16 | budget stated, verify scope and currency
