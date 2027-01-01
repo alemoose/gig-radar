@@ -224,40 +224,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/mechanical-engineer-fea-and-cad-ai-task-creation",
-      "source": "Himalayas",
-      "title": "G2i Inc.: Mechanical Engineer, FEA and CAD (AI Task Creation)",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/mechanical-engineer-fea-and-cad-ai-task-creation",
-      "posted": "2027-01-01T01:40:12+00:00",
-      "body": "Remote | Independent contractor | Competitive hourly payAbout the work\nG2i is looking for mechanical engineers who run FEA as part of their design work to write CAD design tasks for AI models. If you set loads and supports, and trust a result only after you check it, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do\nDesign original tasks based on real mechanical design problems\nWrite requirements that are specific enough for a program to check\nWrite the rubric for each task, with support from us on the grading code\nImprove your tasks with feedback from reviewers and engineers\nWho we're looking for\nYou have designed real assemblies or mechanisms to requirements, and sized gears, bearings, shafts or fasteners to a standard. Drafting or drawing-to-CAD experience on its own isn't enough\nYou can run FEA: set loads, supports and safety factors, and read stress and deflection results\nYou work in parametric CAD with assemblies (SolidWorks, CadQuery or FreeCAD)\nBachelor's degree in the field and 5+ years of experience\nClear written English\nNice to have\nPython\nGD&T / ASME Y14.5 inspection experience\nLightweight structures or mechanism design\nExperience working with AI coding agents\nExperience building tasks or benchmarks for AI\nHow it works\nApply with your resume, and add a portfolio link if you have one.\nIf your background fits, we'll email you a short questionnaire. In question 1, choose “CAD”.\nOur engineering team reviews your answers.\nIf you pass, you'll complete an identity check and sign a contract.\nPay is competitive, in US dollars. The work is fully remote and you set your own hours. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location.\nOriginally posted on Himalayas",
-      "budget": null,
-      "score": 4,
-      "matched": [
-        "agents",
-        "python",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 15,
-      "reasons": [
-        "posted within 6 hours",
-        "explicit hiring intent"
-      ],
-      "flags": [
-        "budget unknown",
-        "check eligibility: Canada, United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "Canada, United States",
-      "employment_type": "Contractor",
-      "currency": "",
-      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/mechanical-engineer-fea-and-cad-ai-task-creation?utm_source=api",
-      "expires": "2027-03-02T01:40:11+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract",
       "source": "Himalayas",
       "title": "Digital Reach Agency: Marketing Operations Technician - Contract",
@@ -423,6 +389,39 @@
       "currency": "",
       "apply_url": "",
       "expires": null,
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/mechanical-engineer-fea-and-cad-ai-task-creation",
+      "source": "Himalayas",
+      "title": "G2i Inc.: Mechanical Engineer, FEA and CAD (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/mechanical-engineer-fea-and-cad-ai-task-creation",
+      "posted": "2027-01-01T01:40:12+00:00",
+      "body": "Remote | Independent contractor | Competitive hourly payAbout the work\nG2i is looking for mechanical engineers who run FEA as part of their design work to write CAD design tasks for AI models. If you set loads and supports, and trust a result only after you check it, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do\nDesign original tasks based on real mechanical design problems\nWrite requirements that are specific enough for a program to check\nWrite the rubric for each task, with support from us on the grading code\nImprove your tasks with feedback from reviewers and engineers\nWho we're looking for\nYou have designed real assemblies or mechanisms to requirements, and sized gears, bearings, shafts or fasteners to a standard. Drafting or drawing-to-CAD experience on its own isn't enough\nYou can run FEA: set loads, supports and safety factors, and read stress and deflection results\nYou work in parametric CAD with assemblies (SolidWorks, CadQuery or FreeCAD)\nBachelor's degree in the field and 5+ years of experience\nClear written English\nNice to have\nPython\nGD&T / ASME Y14.5 inspection experience\nLightweight structures or mechanism design\nExperience working with AI coding agents\nExperience building tasks or benchmarks for AI\nHow it works\nApply with your resume, and add a portfolio link if you have one.\nIf your background fits, we'll email you a short questionnaire. In question 1, choose “CAD”.\nOur engineering team reviews your answers.\nIf you pass, you'll complete an identity check and sign a contract.\nPay is competitive, in US dollars. The work is fully remote and you set your own hours. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "agents",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 9,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Canada, United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Canada, United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/mechanical-engineer-fea-and-cad-ai-task-creation?utm_source=api",
+      "expires": "2027-03-02T01:40:11+00:00",
       "imported": false,
       "date_basis": "posted"
     },
