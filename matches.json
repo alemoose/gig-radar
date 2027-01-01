@@ -2,52 +2,6 @@
   "schema_version": 1,
   "gigs": [
     {
-      "id": "himalayas:https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net",
-      "source": "Himalayas",
-      "title": "TMS, LLC: AI FullStack Engineer- .NET",
-      "url": "https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net",
-      "posted": "2026-12-31T00:04:25+00:00",
-      "body": "Role: AI FullStack Engineer- .NET\nDuration: Long Term\nLocation: United States- RemoteAbout the Role\nWe are looking for an experienced Senior Full Stack Engineer with strong expertise in .NET, Next.js, and AI/LLM integration to join our engineering team.\nThe ideal candidate will have experience building scalable applications, integrating LLMs into production systems, and designing event-driven architectures.\nWe are particularly interested in engineers who actively use AI-powered development tools and agentic workflows to improve engineering productivity and help establish AI-first development practices across the team.Key Responsibilities\nDesign and develop scalable applications using C#, .NET, Next.js, React, and TypeScript.\nIntegrate LLM APIs such as OpenAI, Anthropic, and Azure OpenAI into production applications.\nBuild AI-powered workflows involving prompt engineering, streaming responses, response validation, hallucination management, and human-in-the-loop processes.\nLeverage AI development tools such as Claude Code, Cursor, and GitHub Copilot to accelerate software development.\nExplore and implement agentic AI workflows for coding, testing, debugging, and development automation.\nDesign and implement event-driven architectures using Azure Service Bus, RabbitMQ, or similar technologies.\nWork with Cosmos DB and other document-oriented databases.\nDrive architectural decisions and ensure applications are scalable, reliable, and maintainable.\nHelp establish AI-driven engineering practices and mentor other developers.\nRequired Skills & Experience\n8+ years of software engineering experience.\nStrong hands-on experience with C#, .NET, and ASP.NET Core.\nProven experience integrating LLM APIs (OpenAI, Anthropic, Azure OpenAI, or similar) into production applications.\nExperience with prompt engineering, streaming, structured outputs, hallucination mitigation, and human-in-the-loop workflows.\nAdvanced practical experience using AI coding tools such as Claude Code, Cursor, or GitHub Copilot.\nExperience with AI agents, agentic workflows, or LLM orchestration.\nStrong experience with Next.js, React, and TypeScript, including App Router, Server Components, and Server Actions.\nExperience with event-driven architecture and messaging technologies such as Azure Service Bus or RabbitMQ.\nHands-on experience with Cosmos DB, MongoDB, or similar document databases.\nStrong understanding of system design, software architecture, and distributed systems.\nNice to Have\nExperience with Azure cloud services.\nExperience with Semantic Kernel, LangChain, or similar frameworks.\nKnowledge of RAG, vector databases, and AI evaluation frameworks.\nExperience with Docker, Kubernetes, and CI/CD.\nIdeal Candidate\nWe are looking for someone who:\nHas built and deployed real-world LLM-powered applications, not just experimented with ChatGPT.\nActively uses AI coding agents and tools beyond basic code autocomplete.\nHas strong architectural thinking and can make independent technical decisions.\nHas deep expertise in the core technologies rather than superficial exposure to many tools.\nCan help the broader engineering team adopt AI-first development practices.\nAll your information will be kept confidential according to EEO guidelines.\nOriginally posted on Himalayas",
-      "budget": null,
-      "score": 17,
-      "matched": [
-        "automation",
-        "full stack",
-        "typescript",
-        "anthropic",
-        "langchain",
-        "chatgpt",
-        "next.js",
-        "agents",
-        "claude",
-        "openai",
-        "prompt",
-        "vector",
-        "react",
-        "llm",
-        "rag",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 25,
-      "reasons": [
-        "explicit hiring intent"
-      ],
-      "flags": [
-        "budget unknown",
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "",
-      "apply_url": "https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net?utm_source=api",
-      "expires": "2027-03-01T00:04:25+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/phillytech-co/jobs/senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-buil",
       "source": "Himalayas",
       "title": "PhillyTech.Co: Senior Platform / Applied AI Engineer | $90 to $105 per hour | Remote C2H | Buil",
@@ -87,6 +41,52 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/phillytech-co/jobs/senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-buil?utm_source=api",
       "expires": "2027-02-28T23:17:48+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net",
+      "source": "Himalayas",
+      "title": "TMS, LLC: AI FullStack Engineer- .NET",
+      "url": "https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net",
+      "posted": "2026-12-31T00:04:25+00:00",
+      "body": "Role: AI FullStack Engineer- .NET\nDuration: Long Term\nLocation: United States- RemoteAbout the Role\nWe are looking for an experienced Senior Full Stack Engineer with strong expertise in .NET, Next.js, and AI/LLM integration to join our engineering team.\nThe ideal candidate will have experience building scalable applications, integrating LLMs into production systems, and designing event-driven architectures.\nWe are particularly interested in engineers who actively use AI-powered development tools and agentic workflows to improve engineering productivity and help establish AI-first development practices across the team.Key Responsibilities\nDesign and develop scalable applications using C#, .NET, Next.js, React, and TypeScript.\nIntegrate LLM APIs such as OpenAI, Anthropic, and Azure OpenAI into production applications.\nBuild AI-powered workflows involving prompt engineering, streaming responses, response validation, hallucination management, and human-in-the-loop processes.\nLeverage AI development tools such as Claude Code, Cursor, and GitHub Copilot to accelerate software development.\nExplore and implement agentic AI workflows for coding, testing, debugging, and development automation.\nDesign and implement event-driven architectures using Azure Service Bus, RabbitMQ, or similar technologies.\nWork with Cosmos DB and other document-oriented databases.\nDrive architectural decisions and ensure applications are scalable, reliable, and maintainable.\nHelp establish AI-driven engineering practices and mentor other developers.\nRequired Skills & Experience\n8+ years of software engineering experience.\nStrong hands-on experience with C#, .NET, and ASP.NET Core.\nProven experience integrating LLM APIs (OpenAI, Anthropic, Azure OpenAI, or similar) into production applications.\nExperience with prompt engineering, streaming, structured outputs, hallucination mitigation, and human-in-the-loop workflows.\nAdvanced practical experience using AI coding tools such as Claude Code, Cursor, or GitHub Copilot.\nExperience with AI agents, agentic workflows, or LLM orchestration.\nStrong experience with Next.js, React, and TypeScript, including App Router, Server Components, and Server Actions.\nExperience with event-driven architecture and messaging technologies such as Azure Service Bus or RabbitMQ.\nHands-on experience with Cosmos DB, MongoDB, or similar document databases.\nStrong understanding of system design, software architecture, and distributed systems.\nNice to Have\nExperience with Azure cloud services.\nExperience with Semantic Kernel, LangChain, or similar frameworks.\nKnowledge of RAG, vector databases, and AI evaluation frameworks.\nExperience with Docker, Kubernetes, and CI/CD.\nIdeal Candidate\nWe are looking for someone who:\nHas built and deployed real-world LLM-powered applications, not just experimented with ChatGPT.\nActively uses AI coding agents and tools beyond basic code autocomplete.\nHas strong architectural thinking and can make independent technical decisions.\nHas deep expertise in the core technologies rather than superficial exposure to many tools.\nCan help the broader engineering team adopt AI-first development practices.\nAll your information will be kept confidential according to EEO guidelines.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 17,
+      "matched": [
+        "automation",
+        "full stack",
+        "typescript",
+        "anthropic",
+        "langchain",
+        "chatgpt",
+        "next.js",
+        "agents",
+        "claude",
+        "openai",
+        "prompt",
+        "vector",
+        "react",
+        "llm",
+        "rag",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 19,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/tms-llc/jobs/ai-fullstack-engineer-net?utm_source=api",
+      "expires": "2027-03-01T00:04:25+00:00",
       "imported": false,
       "date_basis": "posted"
     },
