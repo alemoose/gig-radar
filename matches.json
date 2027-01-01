@@ -190,74 +190,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation",
-      "source": "Himalayas",
-      "title": "G2i Inc.: Mechanism Design Engineer, CAD (AI Task Creation)",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation",
-      "posted": "2027-01-01T02:29:14+00:00",
-      "body": "Remote | Independent contractor | Competitive hourly payAbout the work\nG2i is looking for mechanism design engineers to write CAD design tasks for AI models. If you think about how parts move together, and where they clash, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do\nDesign original tasks based on real mechanical design problems\nWrite requirements that are specific enough for a program to check\nWrite the rubric for each task, with support from us on the grading code\nImprove your tasks with feedback from reviewers and engineers\nWho we're looking for\nYou have designed real assemblies or mechanisms to requirements, and sized gears, bearings, shafts or fasteners to a standard. Drafting or drawing-to-CAD experience on its own isn't enough\nYou can run FEA: set loads, supports and safety factors, and read stress and deflection results\nYou work in parametric CAD with assemblies (SolidWorks, CadQuery or FreeCAD)\nBachelor's degree in the field and 5+ years of experience\nClear written English\nNice to have\nPython\nGD&T / ASME Y14.5 inspection experience\nLightweight structures or mechanism design\nExperience working with AI coding agents\nExperience building tasks or benchmarks for AI\nHow it works\nApply with your resume, and add a portfolio link if you have one.\nIf your background fits, we'll email you a short questionnaire. In question 1, choose “CAD”.\nOur engineering team reviews your answers.\nIf you pass, you'll complete an identity check and sign a contract.\nPay is competitive, in US dollars. The work is fully remote and you set your own hours. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location.\nOriginally posted on Himalayas",
-      "budget": null,
-      "score": 4,
-      "matched": [
-        "agents",
-        "python",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 15,
-      "reasons": [
-        "posted within 6 hours",
-        "explicit hiring intent"
-      ],
-      "flags": [
-        "budget unknown",
-        "check eligibility: Canada, United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "Canada, United States",
-      "employment_type": "Contractor",
-      "currency": "",
-      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation?utm_source=api",
-      "expires": "2027-03-02T02:29:14+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract",
-      "source": "Himalayas",
-      "title": "Digital Reach Agency: Marketing Operations Technician - Contract",
-      "url": "https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract",
-      "posted": "2026-12-31T08:26:35+00:00",
-      "body": "Digital Reach Agency is a full-service digital marketing agency for B2B SaaS & Tech companies. We’re an enthusiastic, open-minded team of compassionate and talented people. Our company prides itself on the amazing people who are a part of our team – employee well-being is our priority, our work matters to us, we foster growth & learning in the workplace, and have implemented initiatives to ensure we’re engaging our team and empowering every member to succeed.\nWe are a 100% remote team spread across the US.The Role\nWe are looking for a Marketing Operations Technician Contractor to support our client, a global enterprise technology company, with day-to-day Marketo and Salesforce work. Applicants who are still building their marketing operations experience are welcome.Work You’ll Be Performing\nList imports. Check lists against the import template and confirm required fields, opt-in and lead source. Apply routing rules (Public Sector, Partner/MDF and C-level suppression), dedupe, import to Marketo and Salesforce campaigns, and confirm with the requester.\nSalesforce campaign creation. Follow our client’s naming conventions, parent campaigns and program types.\nEvent and webinar builds. Swoogo and Goldcast programs connected to Marketo and Salesforce: registration pages, invites, reminders, follow-up emails, email testing and scheduling.\nEmail builds and sends for campaign and webinar programs.\nFirst-level troubleshooting. Sync problems (for example, Goldcast registration status not reaching Salesforce), duplicate Marketo records or programs, and UTM capture.\nRequest triage and requester follow-up. Chase missing info, keep Jira tickets current, and close tickets out with confirmation links.\nAutomation support. Help test and adopt new automated workflows as our client launches them, and flag requests that could be automated.\nRequirements\nWorking hours: a consistent US business-hours schedule, Monday–Friday, anywhere from Pacific to Eastern time (for example, 9am–5pm PT or 9am–5pm ET). Staff does not need to be US-based, just able to work US hours. Note: list imports are not processed on Fridays, so Friday time goes to builds and backlog.\nRequired technical skills: Marketo (imports, programs, emails, smart lists), Salesforce campaigns, Swoogo and Goldcast integrations, and lead routing and opt-in rules. Spanish or Portuguese is a plus for LATAM programs.\nOther requirements: Organized, detail-oriented, timely communication. Flexible availability, as this will require fast turnarounds.\nWeekly calls: Able to join calls every week with us and the client.\nYour Team\nYou’ll be primarily working with the MOPs team.Position\nContractor, 15–40 hours per week (hours will vary based on needs)Location\nRemote. Any location is fine, as long as you can work US business hours. We prefer candidates in the Western Hemisphere, including South America.Compensation\n$35–$50 USD per hour, depending on experience\nIf you are excited about contributing in a large way to a company that cares deeply about understanding our clients’ problems and transforming their ideas into reality, we’d love to talk to you.\nDigital Reach is committed to diversity in its workforce. We are an equal employment opportunity employer and consider qualified applicants without regard to gender, sexual orientation, gender identity, race, veteran or disability status.Requirements\nWorking hours: a consistent US business-hours schedule, Monday–Friday, anywhere from Pacific to Eastern time (for example, 9am–5pm PT or 9am–5pm ET). Staff does not need to be US-based, just able to work US hours. Note: list imports are not processed on Fridays, so Friday time goes to builds and backlog.\nRequired technical skills: Marketo (imports, programs, emails, smart lists), Salesforce campaigns, Swoogo and Goldcast integrations, and lead routing and opt-in rules. Spanish or Portuguese is a plus for LATAM programs.\nOther requirements: Organized, detail-oriented, timely communication. Flexible availability, as this will require fast turnarounds.\nWeekly calls: Able to join calls every week with us and the client.\nOriginally posted on Himalayas",
-      "budget": "USD 35 to 50/hourly",
-      "score": 5,
-      "matched": [
-        "automation",
-        "saas",
-        "problem: lead intake"
-      ],
-      "queue": "contract",
-      "priority": 15,
-      "reasons": [
-        "lead intake",
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract?utm_source=api",
-      "expires": "2027-03-01T08:26:34+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/call-a-human/jobs/ai-engineer",
       "source": "Himalayas",
       "title": "Call a Human: AI Engineer",
@@ -393,6 +325,39 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation",
+      "source": "Himalayas",
+      "title": "G2i Inc.: Mechanism Design Engineer, CAD (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation",
+      "posted": "2027-01-01T02:29:14+00:00",
+      "body": "Remote | Independent contractor | Competitive hourly payAbout the work\nG2i is looking for mechanism design engineers to write CAD design tasks for AI models. If you think about how parts move together, and where they clash, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do\nDesign original tasks based on real mechanical design problems\nWrite requirements that are specific enough for a program to check\nWrite the rubric for each task, with support from us on the grading code\nImprove your tasks with feedback from reviewers and engineers\nWho we're looking for\nYou have designed real assemblies or mechanisms to requirements, and sized gears, bearings, shafts or fasteners to a standard. Drafting or drawing-to-CAD experience on its own isn't enough\nYou can run FEA: set loads, supports and safety factors, and read stress and deflection results\nYou work in parametric CAD with assemblies (SolidWorks, CadQuery or FreeCAD)\nBachelor's degree in the field and 5+ years of experience\nClear written English\nNice to have\nPython\nGD&T / ASME Y14.5 inspection experience\nLightweight structures or mechanism design\nExperience working with AI coding agents\nExperience building tasks or benchmarks for AI\nHow it works\nApply with your resume, and add a portfolio link if you have one.\nIf your background fits, we'll email you a short questionnaire. In question 1, choose “CAD”.\nOur engineering team reviews your answers.\nIf you pass, you'll complete an identity check and sign a contract.\nPay is competitive, in US dollars. The work is fully remote and you set your own hours. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "agents",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 9,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Canada, United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Canada, United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation?utm_source=api",
+      "expires": "2027-03-02T02:29:14+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/mechanical-engineer-fea-and-cad-ai-task-creation",
       "source": "Himalayas",
       "title": "G2i Inc.: Mechanical Engineer, FEA and CAD (AI Task Creation)",
@@ -488,6 +453,40 @@
       "currency": "",
       "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation?utm_source=api",
       "expires": "2027-03-02T00:45:39+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract",
+      "source": "Himalayas",
+      "title": "Digital Reach Agency: Marketing Operations Technician - Contract",
+      "url": "https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract",
+      "posted": "2026-12-31T08:26:35+00:00",
+      "body": "Digital Reach Agency is a full-service digital marketing agency for B2B SaaS & Tech companies. We’re an enthusiastic, open-minded team of compassionate and talented people. Our company prides itself on the amazing people who are a part of our team – employee well-being is our priority, our work matters to us, we foster growth & learning in the workplace, and have implemented initiatives to ensure we’re engaging our team and empowering every member to succeed.\nWe are a 100% remote team spread across the US.The Role\nWe are looking for a Marketing Operations Technician Contractor to support our client, a global enterprise technology company, with day-to-day Marketo and Salesforce work. Applicants who are still building their marketing operations experience are welcome.Work You’ll Be Performing\nList imports. Check lists against the import template and confirm required fields, opt-in and lead source. Apply routing rules (Public Sector, Partner/MDF and C-level suppression), dedupe, import to Marketo and Salesforce campaigns, and confirm with the requester.\nSalesforce campaign creation. Follow our client’s naming conventions, parent campaigns and program types.\nEvent and webinar builds. Swoogo and Goldcast programs connected to Marketo and Salesforce: registration pages, invites, reminders, follow-up emails, email testing and scheduling.\nEmail builds and sends for campaign and webinar programs.\nFirst-level troubleshooting. Sync problems (for example, Goldcast registration status not reaching Salesforce), duplicate Marketo records or programs, and UTM capture.\nRequest triage and requester follow-up. Chase missing info, keep Jira tickets current, and close tickets out with confirmation links.\nAutomation support. Help test and adopt new automated workflows as our client launches them, and flag requests that could be automated.\nRequirements\nWorking hours: a consistent US business-hours schedule, Monday–Friday, anywhere from Pacific to Eastern time (for example, 9am–5pm PT or 9am–5pm ET). Staff does not need to be US-based, just able to work US hours. Note: list imports are not processed on Fridays, so Friday time goes to builds and backlog.\nRequired technical skills: Marketo (imports, programs, emails, smart lists), Salesforce campaigns, Swoogo and Goldcast integrations, and lead routing and opt-in rules. Spanish or Portuguese is a plus for LATAM programs.\nOther requirements: Organized, detail-oriented, timely communication. Flexible availability, as this will require fast turnarounds.\nWeekly calls: Able to join calls every week with us and the client.\nYour Team\nYou’ll be primarily working with the MOPs team.Position\nContractor, 15–40 hours per week (hours will vary based on needs)Location\nRemote. Any location is fine, as long as you can work US business hours. We prefer candidates in the Western Hemisphere, including South America.Compensation\n$35–$50 USD per hour, depending on experience\nIf you are excited about contributing in a large way to a company that cares deeply about understanding our clients’ problems and transforming their ideas into reality, we’d love to talk to you.\nDigital Reach is committed to diversity in its workforce. We are an equal employment opportunity employer and consider qualified applicants without regard to gender, sexual orientation, gender identity, race, veteran or disability status.Requirements\nWorking hours: a consistent US business-hours schedule, Monday–Friday, anywhere from Pacific to Eastern time (for example, 9am–5pm PT or 9am–5pm ET). Staff does not need to be US-based, just able to work US hours. Note: list imports are not processed on Fridays, so Friday time goes to builds and backlog.\nRequired technical skills: Marketo (imports, programs, emails, smart lists), Salesforce campaigns, Swoogo and Goldcast integrations, and lead routing and opt-in rules. Spanish or Portuguese is a plus for LATAM programs.\nOther requirements: Organized, detail-oriented, timely communication. Flexible availability, as this will require fast turnarounds.\nWeekly calls: Able to join calls every week with us and the client.\nOriginally posted on Himalayas",
+      "budget": "USD 35 to 50/hourly",
+      "score": 5,
+      "matched": [
+        "automation",
+        "saas",
+        "problem: lead intake"
+      ],
+      "queue": "contract",
+      "priority": 9,
+      "reasons": [
+        "lead intake",
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract?utm_source=api",
+      "expires": "2027-03-01T08:26:34+00:00",
       "imported": false,
       "date_basis": "posted"
     },

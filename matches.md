@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 07:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-01 08:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -30,16 +30,6 @@ Updated 2027-01-01 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
   > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for engineers who design lightweight structures to write CAD design tasks for AI models. If you know how to take weight out of a part and still carry the load, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design pr...
-- [G2i Inc.: Mechanism Design Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation)  
-  Himalayas | posted Jan 01 02:29 UTC | score 4 | agents, python, ai
-  Fit: 15 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
-  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for mechanism design engineers to write CAD design tasks for AI models. If you think about how parts move together, and where they clash, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design problems Write requireme...
-- [Digital Reach Agency: Marketing Operations Technician - Contract](https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract)  
-  Himalayas | posted Dec 31 08:26 UTC | score 5 | **USD 35 to 50/hourly** | automation, saas, problem: lead intake
-  Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Digital Reach Agency is a full-service digital marketing agency for B2B SaaS & Tech companies. We’re an enthusiastic, open-minded team of compassionate and talented people. Our company prides itself on the amazing people who are a part of our team – employee well-being is our priority, our work matters to us, we foster growth & learning in the workplace, and have implemented initiatives to ensure we’re engaging our team and empowering every member to succeed. We are a 100% remote team spread across the US.The Role We are looking for a Marketing Operations Technician Contractor to support ou...
 - [Call a Human: AI Engineer](https://himalayas.app/companies/call-a-human/jobs/ai-engineer)  
   Himalayas | posted Dec 30 20:03 UTC | score 5 | **USD 1000 to 12000/monthly** | scraping, agents, claude, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -60,6 +50,11 @@ Updated 2027-01-01 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
+- [G2i Inc.: Mechanism Design Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation)  
+  Himalayas | posted Jan 01 02:29 UTC | score 4 | agents, python, ai
+  Fit: 9 | explicit hiring intent
+  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
+  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for mechanism design engineers to write CAD design tasks for AI models. If you think about how parts move together, and where they clash, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design problems Write requireme...
 - [G2i Inc.: Mechanical Engineer, FEA and CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/mechanical-engineer-fea-and-cad-ai-task-creation)  
   Himalayas | posted Jan 01 01:40 UTC | score 4 | agents, python, ai
   Fit: 9 | explicit hiring intent
@@ -75,6 +70,11 @@ Updated 2027-01-01 07:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 9 | explicit hiring intent
   Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
   > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for machine design engineers who work in SolidWorks or another parametric CAD tool to write CAD design tasks for AI models. If you size gears, bearings, shafts or fasteners to a standard, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based...
+- [Digital Reach Agency: Marketing Operations Technician - Contract](https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract)  
+  Himalayas | posted Dec 31 08:26 UTC | score 5 | **USD 35 to 50/hourly** | automation, saas, problem: lead intake
+  Fit: 9 | lead intake; explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Digital Reach Agency is a full-service digital marketing agency for B2B SaaS & Tech companies. We’re an enthusiastic, open-minded team of compassionate and talented people. Our company prides itself on the amazing people who are a part of our team – employee well-being is our priority, our work matters to us, we foster growth & learning in the workplace, and have implemented initiatives to ensure we’re engaging our team and empowering every member to succeed. We are a 100% remote team spread across the US.The Role We are looking for a Marketing Operations Technician Contractor to support ou...
 - [Blink Interactive, Inc.: Senior UX Engineer](https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer)  
   Himalayas | posted Dec 30 19:05 UTC | score 5 | **USD 165000 to 185000/annual** | agents, ai, problem: document assistant
   Fit: 9 | document assistant; explicit hiring intent; budget stated, verify scope and currency
