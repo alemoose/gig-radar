@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 13:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-01 16:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -90,11 +90,6 @@ Updated 2027-01-01 13:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Overview Beech Valley is seeking experienced customer success operations professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real customer success operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic customer success operations problems based on your own wor...
-- [Beech Valley Solutions: Sales Commissions Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/sales-commissions-expert-ai-training)  
-  Himalayas | posted Dec 29 15:45 UTC | score 3 | **USD 45 to 65/hourly** | saas, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview Beech Valley is seeking experienced sales commissions and incentive compensation professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales compensation work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic sales compensation problems based on your own work...
 - [Mercor: Full Stack Engineer - Fully Remote | Upto $130/hr](https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr)  
   Himalayas | posted Dec 30 02:33 UTC | score 5 | **USD 80 to 130/hourly** | full stack, full-stack, python, ai
   Fit: 4 | budget stated, verify scope and currency

@@ -590,38 +590,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/beech-valley-solutions/jobs/sales-commissions-expert-ai-training",
-      "source": "Himalayas",
-      "title": "Beech Valley Solutions: Sales Commissions Expert - AI Training",
-      "url": "https://himalayas.app/companies/beech-valley-solutions/jobs/sales-commissions-expert-ai-training",
-      "posted": "2026-12-29T15:45:50+00:00",
-      "body": "Overview\nBeech Valley is seeking experienced sales commissions and incentive compensation professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real sales compensation work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do\nWrite realistic sales compensation problems based on your own work experience: administering comp plans, calculating commissions against quotas, resolving disputes and booking commission accruals\nDefine what a correct, complete answer looks like for each problem\nBuild grading criteria that separate strong answers from weak ones\nReview AI model responses and explain where they fall short\nWhat We're Looking For\n5+ years of sales commissions or incentive compensation experience, ideally at a software or SaaS company\nHands-on experience calculating commission payouts, handling plan exceptions and disputes, and preparing commission accruals\nExperience with commission tools such as Xactly, CaptivateIQ, Spiff or Varicent, and with Salesforce\nClear, precise written communication\nAvailable 10 to 20 hours per week, starting immediately\nResident of the United States\nNext Steps\nQualified applicants will receive a link to a short AI interview. Most people who complete it are invited to a paid written assessment of about 10 hours, and those who pass are offered ongoing work.Why Beech Valley?\nFlexibility: Accept and reject projects to fit your life and goals\nCompensation: Get paid for every hour you work\nGrowth: Build your network and expand your skill set across exciting clients and projects\nSalary: $45 – $65 / hour\nOriginally posted on Himalayas",
-      "budget": "USD 45 to 65/hourly",
-      "score": 3,
-      "matched": [
-        "saas",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 5,
-      "reasons": [
-        "explicit hiring intent",
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/beech-valley-solutions/jobs/sales-commissions-expert-ai-training?utm_source=api",
-      "expires": "2027-02-27T15:45:49+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr",
       "source": "Himalayas",
       "title": "Mercor: Full Stack Engineer - Fully Remote | Upto $130/hr",
