@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 20:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-01 23:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -15,11 +15,6 @@ Updated 2027-01-01 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 19 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Role: AI FullStack Engineer- .NET Duration: Long Term Location: United States- RemoteAbout the Role We are looking for an experienced Senior Full Stack Engineer with strong expertise in .NET, Next.js, and AI/LLM integration to join our engineering team. The ideal candidate will have experience building scalable applications, integrating LLMs into production systems, and designing event-driven architectures. We are particularly interested in engineers who actively use AI-powered development tools and agentic workflows to improve engineering productivity and help establish AI-first developmen...
-- [OneForma: Malay Language QA Tester](https://himalayas.app/companies/oneforma/jobs/malay-language-qa-tester)  
-  Himalayas | posted Dec 31 22:50 UTC | score 3 | **USD 25 to 25/hourly** | vector, rag, ai
-  Fit: 16 | budget stated, verify scope and currency
-  Check: check eligibility: United States
-  > About Centific Centific is a frontier AI data foundry that curates diverse, high-quality data, using our purpose-built technology platforms to empower the Magnificent Seven and our enterprise clients with safe, scalable AI deployment. Our team includes more than 150 PhDs and data scientists, along with more than 4,000 AI practitioners and engineers. We harness the power of an integrated solution ecosystem—comprising industry-leading partnerships and 1.8 million vertical domain experts in more than 230 markets—to create contextual, multilingual, pre-trained datasets; fine-tuned, industry-spe...
 - [Call a Human: AI Engineer](https://himalayas.app/companies/call-a-human/jobs/ai-engineer)  
   Himalayas | posted Dec 30 20:03 UTC | score 5 | **USD 1000 to 12000/monthly** | scraping, agents, claude, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -30,11 +25,11 @@ Updated 2027-01-01 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Remote (United States) | Part-time W-2, 30 hrs/week, with a path to full-time | $50–$60/hour If you're the engineer who can lock down a Microsoft 365 tenant in the morning, build a Power Automate flow after lunch, and still happily help a user who can't get into Outlook, keep reading. Rapha Technologies is a growing managed IT, cybersecurity, cloud, AI integration and business process automation firm. We're looking for a senior technical generalist to take on client-facing technical delivery across multiple client environments, working directly with our leadership. This isn't a help desk-on...
-- [Capella Space: Technical Talent Partner (Contract)](https://himalayas.app/companies/capella-space/jobs/technical-talent-partner-contract)  
-  Himalayas | posted Dec 31 22:45 UTC | score 5 | automation, chatgpt, claude, gemini, ai
-  Fit: 11 | explicit hiring intent
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > The Role We are looking for a Technical Talent Partner to join IonQ's Talent Acquisition team and hire the engineers who build our systems, across both hardware and software. You will partner with engineering and research leaders to recruit electrical, optical, mechanical and systems engineers; software, firmware and infrastructure engineers; and physicists, PhD graduates and postdoctoral researchers. Many of them are rare, passive, and in demand across quantum, semiconductor, photonics, aerospace and the wider technology industry. This is a full-cycle role for a Talent Partner who can move...
+- [OneForma: Malay Language QA Tester](https://himalayas.app/companies/oneforma/jobs/malay-language-qa-tester)  
+  Himalayas | posted Dec 31 22:50 UTC | score 3 | **USD 25 to 25/hourly** | vector, rag, ai
+  Fit: 10 | budget stated, verify scope and currency
+  Check: check eligibility: United States
+  > About Centific Centific is a frontier AI data foundry that curates diverse, high-quality data, using our purpose-built technology platforms to empower the Magnificent Seven and our enterprise clients with safe, scalable AI deployment. Our team includes more than 150 PhDs and data scientists, along with more than 4,000 AI practitioners and engineers. We harness the power of an integrated solution ecosystem—comprising industry-leading partnerships and 1.8 million vertical domain experts in more than 230 markets—to create contextual, multilingual, pre-trained datasets; fine-tuned, industry-spe...
 - [Thomson Reuters: Implementation Consultant, HighQ](https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
   We Work Remotely | posted Dec 30 15:15 UTC | score 3 | **$74,200** | full-stack, saas, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -80,6 +75,11 @@ Updated 2027-01-01 20:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > JOB OVERVIEW Plan A Technologies is seeking an Executive in Residence (EiR) with deep relationships across the venture capital, private equity, and technology startup ecosystems. This is a high-impact, flexible position designed for an experienced venture capitalist, private equity executive, startup founder, accelerator leader, or senior technology executive who has spent their career building relationships with entrepreneurs, investors, and high-growth technology companies. This role is roughly a 5 to 10 hour per week commitment, with a strong emphasis on strategic introductions and advis...
+- [Capella Space: Technical Talent Partner (Contract)](https://himalayas.app/companies/capella-space/jobs/technical-talent-partner-contract)  
+  Himalayas | posted Dec 31 22:45 UTC | score 5 | automation, chatgpt, claude, gemini, ai
+  Fit: 5 | explicit hiring intent
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > The Role We are looking for a Technical Talent Partner to join IonQ's Talent Acquisition team and hire the engineers who build our systems, across both hardware and software. You will partner with engineering and research leaders to recruit electrical, optical, mechanical and systems engineers; software, firmware and infrastructure engineers; and physicists, PhD graduates and postdoctoral researchers. Many of them are rare, passive, and in demand across quantum, semiconductor, photonics, aerospace and the wider technology industry. This is a full-cycle role for a Talent Partner who can move...
 - [Beech Valley Solutions: Customer Success Operations Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training)  
   Himalayas | posted Dec 30 00:09 UTC | score 3 | **USD 40 to 60/hourly** | saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
