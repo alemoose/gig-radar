@@ -292,40 +292,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation",
-      "source": "Himalayas",
-      "title": "G2i Inc.: Machine Design Engineer, SolidWorks (AI Task Creation)",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation",
-      "posted": "2027-01-01T00:45:39+00:00",
-      "body": "Remote | Independent contractor | Competitive hourly payAbout the work\nG2i is looking for machine design engineers who work in SolidWorks or another parametric CAD tool to write CAD design tasks for AI models. If you size gears, bearings, shafts or fasteners to a standard, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do\nDesign original tasks based on real mechanical design problems\nWrite requirements that are specific enough for a program to check\nWrite the rubric for each task, with support from us on the grading code\nImprove your tasks with feedback from reviewers and engineers\nWho we're looking for\nYou have designed real assemblies or mechanisms to requirements, and sized gears, bearings, shafts or fasteners to a standard. Drafting or drawing-to-CAD experience on its own isn't enough\nYou can run FEA: set loads, supports and safety factors, and read stress and deflection results\nYou work in parametric CAD with assemblies (SolidWorks, CadQuery or FreeCAD)\nBachelor's degree in the field and 5+ years of experience\nClear written English\nNice to have\nPython\nGD&T / ASME Y14.5 inspection experience\nLightweight structures or mechanism design\nExperience working with AI coding agents\nExperience building tasks or benchmarks for AI\nHow it works\nApply with your resume, and add a portfolio link if you have one.\nIf your background fits, we'll email you a short questionnaire. In question 1, choose “CAD”.\nOur engineering team reviews your answers.\nIf you pass, you'll complete an identity check and sign a contract.\nPay is competitive, in US dollars. The work is fully remote and you set your own hours. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location.\nOriginally posted on Himalayas",
-      "budget": null,
-      "score": 4,
-      "matched": [
-        "agents",
-        "python",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 15,
-      "reasons": [
-        "posted within 6 hours",
-        "explicit hiring intent"
-      ],
-      "flags": [
-        "budget unknown",
-        "check eligibility: Canada, United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "Canada, United States",
-      "employment_type": "Contractor",
-      "currency": "",
-      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation?utm_source=api",
-      "expires": "2027-03-02T00:45:39+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract",
       "source": "Himalayas",
       "title": "Digital Reach Agency: Marketing Operations Technician - Contract",
@@ -495,6 +461,39 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation",
+      "source": "Himalayas",
+      "title": "G2i Inc.: Machine Design Engineer, SolidWorks (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation",
+      "posted": "2027-01-01T00:45:39+00:00",
+      "body": "Remote | Independent contractor | Competitive hourly payAbout the work\nG2i is looking for machine design engineers who work in SolidWorks or another parametric CAD tool to write CAD design tasks for AI models. If you size gears, bearings, shafts or fasteners to a standard, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do\nDesign original tasks based on real mechanical design problems\nWrite requirements that are specific enough for a program to check\nWrite the rubric for each task, with support from us on the grading code\nImprove your tasks with feedback from reviewers and engineers\nWho we're looking for\nYou have designed real assemblies or mechanisms to requirements, and sized gears, bearings, shafts or fasteners to a standard. Drafting or drawing-to-CAD experience on its own isn't enough\nYou can run FEA: set loads, supports and safety factors, and read stress and deflection results\nYou work in parametric CAD with assemblies (SolidWorks, CadQuery or FreeCAD)\nBachelor's degree in the field and 5+ years of experience\nClear written English\nNice to have\nPython\nGD&T / ASME Y14.5 inspection experience\nLightweight structures or mechanism design\nExperience working with AI coding agents\nExperience building tasks or benchmarks for AI\nHow it works\nApply with your resume, and add a portfolio link if you have one.\nIf your background fits, we'll email you a short questionnaire. In question 1, choose “CAD”.\nOur engineering team reviews your answers.\nIf you pass, you'll complete an identity check and sign a contract.\nPay is competitive, in US dollars. The work is fully remote and you set your own hours. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "agents",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 9,
+      "reasons": [
+        "explicit hiring intent"
+      ],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Canada, United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Canada, United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation?utm_source=api",
+      "expires": "2027-03-02T00:45:39+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer",
       "source": "Himalayas",
       "title": "Blink Interactive, Inc.: Senior UX Engineer",
@@ -597,38 +596,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer",
-      "source": "Himalayas",
-      "title": "VivSoft Technologies: Senior Java Developer",
-      "url": "https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer",
-      "posted": "2026-12-31T06:45:53+00:00",
-      "body": "Job Title: Senior Java Developer\nLocation: Remote\nClearance: Secret clearance\nType: Contract-to-Hire / Full-time, W2\nSalary: $115,000 to $140,000\nAbout VivSoft:\nVivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We are a diverse team of innovators focused on creating open, scalable, and automated solutions that drive digital transformation in federal space. Our work culture fosters collaboration, creativity, and continuous learning.\nJob Summary\nWe are seeking an experienced Senior Java Developer to develop, architect, and support Java-based application features for the CON-IT platform under the Synergy project. The ideal candidate will have strong hands-on Java development expertise, experience designing complex technical solutions, and the ability to independently drive solutions from design through testing and deployment.\nThe successful candidate will be responsible for developing scalable and reliable technical solutions that meet functional and technical requirements while considering projected user demand, application performance, and existing infrastructure constraints.\nKey Responsibilities\nDevelop, enhance, and support Java-based application features for the CON-IT platform.\nDesign and architect complex technical solutions that meet functional and technical requirements.\nIndependently develop and implement technical solutions with minimal supervision.\nEvaluate projected user volumes and application demands to ensure solutions are appropriately sized.\nDesign solutions that operate effectively within existing infrastructure constraints.\nDefine technical approaches and strategies for solution design, testing, and deployment.\nEnsure solutions meet performance, scalability, reliability, and operational requirements.\nClearly communicate technical designs, implementation approaches, testing strategies, and deployment decisions.\nRequired Qualifications\nU.S. Citizenship is required.\nMore than 7 years of hands-on experience in software development and architecture of complex technical solutions; OR at least 5 years of comparable experience with an active DoD Secret or Top Secret security clearance.\nDeep, hands-on knowledge and proficiency in Java development.\nDemonstrated experience developing and architecting complex technical solutions.\nAbility to independently design, develop, test, and deploy technical solutions.\nExperience designing solutions to support projected user volumes and application demands within existing infrastructure constraints.\nStrong technical problem-solving skills and the ability to explain design, testing, and deployment approaches and the reasoning behind technical decisions.\nAbility to work independently and take ownership of technical deliverables from design through deployment.\nSuccessful completion of a background check before starting employment and a required federal background investigation.\nPreferred Qualifications\nExperience with TypeScript and modern web front-end development.\nFamiliarity with JavaScript and full-stack development.\nExperience with database technologies and cloud platforms.\nExposure to additional technologies relevant to software development and architecture.\nExisting USDA security clearance or another active federal security clearance.\nBenefits:\nComprehensive Medical, Dental, and Vision Plans (Healthcare benefits are 100% employer-paid for employees only)\nLife Insurance\nPaid Time Off (Flexible/Combined PTO, Bereavement Leave, 11 Company-Paid Holidays)\n401K Retirement Plan with employer match\nProfessional Development Training Reimbursement\nOriginally posted on Himalayas",
-      "budget": "USD 115000 to 140000/annual",
-      "score": 3,
-      "matched": [
-        "full-stack",
-        "javascript",
-        "typescript"
-      ],
-      "queue": "contract",
-      "priority": 6,
-      "reasons": [
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Temporary",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer?utm_source=api",
-      "expires": "2027-03-01T06:45:53+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training",
       "source": "Himalayas",
       "title": "Beech Valley Solutions: Customer Success Operations Expert - AI Training",
@@ -722,6 +689,38 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr?utm_source=api",
       "expires": "2027-02-28T02:33:11+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer",
+      "source": "Himalayas",
+      "title": "VivSoft Technologies: Senior Java Developer",
+      "url": "https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer",
+      "posted": "2026-12-31T06:45:53+00:00",
+      "body": "Job Title: Senior Java Developer\nLocation: Remote\nClearance: Secret clearance\nType: Contract-to-Hire / Full-time, W2\nSalary: $115,000 to $140,000\nAbout VivSoft:\nVivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We are a diverse team of innovators focused on creating open, scalable, and automated solutions that drive digital transformation in federal space. Our work culture fosters collaboration, creativity, and continuous learning.\nJob Summary\nWe are seeking an experienced Senior Java Developer to develop, architect, and support Java-based application features for the CON-IT platform under the Synergy project. The ideal candidate will have strong hands-on Java development expertise, experience designing complex technical solutions, and the ability to independently drive solutions from design through testing and deployment.\nThe successful candidate will be responsible for developing scalable and reliable technical solutions that meet functional and technical requirements while considering projected user demand, application performance, and existing infrastructure constraints.\nKey Responsibilities\nDevelop, enhance, and support Java-based application features for the CON-IT platform.\nDesign and architect complex technical solutions that meet functional and technical requirements.\nIndependently develop and implement technical solutions with minimal supervision.\nEvaluate projected user volumes and application demands to ensure solutions are appropriately sized.\nDesign solutions that operate effectively within existing infrastructure constraints.\nDefine technical approaches and strategies for solution design, testing, and deployment.\nEnsure solutions meet performance, scalability, reliability, and operational requirements.\nClearly communicate technical designs, implementation approaches, testing strategies, and deployment decisions.\nRequired Qualifications\nU.S. Citizenship is required.\nMore than 7 years of hands-on experience in software development and architecture of complex technical solutions; OR at least 5 years of comparable experience with an active DoD Secret or Top Secret security clearance.\nDeep, hands-on knowledge and proficiency in Java development.\nDemonstrated experience developing and architecting complex technical solutions.\nAbility to independently design, develop, test, and deploy technical solutions.\nExperience designing solutions to support projected user volumes and application demands within existing infrastructure constraints.\nStrong technical problem-solving skills and the ability to explain design, testing, and deployment approaches and the reasoning behind technical decisions.\nAbility to work independently and take ownership of technical deliverables from design through deployment.\nSuccessful completion of a background check before starting employment and a required federal background investigation.\nPreferred Qualifications\nExperience with TypeScript and modern web front-end development.\nFamiliarity with JavaScript and full-stack development.\nExperience with database technologies and cloud platforms.\nExposure to additional technologies relevant to software development and architecture.\nExisting USDA security clearance or another active federal security clearance.\nBenefits:\nComprehensive Medical, Dental, and Vision Plans (Healthcare benefits are 100% employer-paid for employees only)\nLife Insurance\nPaid Time Off (Flexible/Combined PTO, Bereavement Leave, 11 Company-Paid Holidays)\n401K Retirement Plan with employer match\nProfessional Development Training Reimbursement\nOriginally posted on Himalayas",
+      "budget": "USD 115000 to 140000/annual",
+      "score": 3,
+      "matched": [
+        "full-stack",
+        "javascript",
+        "typescript"
+      ],
+      "queue": "contract",
+      "priority": 0,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Temporary",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer?utm_source=api",
+      "expires": "2027-03-01T06:45:53+00:00",
       "imported": false,
       "date_basis": "posted"
     },

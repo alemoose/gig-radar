@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 05:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-01 07:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -45,11 +45,6 @@ Updated 2027-01-01 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
   > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for engineers who model assemblies in CadQuery, FreeCAD or another parametric CAD tool to write CAD design tasks for AI models. If you also write Python, even better. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design problems Wri...
-- [G2i Inc.: Machine Design Engineer, SolidWorks (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation)  
-  Himalayas | posted Jan 01 00:45 UTC | score 4 | agents, python, ai
-  Fit: 15 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
-  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for machine design engineers who work in SolidWorks or another parametric CAD tool to write CAD design tasks for AI models. If you size gears, bearings, shafts or fasteners to a standard, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based...
 - [Digital Reach Agency: Marketing Operations Technician - Contract](https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract)  
   Himalayas | posted Dec 31 08:26 UTC | score 5 | **USD 35 to 50/hourly** | automation, saas, problem: lead intake
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
@@ -75,6 +70,11 @@ Updated 2027-01-01 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
+- [G2i Inc.: Machine Design Engineer, SolidWorks (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation)  
+  Himalayas | posted Jan 01 00:45 UTC | score 4 | agents, python, ai
+  Fit: 9 | explicit hiring intent
+  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
+  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for machine design engineers who work in SolidWorks or another parametric CAD tool to write CAD design tasks for AI models. If you size gears, bearings, shafts or fasteners to a standard, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based...
 - [Blink Interactive, Inc.: Senior UX Engineer](https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer)  
   Himalayas | posted Dec 30 19:05 UTC | score 5 | **USD 165000 to 185000/annual** | agents, ai, problem: document assistant
   Fit: 9 | document assistant; explicit hiring intent; budget stated, verify scope and currency
@@ -90,11 +90,6 @@ Updated 2027-01-01 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Senior / Principal Security Consultant Purple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | Contract to start, with a path to full-time W-2About the opportunity Purple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find a Senior or Principal Security Consultant. The firm is a trusted security partner to organizations in regulated industries. It helps clients run their security programs, respond to incidents, meet regulatory requirements and adopt AI safely. The team is small and senior, and every consultant work...
-- [VivSoft Technologies: Senior Java Developer](https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer)  
-  Himalayas | posted Dec 31 06:45 UTC | score 3 | **USD 115000 to 140000/annual** | full-stack, javascript, typescript
-  Fit: 6 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Job Title: Senior Java Developer Location: Remote Clearance: Secret clearance Type: Contract-to-Hire / Full-time, W2 Salary: $115,000 to $140,000 About VivSoft: VivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We are a diverse team of innovators focused on creating open, scalable, and automated solutions that drive digital transformation in federal space. Our work culture fosters collaboration, creativity, and continuous learning. Job Summary We are seeking an experienced Senior Java Developer to develop, archi...
 - [Beech Valley Solutions: Customer Success Operations Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training)  
   Himalayas | posted Dec 30 00:09 UTC | score 3 | **USD 40 to 60/hourly** | saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
@@ -110,6 +105,11 @@ Updated 2027-01-01 05:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 4 | budget stated, verify scope and currency
   Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam; seniority requirement needs review
   > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Senior Software Engineer Expert Type: Contract Compensation: $80–$130/hour Location: RemoteRole Responsibilities Design, develop, and maintain full-stack applications using Python. Build and integrate APIs and MCP-based systems. Collaborate closely with engineering and product teams to enhance system scalability. Write clean, scalable, and produ...
+- [VivSoft Technologies: Senior Java Developer](https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer)  
+  Himalayas | posted Dec 31 06:45 UTC | score 3 | **USD 115000 to 140000/annual** | full-stack, javascript, typescript
+  Fit: 0 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Job Title: Senior Java Developer Location: Remote Clearance: Secret clearance Type: Contract-to-Hire / Full-time, W2 Salary: $115,000 to $140,000 About VivSoft: VivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We are a diverse team of innovators focused on creating open, scalable, and automated solutions that drive digital transformation in federal space. Our work culture fosters collaboration, creativity, and continuous learning. Job Summary We are seeking an experienced Senior Java Developer to develop, archi...
 - [Mindrift: US Commercial Contracts Attorney for AI Projects](https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects)  
   Himalayas | posted Dec 29 10:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
   Fit: 0 | budget stated, verify scope and currency
