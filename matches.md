@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 10:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-01 13:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -85,11 +85,6 @@ Updated 2027-01-01 10:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > JOB OVERVIEW Plan A Technologies is seeking an Executive in Residence (EiR) with deep relationships across the venture capital, private equity, and technology startup ecosystems. This is a high-impact, flexible position designed for an experienced venture capitalist, private equity executive, startup founder, accelerator leader, or senior technology executive who has spent their career building relationships with entrepreneurs, investors, and high-growth technology companies. This role is roughly a 5 to 10 hour per week commitment, with a strong emphasis on strategic introductions and advis...
-- [Purple Squirrel Enterprises: Senior / Principal Security Consultant](https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant)  
-  Himalayas | posted Dec 29 13:37 UTC | score 4 | **USD 120 to 140/hourly** | chatgpt, agents, prompt, ai
-  Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Senior / Principal Security Consultant Purple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | Contract to start, with a path to full-time W-2About the opportunity Purple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find a Senior or Principal Security Consultant. The firm is a trusted security partner to organizations in regulated industries. It helps clients run their security programs, respond to incidents, meet regulatory requirements and adopt AI safely. The team is small and senior, and every consultant work...
 - [Beech Valley Solutions: Customer Success Operations Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training)  
   Himalayas | posted Dec 30 00:09 UTC | score 3 | **USD 40 to 60/hourly** | saas, ai
   Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
