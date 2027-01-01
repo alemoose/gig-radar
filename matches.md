@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 07:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-01 07:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -40,11 +40,6 @@ Updated 2027-01-01 07:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 15 | posted within 6 hours; explicit hiring intent
   Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
   > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for mechanical engineers who run FEA as part of their design work to write CAD design tasks for AI models. If you set loads and supports, and trust a result only after you check it, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on rea...
-- [G2i Inc.: Parametric CAD Engineer, CadQuery and FreeCAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/parametric-cad-engineer-cadquery-and-freecad-ai-task-creation)  
-  Himalayas | posted Jan 01 01:09 UTC | score 4 | agents, python, ai
-  Fit: 15 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
-  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for engineers who model assemblies in CadQuery, FreeCAD or another parametric CAD tool to write CAD design tasks for AI models. If you also write Python, even better. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design problems Wri...
 - [Digital Reach Agency: Marketing Operations Technician - Contract](https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract)  
   Himalayas | posted Dec 31 08:26 UTC | score 5 | **USD 35 to 50/hourly** | automation, saas, problem: lead intake
   Fit: 15 | lead intake; explicit hiring intent; budget stated, verify scope and currency
@@ -70,6 +65,11 @@ Updated 2027-01-01 07:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
+- [G2i Inc.: Parametric CAD Engineer, CadQuery and FreeCAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/parametric-cad-engineer-cadquery-and-freecad-ai-task-creation)  
+  Himalayas | posted Jan 01 01:09 UTC | score 4 | agents, python, ai
+  Fit: 9 | explicit hiring intent
+  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
+  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for engineers who model assemblies in CadQuery, FreeCAD or another parametric CAD tool to write CAD design tasks for AI models. If you also write Python, even better. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design problems Wri...
 - [G2i Inc.: Machine Design Engineer, SolidWorks (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation)  
   Himalayas | posted Jan 01 00:45 UTC | score 4 | agents, python, ai
   Fit: 9 | explicit hiring intent
