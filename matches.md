@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 09:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-01 10:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -110,8 +110,3 @@ Updated 2027-01-01 09:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Job Title: Senior Java Developer Location: Remote Clearance: Secret clearance Type: Contract-to-Hire / Full-time, W2 Salary: $115,000 to $140,000 About VivSoft: VivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We are a diverse team of innovators focused on creating open, scalable, and automated solutions that drive digital transformation in federal space. Our work culture fosters collaboration, creativity, and continuous learning. Job Summary We are seeking an experienced Senior Java Developer to develop, archi...
-- [Mindrift: US Commercial Contracts Attorney for AI Projects](https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects)  
-  Himalayas | posted Dec 29 10:30 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
-  Fit: 0 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...

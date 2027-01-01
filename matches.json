@@ -719,37 +719,6 @@
       "expires": "2027-03-01T06:45:53+00:00",
       "imported": false,
       "date_basis": "posted"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects",
-      "source": "Himalayas",
-      "title": "Mindrift: US Commercial Contracts Attorney for AI Projects",
-      "url": "https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects",
-      "posted": "2026-12-29T10:30:10+00:00",
-      "body": "This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role\nHelp a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities\nWrite realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real estate agreements.\nRedline and review drafts, and judge them against a clear rubric.\nAs a Final QA reviewer: check other experts' work for legal accuracy and consistency.\nRequirements\nAn active US bar license in good standing, with 5+ years in practice.\nRegular, current commercial-contract drafting and redlining (several agreements a month).\nTransactional, in-house or law firm experience. Litigation-only profiles are not a fit.\nFluent professional English.\nA Google account (Gmail or Google Workspace) to sign in: the project tools run on Google.\nYou do the work yourself: no AI tools to produce your answers, no subcontracting, no account sharing.\nYou're not currently employed by, or contracting with, the end client.\nLocation: we can’t accept candidates based in the UK, mainland China, Hong Kong or Macau, or in US-embargoed or sanctioned countries. US residents in California, Delaware, Illinois, Maine, Massachusetts, Nebraska, New Hampshire, New Jersey or Vermont are not eligible.\nWillingness to pass ID verification, a sanctions check and an NDA.\nWhy is this freelance opportunity a great fit for you?\nEarn up to $100 per hour, depending on your experience and track (Final QA reviewers at the top of the range). Your rate is shown in your Mindrift profile before your first task.\nFully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).\nUse your professional expertise in a new way and shape how advanced AI handles real work in your field.\nWork alongside other senior experts in your domain, with guidelines and support from the project team.\nHow it works\nApply → if your profile is a match, we'll send you a few short screening questions to answer by email or through a form → once we've reviewed your answers, you're invited to a group information call for your domain, where the project team walks you through the work and answers questions → onboarding session → first tasks within a few days. There's no individual interview.\nOriginally posted on Himalayas",
-      "budget": "USD 100 to 100/hourly",
-      "score": 3,
-      "matched": [
-        "saas",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 0,
-      "reasons": [
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/mindrift/jobs/us-commercial-contracts-attorney-for-ai-projects?utm_source=api",
-      "expires": "2027-02-27T10:30:09+00:00",
-      "imported": false,
-      "date_basis": "posted"
     }
   ]
 }
