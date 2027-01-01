@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 08:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-01 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2027-01-01 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 16 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > About Centific Centific is a frontier AI data foundry that curates diverse, high-quality data, using our purpose-built technology platforms to empower the Magnificent Seven and our enterprise clients with safe, scalable AI deployment. Our team includes more than 150 PhDs and data scientists, along with more than 4,000 AI practitioners and engineers. We harness the power of an integrated solution ecosystem—comprising industry-leading partnerships and 1.8 million vertical domain experts in more than 230 markets—to create contextual, multilingual, pre-trained datasets; fine-tuned, industry-spe...
-- [G2i Inc.: Lightweight Structures Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/lightweight-structures-engineer-cad-ai-task-creation)  
-  Himalayas | posted Jan 01 02:47 UTC | score 4 | agents, python, ai
-  Fit: 15 | posted within 6 hours; explicit hiring intent
-  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
-  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for engineers who design lightweight structures to write CAD design tasks for AI models. If you know how to take weight out of a part and still carry the load, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design pr...
 - [Call a Human: AI Engineer](https://himalayas.app/companies/call-a-human/jobs/ai-engineer)  
   Himalayas | posted Dec 30 20:03 UTC | score 5 | **USD 1000 to 12000/monthly** | scraping, agents, claude, ai
   Fit: 14 | budget stated, verify scope and currency
@@ -50,6 +45,11 @@ Updated 2027-01-01 08:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
+- [G2i Inc.: Lightweight Structures Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/lightweight-structures-engineer-cad-ai-task-creation)  
+  Himalayas | posted Jan 01 02:47 UTC | score 4 | agents, python, ai
+  Fit: 9 | explicit hiring intent
+  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
+  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for engineers who design lightweight structures to write CAD design tasks for AI models. If you know how to take weight out of a part and still carry the load, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design pr...
 - [G2i Inc.: Mechanism Design Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation)  
   Himalayas | posted Jan 01 02:29 UTC | score 4 | agents, python, ai
   Fit: 9 | explicit hiring intent
