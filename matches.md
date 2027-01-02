@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-02 14:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-02 15:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2027-01-02 14:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: check eligibility: United States
   > About Centific Centific is a frontier AI data foundry that curates diverse, high-quality data, using our purpose-built technology platforms to empower the Magnificent Seven and our enterprise clients with safe, scalable AI deployment. Our team includes more than 150 PhDs and data scientists, along with more than 4,000 AI practitioners and engineers. We harness the power of an integrated solution ecosystem—comprising industry-leading partnerships and 1.8 million vertical domain experts in more than 230 markets—to create contextual, multilingual, pre-trained datasets; fine-tuned, industry-spe...
-- [Thomson Reuters: Implementation Consultant, HighQ](https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)  
-  We Work Remotely | posted Dec 30 15:15 UTC | score 3 | **$74,200** | full-stack, saas, ai
-  Fit: 10 | budget stated, verify scope and currency
-  Check: dollar currency unverified
-  > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
 - [Digital Reach Agency: Marketing Operations Technician - Contract](https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract)  
   Himalayas | posted Dec 31 08:26 UTC | score 5 | **USD 35 to 50/hourly** | automation, saas, problem: lead intake
   Fit: 9 | lead intake; explicit hiring intent; budget stated, verify scope and currency
