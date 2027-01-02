@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-02 02:45 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-02 03:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -35,11 +35,6 @@ Updated 2027-01-02 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 10 | budget stated, verify scope and currency
   Check: dollar currency unverified
   > Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You’ll need to demonstrate both your technical and business knowledge and...
-- [G2i Inc.: Lightweight Structures Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/lightweight-structures-engineer-cad-ai-task-creation)  
-  Himalayas | posted Jan 01 02:47 UTC | score 4 | agents, python, ai
-  Fit: 9 | explicit hiring intent
-  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
-  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for engineers who design lightweight structures to write CAD design tasks for AI models. If you know how to take weight out of a part and still carry the load, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design pr...
 - [Digital Reach Agency: Marketing Operations Technician - Contract](https://himalayas.app/companies/digital-reach-agency/jobs/marketing-operations-technician-contract)  
   Himalayas | posted Dec 31 08:26 UTC | score 5 | **USD 35 to 50/hourly** | automation, saas, problem: lead intake
   Fit: 9 | lead intake; explicit hiring intent; budget stated, verify scope and currency
@@ -60,6 +55,11 @@ Updated 2027-01-02 02:45 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > The Role We are looking for a Technical Talent Partner to join IonQ's Talent Acquisition team and hire the engineers who build our systems, across both hardware and software. You will partner with engineering and research leaders to recruit electrical, optical, mechanical and systems engineers; software, firmware and infrastructure engineers; and physicists, PhD graduates and postdoctoral researchers. Many of them are rare, passive, and in demand across quantum, semiconductor, photonics, aerospace and the wider technology industry. This is a full-cycle role for a Talent Partner who can move...
+- [G2i Inc.: Lightweight Structures Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/lightweight-structures-engineer-cad-ai-task-creation)  
+  Himalayas | posted Jan 01 02:47 UTC | score 4 | agents, python, ai
+  Fit: 3 | explicit hiring intent
+  Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
+  > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for engineers who design lightweight structures to write CAD design tasks for AI models. If you know how to take weight out of a part and still carry the load, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based on real mechanical design pr...
 - [G2i Inc.: Mechanism Design Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation)  
   Himalayas | posted Jan 01 02:29 UTC | score 4 | agents, python, ai
   Fit: 3 | explicit hiring intent
