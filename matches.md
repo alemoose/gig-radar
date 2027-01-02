@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-02 02:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-02 02:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2027-01-02 02:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > The Role We are looking for a Technical Talent Partner to join IonQ's Talent Acquisition team and hire the engineers who build our systems, across both hardware and software. You will partner with engineering and research leaders to recruit electrical, optical, mechanical and systems engineers; software, firmware and infrastructure engineers; and physicists, PhD graduates and postdoctoral researchers. Many of them are rare, passive, and in demand across quantum, semiconductor, photonics, aerospace and the wider technology industry. This is a full-cycle role for a Talent Partner who can move...
-- [Mercor: Full Stack Engineer - Fully Remote | Upto $130/hr](https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr)  
-  Himalayas | posted Dec 30 02:33 UTC | score 5 | **USD 80 to 130/hourly** | full stack, full-stack, python, ai
-  Fit: 4 | budget stated, verify scope and currency
-  Check: check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam; seniority requirement needs review
-  > About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey. Position: Senior Software Engineer Expert Type: Contract Compensation: $80–$130/hour Location: RemoteRole Responsibilities Design, develop, and maintain full-stack applications using Python. Build and integrate APIs and MCP-based systems. Collaborate closely with engineering and product teams to enhance system scalability. Write clean, scalable, and produ...
 - [G2i Inc.: Mechanism Design Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation)  
   Himalayas | posted Jan 01 02:29 UTC | score 4 | agents, python, ai
   Fit: 3 | explicit hiring intent

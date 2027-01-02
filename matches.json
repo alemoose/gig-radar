@@ -392,39 +392,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr",
-      "source": "Himalayas",
-      "title": "Mercor: Full Stack Engineer - Fully Remote | Upto $130/hr",
-      "url": "https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr",
-      "posted": "2026-12-30T02:33:12+00:00",
-      "body": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Senior Software Engineer Expert\n Type: Contract\n Compensation: $80–$130/hour\n Location: RemoteRole Responsibilities \nDesign, develop, and maintain full-stack applications using Python. \nBuild and integrate APIs and MCP-based systems. \nCollaborate closely with engineering and product teams to enhance system scalability. \nWrite clean, scalable, and production-ready code for robust application performance. \nTroubleshoot, optimize, and improve application performance. \nParticipate in architecture and technical design discussions to drive innovation. QualificationsMust-Have \nMultiple years of experience as a Full Stack Developer. \nStrong proficiency in Python. \nExperience with MCP and API development. \nAbility to work at least 8 hours per day. \nExperience building and maintaining production-grade applications. \nStrong problem-solving and communication skills. Application Process (Takes 20–30 mins to complete) \nUpload resume \nAI interview based on your resume \nSubmit form Resources & Support \nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
-      "budget": "USD 80 to 130/hourly",
-      "score": 5,
-      "matched": [
-        "full stack",
-        "full-stack",
-        "python",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 4,
-      "reasons": [
-        "budget stated, verify scope and currency"
-      ],
-      "flags": [
-        "check eligibility: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "employment_type": "Contractor",
-      "currency": "USD",
-      "apply_url": "https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr?utm_source=api",
-      "expires": "2027-02-28T02:33:11+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/mechanism-design-engineer-cad-ai-task-creation",
       "source": "Himalayas",
       "title": "G2i Inc.: Mechanism Design Engineer, CAD (AI Task Creation)",
