@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-02 04:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-02 04:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -60,11 +60,6 @@ Updated 2027-01-02 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 6 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...
-- [ICF: Principal EMT Studies Engineer - On Call](https://himalayas.app/companies/icf/jobs/principal-emt-studies-engineer-on-call)  
-  Himalayas | posted Jan 01 04:28 UTC | score 3 | **USD 70 to 120/hourly** | automation, python, ai
-  Fit: 6 | budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Title: Principal Electromagnetic Transient (EMT) Studies Engineer Please note: This role is an hourly, on call position. Location: Remote USReady to make a difference? We are seeking a Principal EMT Studies Engineer to bring advanced electromagnetic transient expertise into our transmission planning, stability, and grid-integration practice. The ideal candidate combines deep EMT modeling and simulation expertise with the judgment to determine when detailed EMT analysis is needed, an understanding of how transient phenomena, equipment and control interactions, inverter-based resources, and c...
 - [Capella Space: Technical Talent Partner (Contract)](https://himalayas.app/companies/capella-space/jobs/technical-talent-partner-contract)  
   Himalayas | posted Dec 31 22:45 UTC | score 5 | automation, chatgpt, claude, gemini, ai
   Fit: 5 | explicit hiring intent
@@ -105,6 +100,11 @@ Updated 2027-01-02 04:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 2 | 
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > Overview PLEASE NOTE: No corp-to-corp candidates will be accepted. Tier One Technologies has an immediate need for a Cloud Security Engineer/Architect for our US Government client. This remote contract-to-hire position can be originated in Falls Church, VA, Morrisville, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. Responsibilities Security Architecture Vision: Lead the design of a global Zero Trust architecture, ensuring robust identity governance (IAM), network micro-segmentation, and data en...
+- [ICF: Principal EMT Studies Engineer - On Call](https://himalayas.app/companies/icf/jobs/principal-emt-studies-engineer-on-call)  
+  Himalayas | posted Jan 01 04:28 UTC | score 3 | **USD 70 to 120/hourly** | automation, python, ai
+  Fit: 0 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Title: Principal Electromagnetic Transient (EMT) Studies Engineer Please note: This role is an hourly, on call position. Location: Remote USReady to make a difference? We are seeking a Principal EMT Studies Engineer to bring advanced electromagnetic transient expertise into our transmission planning, stability, and grid-integration practice. The ideal candidate combines deep EMT modeling and simulation expertise with the judgment to determine when detailed EMT analysis is needed, an understanding of how transient phenomena, equipment and control interactions, inverter-based resources, and c...
 - [VivSoft Technologies: Senior Java Developer](https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer)  
   Himalayas | posted Dec 31 06:45 UTC | score 3 | **USD 115000 to 140000/annual** | full-stack, javascript, typescript
   Fit: 0 | budget stated, verify scope and currency
