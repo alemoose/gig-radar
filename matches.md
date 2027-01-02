@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-01 23:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-02 00:15 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -80,11 +80,6 @@ Updated 2027-01-01 23:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > The Role We are looking for a Technical Talent Partner to join IonQ's Talent Acquisition team and hire the engineers who build our systems, across both hardware and software. You will partner with engineering and research leaders to recruit electrical, optical, mechanical and systems engineers; software, firmware and infrastructure engineers; and physicists, PhD graduates and postdoctoral researchers. Many of them are rare, passive, and in demand across quantum, semiconductor, photonics, aerospace and the wider technology industry. This is a full-cycle role for a Talent Partner who can move...
-- [Beech Valley Solutions: Customer Success Operations Expert - AI Training](https://himalayas.app/companies/beech-valley-solutions/jobs/customer-success-operations-expert-ai-training)  
-  Himalayas | posted Dec 30 00:09 UTC | score 3 | **USD 40 to 60/hourly** | saas, ai
-  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Overview Beech Valley is seeking experienced customer success operations professionals for a remote contract project with an AI research company. The company builds evaluations that test how well AI models handle real customer success operations work. Consultants use their hands-on experience to write realistic practice problems and define how the answers should be graded. The project is 10 to 20 hours per week, starts immediately, and runs about 2 to 3 months. It can be done alongside a full-time role.What You'll Do Write realistic customer success operations problems based on your own wor...
 - [Mercor: Full Stack Engineer - Fully Remote | Upto $130/hr](https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr)  
   Himalayas | posted Dec 30 02:33 UTC | score 5 | **USD 80 to 130/hourly** | full stack, full-stack, python, ai
   Fit: 4 | budget stated, verify scope and currency
