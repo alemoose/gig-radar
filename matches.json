@@ -619,37 +619,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect",
-      "source": "Himalayas",
-      "title": "Tier One Technologies: Cloud Security Engineer/Architect",
-      "url": "https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect",
-      "posted": "2027-01-01T08:55:16+00:00",
-      "body": "Overview\nPLEASE NOTE: No corp-to-corp candidates will be accepted. \nTier One Technologies has an immediate need for a Cloud Security Engineer/Architect for our US Government client. \nThis remote contract-to-hire position can be originated in Falls Church, VA, Morrisville, NC or Eagan, MN. \nSELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. Responsibilities \nSecurity Architecture Vision: Lead the design of a global Zero Trust architecture, ensuring robust identity governance (IAM), network micro-segmentation, and data encryption across AWS, Azure, or GCP. \nAI-Native Security Strategy: Architect specialized security frameworks for AI/ML pipelines, focusing on data privacy for training sets, model integrity, and securing LLM-integrated applications against emerging attack vectors. \nAutomated Guardrails (Policy as Code): Develop and enforce enterprise-wide security policies using Terraform, etc., ensuring that non-compliant infrastructure is automatically remediated or blocked from deployment. \nCloud Posture Management: Design and oversee the integration of CNAPP and CSPM tools to provide real-time visibility into misconfigurations, vulnerabilities, and excessive permissions. \nThreat Modeling & Resilience: Conduct deep-dive threat modeling for complex cloud-native systems, simulating advanced persistent threats (APTs) and \"blast radius\" scenarios to strengthen system resilience. \nSecurity Consultancy: Act as the lead security advisor for the Cloud Architecture team, bridging the gap between DevOps agility and rigorous regulatory compliance (SOC2). \nZero Standing Privilege: Help Transition the organization to a \"Zero Standing Privilege\" model for all production environments. \nAutomated Compliance: Help Achieve automated auditing for core compliance frameworks (e.g., NIST, CIS Benchmarks). \nMean Time to Detect (MTTD): Utilize AI-driven monitoring to reduce the detection time of anomalous cloud activity to minimum Qualifications \nAdvanced degree in Computer Science, Cybersecurity, or a related engineering field preferred. BS degree from an accredited College/University in the applicable field of services is required, or 4 additional years of relevant experience in lieu of a college degree. \n12+ years of experience in Cybersecurity. \n6+ years of experience focused on architecting secure cloud environments at scale. \nMastery of cloud-native security suites (e.g., AWS Security Hub, Azure Defender, GCP Security Command Center). \nExpert knowledge of Identity-First Security, including CIEM, Just-In-Time (JIT) access, and complex OIDC/SAML flows. \nProficiency in Python, Go, or Bash to build custom security automations and integrate with SOAR platforms. \nDeep expertise embedding automated security testing (SAST/DAST/SCA) directly into CI/CD pipelines. \nAdvanced understanding of secure connectivity, including SD-WAN, Cloud WAF, and Zero Trust Network Access (ZTNA). \nStrong ability to bridge the gap between \"Speed of DevOps\" and \"Rigors of Security\" while communicating clearly with executive leadership. \nProven ability to influence technical roadmaps and present security risks clearly to C-suite stakeholders. \nMust be a US Citizen or Permanent US Resident (Green Card Holder). \nMust be able to obtain Public Trust Clearance. \nBe able to pass a drug screening, criminal history, and credit checks. \nMust have lived in the United States for the past 5 years. \nCannot have more than 6 months travel outside the United States within the last five years. Military Service excluded. (Exception does not include military family members.) \nOriginally posted on Himalayas",
-      "budget": null,
-      "score": 3,
-      "matched": [
-        "python",
-        "llm",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 2,
-      "reasons": [],
-      "flags": [
-        "budget unknown",
-        "check eligibility: United States",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "United States",
-      "employment_type": "Contractor",
-      "currency": "",
-      "apply_url": "https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect?utm_source=api",
-      "expires": "2027-03-02T08:55:15+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/icf/jobs/principal-emt-studies-engineer-on-call",
       "source": "Himalayas",
       "title": "ICF: Principal EMT Studies Engineer - On Call",
@@ -710,6 +679,37 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer?utm_source=api",
       "expires": "2027-03-01T06:45:53+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect",
+      "source": "Himalayas",
+      "title": "Tier One Technologies: Cloud Security Engineer/Architect",
+      "url": "https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect",
+      "posted": "2027-01-01T08:55:16+00:00",
+      "body": "Overview\nPLEASE NOTE: No corp-to-corp candidates will be accepted. \nTier One Technologies has an immediate need for a Cloud Security Engineer/Architect for our US Government client. \nThis remote contract-to-hire position can be originated in Falls Church, VA, Morrisville, NC or Eagan, MN. \nSELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. Responsibilities \nSecurity Architecture Vision: Lead the design of a global Zero Trust architecture, ensuring robust identity governance (IAM), network micro-segmentation, and data encryption across AWS, Azure, or GCP. \nAI-Native Security Strategy: Architect specialized security frameworks for AI/ML pipelines, focusing on data privacy for training sets, model integrity, and securing LLM-integrated applications against emerging attack vectors. \nAutomated Guardrails (Policy as Code): Develop and enforce enterprise-wide security policies using Terraform, etc., ensuring that non-compliant infrastructure is automatically remediated or blocked from deployment. \nCloud Posture Management: Design and oversee the integration of CNAPP and CSPM tools to provide real-time visibility into misconfigurations, vulnerabilities, and excessive permissions. \nThreat Modeling & Resilience: Conduct deep-dive threat modeling for complex cloud-native systems, simulating advanced persistent threats (APTs) and \"blast radius\" scenarios to strengthen system resilience. \nSecurity Consultancy: Act as the lead security advisor for the Cloud Architecture team, bridging the gap between DevOps agility and rigorous regulatory compliance (SOC2). \nZero Standing Privilege: Help Transition the organization to a \"Zero Standing Privilege\" model for all production environments. \nAutomated Compliance: Help Achieve automated auditing for core compliance frameworks (e.g., NIST, CIS Benchmarks). \nMean Time to Detect (MTTD): Utilize AI-driven monitoring to reduce the detection time of anomalous cloud activity to minimum Qualifications \nAdvanced degree in Computer Science, Cybersecurity, or a related engineering field preferred. BS degree from an accredited College/University in the applicable field of services is required, or 4 additional years of relevant experience in lieu of a college degree. \n12+ years of experience in Cybersecurity. \n6+ years of experience focused on architecting secure cloud environments at scale. \nMastery of cloud-native security suites (e.g., AWS Security Hub, Azure Defender, GCP Security Command Center). \nExpert knowledge of Identity-First Security, including CIEM, Just-In-Time (JIT) access, and complex OIDC/SAML flows. \nProficiency in Python, Go, or Bash to build custom security automations and integrate with SOAR platforms. \nDeep expertise embedding automated security testing (SAST/DAST/SCA) directly into CI/CD pipelines. \nAdvanced understanding of secure connectivity, including SD-WAN, Cloud WAF, and Zero Trust Network Access (ZTNA). \nStrong ability to bridge the gap between \"Speed of DevOps\" and \"Rigors of Security\" while communicating clearly with executive leadership. \nProven ability to influence technical roadmaps and present security risks clearly to C-suite stakeholders. \nMust be a US Citizen or Permanent US Resident (Green Card Holder). \nMust be able to obtain Public Trust Clearance. \nBe able to pass a drug screening, criminal history, and credit checks. \nMust have lived in the United States for the past 5 years. \nCannot have more than 6 months travel outside the United States within the last five years. Military Service excluded. (Exception does not include military family members.) \nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "python",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": -4,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect?utm_source=api",
+      "expires": "2027-03-02T08:55:15+00:00",
       "imported": false,
       "date_basis": "posted"
     }

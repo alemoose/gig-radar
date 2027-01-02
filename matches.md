@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-02 04:30 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-02 09:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -95,11 +95,6 @@ Updated 2027-01-02 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
   > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for machine design engineers who work in SolidWorks or another parametric CAD tool to write CAD design tasks for AI models. If you size gears, bearings, shafts or fasteners to a standard, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based...
-- [Tier One Technologies: Cloud Security Engineer/Architect](https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect)  
-  Himalayas | posted Jan 01 08:55 UTC | score 3 | python, llm, ai
-  Fit: 2 | 
-  Check: budget unknown; check eligibility: United States; seniority requirement needs review
-  > Overview PLEASE NOTE: No corp-to-corp candidates will be accepted. Tier One Technologies has an immediate need for a Cloud Security Engineer/Architect for our US Government client. This remote contract-to-hire position can be originated in Falls Church, VA, Morrisville, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. Responsibilities Security Architecture Vision: Lead the design of a global Zero Trust architecture, ensuring robust identity governance (IAM), network micro-segmentation, and data en...
 - [ICF: Principal EMT Studies Engineer - On Call](https://himalayas.app/companies/icf/jobs/principal-emt-studies-engineer-on-call)  
   Himalayas | posted Jan 01 04:28 UTC | score 3 | **USD 70 to 120/hourly** | automation, python, ai
   Fit: 0 | budget stated, verify scope and currency
@@ -110,3 +105,8 @@ Updated 2027-01-02 04:30 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Job Title: Senior Java Developer Location: Remote Clearance: Secret clearance Type: Contract-to-Hire / Full-time, W2 Salary: $115,000 to $140,000 About VivSoft: VivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We are a diverse team of innovators focused on creating open, scalable, and automated solutions that drive digital transformation in federal space. Our work culture fosters collaboration, creativity, and continuous learning. Job Summary We are seeking an experienced Senior Java Developer to develop, archi...
+- [Tier One Technologies: Cloud Security Engineer/Architect](https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect)  
+  Himalayas | posted Jan 01 08:55 UTC | score 3 | python, llm, ai
+  Fit: -4 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Overview PLEASE NOTE: No corp-to-corp candidates will be accepted. Tier One Technologies has an immediate need for a Cloud Security Engineer/Architect for our US Government client. This remote contract-to-hire position can be originated in Falls Church, VA, Morrisville, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. Responsibilities Security Architecture Vision: Lead the design of a global Zero Trust architecture, ensuring robust identity governance (IAM), network micro-segmentation, and data en...
