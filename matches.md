@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-02 15:15 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-02 15:45 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,11 +25,6 @@ Updated 2027-01-02 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Remote (United States) | Part-time W-2, 30 hrs/week, with a path to full-time | $50–$60/hour If you're the engineer who can lock down a Microsoft 365 tenant in the morning, build a Power Automate flow after lunch, and still happily help a user who can't get into Outlook, keep reading. Rapha Technologies is a growing managed IT, cybersecurity, cloud, AI integration and business process automation firm. We're looking for a senior technical generalist to take on client-facing technical delivery across multiple client environments, working directly with our leadership. This isn't a help desk-on...
-- [Purple Squirrel Enterprises: Senior / Principal Security Engineer and Consultant (1099 As-Needed)](https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-engineer-and-consultant-1099-as-needed)  
-  Himalayas | posted Jan 01 15:35 UTC | score 3 | **USD 120 to 140/hourly** | agents, prompt, ai
-  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
-  Check: check eligibility: United States; seniority requirement needs review
-  > Senior / Principal Security Engineer and Consultant (1099 As-Needed) Purple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | 1099 Independent Contractor Purple Squirrel Enterprises is managing this search on behalf of our client. We are not accepting outreach or unsolicited résumés from outside recruiters or staffing agencies, and no fee will be paid for unsolicited submissions.About the opportunity Purple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find an experienced security engineer who can also advise execu...
 - [OneForma: Malay Language QA Tester](https://himalayas.app/companies/oneforma/jobs/malay-language-qa-tester)  
   Himalayas | posted Dec 31 22:50 UTC | score 3 | **USD 25 to 25/hourly** | vector, rag, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -50,6 +45,11 @@ Updated 2027-01-02 15:15 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > JOB OVERVIEW Plan A Technologies is seeking an Executive in Residence (EiR) with deep relationships across the venture capital, private equity, and technology startup ecosystems. This is a high-impact, flexible position designed for an experienced venture capitalist, private equity executive, startup founder, accelerator leader, or senior technology executive who has spent their career building relationships with entrepreneurs, investors, and high-growth technology companies. This role is roughly a 5 to 10 hour per week commitment, with a strong emphasis on strategic introductions and advis...
+- [Purple Squirrel Enterprises: Senior / Principal Security Engineer and Consultant (1099 As-Needed)](https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-engineer-and-consultant-1099-as-needed)  
+  Himalayas | posted Jan 01 15:35 UTC | score 3 | **USD 120 to 140/hourly** | agents, prompt, ai
+  Fit: 5 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Senior / Principal Security Engineer and Consultant (1099 As-Needed) Purple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | 1099 Independent Contractor Purple Squirrel Enterprises is managing this search on behalf of our client. We are not accepting outreach or unsolicited résumés from outside recruiters or staffing agencies, and no fee will be paid for unsolicited submissions.About the opportunity Purple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find an experienced security engineer who can also advise execu...
 - [Capella Space: Technical Talent Partner (Contract)](https://himalayas.app/companies/capella-space/jobs/technical-talent-partner-contract)  
   Himalayas | posted Dec 31 22:45 UTC | score 5 | automation, chatgpt, claude, gemini, ai
   Fit: 5 | explicit hiring intent
