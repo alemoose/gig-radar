@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-02 09:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-02 09:30 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -65,11 +65,6 @@ Updated 2027-01-02 09:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > The Role We are looking for a Technical Talent Partner to join IonQ's Talent Acquisition team and hire the engineers who build our systems, across both hardware and software. You will partner with engineering and research leaders to recruit electrical, optical, mechanical and systems engineers; software, firmware and infrastructure engineers; and physicists, PhD graduates and postdoctoral researchers. Many of them are rare, passive, and in demand across quantum, semiconductor, photonics, aerospace and the wider technology industry. This is a full-cycle role for a Talent Partner who can move...
-- [Somnio Software: AI UX/UI Designer](https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer)  
-  Himalayas | posted Jan 01 09:17 UTC | score 4 | claude, saas, ai
-  Fit: 4 | 
-  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
-  > About Somnio Somnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team.About the role As a UX/UI Designer at Somnio, you’ll own the experience of a digital product end to end: understanding the problem, designing the solution and seeing it through to the final screen. You’ll join a US product team of one of our clients working directly with their leaders. AI is part of how yo...
 - [G2i Inc.: Lightweight Structures Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/lightweight-structures-engineer-cad-ai-task-creation)  
   Himalayas | posted Jan 01 02:47 UTC | score 4 | agents, python, ai
   Fit: 3 | explicit hiring intent
@@ -105,6 +100,11 @@ Updated 2027-01-02 09:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 0 | budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Job Title: Senior Java Developer Location: Remote Clearance: Secret clearance Type: Contract-to-Hire / Full-time, W2 Salary: $115,000 to $140,000 About VivSoft: VivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We are a diverse team of innovators focused on creating open, scalable, and automated solutions that drive digital transformation in federal space. Our work culture fosters collaboration, creativity, and continuous learning. Job Summary We are seeking an experienced Senior Java Developer to develop, archi...
+- [Somnio Software: AI UX/UI Designer](https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer)  
+  Himalayas | posted Jan 01 09:17 UTC | score 4 | claude, saas, ai
+  Fit: -2 | 
+  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
+  > About Somnio Somnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team.About the role As a UX/UI Designer at Somnio, you’ll own the experience of a digital product end to end: understanding the problem, designing the solution and seeing it through to the final screen. You’ll join a US product team of one of our clients working directly with their leaders. AI is part of how yo...
 - [Tier One Technologies: Cloud Security Engineer/Architect](https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect)  
   Himalayas | posted Jan 01 08:55 UTC | score 3 | python, llm, ai
   Fit: -4 | 

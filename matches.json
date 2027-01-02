@@ -423,37 +423,6 @@
       "date_basis": "posted"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer",
-      "source": "Himalayas",
-      "title": "Somnio Software: AI UX/UI Designer",
-      "url": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer",
-      "posted": "2027-01-01T09:17:22+00:00",
-      "body": "About Somnio\nSomnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team.About the role\nAs a UX/UI Designer at Somnio, you’ll own the experience of a digital product end to end: understanding the problem, designing the solution and seeing it through to the final screen. You’ll join a US product team of one of our clients working directly with their leaders. AI is part of how you work at every stage.What you’ll do\nUX strategy\nConnect user needs with business goals, and turn them into clear design priorities.\nBring UX best practices to the team’s product decisions.\nResearch and insights\nPlan and run user research and usability tests.\nUse AI to synthesize findings faster, and check the conclusions against the evidence.\nDesign and prototyping\nCreate user flows, wireframes, prototypes and high-fidelity designs for web and mobile.\nPrototype with AI tools such as Figma Make or Claude Design, and refine the output to production quality.\nDesign system\nMaintain and evolve the design system: tokens, components, patterns and documentation.\nStructure components so that people and AI tools can both use them consistently.\nCollaboration\nPartner with Product, Design and Engineering from discovery to delivery.\nPresent design decisions to US leaders, and ask for context when it’s missing.\nRequirementsExperience\n5+ years designing digital products (web, mobile or SaaS).\nA portfolio of end-to-end projects that explains the problem, the solution and the results, with at least one case made with AI.\nTechnical skills\nAdvanced Figma, including components, variables and prototyping.\nEveryday use of AI design tools (Figma Make / Claude Design), and the judgment to know what to keep and what to correct.\nHands-on experience working with a design system.\nExperience with user research and usability testing.\nCommunication and ways of working\nFluent English: you can hold a full interview and present your portfolio in English.\nAble to explain and defend design decisions to different audiences.\nAutonomy to lead a problem from start to finish with little supervision.\nCritical thinking to make design decisions based on data and evidence.\nNice to have\nExperience with consumer products.\nBackground in insurance, health, wellbeing or benefits industries.\nPrevious work with US teams.\nBasic knowledge of front-end development (HTML, CSS) and agile methodologies.\nEngagement details\nFull-time or Part-Time depending on project, on a contractor basis.\n100% remote, from anywhere in LATAM.\nWorking hours that overlap with a US-based team.\nHow to apply\nSend us your resume and portfolio in English. Include at least one case made with AI, and tell us what you did with it, what you corrected and why.\nOriginally posted on Himalayas",
-      "budget": null,
-      "score": 4,
-      "matched": [
-        "claude",
-        "saas",
-        "ai"
-      ],
-      "queue": "contract",
-      "priority": 4,
-      "reasons": [],
-      "flags": [
-        "budget unknown",
-        "check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-        "seniority requirement needs review"
-      ],
-      "aliases": [],
-      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-      "employment_type": "Contractor",
-      "currency": "",
-      "apply_url": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer?utm_source=api",
-      "expires": "2027-03-02T09:17:21+00:00",
-      "imported": false,
-      "date_basis": "posted"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/lightweight-structures-engineer-cad-ai-task-creation",
       "source": "Himalayas",
       "title": "G2i Inc.: Lightweight Structures Engineer, CAD (AI Task Creation)",
@@ -679,6 +648,37 @@
       "currency": "USD",
       "apply_url": "https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer?utm_source=api",
       "expires": "2027-03-01T06:45:53+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer",
+      "source": "Himalayas",
+      "title": "Somnio Software: AI UX/UI Designer",
+      "url": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer",
+      "posted": "2027-01-01T09:17:22+00:00",
+      "body": "About Somnio\nSomnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team.About the role\nAs a UX/UI Designer at Somnio, you’ll own the experience of a digital product end to end: understanding the problem, designing the solution and seeing it through to the final screen. You’ll join a US product team of one of our clients working directly with their leaders. AI is part of how you work at every stage.What you’ll do\nUX strategy\nConnect user needs with business goals, and turn them into clear design priorities.\nBring UX best practices to the team’s product decisions.\nResearch and insights\nPlan and run user research and usability tests.\nUse AI to synthesize findings faster, and check the conclusions against the evidence.\nDesign and prototyping\nCreate user flows, wireframes, prototypes and high-fidelity designs for web and mobile.\nPrototype with AI tools such as Figma Make or Claude Design, and refine the output to production quality.\nDesign system\nMaintain and evolve the design system: tokens, components, patterns and documentation.\nStructure components so that people and AI tools can both use them consistently.\nCollaboration\nPartner with Product, Design and Engineering from discovery to delivery.\nPresent design decisions to US leaders, and ask for context when it’s missing.\nRequirementsExperience\n5+ years designing digital products (web, mobile or SaaS).\nA portfolio of end-to-end projects that explains the problem, the solution and the results, with at least one case made with AI.\nTechnical skills\nAdvanced Figma, including components, variables and prototyping.\nEveryday use of AI design tools (Figma Make / Claude Design), and the judgment to know what to keep and what to correct.\nHands-on experience working with a design system.\nExperience with user research and usability testing.\nCommunication and ways of working\nFluent English: you can hold a full interview and present your portfolio in English.\nAble to explain and defend design decisions to different audiences.\nAutonomy to lead a problem from start to finish with little supervision.\nCritical thinking to make design decisions based on data and evidence.\nNice to have\nExperience with consumer products.\nBackground in insurance, health, wellbeing or benefits industries.\nPrevious work with US teams.\nBasic knowledge of front-end development (HTML, CSS) and agile methodologies.\nEngagement details\nFull-time or Part-Time depending on project, on a contractor basis.\n100% remote, from anywhere in LATAM.\nWorking hours that overlap with a US-based team.\nHow to apply\nSend us your resume and portfolio in English. Include at least one case made with AI, and tell us what you did with it, what you corrected and why.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "claude",
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": -2,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer?utm_source=api",
+      "expires": "2027-03-02T09:17:21+00:00",
       "imported": false,
       "date_basis": "posted"
     },
