@@ -160,6 +160,39 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-engineer-and-consultant-1099-as-needed",
+      "source": "Himalayas",
+      "title": "Purple Squirrel Enterprises: Senior / Principal Security Engineer and Consultant (1099 As-Needed)",
+      "url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-engineer-and-consultant-1099-as-needed",
+      "posted": "2027-01-01T15:35:49+00:00",
+      "body": "Senior / Principal Security Engineer and Consultant (1099 As-Needed)\nPurple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | 1099 Independent Contractor\nPurple Squirrel Enterprises is managing this search on behalf of our client. We are not accepting outreach or unsolicited résumés from outside recruiters or staffing agencies, and no fee will be paid for unsolicited submissions.About the opportunity\nPurple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find an experienced security engineer who can also advise executives. This as-needed consulting engagement provides backup coverage when the primary security consultant is traveling, ill or otherwise unavailable. You will support existing client security programs and perform hands-on assessments as assigned, working independently when needed while maintaining continuity with the primary consultant.\nIf your background is mostly policy, audits and slide decks, this isn’t the right fit. If you read an architecture diagram and start asking questions nobody else in the room thought of, we’d love to talk.About the firm\nThe firm works with CPA firms, community banks, healthcare organizations and software companies. Its clients are small and mid-sized, from a handful of people to a few hundred, so you’ll work directly with the people making the decisions. The team is small and building a reputation for engineers who go deeper than everyone else on security and compliance. All work is performed virtually.What you’ll do\nProvide backup vCISO and client security program support\nSupport existing client security programs, including risk assessments, policies, roadmaps and vendor reviews, in coordination with the primary consultant\nBrief executives and boards in plain language, and back it up with technical detail when they ask\nGuide clients through the FTC Safeguards Rule, GLBA, SOC 2, ISO 27001 and NIST CSF 2.0\nSupport incident response and independently manage assigned response activities when needed, including reviewing forensic evidence\nAssess cloud environments\nReview Microsoft 365, Entra ID, Azure and AWS configurations for gaps and weaknesses\nExplain how each finding could actually be used against the client, and what to fix first\nAdvise on application security\nRun OWASP SAMM v2 assessments and help software teams improve how they build\nSit in on architecture reviews and find the design problems a scanner won’t\nRun tabletop exercises\nDesign realistic incident scenarios, run the session and write the report\nHelp clients use AI securely\nAI governance work is expected to grow quickly in 2027, and you may support these assignments as needed.\nWrite AI acceptable use policies that people will follow\nAssess whether an AI implementation is sound, including identity, permissions, data flows, connected tools, agents, logging and vendors\nThreat model AI systems for problems like prompt injection and agents with too much access\nWork with the NIST AI Risk Management Framework and ISO/IEC 42001\nMost advisors stop at telling clients not to put sensitive data into AI and to turn off model training. You’ll take them well past that.What we’re looking for\nRequired\n7 or more years in security, with much of it spent doing hands-on engineering\nExperience running or advising security programs as a vCISO, CISO, security lead or senior consultant. The title matters less than the work.\nHands-on experience assessing or securing cloud environments\nEnough application security knowledge to hold your own in an architecture review\nStrong incident response judgment\nClear, specific, well-reasoned writing. Reports are the firm’s product.\nThe curiosity to keep asking questions after the obvious answer shows up\nNice to have\nOWASP SAMM, secure development or application security program experience\nAI security or AI governance experience\nDigital forensics experience\nConsulting experience serving several clients at once\nWork with CPA firms, community banks or healthcare organizations\nPublished research, talks or open-source work\nTechnical certifications in cloud, forensics or offensive security, or AI certifications such as ISACA AAISM or IAPP AIGP\nThis isn’t a penetration testing role, so you don’t need that background.How the team uses AI\nThe team uses AI to work faster, and you should be comfortable with it too. It doesn’t replace knowing the material. You should be able to explain and defend every line of a report with your name on it.How you work\nYou listen well, and you’re collaborative rather than rigid\nYou’re calm in a crisis, and clients trust you quickly\nYou show up on time and prepared\nYou care about client service as much as the technical work\nSchedule and terms\nRemote, for U.S.-based consultants able to provide agreed-upon coverage during Eastern Time business hours. Some assignments may require after-hours support, especially during an incident.\nAs-needed 1099 independent contractor engagement providing planned and occasional short-notice backup coverage. Hours will vary based on client needs and consultant availability; no minimum weekly hours are guaranteed.\nCompensation: $120–$140 per hour, depending on experience, for approved, billable client work, including assessments, reports, client meetings and the client emails that move the work forward. The rate already accounts for routine administrative work.\nEach project has a set number of hours, and additional hours require approval in advance. You’ll log all client time accurately.\nThis is a supplemental consulting engagement, not a contract-to-hire opportunity or a replacement for the primary consultant.\nOther professional commitments are welcome, provided you can meet agreed-upon coverage commitments, maintain client confidentiality and avoid conflicts of interest.\nConfidentiality, intellectual property and client non-solicitation agreements are required before starting.\nTarget onboarding date: January 2027 or as soon as mutually beneficial.\nInterview process\nYou’ll be asked for a writing sample with any confidential details removed, and to walk through a real-world architecture or incident with the team, so they can hear how you think.Equal opportunity\nPurple Squirrel Enterprises and our client are committed to equal opportunity. All qualified applicants will be considered without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, genetic information, veteran status, or any other characteristic protected by applicable federal, state or local law.\nOriginally posted on Himalayas",
+      "budget": "USD 120 to 140/hourly",
+      "score": 3,
+      "matched": [
+        "agents",
+        "prompt",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 11,
+      "reasons": [
+        "explicit hiring intent",
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-engineer-and-consultant-1099-as-needed?utm_source=api",
+      "expires": "2027-03-02T15:35:48+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/oneforma/jobs/malay-language-qa-tester",
       "source": "Himalayas",
       "title": "OneForma: Malay Language QA Tester",
@@ -324,6 +357,69 @@
       "date_basis": "posted"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-ai-evaluation-expert-8545349550",
+      "source": "Himalayas",
+      "title": "Mindrift: Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-ai-evaluation-expert-8545349550",
+      "posted": "2027-01-01T14:24:07+00:00",
+      "body": "This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role\nHelp a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities\nWrite realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real estate agreements.\nRedline and review drafts, and judge them against a clear rubric.\nAs a Final QA reviewer: check other experts' work for legal accuracy and consistency.\nRequirements\nAn active US bar license in good standing, with 5+ years in practice.\nRegular, current commercial-contract drafting and redlining (several agreements a month).\nTransactional, in-house or law firm experience. Litigation-only profiles are not a fit.\nFluent professional English.\nA Google account (Gmail or Google Workspace) to sign in: the project tools run on Google.\nYou do the work yourself: no AI tools to produce your answers, no subcontracting, no account sharing.\nYou're not currently employed by, or contracting with, the end client.\nLocation: we can’t accept candidates based in the UK, mainland China, Hong Kong or Macau, or in US-embargoed or sanctioned countries. US residents in California, Delaware, Illinois, Maine, Massachusetts, Nebraska, New Hampshire, New Jersey or Vermont are not eligible.\nWillingness to pass ID verification, a sanctions check and an NDA.\nWhy is this freelance opportunity a great fit for you?\nEarn up to $100 per hour, depending on your experience and track (Final QA reviewers at the top of the range). Your rate is shown in your Mindrift profile before your first task.\nFully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).\nUse your professional expertise in a new way and shape how advanced AI handles real work in your field.\nWork alongside other senior experts in your domain, with guidelines and support from the project team.\nHow it works\nApply → if your profile is a match, we'll send you a few short screening questions to answer by email or through a form → once we've reviewed your answers, you're invited to a group information call for your domain, where the project team walks you through the work and answers questions → onboarding session → first tasks within a few days. There's no individual interview.\nOriginally posted on Himalayas",
+      "budget": "USD 100 to 100/hourly",
+      "score": 3,
+      "matched": [
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 6,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-ai-evaluation-expert-8545349550?utm_source=api",
+      "expires": "2027-03-02T14:24:06+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/icf/jobs/principal-emt-studies-engineer-on-call",
+      "source": "Himalayas",
+      "title": "ICF: Principal EMT Studies Engineer - On Call",
+      "url": "https://himalayas.app/companies/icf/jobs/principal-emt-studies-engineer-on-call",
+      "posted": "2027-01-01T04:28:33+00:00",
+      "body": "Title: Principal Electromagnetic Transient (EMT) Studies Engineer\nPlease note: This role is an hourly, on call position. \nLocation: Remote USReady to make a difference?\nWe are seeking a Principal EMT Studies Engineer to bring advanced electromagnetic transient expertise into our transmission planning, stability, and grid-integration practice. The ideal candidate combines deep EMT modeling and simulation expertise with the judgment to determine when detailed EMT analysis is needed, an understanding of how transient phenomena, equipment and control interactions, inverter-based resources, and converter-dominated loads affect transmission-system performance and planning decisions.\nThis role will work alongside transmission planners and stability engineers, leveraging common system data, planning cases, and assumptions to integrate EMT analysis into the broader planning process and translate its findings into actionable transmission-planning, interconnection, equipment-specification, and mitigation decisions.\nIn this role, you will lead advanced EMT studies of high-voltage transmission systems and substations, converter-dominated large loads such as data centers, inverter-based resources, and conventional generation. This includes analyzing switching and energization transients associated with transmission lines, capacitor banks, shunt reactors, transformers, and other high-voltage equipment; evaluating sub-synchronous resonance and other generation- and transmission-system interactions; assessing inverter controls, weak-grid behavior, and other phenomena that require detailed EMT representation; and reviewing the EMT models that interconnecting large loads and generators submit to utilities and transmission owners. You will help clients determine when traditional steady-state and phasor-domain dynamic analysis is sufficient, when EMT analysis is required, and how EMT findings should inform system planning, interconnection requirements, equipment specifications, and mitigation strategies.The Ideal Candidate\nYou are a senior power systems engineer who combines deep electromagnetic transient expertise with the judgment to understand how detailed EMT findings affect broader transmission planning and grid-integration decisions. You are comfortable serving as a technical authority with clients and internal engineering teams, defining study methodologies, challenging modeling assumptions, independently reviewing complex analyses, and translating technical findings into practical engineering and planning recommendations. You maintain hands-on EMT modeling expertise while providing technical direction and mentoring other engineers.\nYou will play a central role in expanding ICF's EMT capability within our broader transmission planning and grid-integration practice by developing repeatable methods, improving analytical workflows, mentoring engineers, contributing to proposals and helping shape scopes and solutions for emerging client needs.Responsibilities may include:\nLead EMT studies using PSCAD, EMTP, or equivalent tools to evaluate transmission and substation switching and energization transients, temporary and transient overvoltage (TOV), transient recovery voltage (TRV), insulation coordination, harmonic and resonance phenomena, subsynchronous resonance (SSR), subsynchronous control interactions (SSCI), and other phenomena requiring detailed electromagnetic transient analysis.\nIntegrate EMT analysis with the team’s transmission planning and stability studies by developing EMT models consistent with established planning cases and assumptions; determining when detailed EMT analysis is warranted; benchmarking EMT and phasor-domain results where appropriate; and interpreting results alongside steady-state power flow, contingency, short-circuit, voltage stability, and RMS dynamic stability analyses to inform planning, interconnection, and mitigation decisions.\nLead grid-integration and EMT studies for converter-dominated large loads, including hyperscale data centers and other power-electronic-intensive industrial loads, inverter-based generation and storage, and conventional generation, including evaluation of ride-through performance, control interactions, weak-grid behavior, load cessation and recovery, and other phenomena that may not be adequately represented in conventional phasor-domain models.\nDevelop, configure, and validate detailed PSCAD/EMT models of transmission facilities, conventional and inverter-based generation, energy storage, converter-dominated loads, transformers, transmission lines, substations, controls, and protection systems for use in advanced power-system studies.\nEvaluate EMT models submitted by interconnecting generators and large-load customers to utility and transmission-owner clients, assessing model completeness, quality, validation, and compliance with applicable utility and ISO/RTO requirements. Identify deficiencies, recommend corrective actions, and advise clients on model suitability and acceptance.\nSupport utility and ISO/RTO interconnection and transmission planning studies by identifying system impacts and reliability risks and evaluating the effectiveness and planning implications of practical mitigation strategies, including control modifications, reactive support, FACTS devices, protection changes, grid-forming controls, equipment modifications, and transmission-system reinforcements.\nEstablish and advance ICF's EMT study capabilities by developing technical methodologies, modeling standards, QA/QC procedures, reusable analytical workflows, and automation tools that improve study quality, consistency, and efficiency.\nDevelop and mentor engineers performing EMT analysis, including planning and stability engineers building EMT skills, and provide independent technical review of complex models, studies, and client deliverables.\nSupport business development and project delivery across ICF's transmission planning, grid integration, and interconnection services, including development of technical scopes, study approaches, and proposals for utility, transmission-owner, and related clients.\nDefine data and model requirements, coordinate technical interfaces with clients and OEMs, and translate evolving IEEE, NERC, ISO/RTO, and utility requirements into practical study approaches and client recommendations.\nMinimum Qualifications:\nBS in Electrical Engineering from an ABET accredited college or university.\n8+ years of professional power systems engineering experience, including at least 5 years performing or leading electromagnetic transient studies.\nExpertise using PSCAD, EMTP, or equivalent EMT simulation software to perform complex transmission, generation, inverter-based resource, or large-load studies.\nExperience developing, validating, or reviewing detailed power-system and power-electronic models and interpreting their applicability and limitations.\nExperience supporting transmission planning, interconnection, stability, protection, or grid-integration studies, including demonstrated understanding of conventional power flow and phasor-domain dynamic simulation methods and their relationship to EMT analysis.\nExperience independently leading technically complex studies, developing engineering recommendations, and preparing client-ready technical reports and presentations.\nPreferred Skills/Experience:\nProfessional Engineer (PE) registration.\nMaster’s or PhD in Electrical Engineering with a focus on power systems, power electronics, controls, or a related technical discipline.\nExperience applying NERC, IEEE, ISO/RTO, and utility-specific modeling, interconnection, and performance requirements, including requirements applicable to inverter-based resources.\nExperience performing and interpreting RMS dynamic stability studies in PSS®E or PSLF, including contingency simulations, model validation, and EMT/RMS benchmarking, and familiarity with planning tools such as PowerWorld, TARA, or ASPEN OneLiner/CAPE.\nExperience studying inverter-based generation and storage, conventional generation, high-voltage transmission and substations, and/or converter-dominated large loads such as data centers.\nUtility or transmission-owner experience, such as line and substation switching studies, review of interconnection customers’ EMT models, or work on EHV systems.\nExperience developing or validating OEM models and coordinating technical model requirements with inverter, generator, HVDC, FACTS, or other equipment manufacturers.\nProficiency with Python, MATLAB, or similar tools for simulation automation, batch analysis, data processing, and quality control.\nExperience in engineering consulting or another client-facing technical role, including development of study scopes, technical recommendations, and presentations to utility, developer, or ISO/RTO stakeholders.\nCompensation: This role is a part-time, on call role with an hourly rate between $70 - $120 USD based on the candidate’s experience, education, and other relevant factors. Actual compensation may vary based on the candidate’s experience, education, and other relevant factors.Working at ICF\nICF is a global advisory and technology services provider, but we’re not your typical consultants. We combine unmatched expertise with cutting-edge technology to help clients solve their most complex challenges, navigate change, and shape the future.\nWe can only solve the world's toughest challenges by building a workplace that allows everyone to thrive. We are an equal opportunity employer. Together, our employees are empowered to share their expertise and collaborate with others to achieve personal and professional goals. For more information, please read our EEO policy.\nWe will consider for employment qualified applicants with arrest and conviction records.Work Authorization and Sponsorship\nAll candidates must be authorized to work in the United States. This position is not eligible for new H-1B visa sponsorship by ICF. Candidates who currently hold valid work authorization may be considered for a change of employer petition, subject to company policy and applicable immigration requirements.Reasonable Accommodations\nReasonable Accommodations are available, including, but not limited to, for disabled veterans, individuals with disabilities, and individuals with sincerely held religious beliefs, in all phases of the application and employment process. To request an accommodation, please email  and we will be happy to assist. All information you provide will be kept confidential and will be used only to the extent required to provide needed reasonable accommodations.\nRead more about workplace discrimination rights or our benefit offerings which are included in the Transparency in (Benefits) Coverage Act.Bot and Third-Party Applications\nPlease note that this application must be submitted directly by the applicant for consideration. Failure to do so may result in the application being excluded for consideration. Applicants needing an accommodation for disability or religious purposes in connection with the application process should contact for assistance.Candidate AI Usage Policy\nAt ICF, we are committed to ensuring a fair interview process for all candidates based on their own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) tools to generate or assist with responses during interviews (whether in-person or virtual) is not permitted. This policy is in place to maintain the integrity and authenticity of the interview process.\nHowever, we understand that some candidates may require accommodation that involves the use of AI. If such an accommodation is needed, candidates are instructed to contact us in advance at . We are dedicated to providing the necessary support to ensure that all candidates have an equal opportunity to succeed.Pay Range\nThere are multiple factors that are considered in determining final pay for a position, including, but not limited to, relevant work experience, skills, certifications and competencies that align to the specified role, geographic location, education and certifications as well as contract provisions regarding labor categories that are specific to the position.\nThe pay range for this position based on full-time employment is:\n$144,381.00 - $245,448.00\nNationwide Remote Office (US99)\nOriginally posted on Himalayas",
+      "budget": "USD 70 to 120/hourly",
+      "score": 3,
+      "matched": [
+        "automation",
+        "python",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 6,
+      "reasons": [
+        "budget stated, verify scope and currency"
+      ],
+      "flags": [
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Part Time",
+      "currency": "USD",
+      "apply_url": "https://himalayas.app/companies/icf/jobs/principal-emt-studies-engineer-on-call?utm_source=api",
+      "expires": "2027-03-02T04:28:32+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/capella-space/jobs/technical-talent-partner-contract",
       "source": "Himalayas",
       "title": "Capella Space: Technical Talent Partner (Contract)",
@@ -355,6 +451,37 @@
       "currency": "",
       "apply_url": "https://himalayas.app/companies/capella-space/jobs/technical-talent-partner-contract?utm_source=api",
       "expires": "2027-03-01T22:45:38+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer",
+      "source": "Himalayas",
+      "title": "Somnio Software: AI UX/UI Designer",
+      "url": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer",
+      "posted": "2027-01-01T09:17:22+00:00",
+      "body": "About Somnio\nSomnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team.About the role\nAs a UX/UI Designer at Somnio, you’ll own the experience of a digital product end to end: understanding the problem, designing the solution and seeing it through to the final screen. You’ll join a US product team of one of our clients working directly with their leaders. AI is part of how you work at every stage.What you’ll do\nUX strategy\nConnect user needs with business goals, and turn them into clear design priorities.\nBring UX best practices to the team’s product decisions.\nResearch and insights\nPlan and run user research and usability tests.\nUse AI to synthesize findings faster, and check the conclusions against the evidence.\nDesign and prototyping\nCreate user flows, wireframes, prototypes and high-fidelity designs for web and mobile.\nPrototype with AI tools such as Figma Make or Claude Design, and refine the output to production quality.\nDesign system\nMaintain and evolve the design system: tokens, components, patterns and documentation.\nStructure components so that people and AI tools can both use them consistently.\nCollaboration\nPartner with Product, Design and Engineering from discovery to delivery.\nPresent design decisions to US leaders, and ask for context when it’s missing.\nRequirementsExperience\n5+ years designing digital products (web, mobile or SaaS).\nA portfolio of end-to-end projects that explains the problem, the solution and the results, with at least one case made with AI.\nTechnical skills\nAdvanced Figma, including components, variables and prototyping.\nEveryday use of AI design tools (Figma Make / Claude Design), and the judgment to know what to keep and what to correct.\nHands-on experience working with a design system.\nExperience with user research and usability testing.\nCommunication and ways of working\nFluent English: you can hold a full interview and present your portfolio in English.\nAble to explain and defend design decisions to different audiences.\nAutonomy to lead a problem from start to finish with little supervision.\nCritical thinking to make design decisions based on data and evidence.\nNice to have\nExperience with consumer products.\nBackground in insurance, health, wellbeing or benefits industries.\nPrevious work with US teams.\nBasic knowledge of front-end development (HTML, CSS) and agile methodologies.\nEngagement details\nFull-time or Part-Time depending on project, on a contractor basis.\n100% remote, from anywhere in LATAM.\nWorking hours that overlap with a US-based team.\nHow to apply\nSend us your resume and portfolio in English. Include at least one case made with AI, and tell us what you did with it, what you corrected and why.\nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 4,
+      "matched": [
+        "claude",
+        "saas",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 4,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer?utm_source=api",
+      "expires": "2027-03-02T09:17:21+00:00",
       "imported": false,
       "date_basis": "posted"
     },
@@ -520,6 +647,37 @@
       "currency": "",
       "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/machine-design-engineer-solidworks-ai-task-creation?utm_source=api",
       "expires": "2027-03-02T00:45:39+00:00",
+      "imported": false,
+      "date_basis": "posted"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect",
+      "source": "Himalayas",
+      "title": "Tier One Technologies: Cloud Security Engineer/Architect",
+      "url": "https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect",
+      "posted": "2027-01-01T08:55:16+00:00",
+      "body": "Overview\nPLEASE NOTE: No corp-to-corp candidates will be accepted. \nTier One Technologies has an immediate need for a Cloud Security Engineer/Architect for our US Government client. \nThis remote contract-to-hire position can be originated in Falls Church, VA, Morrisville, NC or Eagan, MN. \nSELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. Responsibilities \nSecurity Architecture Vision: Lead the design of a global Zero Trust architecture, ensuring robust identity governance (IAM), network micro-segmentation, and data encryption across AWS, Azure, or GCP. \nAI-Native Security Strategy: Architect specialized security frameworks for AI/ML pipelines, focusing on data privacy for training sets, model integrity, and securing LLM-integrated applications against emerging attack vectors. \nAutomated Guardrails (Policy as Code): Develop and enforce enterprise-wide security policies using Terraform, etc., ensuring that non-compliant infrastructure is automatically remediated or blocked from deployment. \nCloud Posture Management: Design and oversee the integration of CNAPP and CSPM tools to provide real-time visibility into misconfigurations, vulnerabilities, and excessive permissions. \nThreat Modeling & Resilience: Conduct deep-dive threat modeling for complex cloud-native systems, simulating advanced persistent threats (APTs) and \"blast radius\" scenarios to strengthen system resilience. \nSecurity Consultancy: Act as the lead security advisor for the Cloud Architecture team, bridging the gap between DevOps agility and rigorous regulatory compliance (SOC2). \nZero Standing Privilege: Help Transition the organization to a \"Zero Standing Privilege\" model for all production environments. \nAutomated Compliance: Help Achieve automated auditing for core compliance frameworks (e.g., NIST, CIS Benchmarks). \nMean Time to Detect (MTTD): Utilize AI-driven monitoring to reduce the detection time of anomalous cloud activity to minimum Qualifications \nAdvanced degree in Computer Science, Cybersecurity, or a related engineering field preferred. BS degree from an accredited College/University in the applicable field of services is required, or 4 additional years of relevant experience in lieu of a college degree. \n12+ years of experience in Cybersecurity. \n6+ years of experience focused on architecting secure cloud environments at scale. \nMastery of cloud-native security suites (e.g., AWS Security Hub, Azure Defender, GCP Security Command Center). \nExpert knowledge of Identity-First Security, including CIEM, Just-In-Time (JIT) access, and complex OIDC/SAML flows. \nProficiency in Python, Go, or Bash to build custom security automations and integrate with SOAR platforms. \nDeep expertise embedding automated security testing (SAST/DAST/SCA) directly into CI/CD pipelines. \nAdvanced understanding of secure connectivity, including SD-WAN, Cloud WAF, and Zero Trust Network Access (ZTNA). \nStrong ability to bridge the gap between \"Speed of DevOps\" and \"Rigors of Security\" while communicating clearly with executive leadership. \nProven ability to influence technical roadmaps and present security risks clearly to C-suite stakeholders. \nMust be a US Citizen or Permanent US Resident (Green Card Holder). \nMust be able to obtain Public Trust Clearance. \nBe able to pass a drug screening, criminal history, and credit checks. \nMust have lived in the United States for the past 5 years. \nCannot have more than 6 months travel outside the United States within the last five years. Military Service excluded. (Exception does not include military family members.) \nOriginally posted on Himalayas",
+      "budget": null,
+      "score": 3,
+      "matched": [
+        "python",
+        "llm",
+        "ai"
+      ],
+      "queue": "contract",
+      "priority": 2,
+      "reasons": [],
+      "flags": [
+        "budget unknown",
+        "check eligibility: United States",
+        "seniority requirement needs review"
+      ],
+      "aliases": [],
+      "location": "United States",
+      "employment_type": "Contractor",
+      "currency": "",
+      "apply_url": "https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect?utm_source=api",
+      "expires": "2027-03-02T08:55:15+00:00",
       "imported": false,
       "date_basis": "posted"
     },

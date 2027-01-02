@@ -1,6 +1,6 @@
 # Gig radar
 
-Updated 2027-01-02 03:00 UTC. Projects first, ranked by fit and freshness.
+Updated 2027-01-02 04:00 UTC. Projects first, ranked by fit and freshness.
 
 
 ## Contract roles
@@ -25,6 +25,11 @@ Updated 2027-01-02 03:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 13 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > Remote (United States) | Part-time W-2, 30 hrs/week, with a path to full-time | $50–$60/hour If you're the engineer who can lock down a Microsoft 365 tenant in the morning, build a Power Automate flow after lunch, and still happily help a user who can't get into Outlook, keep reading. Rapha Technologies is a growing managed IT, cybersecurity, cloud, AI integration and business process automation firm. We're looking for a senior technical generalist to take on client-facing technical delivery across multiple client environments, working directly with our leadership. This isn't a help desk-on...
+- [Purple Squirrel Enterprises: Senior / Principal Security Engineer and Consultant (1099 As-Needed)](https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-engineer-and-consultant-1099-as-needed)  
+  Himalayas | posted Jan 01 15:35 UTC | score 3 | **USD 120 to 140/hourly** | agents, prompt, ai
+  Fit: 11 | explicit hiring intent; budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Senior / Principal Security Engineer and Consultant (1099 As-Needed) Purple Squirrel Enterprises, on behalf of our client | Remote (U.S.-based, Eastern Time hours) | 1099 Independent Contractor Purple Squirrel Enterprises is managing this search on behalf of our client. We are not accepting outreach or unsolicited résumés from outside recruiters or staffing agencies, and no fee will be paid for unsolicited submissions.About the opportunity Purple Squirrel Enterprises is partnering with a growing cybersecurity consulting firm to find an experienced security engineer who can also advise execu...
 - [OneForma: Malay Language QA Tester](https://himalayas.app/companies/oneforma/jobs/malay-language-qa-tester)  
   Himalayas | posted Dec 31 22:50 UTC | score 3 | **USD 25 to 25/hourly** | vector, rag, ai
   Fit: 10 | budget stated, verify scope and currency
@@ -50,11 +55,26 @@ Updated 2027-01-02 03:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 7 | explicit hiring intent; budget stated, verify scope and currency
   Check: check eligibility: United States; seniority requirement needs review
   > JOB OVERVIEW Plan A Technologies is seeking an Executive in Residence (EiR) with deep relationships across the venture capital, private equity, and technology startup ecosystems. This is a high-impact, flexible position designed for an experienced venture capitalist, private equity executive, startup founder, accelerator leader, or senior technology executive who has spent their career building relationships with entrepreneurs, investors, and high-growth technology companies. This role is roughly a 5 to 10 hour per week commitment, with a strong emphasis on strategic introductions and advis...
+- [Mindrift: Commercial Contracts Attorney (US): AI Evaluation Expert](https://himalayas.app/companies/mindrift/jobs/commercial-contracts-attorney-us-ai-evaluation-expert-8545349550)  
+  Himalayas | posted Jan 01 14:24 UTC | score 3 | **USD 100 to 100/hourly** | saas, ai
+  Fit: 6 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work.About the Role Help a large tech client test how well AI handles real legal work. You'll draft realistic contract tasks and review AI-generated redlines, markups and legal memos the way a senior attorney would. There are two tracks: Task writer, and Final QA reviewer (senior). Tell us which fits you.Responsibilities Write realistic commercial-contract scenarios: NDAs, MSAs, SaaS, procurement, licensing, employment and real est...
+- [ICF: Principal EMT Studies Engineer - On Call](https://himalayas.app/companies/icf/jobs/principal-emt-studies-engineer-on-call)  
+  Himalayas | posted Jan 01 04:28 UTC | score 3 | **USD 70 to 120/hourly** | automation, python, ai
+  Fit: 6 | budget stated, verify scope and currency
+  Check: check eligibility: United States; seniority requirement needs review
+  > Title: Principal Electromagnetic Transient (EMT) Studies Engineer Please note: This role is an hourly, on call position. Location: Remote USReady to make a difference? We are seeking a Principal EMT Studies Engineer to bring advanced electromagnetic transient expertise into our transmission planning, stability, and grid-integration practice. The ideal candidate combines deep EMT modeling and simulation expertise with the judgment to determine when detailed EMT analysis is needed, an understanding of how transient phenomena, equipment and control interactions, inverter-based resources, and c...
 - [Capella Space: Technical Talent Partner (Contract)](https://himalayas.app/companies/capella-space/jobs/technical-talent-partner-contract)  
   Himalayas | posted Dec 31 22:45 UTC | score 5 | automation, chatgpt, claude, gemini, ai
   Fit: 5 | explicit hiring intent
   Check: budget unknown; check eligibility: United States; seniority requirement needs review
   > The Role We are looking for a Technical Talent Partner to join IonQ's Talent Acquisition team and hire the engineers who build our systems, across both hardware and software. You will partner with engineering and research leaders to recruit electrical, optical, mechanical and systems engineers; software, firmware and infrastructure engineers; and physicists, PhD graduates and postdoctoral researchers. Many of them are rare, passive, and in demand across quantum, semiconductor, photonics, aerospace and the wider technology industry. This is a full-cycle role for a Talent Partner who can move...
+- [Somnio Software: AI UX/UI Designer](https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer)  
+  Himalayas | posted Jan 01 09:17 UTC | score 4 | claude, saas, ai
+  Fit: 4 | 
+  Check: budget unknown; check eligibility: Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.; seniority requirement needs review
+  > About Somnio Somnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team.About the role As a UX/UI Designer at Somnio, you’ll own the experience of a digital product end to end: understanding the problem, designing the solution and seeing it through to the final screen. You’ll join a US product team of one of our clients working directly with their leaders. AI is part of how yo...
 - [G2i Inc.: Lightweight Structures Engineer, CAD (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/lightweight-structures-engineer-cad-ai-task-creation)  
   Himalayas | posted Jan 01 02:47 UTC | score 4 | agents, python, ai
   Fit: 3 | explicit hiring intent
@@ -80,6 +100,11 @@ Updated 2027-01-02 03:00 UTC. Projects first, ranked by fit and freshness.
   Fit: 3 | explicit hiring intent
   Check: budget unknown; check eligibility: Canada, United States; seniority requirement needs review
   > Remote | Independent contractor | Competitive hourly payAbout the work G2i is looking for machine design engineers who work in SolidWorks or another parametric CAD tool to write CAD design tasks for AI models. If you size gears, bearings, shafts or fasteners to a standard, this is for you. Each task is a multi-part assembly or mechanism designed to a functional requirement, such as fit, clearance through the range of motion, or loads. A task takes about 12 hours. Your design experience is what makes these tasks hard enough to test a frontier model.What you'll do Design original tasks based...
+- [Tier One Technologies: Cloud Security Engineer/Architect](https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect)  
+  Himalayas | posted Jan 01 08:55 UTC | score 3 | python, llm, ai
+  Fit: 2 | 
+  Check: budget unknown; check eligibility: United States; seniority requirement needs review
+  > Overview PLEASE NOTE: No corp-to-corp candidates will be accepted. Tier One Technologies has an immediate need for a Cloud Security Engineer/Architect for our US Government client. This remote contract-to-hire position can be originated in Falls Church, VA, Morrisville, NC or Eagan, MN. SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT. Responsibilities Security Architecture Vision: Lead the design of a global Zero Trust architecture, ensuring robust identity governance (IAM), network micro-segmentation, and data en...
 - [VivSoft Technologies: Senior Java Developer](https://himalayas.app/companies/vivsoft-technologies/jobs/senior-java-developer)  
   Himalayas | posted Dec 31 06:45 UTC | score 3 | **USD 115000 to 140000/annual** | full-stack, javascript, typescript
   Fit: 0 | budget stated, verify scope and currency
